@@ -29,7 +29,7 @@
 class PropertiesDlg : public TreePropertySheet
 {
 public:
-	enum { numPages = 12 };
+	enum { numPages = 13 };
 
 	BEGIN_MSG_MAP(PropertiesDlg)
 		COMMAND_ID_HANDLER(IDOK, onOK)
@@ -53,5 +53,5 @@ protected:
 
 /**
  * @file
- * $Id: PropertiesDlg.h,v 1.14 2005/03/19 13:00:53 arnetheduck Exp $
+ * $Id: PropertiesDlg.h,v 1.15 2005/03/22 18:54:36 arnetheduck Exp $
  */
