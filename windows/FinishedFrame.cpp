@@ -164,8 +164,16 @@ void FinishedFrame::onAction(FinishedManagerListener::Types type, FinishedItem* 
 
 		case FinishedManagerListener::MAJOR_CHANGES: 
 			updateList(FinishedManager::getInstance()->lockList());
+			totalBytes = 0;
+			totalTime = 0;
 			ctrlList.DeleteAllItems();
 			FinishedManager::getInstance()->unlockList();
+			updateStatus();
+			break;
+		case FinishedManagerListener::REMOVED:
+			totalBytes -= entry->getChunkSize();
+			totalTime -= entry->getMilliSeconds();
+			updateStatus();
 			break;
 	}
 };
@@ -183,12 +191,12 @@ void FinishedFrame::addEntry(FinishedItem* entry, bool dirty /* = true */) {
 
 	totalBytes += entry->getChunkSize();
 	totalTime += entry->getMilliSeconds();
-	if(dirty)
+	if(dirty && BOOLSETTING(FINISHED_DIRTY))
 		setDirty();
 }
 
 
 /**
  * @file FinishedFrame.cpp
- * $Id: FinishedFrame.cpp,v 1.4 2003/03/13 13:31:50 arnetheduck Exp $
+ * $Id: FinishedFrame.cpp,v 1.5 2003/03/26 08:47:43 arnetheduck Exp $
  */
