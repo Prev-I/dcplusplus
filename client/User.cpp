@@ -21,11 +21,16 @@
 
 #include "User.h"
 
+User::Ptr User::nuser = User::Ptr(NULL);
+
 /**
  * @file User.cpp
- * $Id: User.cpp,v 1.1 2001/12/01 17:17:22 arnetheduck Exp $
+ * $Id: User.cpp,v 1.2 2001/12/16 19:47:48 arnetheduck Exp $
  * @if LOG
  * $Log: User.cpp,v $
+ * Revision 1.2  2001/12/16 19:47:48  arnetheduck
+ * Reworked downloading and user handling some, and changed some small UI things
+ *
  * Revision 1.1  2001/12/01 17:17:22  arnetheduck
  * New additions to the reworked connection manager and huffman encoder
  *
