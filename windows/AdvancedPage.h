@@ -55,7 +55,6 @@ public:
 protected:
 
 	static Item items[];
-	static TextItem texts[];
 	static ListItem listItems[];
 };
 
@@ -63,6 +62,6 @@ protected:
 
 /**
  * @file
- * $Id: AdvancedPage.h,v 1.10 2004/09/27 12:02:42 arnetheduck Exp $
+ * $Id: AdvancedPage.h,v 1.11 2004/12/17 15:12:10 arnetheduck Exp $
  */
 
