@@ -30,13 +30,18 @@ StringTokenizer::StringTokenizer(const string& aString, char aToken /* = '\n' */
 		tokens.push_back(tmp.substr(j, i-j));
 		j = i + 1;
 	}
+	if(j < tmp.size())
+		tokens.push_back(tmp.substr(j, tmp.size()-j));
 }
 
 /**
  * @file StringTokenizer.cpp
- * $Id: StringTokenizer.cpp,v 1.2 2001/12/21 23:52:30 arnetheduck Exp $
+ * $Id: StringTokenizer.cpp,v 1.3 2001/12/27 12:05:00 arnetheduck Exp $
  * @if LOG
  * $Log: StringTokenizer.cpp,v $
+ * Revision 1.3  2001/12/27 12:05:00  arnetheduck
+ * Added flat tabs, fixed sorting and a StringTokenizer bug
+ *
  * Revision 1.2  2001/12/21 23:52:30  arnetheduck
  * Last commit for five days
  *
