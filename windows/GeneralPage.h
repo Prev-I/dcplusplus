@@ -38,9 +38,6 @@ public:
 	BEGIN_MSG_MAP(GeneralPage)
 		MESSAGE_HANDLER(WM_INITDIALOG, onInitDialog)
 		MESSAGE_HANDLER(WM_HELP, onHelp)
-		COMMAND_ID_HANDLER(IDC_ACTIVE, onClickedActive)
-		COMMAND_ID_HANDLER(IDC_PASSIVE, onClickedActive)
-		COMMAND_ID_HANDLER(IDC_SOCKS5, onClickedActive)
 		COMMAND_HANDLER(IDC_NICK, EN_CHANGE, onTextChanged)
 		COMMAND_HANDLER(IDC_EMAIL, EN_CHANGE, onTextChanged)
 		COMMAND_HANDLER(IDC_DESCRIPTION, EN_CHANGE, onTextChanged)
@@ -49,7 +46,6 @@ public:
 
 	LRESULT onInitDialog(UINT /*uMsg*/, WPARAM /*wParam*/, LPARAM /*lParam*/, BOOL& /*bHandled*/);
 	LRESULT onHelp(UINT /*uMsg*/, WPARAM /*wParam*/, LPARAM /*lParam*/, BOOL& /*bHandled*/);
-	LRESULT onClickedActive(WORD /*wNotifyCode*/, WORD /*wID*/, HWND /*hWndCtl*/, BOOL& /*bHandled*/);
 	LRESULT onTextChanged(WORD /*wNotifyCode*/, WORD /*wID*/, HWND /*hWndCtl*/, BOOL& /*bHandled*/);
 	LRESULT onHelpInfo(LPNMHDR /*pnmh*/);
 
@@ -62,14 +58,14 @@ private:
 	static TextItem texts[];
 	CComboBox ctrlConnection;
 	CEdit nick;
+	CEdit desc;
 
-	void fixControls();
 };
 
 #endif // GENERALPAGE_H
 
 /**
  * @file
- * $Id: GeneralPage.h,v 1.11 2004/09/27 12:02:42 arnetheduck Exp $
+ * $Id: GeneralPage.h,v 1.12 2004/12/18 14:49:14 arnetheduck Exp $
  */
 
