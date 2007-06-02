@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2001-2006 Jacek Sieka, arnetheduck on gmail point com
+ * Copyright (C) 2001-2007 Jacek Sieka, arnetheduck on gmail point com
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -16,44 +16,20 @@
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.
  */
 
-#if !defined(FINISHED_UL_FRAME_H)
-#define FINISHED_UL_FRAME_H
-
-#if _MSC_VER > 1000
-#pragma once
-#endif // _MSC_VER > 1000
+#ifndef DCPLUSPLUS_WIN32_FINISHED_UL_FRAME_H
+#define DCPLUSPLUS_WIN32_FINISHED_UL_FRAME_H
 
 #include "FinishedFrameBase.h"
 
 class FinishedULFrame : public FinishedFrameBase<FinishedULFrame, ResourceManager::FINISHED_UPLOADS, IDC_FINISHED_UL>
 {
 public:
-	FinishedULFrame() {
-		upload = true;
-		boldFinished = SettingsManager::BOLD_FINISHED_UPLOADS;
-		columnOrder = SettingsManager::FINISHED_UL_ORDER;
-		columnWidth = SettingsManager::FINISHED_UL_WIDTHS;
-	}
-
+	FinishedULFrame(SmartWin::Widget* mdiParent);
 	virtual ~FinishedULFrame() { }
 
+#ifdef PORT_ME
 	DECLARE_FRAME_WND_CLASS_EX(_T("FinishedULFrame"), IDR_FINISHED_UL, 0, COLOR_3DFACE);
-
-private:
-
-	virtual void on(AddedUl, FinishedItem* entry) throw() {
-		PostMessage(WM_SPEAKER, SPEAK_ADD_LINE, (WPARAM)entry);
-	}
-	virtual void on(RemovedUl, FinishedItem* entry) throw() {
-		totalBytes -= entry->getChunkSize();
-		totalTime -= entry->getMilliSeconds();
-		PostMessage(WM_SPEAKER, SPEAK_REMOVE);
-	}
-	virtual void on(RemovedAllUl) throw() {
-		PostMessage(WM_SPEAKER, SPEAK_REMOVE_ALL);
-		totalBytes = 0;
-		totalTime = 0;
-	}
+#endif
 };
 
-#endif // !defined(FINISHED_UL_FRAME_H)
+#endif // !defined(DCPLUSPLUS_WIN32_FINISHED_UL_FRAME_H)
