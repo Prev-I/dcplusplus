@@ -50,6 +50,20 @@ namespace dwt {
 
 }
 
+#ifndef _WIN32_WINNT
+	#define _WIN32_WINNT 0x0501
+#endif
+#ifndef _WIN32_IE
+	#define _WIN32_IE 0x0501
+#endif
+#ifndef WINVER
+	#define WINVER 0x501
+#endif
+
+// Removing windows.h max and min macro
+#undef NOMINMAX
+#define NOMINMAX
+
 // Including special GCC Stuff
 #ifdef __GNUC__
 #include "GCCHeaders.h"
