@@ -44,7 +44,7 @@ namespace dwt {
 	}
 
 	FontPtr createFont
-		( const SmartUtil::tstring & faceName
+		( const tstring & faceName
 		, int height
 		, int width
 		, int weight
