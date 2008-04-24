@@ -58,7 +58,7 @@ public:
 	/// Sets the event handler for the Updated event.
 	/** When the Widget value/text is being updated this event will be raised.
 	  */
-	void onUpdate(const Dispatcher::F& f) {
+	void onUpdated(const Dispatcher::F& f) {
 		W().addCallback(WidgetType::getUpdateMessage(), Dispatcher(f));
 	}
 
