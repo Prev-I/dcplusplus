@@ -58,7 +58,7 @@ class ConvertBase : public Base<void(const P&)> {
 public:
 	ConvertBase(const typename BaseType::F& f_) : BaseType(f_) { }
 	
-	bool operator()(const MSG& msg, LRESULT& ret) {
+	bool operator()(const MSG& msg, LRESULT& ret) const {
 		f((*C)(msg));
 		return handled;
 	}
@@ -69,7 +69,7 @@ struct VoidVoid : public Base<void ()> {
 
 	VoidVoid(const F& f_) : Base<void ()>(f_) { }
 
-	bool operator()(const MSG& msg, LRESULT& ret) {
+	bool operator()(const MSG& msg, LRESULT& ret) const {
 		f();
 		ret = value;
 		return handled;
