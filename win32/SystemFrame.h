@@ -21,8 +21,7 @@
 
 #include "StaticFrame.h"
 
-#include <dcpp/LogManager.h>
-#include "resource.h"
+#include <dcpp/LogManagerListener.h>
 
 class SystemFrame : public StaticFrame<SystemFrame>,
 	private LogManagerListener
@@ -44,7 +43,7 @@ private:
 	virtual ~SystemFrame();
 
 	void layout();
-	HRESULT handleSpeaker(WPARAM wParam, LPARAM lParam);
+	LRESULT handleSpeaker(WPARAM wParam);
 	bool preClosing();
 
 	void addLine(time_t t, const tstring& msg);
