@@ -7,105 +7,106 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcpp\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2008-04-23 17:22+0200\n"
-"PO-Revision-Date: 2008-03-13 23:13+0000\n"
-"Last-Translator: Jacek Sieka <Unknown>\n"
+"POT-Creation-Date: 2008-06-20 23:05+0200\n"
+"PO-Revision-Date: 2008-05-04 16:18+0000\n"
+"Last-Translator: Anton Gladky <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2008-04-23 11:12+0000\n"
+"X-Launchpad-Export-Date: 2008-06-20 21:08+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
-#: dcpp/Util.cpp:381
+#: dcpp/Util.cpp:387
 #, c-format, boost-format
 msgid "%'lld B"
-msgstr ""
+msgstr "%'lld Б"
 
-#: dcpp/Util.cpp:343
+#: dcpp/Util.cpp:349
 #, c-format, boost-format
 msgid "%.02f GiB"
-msgstr ""
-
-#: dcpp/Util.cpp:339
-#, c-format, boost-format
-msgid "%.02f KiB"
-msgstr ""
-
-#: dcpp/Util.cpp:341
-#, c-format, boost-format
-msgid "%.02f MiB"
-msgstr ""
-
-#: dcpp/Util.cpp:347
-#, c-format, boost-format
-msgid "%.02f PiB"
-msgstr ""
+msgstr "%.02f ГБ"
 
 #: dcpp/Util.cpp:345
 #, c-format, boost-format
+msgid "%.02f KiB"
+msgstr "%.02f КБ"
+
+#: dcpp/Util.cpp:347
+#, c-format, boost-format
+msgid "%.02f MiB"
+msgstr "%.02f МБ"
+
+#: dcpp/Util.cpp:353
+#, c-format, boost-format
+msgid "%.02f PiB"
+msgstr "%.02f ПБ"
+
+#: dcpp/Util.cpp:351
+#, c-format, boost-format
 msgid "%.02f TiB"
-msgstr ""
+msgstr "%.02f ТБ"
 
 #: dcpp/AdcHub.cpp:139
 #, boost-format
 msgid "%1% (%2%) has same CID {%3%} as %4% (%5%), ignoring"
-msgstr ""
+msgstr "%1% (%2%) має цей самий CID {%3%} як %4% (%5%), ігноровано"
 
 #: dcpp/NmdcHub.cpp:281
 #, boost-format
 msgid "%1% (Nick unknown)"
-msgstr ""
+msgstr "%1% (Нік невідомий)"
 
 #: dcpp/HashManager.cpp:767
 #, boost-format
 msgid ""
 "%1% not shared; calculated CRC32 does not match the one found in SFV file."
 msgstr ""
+"%1% не розшарено; підрахована CRC32 не відповідає знайденій у SFV файлі."
 
-#: dcpp/QueueManager.cpp:332
+#: dcpp/QueueManager.cpp:333
 #, boost-format
 msgid "%1% renamed to %2%"
-msgstr ""
+msgstr "%1% перейменовано у %2%"
 
 #: dcpp/AdcHub.cpp:281
 #, boost-format
 msgid "%1% was kicked by %2%: %3%"
-msgstr ""
+msgstr "%1% був відкинутий %2%: %3%"
 
 #: dcpp/AdcHub.cpp:284
 #, boost-format
 msgid "%1% was kicked: %2%"
-msgstr ""
+msgstr "%1% був відкинутий: %2%"
 
 #: dcpp/DownloadManager.cpp:535
-#, fuzzy, boost-format
+#, boost-format
 msgid "%1%: File not available"
-msgstr "Файл не доступний"
+msgstr "%1%: Файл недоступний"
 
-#: dcpp/Util.cpp:337
+#: dcpp/Util.cpp:343
 #, c-format, boost-format
 msgid "%d B"
-msgstr ""
+msgstr "%d Б"
 
-#: dcpp/Util.cpp:377
+#: dcpp/Util.cpp:383
 #, c-format, boost-format
 msgid "%s B"
-msgstr ""
+msgstr "%s Б"
 
-#: dcpp/QueueManager.cpp:534
+#: dcpp/QueueManager.cpp:535
 msgid "A file of equal or larger size already exists at the target location"
-msgstr "Файл такого ж або більшого розміру уже існує в папці призначення"
+msgstr "Файл такого ж або більшого розміру вже існує в папці призначення"
 
-#: dcpp/QueueManager.cpp:477
+#: dcpp/QueueManager.cpp:478
 msgid "A file with a different size already exists in the queue"
 msgstr "Файл з іншим розміром уже існує в черзі"
 
-#: dcpp/QueueManager.cpp:480
+#: dcpp/QueueManager.cpp:481
 msgid "A file with different tth root already exists in the queue"
-msgstr "Файл з іншим tth коренем aуже існує в черзі"
+msgstr "Файл з іншим tth коренем уже існує в черзі"
 
-#: dcpp/QueueManager.cpp:449
+#: dcpp/QueueManager.cpp:450
 msgid "A file with the same hash already exists in your share"
 msgstr "Файл з ідентичним хешом уже існує у вашому доступі"
 
@@ -118,101 +119,102 @@ msgid "CRC32 inconsistency (SFV-Check)"
 msgstr "CRC32 несумісність (SFV перевірка цілісності файла)"
 
 #: dcpp/DownloadManager.cpp:379
-#, fuzzy, boost-format
+#, boost-format
 msgid "CRC32 inconsistency (SFV-Check) (File: %1%)"
-msgstr "CRC32 несумісність (SFV перевірка цілісності файла)"
+msgstr "CRC32 несумісність (SFV перевірка цілісності файла %1%)"
 
 #: dcpp/ConnectionManager.cpp:376
 msgid "Certificate not trusted, unable to connect"
-msgstr ""
+msgstr "Сертифікат неперевірено, неможливо з'єднаться"
 
 #: dcpp/BufferedSocket.cpp:148
-#, fuzzy
 msgid "Connection closed"
-msgstr "Таймаут підключення"
+msgstr "З'єднання закрито"
 
 #: dcpp/Socket.cpp:154 dcpp/ConnectionManager.cpp:182
 #: dcpp/BufferedSocket.cpp:131
 msgid "Connection timeout"
-msgstr "Таймаут підключення"
+msgstr "Час з'єднання вичерпався"
 
-#: dcpp/DownloadManager.cpp:232
+#: dcpp/DownloadManager.cpp:231
 #, boost-format
 msgid "Could not open target file: %1%"
-msgstr ""
+msgstr "Неможливо відкрити цільовий файл %1%"
 
-#: dcpp/ShareManager.cpp:422
+#: dcpp/ShareManager.cpp:427
 msgid "Directory already shared"
 msgstr "Директорія уже в доступі"
 
 #: dcpp/ADLSearch.h:281
 msgid "Discard"
-msgstr ""
+msgstr "Не зважати"
 
-#: dcpp/BufferedSocket.cpp:404
+#: dcpp/BufferedSocket.cpp:405
 msgid "Disconnected"
 msgstr "Відключено"
 
 #: dcpp/UploadManager.cpp:453
 #, boost-format
 msgid "Disconnected user leaving the hub: %1%"
-msgstr ""
+msgstr "Відключений користувач залишає хаб: %1%"
 
-#: dcpp/DCPlusPlus.cpp:107
+#: dcpp/DCPlusPlus.cpp:111
 msgid "Download Queue"
 msgstr "В черзі"
 
-#: dcpp/ShareManager.cpp:802
+#: dcpp/ShareManager.cpp:805
 #, boost-format
 msgid ""
 "Duplicate file will not be shared: %1%%2% (Size: %3% B) Dupe matched "
 "against: %4%%5%"
 msgstr ""
+"Дублікат файла не буде розшарено: %1%%2% (Розмір: %3% Б) Копія співпала з: %"
+"4%%5%"
 
-#: dcpp/QueueManager.cpp:547 dcpp/QueueManager.cpp:551
+#: dcpp/QueueManager.cpp:548 dcpp/QueueManager.cpp:552
 #, boost-format
 msgid "Duplicate source: %1%"
-msgstr ""
+msgstr "Джерело копії: %1%"
 
 #: dcpp/HashManager.cpp:456
 #, boost-format
 msgid "Error creating hash data file: %1%"
-msgstr ""
+msgstr "Помилка створення файлу даних хеша: %1%"
 
 #: dcpp/ZUtils.cpp:33 dcpp/ZUtils.cpp:54 dcpp/ZUtils.cpp:76 dcpp/ZUtils.cpp:86
 #: dcpp/BZUtils.cpp:31 dcpp/BZUtils.cpp:52 dcpp/BZUtils.cpp:60
 msgid "Error during compression"
-msgstr "Помилка під час компресування"
+msgstr "Помилка під час компресії"
 
 #: dcpp/ZUtils.cpp:100 dcpp/ZUtils.cpp:123 dcpp/BZUtils.cpp:72
-#: dcpp/BZUtils.cpp:94 dcpp/BZUtils.cpp:97 dcpp/CryptoManager.cpp:342
-#: dcpp/CryptoManager.cpp:361 dcpp/CryptoManager.cpp:375
+#: dcpp/BZUtils.cpp:94 dcpp/BZUtils.cpp:97 dcpp/CryptoManager.cpp:343
+#: dcpp/CryptoManager.cpp:362 dcpp/CryptoManager.cpp:376
 msgid "Error during decompression"
 msgstr "Помилка під час декомпресії"
 
 #: dcpp/HashManager.cpp:772
 #, boost-format
 msgid "Error hashing %1%: %2%"
-msgstr ""
+msgstr "Помилка хешування %1%: %2%"
 
 #: dcpp/HashManager.cpp:118 dcpp/HashManager.cpp:333
 #, boost-format
 msgid "Error saving hash data: %1%"
-msgstr ""
+msgstr "Помилка зберігання хеш даних: %1%"
 
-#: dcpp/CryptoManager.cpp:226 dcpp/CryptoManager.cpp:230
-#: dcpp/CryptoManager.cpp:235 dcpp/CryptoManager.cpp:239
+#: dcpp/CryptoManager.cpp:227 dcpp/CryptoManager.cpp:231
+#: dcpp/CryptoManager.cpp:236 dcpp/CryptoManager.cpp:240
 msgid "Failed to load certificate file"
-msgstr ""
+msgstr "Файл сертифікату не завантажено"
 
-#: dcpp/CryptoManager.cpp:244 dcpp/CryptoManager.cpp:248
-#: dcpp/CryptoManager.cpp:253 dcpp/CryptoManager.cpp:257
+#: dcpp/CryptoManager.cpp:245 dcpp/CryptoManager.cpp:249
+#: dcpp/CryptoManager.cpp:254 dcpp/CryptoManager.cpp:258
 msgid "Failed to load private key"
-msgstr ""
+msgstr "Особовий ключ не завантажено"
 
 #: dcpp/AdcHub.cpp:206
 msgid "Failed to negotiate base protocol"
-msgstr ""
+msgstr "Не вдалось визначити базовий протокол"
 
 #: dcpp/Socket.cpp:408
 msgid ""
@@ -222,48 +224,50 @@ msgstr ""
 "Не вдалось налаштувати сокет-сервер для UDP передачі (перевірте адресу і "
 "порт сокета)"
 
-#: dcpp/ShareManager.cpp:837
-#, fuzzy, boost-format
+#: dcpp/ShareManager.cpp:840
+#, boost-format
 msgid "File list refresh failed: %1%"
-msgstr "Оновлення списку файлів закінчено"
+msgstr "Не вдалось оновити список файлів: %1%"
 
-#: dcpp/ShareManager.cpp:882
+#: dcpp/ShareManager.cpp:885
 msgid "File list refresh finished"
 msgstr "Оновлення списку файлів закінчено"
 
-#: dcpp/ShareManager.cpp:817
+#: dcpp/ShareManager.cpp:820
 msgid ""
 "File list refresh in progress, please wait for it to finish before trying to "
 "refresh again"
 msgstr ""
+"Виконується оновлення списку файлів, будь ласка, зачекайте закінчення перед "
+"спробою оновити знов"
 
-#: dcpp/ShareManager.cpp:858
+#: dcpp/ShareManager.cpp:861
 msgid "File list refresh initiated"
-msgstr "Онвлення списку файлів ініційовано"
+msgstr "Оновлення списку файлів розпочато"
 
-#: dcpp/DirectoryListing.cpp:102
+#: dcpp/DirectoryListing.cpp:101
 msgid "File not available"
-msgstr "Файл не доступний"
+msgstr "Файл недоступний"
 
 #: dcpp/HashManager.cpp:89
 #, boost-format
 msgid "Finished hashing: %1%"
-msgstr ""
+msgstr "Хешування закінчено: %1%"
 
 #: dcpp/HashManager.cpp:87
 #, boost-format
 msgid "Finished hashing: %1% (%2%/s)"
-msgstr ""
+msgstr "Хешування закінчено: %1% (%2%/s)"
 
 #: dcpp/DownloadManager.cpp:310
 msgid "Full tree does not match TTH root"
-msgstr "Завантажене дерево не співпадає з TTH коренем"
+msgstr "Повне дерево не співпадає з TTH коренем"
 
-#: dcpp/CryptoManager.cpp:219
+#: dcpp/CryptoManager.cpp:220
 msgid "Generated new TLS certificate"
-msgstr ""
+msgstr "Новий TLS сертифікат згенеровано"
 
-#: dcpp/DCPlusPlus.cpp:101
+#: dcpp/DCPlusPlus.cpp:105
 msgid "Hash database"
 msgstr "Хешувати базу даних"
 
@@ -274,44 +278,47 @@ msgstr "Хешувати перебудовану базу"
 #: dcpp/HashManager.cpp:73 dcpp/HashManager.cpp:277
 #, boost-format
 msgid "Hashing failed: %1%"
-msgstr ""
+msgstr "Не вдалось виконати хешування: %1%"
 
 #: dcpp/AdcHub.cpp:212
 msgid ""
 "Hub probably uses an old version of ADC, please encourage the owner to "
 "upgrade"
 msgstr ""
+"Можливо, хаб використовує стару версію ADC, будь ласка, сповістіть володаря "
+"про оновлення."
 
-#: dcpp/DownloadManager.cpp:220
+#: dcpp/DownloadManager.cpp:219
 msgid "Invalid size"
-msgstr ""
+msgstr "Невірний розмір"
 
-#: dcpp/QueueManager.cpp:517 dcpp/QueueManager.cpp:525
+#: dcpp/QueueManager.cpp:518 dcpp/QueueManager.cpp:526
 msgid ""
 "Invalid target file (missing directory, check default download directory "
 "setting)"
 msgstr ""
-"Не вірний файл призначення (відсутня папка, перевірте конфігурацію папки "
+"Невірний файл призначення (відсутня папка, перевірте конфігурацію папки "
 "завантаження за вмовчуванням)"
 
 #: dcpp/FavoriteManager.cpp:438
 msgid "Kick user(s)"
-msgstr "Кікнути користувача"
+msgstr "Відкинути користувача"
 
 #: dcpp/ConnectionManager.cpp:230
 #, boost-format
 msgid "Listening socket failed (you need to restart %1%): %2%"
-msgstr ""
+msgstr "Не вдалось прослухати сокет (необхідно перезапустити %1%): %2%"
 
 #: dcpp/BufferedSocket.cpp:237
 msgid "Maximum command length exceeded"
-msgstr ""
+msgstr "Перевищена максимальна довжина команди"
 
-#: dcpp/DownloadManager.cpp:282
-msgid "More data was sent than was expected"
+#: dcpp/Streams.h:140
+#, fuzzy
+msgid "More bytes written than requested"
 msgstr "Було надіслано більше даних, ніж очікувалось"
 
-#: dcpp/ShareManager.cpp:409
+#: dcpp/ShareManager.cpp:414
 msgid "No directory specified"
 msgstr "Папка не вказана"
 
@@ -322,64 +329,63 @@ msgstr "Немає вільних слотів"
 #: dcpp/AdcHub.cpp:573
 #, boost-format
 msgid "Not listening for connections - please restart %1%"
-msgstr ""
+msgstr "З'єднання не прослуховуються - будь ласка, перезапустіть %1%"
 
-#: dcpp/Transfer.cpp:81 dcpp/Transfer.cpp:85 dcpp/ClientManager.cpp:115
-#: dcpp/SearchManager.cpp:267 dcpp/SearchManager.cpp:329
-#: dcpp/SearchManager.cpp:331
+#: dcpp/Transfer.cpp:81 dcpp/Transfer.cpp:85 dcpp/ClientManager.cpp:121
+#: dcpp/SearchManager.cpp:210 dcpp/SearchManager.cpp:272
+#: dcpp/SearchManager.cpp:274
 msgid "Offline"
-msgstr "Oфлайн"
+msgstr "Поза мережею"
 
 #: dcpp/FavoriteManager.cpp:442
 msgid "Redirect user(s)"
 msgstr "Перенаправити користувача"
 
-#: dcpp/ShareManager.cpp:425
+#: dcpp/ShareManager.cpp:430
 msgid "Remove all subdirectories before adding this one"
-msgstr "Видалити усі субдиректорії перед додачею цієї"
+msgstr "Видалити усі субдиректорії перед добавленням цієї"
 
 #: dcpp/BitInputStream.h:40
 msgid "Request to seek beyond the end of data"
-msgstr ""
+msgstr "Запит пошуку поза областю даних"
 
-#: dcpp/DownloadManager.cpp:225
-#, fuzzy
+#: dcpp/DownloadManager.cpp:224
 msgid "Response does not match request"
-msgstr "Завантажене дерево не співпадає з TTH коренем"
+msgstr "Відгук не відповідає запиту"
 
-#: dcpp/DCPlusPlus.cpp:104
+#: dcpp/DCPlusPlus.cpp:108
 msgid "Shared Files"
 msgstr "Файли у доступі"
 
 #: dcpp/Socket.cpp:269 dcpp/Socket.cpp:273
 msgid "Socks server authentication failed (bad login / password?)"
 msgstr ""
-"Сокет-сервер авторизація не вдалась (не правильне ім’я користувача / пароль?)"
+"Сокет-сервер авторизація не вдалась (неправильне ім’я користувача / паролю?)"
 
-#: dcpp/CryptoManager.cpp:221
+#: dcpp/CryptoManager.cpp:222
 #, boost-format
 msgid "TLS disabled, failed to generate certificate: %1%"
-msgstr ""
+msgstr "TLS заборонений, не вдалось сгенерувати сертифікат: %1%"
 
-#: dcpp/CryptoManager.cpp:211
+#: dcpp/CryptoManager.cpp:212
 msgid "TLS disabled, no certificate file set"
-msgstr ""
+msgstr "TLS заборонений, не встановлено сертифікат файлу"
 
 #: dcpp/MerkleCheckOutputStream.h:53 dcpp/MerkleCheckOutputStream.h:113
 msgid "TTH inconsistency"
-msgstr ""
+msgstr "Незбіг TTH"
 
-#: dcpp/QueueManager.cpp:512 dcpp/QueueManager.cpp:521
+#: dcpp/QueueManager.cpp:513 dcpp/QueueManager.cpp:522
 msgid "Target filename too long"
 msgstr "Назва файла призначення надто довге"
 
-#: dcpp/QueueManager.cpp:800
+#: dcpp/QueueManager.cpp:824
 msgid "Target removed"
-msgstr ""
+msgstr "Видалено"
 
 #: dcpp/Socket.cpp:255
 msgid "The socks server doesn't support login / password authentication"
-msgstr "Сокет-сервер на підтримує користувач/пароль авторизацію"
+msgstr "Сокет-сервер на підтримує авторизацію користувач / пароль"
 
 #: dcpp/Socket.cpp:162 dcpp/Socket.cpp:173 dcpp/Socket.cpp:206
 #: dcpp/Socket.cpp:210 dcpp/Socket.cpp:237 dcpp/Socket.cpp:252
@@ -390,54 +396,56 @@ msgstr "Сокет-серверу не вдалось встановити зв�
 msgid "The socks server requires authentication"
 msgstr "Сокет-сервер вимагає авторизацію"
 
-#: dcpp/ShareManager.cpp:413
+#: dcpp/ShareManager.cpp:418
 msgid "The temporary download directory cannot be shared"
 msgstr "Тимчасова папка скачування не може бути в доступі"
 
-#: dcpp/QueueManager.cpp:469
+#: dcpp/QueueManager.cpp:470
 msgid "This file is already queued"
-msgstr ""
+msgstr "Цей файл вже є у черзі"
 
 #: dcpp/Thread.cpp:34 dcpp/Thread.cpp:42
 msgid "Unable to create thread"
-msgstr "Не можливо створити потік"
+msgstr "Неможливо створити потік"
 
-#: dcpp/QueueManager.cpp:1002
+#: dcpp/QueueManager.cpp:1021
 #, boost-format
 msgid "Unable to open filelist: %1%"
-msgstr ""
+msgstr "Неможливо відкрити список файлів: %1%"
 
 #: dcpp/HashManager.cpp:131
-#, fuzzy
 msgid "Unable to read hash data file"
-msgstr "Не можливо створити потік"
+msgstr "Неможливо прочитати файл хеш даних"
 
-#: dcpp/QueueManager.cpp:334
-#, fuzzy, boost-format
+#: dcpp/QueueManager.cpp:335
+#, boost-format
 msgid "Unable to rename %1%: %2%"
-msgstr "Не можливо створити потік"
+msgstr "Неможливо перейменувати %1%: %2%"
 
 #: dcpp/UploadManager.cpp:149
 #, boost-format
 msgid "Unable to send file %1%: %2%"
-msgstr ""
+msgstr "Неможливо відправити файл %1%: %2%"
 
 #: dcpp/Socket.cpp:54
 #, c-format, boost-format
 msgid "Unknown error: 0x%1$x"
-msgstr ""
+msgstr "Невідома помилка: 0x%1$x"
 
-#: dcpp/QueueManager.cpp:419 dcpp/QueueManager.cpp:443
+#: dcpp/QueueManager.cpp:420 dcpp/QueueManager.cpp:444
 msgid "You're trying to download from yourself!"
-msgstr "Ви намагаєтесь завантажити самі в себе! (лол)"
+msgstr "Ви намагаєтесь завантажити з себе!"
 
-#: dcpp/SettingsManager.cpp:155
+#: dcpp/SettingsManager.cpp:157
 msgid "downloaded from"
-msgstr ""
+msgstr "завантажено з"
 
-#: dcpp/SettingsManager.cpp:156
+#: dcpp/SettingsManager.cpp:158
 msgid "uploaded to"
-msgstr ""
+msgstr "передано в"
+
+#~ msgid "More data was sent than was expected"
+#~ msgstr "Було надіслано більше даних, ніж очікувалось"
 
 #~ msgid "Virtual directory name already exists"
 #~ msgstr "Віртуальна назва папки уже існує"

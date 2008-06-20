@@ -7,18 +7,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: win32\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2008-04-23 17:22+0200\n"
-"PO-Revision-Date: 2008-03-14 08:08+0000\n"
-"Last-Translator: Jacek Sieka <Unknown>\n"
+"POT-Creation-Date: 2008-06-16 22:09+0200\n"
+"PO-Revision-Date: 2008-04-30 18:03+0000\n"
+"Last-Translator: zorglubb <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2008-04-23 11:12+0000\n"
+"X-Launchpad-Export-Date: 2008-06-20 21:08+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
-#: win32/AboutDlg.cpp:58
+#: win32/AboutDlg.cpp:59
 msgid ""
 "\n"
 "(c) Copyright 2001-2008 Jacek Sieka\n"
@@ -28,29 +28,19 @@ msgid ""
 "http://dcplusplus.sourceforge.net/"
 msgstr ""
 
-#: win32/MainWindow.cpp:307
-msgid ""
-"\"What's This?\" help button\n"
-"\n"
-"Get help on specific parts of DC++\n"
-"\n"
-"Click this button once and your mouse cursor will change into a help cursor; "
-"then click on the control for which you wish to get help for."
-msgstr ""
-
-#: win32/MainWindow.cpp:876
+#: win32/MainWindow.cpp:891
 #, fuzzy, boost-format
 msgid ""
 "%1%\n"
 "Open download page?"
 msgstr "Opna niðurhlaðs möppu"
 
-#: win32/TransferView.cpp:580
+#: win32/TransferView.cpp:586
 #, boost-format
 msgid "%1% (%2$0.2f)"
 msgstr ""
 
-#: win32/WinUtil.cpp:429
+#: win32/WinUtil.cpp:430
 #, boost-format
 msgid "%1% files"
 msgstr ""
@@ -60,12 +50,12 @@ msgstr ""
 msgid "%1% files/h, %2% files left"
 msgstr ""
 
-#: win32/SearchFrame.cpp:576
+#: win32/SearchFrame.cpp:607
 #, boost-format
 msgid "%1% filtered"
 msgstr ""
 
-#: win32/SearchFrame.cpp:571 win32/FinishedFrameBase.h:280
+#: win32/SearchFrame.cpp:602 win32/FinishedFrameBase.h:549
 #, boost-format
 msgid "%1% item"
 msgid_plural "%1% items"
@@ -75,17 +65,17 @@ msgstr[1] ""
 #: win32/HashProgressDlg.cpp:103
 #, boost-format
 msgid "%1% left"
-msgstr ""
+msgstr "%1% eftir"
 
-#: win32/HubFrame.cpp:929
+#: win32/SearchFrame.cpp:541 win32/HubFrame.cpp:922
 #, fuzzy, boost-format
 msgid "%1% user"
 msgid_plural "%1% users"
 msgstr[0] "Engir notendur"
 msgstr[1] "Engir notendur"
 
-#: win32/TransferView.cpp:595 win32/TransferView.cpp:643
-#: win32/FinishedFrameBase.h:282
+#: win32/TransferView.cpp:601 win32/TransferView.cpp:649
+#: win32/FinishedFrameBase.h:551
 #, boost-format
 msgid "%1%/s"
 msgstr ""
@@ -104,12 +94,12 @@ msgstr "Bætt við"
 msgid "&Add folder"
 msgstr ""
 
-#: win32/UserInfoBase.h:98
+#: win32/WinUtil.cpp:1129 win32/UserInfoBase.h:97
 msgid "&Browse file list"
 msgstr ""
 
-#: win32/DirectoryListingFrame.cpp:372 win32/SearchFrame.cpp:794
-#: win32/SearchFrame.cpp:824 win32/DownloadPage.cpp:54 win32/LogPage.cpp:40
+#: win32/DirectoryListingFrame.cpp:373 win32/SearchFrame.cpp:840
+#: win32/SearchFrame.cpp:870 win32/DownloadPage.cpp:54 win32/LogPage.cpp:40
 #: win32/Appearance2Page.cpp:52
 #, fuzzy
 msgid "&Browse..."
@@ -118,10 +108,10 @@ msgstr "Velja..."
 #: win32/UCPage.cpp:43
 #, fuzzy
 msgid "&Change"
-msgstr "Listi breytinga"
+msgstr "&Breyta"
 
-#: win32/PrivateFrame.cpp:379 win32/HubFrame.cpp:1197
-#: win32/MDIChildFrame.h:195
+#: win32/PrivateFrame.cpp:378 win32/HubFrame.cpp:1194
+#: win32/MDIChildFrame.h:201
 #, fuzzy
 msgid "&Close"
 msgstr "Litir"
@@ -131,70 +121,73 @@ msgid "&Configure"
 msgstr ""
 
 #: win32/FavHubsFrame.cpp:71 win32/FavHubsFrame.cpp:283
-#: win32/PublicHubsFrame.cpp:453
+#: win32/PublicHubsFrame.cpp:460
 #, fuzzy
 msgid "&Connect"
-msgstr "Tengdur"
+msgstr "&Tengjast"
 
-#: win32/UsersFrame.cpp:185
-#, fuzzy
+#: win32/HubFrame.cpp:1165
+msgid "&Copy"
+msgstr ""
+
+#: win32/UsersFrame.cpp:188
 msgid "&Description"
-msgstr "Lýsing"
+msgstr "&Lýsing"
 
-#: win32/TransferView.cpp:188
+#: win32/TransferView.cpp:194
 #, fuzzy
 msgid "&Disconnect"
-msgstr "Beintenging"
+msgstr "A&ftengjast"
 
-#: win32/DirectoryListingFrame.cpp:314 win32/DirectoryListingFrame.cpp:339
-#: win32/DirectoryListingFrame.cpp:351 win32/SearchFrame.cpp:762
+#: win32/DirectoryListingFrame.cpp:315 win32/DirectoryListingFrame.cpp:340
+#: win32/DirectoryListingFrame.cpp:352 win32/SearchFrame.cpp:805
 #, fuzzy
 msgid "&Download"
-msgstr "Niðurhöl"
+msgstr "&Hlaða niður"
 
-#: win32/MainWindow.cpp:215
+#: win32/MainWindow.cpp:217
 #, fuzzy
 msgid "&Download Queue\tCtrl+D"
 msgstr "Bið niðurhleðslu"
 
 #: win32/HubListsDlg.cpp:93
 msgid "&Edit"
-msgstr ""
+msgstr "&Breyta"
 
-#: win32/MainWindow.cpp:212
+#: win32/MainWindow.cpp:214
 #, fuzzy
 msgid "&Favorite Hubs\tCtrl+F"
 msgstr "Uppáhalds höbbar"
 
-#: win32/MainWindow.cpp:189
+#: win32/MainWindow.cpp:191
 #, fuzzy
 msgid "&File"
-msgstr "Skrá"
+msgstr "&Skrá"
 
-#: win32/TransferView.cpp:185
+#: win32/TransferView.cpp:191
 msgid "&Force attempt"
 msgstr ""
 
-#: win32/QueueFrame.cpp:992 win32/WaitingUsersFrame.cpp:79
-#: win32/PrivateFrame.cpp:371 win32/UserInfoBase.h:96
+#: win32/QueueFrame.cpp:998 win32/WaitingUsersFrame.cpp:79
+#: win32/PrivateFrame.cpp:370 win32/WinUtil.cpp:1126 win32/UserInfoBase.h:95
 msgid "&Get file list"
 msgstr ""
 
-#: win32/DirectoryListingFrame.cpp:328
+#: win32/DirectoryListingFrame.cpp:329
 #, fuzzy
 msgid "&Go to directory"
 msgstr "Niðurhlaða allri möppunni"
 
-#: win32/MainWindow.cpp:241 win32/ADLSearchFrame.cpp:97
+#: win32/MainWindow.cpp:243 win32/ADLSearchFrame.cpp:97
 msgid "&Help"
-msgstr ""
+msgstr "&Hjálp"
 
-#: win32/PrivateFrame.cpp:372 win32/UserInfoBase.h:99
+#: win32/PrivateFrame.cpp:371 win32/WinUtil.cpp:1132 win32/UserInfoBase.h:98
 #, fuzzy
 msgid "&Match queue"
 msgstr "Bera saman"
 
-#: win32/QueueFrame.cpp:946 win32/QueueFrame.cpp:964 win32/QueueFrame.cpp:974
+#: win32/QueueFrame.cpp:952 win32/QueueFrame.cpp:970 win32/QueueFrame.cpp:980
 #, fuzzy
 msgid "&Move/Rename"
 msgstr "Endurskýra"
@@ -202,87 +195,88 @@ msgstr "Endurskýra"
 #: win32/FavHubsFrame.cpp:77 win32/FavHubsFrame.cpp:285
 #: win32/ADLSearchFrame.cpp:67 win32/ADLSearchFrame.cpp:292
 msgid "&New..."
-msgstr ""
+msgstr "&Nýtt..."
 
-#: win32/MainWindow.cpp:224
+#: win32/MainWindow.cpp:226
 #, fuzzy
 msgid "&Notepad\tCtrl+N"
 msgstr "Skrifblokk"
 
-#: win32/FinishedFrameBase.h:225 win32/FinishedFrameBase.h:241
+#: win32/FinishedFrameBase.h:449 win32/FinishedFrameBase.h:467
 msgid "&Open"
-msgstr ""
+msgstr "&Opna"
 
 #: win32/FavHubsFrame.cpp:83 win32/FavHubsFrame.cpp:286
 #: win32/ADLSearchFrame.cpp:73 win32/ADLSearchFrame.cpp:293
 #, fuzzy
 msgid "&Properties"
-msgstr "Valmöguleikar"
+msgstr "&Eiginleikar"
 
-#: win32/MainWindow.cpp:211
+#: win32/MainWindow.cpp:213
 #, fuzzy
 msgid "&Public Hubs\tCtrl+P"
 msgstr "Listi tengipunkta"
 
-#: win32/MainWindow.cpp:191
+#: win32/MainWindow.cpp:193
 #, fuzzy
 msgid "&Quick Connect ...\tCtrl+Q"
 msgstr "Beintenging"
 
-#: win32/MainWindow.cpp:192 win32/HubFrame.cpp:1192
+#: win32/MainWindow.cpp:194 win32/HubFrame.cpp:1189
 msgid "&Reconnect\tCtrl+R"
 msgstr ""
 
 #: win32/PublicHubsFrame.cpp:158
 msgid "&Refresh"
-msgstr ""
+msgstr "&Uppfæra"
 
-#: win32/UploadPage.cpp:58 win32/QueueFrame.cpp:954 win32/QueueFrame.cpp:966
-#: win32/QueueFrame.cpp:976 win32/HubListsDlg.cpp:97
+#: win32/UploadPage.cpp:58 win32/QueueFrame.cpp:960 win32/QueueFrame.cpp:972
+#: win32/QueueFrame.cpp:982 win32/HubListsDlg.cpp:97
 #: win32/WaitingUsersFrame.cpp:81 win32/FavoriteDirsPage.cpp:43
-#: win32/SearchFrame.cpp:775 win32/FavHubsFrame.cpp:101
+#: win32/SearchFrame.cpp:821 win32/FavHubsFrame.cpp:101
 #: win32/FavHubsFrame.cpp:290 win32/ADLSearchFrame.cpp:91
-#: win32/ADLSearchFrame.cpp:294 win32/UCPage.cpp:46 win32/UsersFrame.cpp:186
-#: win32/FinishedFrameBase.h:228 win32/FinishedFrameBase.h:244
+#: win32/ADLSearchFrame.cpp:294 win32/UCPage.cpp:46 win32/UsersFrame.cpp:189
+#: win32/FinishedFrameBase.h:452 win32/FinishedFrameBase.h:470
+#: win32/FinishedFrameBase.h:489
 #, fuzzy
 msgid "&Remove"
-msgstr "Endurskýra"
+msgstr "&Fjarlægja"
 
-#: win32/SpyFrame.cpp:183
+#: win32/SpyFrame.cpp:190
 #, fuzzy
 msgid "&Search"
-msgstr "Leit"
+msgstr "&Leita"
 
-#: win32/MainWindow.cpp:220
+#: win32/MainWindow.cpp:222
 #, fuzzy
 msgid "&Search\tCtrl+S"
 msgstr "Leit"
 
-#: win32/QueueFrame.cpp:999 win32/WaitingUsersFrame.cpp:84
-#: win32/UserInfoBase.h:100
+#: win32/QueueFrame.cpp:1005 win32/WaitingUsersFrame.cpp:84
+#: win32/WinUtil.cpp:1135 win32/UserInfoBase.h:99
 msgid "&Send private message"
-msgstr ""
+msgstr "&Senda einkaskilaboð"
 
-#: win32/MainWindow.cpp:209
+#: win32/MainWindow.cpp:211
 #, fuzzy
 msgid "&View"
-msgstr "Video"
+msgstr "&Sýna"
 
-#: win32/DirectoryListingFrame.cpp:318 win32/SearchFrame.cpp:766
-#: win32/FinishedFrameBase.h:224 win32/FinishedFrameBase.h:240
+#: win32/DirectoryListingFrame.cpp:319 win32/SearchFrame.cpp:809
+#: win32/FinishedFrameBase.h:448 win32/FinishedFrameBase.h:466
 msgid "&View as text"
-msgstr ""
+msgstr "&Sýna sem texta"
 
-#: win32/MainWindow.cpp:231
+#: win32/MainWindow.cpp:233
 msgid "&Window"
-msgstr ""
+msgstr "&Gluggi"
 
-#: win32/HubFrame.cpp:492
+#: win32/HubFrame.cpp:489
 #, boost-format
 msgid "*** Joins: %1%"
 msgstr ""
 
-#: win32/HubFrame.cpp:499
+#: win32/HubFrame.cpp:496
 #, boost-format
 msgid "*** Parts: %1%"
 msgstr ""
@@ -299,9 +293,9 @@ msgstr ""
 
 #: win32/HashProgressDlg.cpp:88 win32/HashProgressDlg.cpp:98
 msgid "-:--:-- left"
-msgstr ""
+msgstr "-:--:--  eftir"
 
-#: win32/WinUtil.cpp:1041
+#: win32/WinUtil.cpp:1048
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -316,7 +310,7 @@ msgid ""
 "contents?"
 msgstr ""
 
-#: win32/MainWindow.cpp:221 win32/MainWindow.cpp:298
+#: win32/MainWindow.cpp:223 win32/MainWindow.cpp:301
 msgid "ADL Search"
 msgstr "Sjálfvirk skráarlista leit"
 
@@ -324,25 +318,25 @@ msgstr "Sjálfvirk skráarlista leit"
 msgid "ADLSearch Properties"
 msgstr "Valmöguleikar"
 
-#: win32/MainWindow.cpp:318 win32/MainWindow.cpp:581
+#: win32/MainWindow.cpp:320 win32/MainWindow.cpp:596
 msgid "AWAY"
 msgstr "Í burtu"
 
-#: win32/AboutDlg.cpp:56
+#: win32/AboutDlg.cpp:57
 msgid "About DC++"
 msgstr ""
 
-#: win32/MainWindow.cpp:246
+#: win32/MainWindow.cpp:249
 msgid "About DC++..."
-msgstr ""
+msgstr "Um DC"
 
 #: win32/AdvancedPage.cpp:40
 msgid "Accept custom user commands from hub"
 msgstr "Taka á móti óþekktum skipunum frá tengipunkti"
 
-#: win32/WaitingUsersFrame.cpp:83 win32/PrivateFrame.cpp:375
-#: win32/HubFrame.cpp:1189 win32/PublicHubsFrame.cpp:454
-#: win32/UserInfoBase.h:102
+#: win32/WaitingUsersFrame.cpp:83 win32/PrivateFrame.cpp:374
+#: win32/HubFrame.cpp:1186 win32/WinUtil.cpp:1138
+#: win32/PublicHubsFrame.cpp:461 win32/UserInfoBase.h:101
 #, fuzzy
 msgid "Add To &Favorites"
 msgstr "Uppáhalds höbbar"
@@ -355,7 +349,7 @@ msgstr "Bæta sóttum skrám í deilingu strax"
 msgid "Added"
 msgstr "Bætt við"
 
-#: win32/FavHubProperties.cpp:74 win32/MainWindow.cpp:377
+#: win32/FavHubProperties.cpp:74 win32/MainWindow.cpp:392
 #: win32/PublicHubsFrame.cpp:52
 msgid "Address"
 msgstr "Slóð"
@@ -364,24 +358,24 @@ msgstr "Slóð"
 msgid "Advanced"
 msgstr "Meira"
 
-#: win32/QueueFrame.cpp:1008 win32/QueueFrame.cpp:1017
+#: win32/QueueFrame.cpp:1014 win32/QueueFrame.cpp:1023 win32/WinUtil.cpp:1086
 msgid "All"
 msgstr "Allt"
 
-#: win32/QueueFrame.cpp:432
+#: win32/QueueFrame.cpp:438
 #, fuzzy, boost-format
 msgid "All %1% users offline"
 msgstr "Notandi ekki tengdur"
 
-#: win32/WinUtil.cpp:432 win32/WinUtil.cpp:440
+#: win32/WinUtil.cpp:433 win32/WinUtil.cpp:441
 msgid "All files"
 msgstr ""
 
-#: win32/CertificatesPage.cpp:60
+#: win32/CertificatesPage.cpp:62
 msgid "Allow TLS connections to clients without trusted certificate"
 msgstr ""
 
-#: win32/CertificatesPage.cpp:59
+#: win32/CertificatesPage.cpp:61
 msgid "Allow TLS connections to hubs without trusted certificate"
 msgstr ""
 
@@ -389,7 +383,7 @@ msgstr ""
 msgid "Always open help file with this dialog"
 msgstr "Opna atriðahjálp við ræsingu"
 
-#: win32/SearchFrame.cpp:198 win32/HubFrame.cpp:122
+#: win32/SearchFrame.cpp:203 win32/HubFrame.cpp:122
 #: win32/PublicHubsFrame.cpp:139
 msgid "Any"
 msgstr "Eitthvað"
@@ -398,15 +392,15 @@ msgstr "Eitthvað"
 msgid "Appearance"
 msgstr "Útlit"
 
-#: win32/SearchFrame.cpp:169
+#: win32/SearchFrame.cpp:174
 msgid "At least"
 msgstr "Minnst"
 
-#: win32/SearchFrame.cpp:170
+#: win32/SearchFrame.cpp:175
 msgid "At most"
 msgstr "Mest"
 
-#: win32/SearchFrame.cpp:199
+#: win32/SearchFrame.cpp:204
 msgid "Audio"
 msgstr "Hljóðskár"
 
@@ -473,27 +467,27 @@ msgstr "Opna sjálfkrafa hleðsluhólf að (0 = óvirkt)"
 msgid "Automatically search for alternative download locations"
 msgstr "Sjálfirk leit að öðrum niðurhalsstöðum"
 
-#: win32/SpyFrame.cpp:109
+#: win32/SpyFrame.cpp:116
 #, boost-format
 msgid "Average/s: %1%"
 msgstr ""
 
-#: win32/HubFrame.cpp:947
+#: win32/HubFrame.cpp:940
 #, fuzzy, boost-format
 msgid "Average: %1%"
 msgstr "Notendur"
 
-#: win32/WinUtil.cpp:282 win32/WinUtil.cpp:292
+#: win32/WinUtil.cpp:283 win32/WinUtil.cpp:293
 msgid "Away mode off"
 msgstr "Í burtu gert óvirkt"
 
-#: win32/WinUtil.cpp:287
+#: win32/WinUtil.cpp:288
 #, fuzzy, boost-format
 msgid "Away mode on: %1%"
 msgstr "Í burtu gert óvirkt"
 
 #: win32/Advanced3Page.cpp:81 win32/Advanced3Page.cpp:83
-#: win32/SearchFrame.cpp:186 win32/ADLSProperties.cpp:99
+#: win32/SearchFrame.cpp:191 win32/ADLSProperties.cpp:99
 msgid "B"
 msgstr "B"
 
@@ -514,15 +508,15 @@ msgstr "Stöðva á fyrstu skráarlistunarleitar samsvörun"
 msgid "Browse..."
 msgstr "Velja..."
 
-#: win32/SearchFrame.cpp:44 win32/HubFrame.cpp:44 win32/UsersFrame.cpp:34
+#: win32/SearchFrame.cpp:45 win32/HubFrame.cpp:44 win32/UsersFrame.cpp:34
 msgid "CID"
 msgstr ""
 
-#: win32/FinishedFrameBase.h:342
+#: win32/FinishedFrameBase.h:674
 msgid "CRC Checked"
 msgstr ""
 
-#: win32/QueueFrame.cpp:478
+#: win32/QueueFrame.cpp:484
 msgid "CRC32 inconsistency (SFV-Check)"
 msgstr ""
 "SFV/CRC32 segir skránna sótta viltaust. Ef sfv/crc32 skráin í sömu möppu "
@@ -533,7 +527,7 @@ msgstr ""
 msgid "Cancel"
 msgstr "Listi breytinga"
 
-#: win32/MainWindow.cpp:245
+#: win32/MainWindow.cpp:248
 msgid "Change Log"
 msgstr "Listi breytinga"
 
@@ -558,23 +552,23 @@ msgstr ""
 msgid "Clear search box after each search"
 msgstr "Hreinsar leitarglugga eftir leit"
 
-#: win32/MainWindow.cpp:234
+#: win32/MainWindow.cpp:236
 msgid "Close all PM windows"
 msgstr ""
 
-#: win32/MainWindow.cpp:236
+#: win32/MainWindow.cpp:238
 msgid "Close all file list windows"
 msgstr ""
 
-#: win32/MainWindow.cpp:235
+#: win32/MainWindow.cpp:237
 msgid "Close all offline PM windows"
 msgstr ""
 
-#: win32/MainWindow.cpp:237
+#: win32/MainWindow.cpp:239
 msgid "Close all search windows"
 msgstr ""
 
-#: win32/MainWindow.cpp:233
+#: win32/MainWindow.cpp:235
 msgid "Close disconnected"
 msgstr "Loka óvirkum gluggum"
 
@@ -594,7 +588,7 @@ msgstr "Skipun"
 msgid "Command Type"
 msgstr ""
 
-#: win32/SearchFrame.cpp:200
+#: win32/SearchFrame.cpp:205
 msgid "Compressed"
 msgstr "Þjappað"
 
@@ -623,30 +617,30 @@ msgstr "Staðfesta fjarlægingu uppáhalds tengipunkts"
 msgid "Confirm item removal in download queue"
 msgstr "Staðfesta fjarlægingu skráar úr biðlista"
 
-#: win32/UserInfoBase.h:105
+#: win32/UserInfoBase.h:104
 msgid "Connect to hub"
 msgstr ""
 
-#: win32/HubFrame.cpp:502
+#: win32/HubFrame.cpp:499
 msgid "Connected"
 msgstr "Tengdur"
 
-#: win32/TransferView.cpp:652 win32/TransferView.cpp:659
+#: win32/TransferView.cpp:658 win32/TransferView.cpp:665
 #, fuzzy
 msgid "Connecting"
 msgstr "Tenging"
 
-#: win32/TransferView.cpp:272
+#: win32/TransferView.cpp:278
 #, fuzzy
 msgid "Connecting (forced)"
 msgstr "Tengdur"
 
-#: win32/HubFrame.cpp:825
+#: win32/HubFrame.cpp:818
 #, fuzzy, boost-format
 msgid "Connecting to %1%..."
 msgstr "Tenging"
 
-#: win32/SearchFrame.cpp:39 win32/HubFrame.cpp:41
+#: win32/SearchFrame.cpp:40 win32/HubFrame.cpp:41
 msgid "Connection"
 msgstr "Tenging"
 
@@ -654,7 +648,7 @@ msgstr "Tenging"
 msgid "Connection settings"
 msgstr "Tengingamöguleikar"
 
-#: win32/TransferView.cpp:86
+#: win32/TransferView.cpp:90
 #, fuzzy
 msgid "Connections"
 msgstr "Tenging"
@@ -663,12 +657,12 @@ msgstr "Tenging"
 msgid "Context"
 msgstr ""
 
-#: win32/HubFrame.cpp:1193 win32/PublicHubsFrame.cpp:455
+#: win32/HubFrame.cpp:1190 win32/PublicHubsFrame.cpp:462
 #, fuzzy
 msgid "Copy &address to clipboard"
 msgstr "Afrita tth auðkennda slóð"
 
-#: win32/TransferView.cpp:186 win32/HubFrame.cpp:1171
+#: win32/TransferView.cpp:192
 #, fuzzy
 msgid "Copy &nick to clipboard"
 msgstr "Afrita tth auðkennda slóð"
@@ -678,11 +672,11 @@ msgstr "Afrita tth auðkennda slóð"
 msgid "Copy Filename"
 msgstr "Skráarheiti"
 
-#: win32/WinUtil.cpp:391
+#: win32/WinUtil.cpp:392
 msgid "Copy magnet link to clipboard"
 msgstr "Afrita tth auðkennda slóð"
 
-#: win32/SpyFrame.cpp:35
+#: win32/SpyFrame.cpp:37
 msgid "Count"
 msgstr "Fjöldi"
 
@@ -699,25 +693,25 @@ msgstr "Viðbótarskipanir notenda"
 msgid "Creating file index..."
 msgstr "Bý til auðkenni...."
 
-#: win32/MainWindow.cpp:584
+#: win32/MainWindow.cpp:599
 #, boost-format
 msgid "D: %1%"
 msgstr ""
 
-#: win32/MainWindow.cpp:586
+#: win32/MainWindow.cpp:601
 #, boost-format
 msgid "D: %1%/s (%2%)"
 msgstr ""
 
-#: win32/WinUtil.cpp:835
+#: win32/WinUtil.cpp:842
 msgid "DC++"
 msgstr "DC++"
 
-#: win32/MainWindow.cpp:248
+#: win32/MainWindow.cpp:251
 msgid "DC++ Homepage"
 msgstr "Heimasíða DC++"
 
-#: win32/MainWindow.cpp:253
+#: win32/MainWindow.cpp:256
 msgid "DC++ discussion forum"
 msgstr "DC++ spjallið"
 
@@ -742,7 +736,7 @@ msgstr "Sjálfvirk mappa niðurhals"
 #: win32/FavHubProperties.cpp:75 win32/FavHubProperties.cpp:78
 #: win32/GeneralPage.cpp:46 win32/FavHubsFrame.cpp:33 win32/HubFrame.cpp:39
 #: win32/PublicHubsFrame.cpp:50 win32/UsersFrame.cpp:33
-#: win32/UsersFrame.cpp:142
+#: win32/UsersFrame.cpp:145
 msgid "Description"
 msgstr "Lýsing"
 
@@ -760,7 +754,7 @@ msgid "Directories"
 msgstr "Möppur"
 
 #: win32/UploadPage.cpp:88 win32/FavoriteDirsPage.cpp:60
-#: win32/SearchFrame.cpp:205 win32/SearchFrame.cpp:530 win32/LogPage.cpp:39
+#: win32/SearchFrame.cpp:210 win32/SearchFrame.cpp:534 win32/LogPage.cpp:39
 #: win32/ADLSProperties.cpp:88
 msgid "Directory"
 msgstr "Mappa"
@@ -773,7 +767,7 @@ msgstr "Mappa eða heiti möppu þegar til staðar"
 msgid "Do nothing"
 msgstr "Gera ekki neitt"
 
-#: win32/SearchFrame.cpp:201
+#: win32/SearchFrame.cpp:206
 msgid "Document"
 msgstr "Texti"
 
@@ -801,7 +795,7 @@ msgstr "Ekki sækja skrár sem eru þegar til í deilingu"
 msgid "Don't download files already in the queue"
 msgstr "Ekki sækja skrár sem eru þegar til í deilingu"
 
-#: win32/HubFrame.cpp:396
+#: win32/HubFrame.cpp:393
 msgid "Don't remove /password before your password"
 msgstr "Vinsamlegast ekki fjarlægja /password á undan lykilorði þínu"
 
@@ -813,7 +807,7 @@ msgstr ""
 msgid "Don't send the away message to bots"
 msgstr "Ekki senda í burtu skilaboðin til botta"
 
-#: win32/MainWindow.cpp:256
+#: win32/MainWindow.cpp:259
 msgid "Donate (paypal)"
 msgstr "Gefa €€€/$$$ (paypal)"
 
@@ -825,7 +819,7 @@ msgstr ""
 msgid "Done"
 msgstr "Búið"
 
-#: win32/DirectoryListingFrame.cpp:361
+#: win32/DirectoryListingFrame.cpp:362
 #, fuzzy
 msgid "Download &to..."
 msgstr "Niðurhlaða til..."
@@ -835,28 +829,28 @@ msgid "Download Matches"
 msgstr "Sækja samsvörun"
 
 #: win32/QueueFrame.cpp:59 win32/TabsPage.cpp:37 win32/WindowsPage.cpp:37
-#: win32/MainWindow.cpp:292
+#: win32/MainWindow.cpp:295
 msgid "Download Queue"
 msgstr "Bið niðurhleðslu"
 
-#: win32/PublicHubsFrame.cpp:327
+#: win32/PublicHubsFrame.cpp:334
 #, fuzzy, boost-format
 msgid "Download failed: %1%"
 msgstr "Niðurhlaðið"
 
-#: win32/WinUtil.cpp:836
+#: win32/WinUtil.cpp:843
 msgid "Download files from the Direct Connect network"
 msgstr "Sækja skrár frá tengipunkti"
 
-#: win32/SearchFrame.cpp:784
+#: win32/SearchFrame.cpp:830
 msgid "Download to..."
 msgstr "Niðurhlaða til..."
 
-#: win32/SearchFrame.cpp:764
+#: win32/SearchFrame.cpp:807
 msgid "Download whole directory"
 msgstr "Niðurhlaða allri möppunni"
 
-#: win32/SearchFrame.cpp:814
+#: win32/SearchFrame.cpp:860
 msgid "Download whole directory to..."
 msgstr "Niðurhlaða allri möppunni til..."
 
@@ -864,38 +858,38 @@ msgstr "Niðurhlaða allri möppunni til..."
 msgid "Downloaded"
 msgstr "Niðurhlaðið"
 
-#: win32/TransferView.cpp:741
+#: win32/TransferView.cpp:747
 #, fuzzy, boost-format
 msgid "Downloading %1%"
 msgstr "Niðurhleð..."
 
-#: win32/TransferView.cpp:641
+#: win32/TransferView.cpp:647
 #, boost-format
 msgid "Downloading from %1% user"
 msgid_plural "Downloading from %1% users"
 msgstr[0] ""
 msgstr[1] ""
 
-#: win32/DirectoryListingFrame.cpp:698
+#: win32/DirectoryListingFrame.cpp:699
 #, fuzzy
 msgid "Downloading list..."
 msgstr "Niðurhleð..."
 
-#: win32/PublicHubsFrame.cpp:191 win32/PublicHubsFrame.cpp:464
+#: win32/PublicHubsFrame.cpp:195 win32/PublicHubsFrame.cpp:471
 msgid "Downloading public hub list..."
 msgstr "Sæki lista tengipunkta..."
 
-#: win32/PublicHubsFrame.cpp:324
+#: win32/PublicHubsFrame.cpp:331
 #, fuzzy, boost-format
 msgid "Downloading public hub list... (%1%)"
 msgstr "Sæki lista tengipunkta..."
 
-#: win32/AboutDlg.cpp:71
+#: win32/AboutDlg.cpp:73
 msgid "Downloading..."
 msgstr "Niðurhleð..."
 
-#: win32/SettingsDialog.cpp:92 win32/MainWindow.cpp:249
-#: win32/TransferView.cpp:94 win32/Appearance2Page.cpp:50
+#: win32/SettingsDialog.cpp:92 win32/MainWindow.cpp:252
+#: win32/TransferView.cpp:99 win32/Appearance2Page.cpp:50
 msgid "Downloads"
 msgstr "Niðurhöl"
 
@@ -903,7 +897,7 @@ msgstr "Niðurhöl"
 msgid "Drop sources below"
 msgstr ""
 
-#: win32/MainWindow.cpp:205
+#: win32/MainWindow.cpp:207
 msgid "E&xit"
 msgstr ""
 
@@ -935,19 +929,19 @@ msgstr "Virkja leit"
 msgid "Enabled / Search String"
 msgstr "Virkja / Leitarstengur"
 
-#: win32/DirectoryListingFrame.cpp:800
+#: win32/DirectoryListingFrame.cpp:801
 msgid "Enter search string"
 msgstr "Settu inn leitarstreng"
 
-#: win32/WinUtil.cpp:743
+#: win32/WinUtil.cpp:750
 msgid "Error creating adc registry key"
 msgstr ""
 
-#: win32/WinUtil.cpp:704
+#: win32/WinUtil.cpp:711
 msgid "Error creating dchub registry key"
 msgstr ""
 
-#: win32/WinUtil.cpp:803 win32/WinUtil.cpp:816
+#: win32/WinUtil.cpp:810 win32/WinUtil.cpp:823
 msgid "Error creating magnet registry key"
 msgstr ""
 
@@ -966,16 +960,20 @@ msgid "Every time a private message is received"
 msgstr "Spila hljóð í hvert skipti sem einka skilaboð eru mótekin"
 
 #: win32/QueueFrame.cpp:45 win32/DirectoryListingFrame.cpp:42
-#: win32/SearchFrame.cpp:41
+#: win32/SearchFrame.cpp:42
 msgid "Exact size"
 msgstr "Nákvæm Stærð"
 
-#: win32/SearchFrame.cpp:202
+#: win32/SearchFrame.cpp:207
 msgid "Executable"
 msgstr "exe skrár"
 
-#: win32/MainWindow.cpp:1008
+#: win32/MainWindow.cpp:1023
 msgid "Exit"
+msgstr ""
+
+#: win32/CertificatesPage.cpp:48
+msgid "Experimental feature, don't consider DC++ secure in any way"
 msgstr ""
 
 #: win32/SettingsDialog.cpp:109
@@ -991,19 +989,19 @@ msgstr ""
 msgid "F&ilter"
 msgstr "Skrá"
 
-#: win32/MainWindow.cpp:663 win32/MainWindow.cpp:664
+#: win32/MainWindow.cpp:678 win32/MainWindow.cpp:679
 msgid "Failed to create port mappings. Please set up your NAT yourself."
 msgstr "UPnP mistókst að búa til port fyrir forritið"
 
-#: win32/MainWindow.cpp:682 win32/MainWindow.cpp:683
+#: win32/MainWindow.cpp:697 win32/MainWindow.cpp:698
 msgid "Failed to get external IP via  UPnP. Please set it yourself."
 msgstr "UPnP mistókst að ná í ytra IP vistfang"
 
-#: win32/MainWindow.cpp:696 win32/MainWindow.cpp:704
+#: win32/MainWindow.cpp:711 win32/MainWindow.cpp:719
 msgid "Failed to remove port mappings"
 msgstr "UPnP mistókst að fjarlægja port fyrir forritið"
 
-#: win32/MainWindow.cpp:213
+#: win32/MainWindow.cpp:215
 #, fuzzy
 msgid "Favorite &Users\tCtrl+U"
 msgstr "Uppáhalds notendur"
@@ -1012,11 +1010,11 @@ msgstr "Uppáhalds notendur"
 msgid "Favorite Hub Properties"
 msgstr "Valmöguleikar"
 
-#: win32/WindowsPage.cpp:45 win32/MainWindow.cpp:289 win32/FavHubsFrame.cpp:41
+#: win32/WindowsPage.cpp:45 win32/MainWindow.cpp:292 win32/FavHubsFrame.cpp:41
 msgid "Favorite Hubs"
 msgstr "Uppáhalds höbbar"
 
-#: win32/WindowsPage.cpp:36 win32/MainWindow.cpp:290 win32/UsersFrame.cpp:38
+#: win32/WindowsPage.cpp:36 win32/MainWindow.cpp:293 win32/UsersFrame.cpp:38
 msgid "Favorite Users"
 msgstr "Uppáhalds notendur"
 
@@ -1024,11 +1022,11 @@ msgstr "Uppáhalds notendur"
 msgid "Favorite download directories"
 msgstr "Uppáhalds niðurhals möppur"
 
-#: win32/HubFrame.cpp:974
+#: win32/HubFrame.cpp:967
 msgid "Favorite hub added"
 msgstr "Uppáhalds höbb bætt við"
 
-#: win32/HubFrame.cpp:984
+#: win32/HubFrame.cpp:977
 #, fuzzy
 msgid "Favorite hub removed"
 msgstr "Uppáhalds höbb bætt við"
@@ -1038,7 +1036,7 @@ msgstr "Uppáhalds höbb bætt við"
 msgid "Favorite name"
 msgstr "Nafn"
 
-#: win32/PrivateFrame.cpp:294
+#: win32/PrivateFrame.cpp:299
 msgid "Favorite user added"
 msgstr "Uppáhalds notanda bættt við"
 
@@ -1047,7 +1045,7 @@ msgstr "Uppáhalds notanda bættt við"
 msgid "Favorites"
 msgstr "Uppáhalds höbbar"
 
-#: win32/DirectoryListingFrame.cpp:40 win32/SearchFrame.cpp:33
+#: win32/DirectoryListingFrame.cpp:40 win32/SearchFrame.cpp:34
 msgid "File"
 msgstr "Skrá"
 
@@ -1055,16 +1053,16 @@ msgstr "Skrá"
 msgid "File Hash:"
 msgstr ""
 
-#: win32/WinUtil.cpp:439
+#: win32/WinUtil.cpp:440
 #, fuzzy
 msgid "File Lists"
 msgstr "Skráarsnið"
 
-#: win32/QueueFrame.cpp:474
+#: win32/QueueFrame.cpp:480
 msgid "File not available"
 msgstr "Skrá ekki til"
 
-#: win32/SearchFrame.cpp:126
+#: win32/SearchFrame.cpp:130
 msgid "File type"
 msgstr "Skráarsnið"
 
@@ -1073,7 +1071,7 @@ msgid "Filelist Menu"
 msgstr ""
 
 #: win32/QueueFrame.cpp:38 win32/TransferView.cpp:54 win32/LogPage.cpp:42
-#: win32/ADLSProperties.cpp:87 win32/FinishedFrameBase.h:335
+#: win32/ADLSProperties.cpp:87 win32/FinishedFrameBase.h:669
 msgid "Filename"
 msgstr "Skráarheiti"
 
@@ -1081,8 +1079,13 @@ msgstr "Skráarheiti"
 msgid "Filename:"
 msgstr "Nafn skráar:"
 
-#: win32/QueueFrame.cpp:288 win32/DirectoryListingFrame.cpp:639
-#: win32/DirectoryListingFrame.cpp:655
+#: win32/FinishedFrameBase.h:704
+#, fuzzy
+msgid "Files"
+msgstr "Skrá"
+
+#: win32/QueueFrame.cpp:294 win32/DirectoryListingFrame.cpp:640
+#: win32/DirectoryListingFrame.cpp:656
 #, boost-format
 msgid "Files: %1%"
 msgstr ""
@@ -1091,17 +1094,17 @@ msgstr ""
 msgid "Filter kick messages"
 msgstr ""
 
-#: win32/DirectoryListingFrame.cpp:169 win32/DirectoryListingFrame.cpp:185
+#: win32/DirectoryListingFrame.cpp:172 win32/DirectoryListingFrame.cpp:188
 msgid "Find"
 msgstr "Finna"
 
-#: win32/TabsPage.cpp:38 win32/WindowsPage.cpp:38 win32/MainWindow.cpp:216
-#: win32/MainWindow.cpp:293 win32/FinishedDLFrame.cpp:25
+#: win32/TabsPage.cpp:38 win32/WindowsPage.cpp:38 win32/MainWindow.cpp:218
+#: win32/MainWindow.cpp:296 win32/FinishedDLFrame.cpp:25
 msgid "Finished Downloads"
 msgstr "Kláruð niðurhöl"
 
-#: win32/TabsPage.cpp:40 win32/WindowsPage.cpp:40 win32/MainWindow.cpp:218
-#: win32/MainWindow.cpp:295 win32/FinishedULFrame.cpp:25
+#: win32/TabsPage.cpp:40 win32/WindowsPage.cpp:40 win32/MainWindow.cpp:220
+#: win32/MainWindow.cpp:298 win32/FinishedULFrame.cpp:25
 msgid "Finished Uploads"
 msgstr "Kláruð upphöl"
 
@@ -1117,11 +1120,11 @@ msgstr ""
 msgid "Firewall with manual port forwarding"
 msgstr ""
 
-#: win32/MainWindow.cpp:193
+#: win32/MainWindow.cpp:195
 msgid "Follow last redirec&t\tCtrl+T"
 msgstr ""
 
-#: win32/MainWindow.cpp:287
+#: win32/MainWindow.cpp:290
 msgid "Follow last redirect"
 msgstr ""
 
@@ -1129,7 +1132,7 @@ msgstr ""
 msgid "Format"
 msgstr "Format"
 
-#: win32/MainWindow.cpp:251
+#: win32/MainWindow.cpp:254
 msgid "Frequently asked questions"
 msgstr "FAQ (Tíðar spurningar)"
 
@@ -1137,7 +1140,7 @@ msgstr "FAQ (Tíðar spurningar)"
 msgid "Full Path"
 msgstr "Nákvæm slóð"
 
-#: win32/QueueFrame.cpp:480
+#: win32/QueueFrame.cpp:486
 msgid "Full tree does not match TTH root"
 msgstr "Sótt auðkenni passar ekki við TTH auðkenningu"
 
@@ -1145,22 +1148,34 @@ msgstr "Sótt auðkenni passar ekki við TTH auðkenningu"
 msgid "Generate certificates"
 msgstr ""
 
-#: win32/MainWindow.cpp:250
+#: win32/MainWindow.cpp:253
 msgid "GeoIP database update"
 msgstr ""
 
-#: win32/SearchFrame.cpp:189 win32/WinUtil.cpp:1054
+#: win32/MainWindow.cpp:246
+msgid "Get started"
+msgstr ""
+
+#: win32/SearchFrame.cpp:194 win32/WinUtil.cpp:1159
 #: win32/ADLSProperties.cpp:102
 msgid "GiB"
 msgstr ""
 
-#: win32/WaitingUsersFrame.cpp:82 win32/PrivateFrame.cpp:373
-#: win32/UserInfoBase.h:103
+#: win32/WaitingUsersFrame.cpp:82 win32/PrivateFrame.cpp:372
+#: win32/WinUtil.cpp:1141 win32/UserInfoBase.h:102
 msgid "Grant &extra slot"
 msgstr ""
 
-#: win32/AboutDlg.cpp:62
+#: win32/AboutDlg.cpp:64
 msgid "Greetz and Contributors"
+msgstr ""
+
+#: win32/FinishedFrameBase.h:73
+msgid "Grouped by files"
+msgstr ""
+
+#: win32/FinishedFrameBase.h:81
+msgid "Grouped by users"
 msgstr ""
 
 #: win32/AppearancePage.cpp:67
@@ -1175,20 +1190,20 @@ msgstr "Vefslóð internetþjóns (einungis fyrir lista tengipunkta)"
 msgid "Help"
 msgstr ""
 
-#: win32/MainWindow.cpp:243
+#: win32/MainWindow.cpp:245
 msgid "Help &Contents\tF1"
 msgstr ""
 
-#: win32/MainWindow.cpp:252
+#: win32/MainWindow.cpp:255
 msgid "Help forum"
 msgstr "Hjálpar spjallið"
 
-#: win32/SearchFrame.cpp:216
+#: win32/SearchFrame.cpp:221
 #, fuzzy
 msgid "Hide files already in share"
 msgstr "Ekki sækja skrár sem eru þegar til í deilingu"
 
-#: win32/QueueFrame.cpp:455 win32/QueueFrame.cpp:986
+#: win32/QueueFrame.cpp:461 win32/QueueFrame.cpp:992
 msgid "High"
 msgstr "Hár"
 
@@ -1196,7 +1211,7 @@ msgstr "Hár"
 msgid "High prio max size"
 msgstr ""
 
-#: win32/QueueFrame.cpp:456 win32/QueueFrame.cpp:987
+#: win32/QueueFrame.cpp:462 win32/QueueFrame.cpp:993
 msgid "Highest"
 msgstr "Hæstur"
 
@@ -1204,19 +1219,19 @@ msgstr "Hæstur"
 msgid "Highest prio max size"
 msgstr ""
 
-#: win32/SpyFrame.cpp:156
+#: win32/SpyFrame.cpp:163
 #, boost-format
 msgid "Hit Ratio: %1%"
 msgstr ""
 
-#: win32/SpyFrame.cpp:154
+#: win32/SpyFrame.cpp:161
 #, boost-format
 msgid "Hits: %1%"
 msgstr ""
 
 #: win32/FavHubProperties.cpp:71 win32/TabsPage.cpp:33
-#: win32/SearchFrame.cpp:40 win32/TransferView.cpp:43 win32/UCPage.cpp:68
-#: win32/FinishedFrameBase.h:339
+#: win32/SearchFrame.cpp:41 win32/TransferView.cpp:43 win32/UCPage.cpp:68
+#: win32/FinishedFrameBase.h:701
 msgid "Hub"
 msgstr "Hub"
 
@@ -1236,16 +1251,16 @@ msgstr "Spjalli tengipunkts"
 msgid "Hub address cannot be empty"
 msgstr ""
 
-#: win32/FavHubsFrame.cpp:173 win32/HubFrame.cpp:976
+#: win32/FavHubsFrame.cpp:173 win32/HubFrame.cpp:969
 msgid "Hub already exists as a favorite"
 msgstr ""
 
-#: win32/PublicHubsFrame.cpp:321
+#: win32/PublicHubsFrame.cpp:328
 #, boost-format
 msgid "Hub list downloaded... (%1%)"
 msgstr ""
 
-#: win32/PublicHubsFrame.cpp:321
+#: win32/PublicHubsFrame.cpp:328
 msgid "Hub list loaded from cache..."
 msgstr ""
 
@@ -1254,20 +1269,25 @@ msgstr ""
 msgid "Hublist"
 msgstr "Hubs"
 
-#: win32/SearchFrame.cpp:133
+#: win32/SearchFrame.cpp:137
 msgid "Hubs"
 msgstr "Hubs"
 
-#: win32/PublicHubsFrame.cpp:274
+#: win32/PublicHubsFrame.cpp:281
 #, fuzzy, boost-format
 msgid "Hubs: %1%"
 msgstr "Hubs"
 
-#: win32/SearchFrame.cpp:42 win32/TransferView.cpp:50 win32/HubFrame.cpp:42
+#: win32/PublicHubsFrame.cpp:279
+#, fuzzy, boost-format
+msgid "Hubs: %1% / %2%"
+msgstr "Hubs"
+
+#: win32/SearchFrame.cpp:43 win32/TransferView.cpp:50 win32/HubFrame.cpp:42
 msgid "IP"
 msgstr "IP"
 
-#: win32/HubFrame.cpp:341
+#: win32/HubFrame.cpp:343
 #, boost-format
 msgid "IP: %1%, Port: %2%/%3%/%4%"
 msgstr ""
@@ -1276,11 +1296,11 @@ msgstr ""
 msgid "Identification (leave blank for defaults)"
 msgstr ""
 
-#: win32/TransferView.cpp:546 win32/TransferView.cpp:848
+#: win32/TransferView.cpp:552 win32/TransferView.cpp:854
 msgid "Idle"
 msgstr ""
 
-#: win32/SpyFrame.cpp:64
+#: win32/SpyFrame.cpp:66
 msgid "Ignore TTH searches"
 msgstr "Sía TTH leit út"
 
@@ -1294,7 +1314,7 @@ msgstr "Opnar einka skilaboð í sér glugga"
 msgid "Ignore private messages from the hub"
 msgstr "Opnar einka skilaboð í sér glugga"
 
-#: win32/HubFrame.cpp:544 win32/HubFrame.cpp:552
+#: win32/HubFrame.cpp:537 win32/HubFrame.cpp:545
 #, boost-format
 msgid "Ignored message: %1%"
 msgstr ""
@@ -1303,36 +1323,36 @@ msgstr ""
 msgid "Incoming connection settings (see Help/FAQ if unsure)"
 msgstr ""
 
-#: win32/MainWindow.cpp:227
+#: win32/MainWindow.cpp:229
 msgid "Indexing progress"
 msgstr "Staða auðkenningar"
 
-#: win32/MainWindow.cpp:720
+#: win32/MainWindow.cpp:735
 msgid "Invalid file list name"
 msgstr ""
 
-#: win32/WinUtil.cpp:268
+#: win32/WinUtil.cpp:269
 msgid "Invalid number of slots"
 msgstr "Óraunhæfur fjöldi af hleðsluhólfum"
 
-#: win32/QueueFrame.cpp:284
+#: win32/QueueFrame.cpp:290
 #, boost-format
 msgid "Items: %1%"
 msgstr ""
 
-#: win32/HubFrame.cpp:334
+#: win32/HubFrame.cpp:336
 msgid "Join/part of favorite users showing off"
 msgstr "Tengist/aftengist skilaboð óvirk"
 
-#: win32/HubFrame.cpp:332
+#: win32/HubFrame.cpp:334
 msgid "Join/part of favorite users showing on"
 msgstr "Tengist/aftengist skilaboð virk"
 
-#: win32/HubFrame.cpp:327
+#: win32/HubFrame.cpp:329
 msgid "Join/part showing off"
 msgstr "Tengist/aftengist skilaboð af"
 
-#: win32/HubFrame.cpp:325
+#: win32/HubFrame.cpp:327
 msgid "Join/part showing on"
 msgstr "Tengist/aftengist skilaboð á"
 
@@ -1343,7 +1363,7 @@ msgstr ""
 
 #: win32/QueuePage.cpp:66 win32/QueuePage.cpp:68 win32/QueuePage.cpp:70
 #: win32/QueuePage.cpp:72 win32/QueuePage.cpp:84 win32/Advanced3Page.cpp:70
-#: win32/Advanced3Page.cpp:76 win32/SearchFrame.cpp:187 win32/WinUtil.cpp:1058
+#: win32/Advanced3Page.cpp:76 win32/SearchFrame.cpp:192 win32/WinUtil.cpp:1163
 #: win32/ADLSProperties.cpp:100
 msgid "KiB"
 msgstr ""
@@ -1357,7 +1377,7 @@ msgstr ""
 msgid "Language"
 msgstr "Þýðingar skrá"
 
-#: win32/AboutDlg.cpp:64
+#: win32/AboutDlg.cpp:66
 msgid "Latest stable version"
 msgstr ""
 
@@ -1416,11 +1436,11 @@ msgstr "Notendanafn"
 msgid "Logs"
 msgstr "Notendanafn"
 
-#: win32/WinUtil.cpp:390
+#: win32/WinUtil.cpp:391
 msgid "Lookup TTH at Bitzi.com"
 msgstr "Flettu upp TTH auðkenningu á Bitzi.com"
 
-#: win32/QueueFrame.cpp:453 win32/QueueFrame.cpp:984
+#: win32/QueueFrame.cpp:459 win32/QueueFrame.cpp:990
 msgid "Low"
 msgstr "Lár"
 
@@ -1428,28 +1448,28 @@ msgstr "Lár"
 msgid "Low prio max size"
 msgstr ""
 
-#: win32/QueueFrame.cpp:452 win32/QueueFrame.cpp:983
+#: win32/QueueFrame.cpp:458 win32/QueueFrame.cpp:989
 msgid "Lowest"
 msgstr "Lægstur"
 
-#: win32/MagnetDlg.cpp:44 win32/WinUtil.cpp:1041
+#: win32/MagnetDlg.cpp:44 win32/WinUtil.cpp:1048
 msgid "MAGNET Link detected"
 msgstr "tth auðkennd slóð fundin"
 
-#: win32/WinUtil.cpp:988
+#: win32/WinUtil.cpp:995
 #, fuzzy, boost-format
 msgid "MAGNET Link detected: %1%"
 msgstr "tth auðkennd slóð fundin"
 
-#: win32/MainWindow.cpp:198
+#: win32/MainWindow.cpp:200
 msgid "Match downloaded lists"
 msgstr ""
 
-#: win32/DirectoryListingFrame.cpp:164 win32/DirectoryListingFrame.cpp:184
+#: win32/DirectoryListingFrame.cpp:167 win32/DirectoryListingFrame.cpp:187
 msgid "Match queue"
 msgstr "Bera saman"
 
-#: win32/DirectoryListingFrame.cpp:263
+#: win32/DirectoryListingFrame.cpp:264
 #, boost-format
 msgid "Matched %1% file"
 msgid_plural "Matched %1% files"
@@ -1490,7 +1510,7 @@ msgstr ""
 msgid "Maximum simultaneous downloads (0 = infinite)"
 msgstr "Hámarks niðurhleðsluhólf (0 = óvirkt)"
 
-#: win32/Advanced3Page.cpp:72 win32/SearchFrame.cpp:188 win32/WinUtil.cpp:1056
+#: win32/Advanced3Page.cpp:72 win32/SearchFrame.cpp:193 win32/WinUtil.cpp:1161
 #: win32/ADLSProperties.cpp:101
 msgid "MiB"
 msgstr ""
@@ -1566,7 +1586,7 @@ msgstr ""
 msgid "Name under which the others see the directory"
 msgstr "Möppuheiti sem aðrir sjá"
 
-#: win32/WindowsPage.cpp:42 win32/MainWindow.cpp:226 win32/StatsFrame.cpp:27
+#: win32/WindowsPage.cpp:42 win32/MainWindow.cpp:228 win32/StatsFrame.cpp:27
 msgid "Network Statistics"
 msgstr "Staða tengingar"
 
@@ -1574,25 +1594,30 @@ msgstr "Staða tengingar"
 msgid "New virtual name matches old name, skipping..."
 msgstr "Nýtt stafrænt nafn er hið sama og það gamla, hunsa...."
 
-#: win32/DirectoryListingFrame.cpp:174 win32/DirectoryListingFrame.cpp:186
+#: win32/DirectoryListingFrame.cpp:177 win32/DirectoryListingFrame.cpp:189
 msgid "Next"
 msgstr "Næsta"
 
 #: win32/FavHubProperties.cpp:76 win32/GeneralPage.cpp:44
 #: win32/FavHubsFrame.cpp:34 win32/HubFrame.cpp:37
-#: win32/FinishedFrameBase.h:338
+#: win32/FinishedFrameBase.h:700
 msgid "Nick"
 msgstr "Notendanafn"
 
-#: win32/FinishedFrameBase.h:142
+#: win32/FinishedFrameBase.h:671
+#, fuzzy
+msgid "Nicks"
+msgstr "Notendanafn"
+
+#: win32/FinishedFrameBase.h:262
 msgid "No"
 msgstr ""
 
-#: win32/QueueFrame.cpp:489
+#: win32/QueueFrame.cpp:495
 msgid "No errors"
 msgstr "Engar villur"
 
-#: win32/DirectoryListingFrame.cpp:863
+#: win32/DirectoryListingFrame.cpp:866
 msgid "No matches"
 msgstr "Eingin samsvörun"
 
@@ -1600,19 +1625,19 @@ msgstr "Eingin samsvörun"
 msgid "No new downloads if speed exceeds (KiB/s, 0 = disable)"
 msgstr "Engin ný niðurhöl ef hraði nær (kB/s, 0 = óvirkt)"
 
-#: win32/AboutDlg.cpp:69
+#: win32/AboutDlg.cpp:71
 msgid "No transfers yet"
 msgstr ""
 
-#: win32/QueueFrame.cpp:416
+#: win32/QueueFrame.cpp:422
 msgid "No users"
 msgstr "Engir notendur"
 
-#: win32/QueueFrame.cpp:428
+#: win32/QueueFrame.cpp:434
 msgid "No users to download from"
 msgstr "Engir notendur til að sækja frá"
 
-#: win32/QueueFrame.cpp:454 win32/QueueFrame.cpp:985 win32/SearchFrame.cpp:168
+#: win32/QueueFrame.cpp:460 win32/QueueFrame.cpp:991 win32/SearchFrame.cpp:173
 msgid "Normal"
 msgstr "Venjulegt"
 
@@ -1633,7 +1658,7 @@ msgstr "ATH; vegna breytinga á niðurhalshraða er þetta ekki 100% nákvæmt..
 msgid "Note; most of these options require that you restart DC++"
 msgstr "ATH; flestir af þessum möguleikum virka ekki nema að DC++ sé endurræst"
 
-#: win32/WindowsPage.cpp:43 win32/NotepadFrame.cpp:27 win32/MainWindow.cpp:304
+#: win32/WindowsPage.cpp:43 win32/NotepadFrame.cpp:27 win32/MainWindow.cpp:307
 msgid "Notepad"
 msgstr "Skrifblokk"
 
@@ -1645,11 +1670,11 @@ msgstr ""
 msgid "OK"
 msgstr ""
 
-#: win32/WinUtil.cpp:351
+#: win32/WinUtil.cpp:352
 msgid "Offline"
 msgstr "Aftengdur"
 
-#: win32/UsersFrame.cpp:107 win32/UsersFrame.cpp:122
+#: win32/UsersFrame.cpp:110 win32/UsersFrame.cpp:125
 msgid "Online"
 msgstr "Tengdur"
 
@@ -1657,28 +1682,28 @@ msgstr "Tengdur"
 msgid "Only show joins / parts for favorite users"
 msgstr "Aðeins sýna tengist/aftengist skilaboð fyrir uppáhalds notendur"
 
-#: win32/SearchFrame.cpp:210
+#: win32/SearchFrame.cpp:215
 msgid "Only users with free slots"
 msgstr "Aðeins notendur með laus hleðsluhólf"
 
-#: win32/SearchFrame.cpp:237
+#: win32/SearchFrame.cpp:242
 msgid "Only where I'm op"
 msgstr "Aðeins þar sem ég er op"
 
-#: win32/FinishedFrameBase.h:226 win32/FinishedFrameBase.h:242
+#: win32/FinishedFrameBase.h:450 win32/FinishedFrameBase.h:468
 msgid "Open &folder"
 msgstr ""
 
-#: win32/MainWindow.cpp:200 win32/MainWindow.cpp:1009
+#: win32/MainWindow.cpp:202 win32/MainWindow.cpp:1024
 msgid "Open downloads directory"
 msgstr "Opna niðurhlaðs möppu"
 
-#: win32/MainWindow.cpp:301
+#: win32/MainWindow.cpp:304
 #, fuzzy
 msgid "Open file list..."
 msgstr "Opna egin lista"
 
-#: win32/MainWindow.cpp:196
+#: win32/MainWindow.cpp:198
 msgid "Open file list...\tCtrl+L"
 msgstr ""
 
@@ -1694,7 +1719,7 @@ msgstr "Opna nýja einka skilaboðs glugga í bakrunni"
 msgid "Open new window when using /join"
 msgstr "Opna nýjan glugga þegar /join skipunin er notuð"
 
-#: win32/MainWindow.cpp:197
+#: win32/MainWindow.cpp:199
 msgid "Open own list"
 msgstr "Opna egin lista"
 
@@ -1746,7 +1771,7 @@ msgstr "Skrá PM fjölda"
 msgid "Parameters"
 msgstr ""
 
-#: win32/QueueFrame.cpp:476
+#: win32/QueueFrame.cpp:482
 msgid "Passive user"
 msgstr "Óvirkur"
 
@@ -1755,12 +1780,12 @@ msgstr "Óvirkur"
 msgid "Password"
 msgstr "Lykilorð"
 
-#: win32/QueueFrame.cpp:44 win32/SearchFrame.cpp:37 win32/TransferView.cpp:55
-#: win32/FinishedFrameBase.h:337
+#: win32/QueueFrame.cpp:44 win32/SearchFrame.cpp:38 win32/TransferView.cpp:55
+#: win32/FinishedFrameBase.h:670
 msgid "Path"
 msgstr "Staðsetning"
 
-#: win32/QueueFrame.cpp:451 win32/QueueFrame.cpp:982
+#: win32/QueueFrame.cpp:457 win32/QueueFrame.cpp:988
 msgid "Paused"
 msgstr "Stoppað"
 
@@ -1772,19 +1797,19 @@ msgstr "Persónulegar upplýsingar"
 msgid "Personal information"
 msgstr "Persónulegar upplýsingar"
 
-#: win32/WinUtil.cpp:1050
+#: win32/WinUtil.cpp:1155
 msgid "PiB"
 msgstr ""
 
-#: win32/SearchFrame.cpp:203
+#: win32/SearchFrame.cpp:208
 msgid "Picture"
 msgstr "Mynd"
 
-#: win32/FavHubsFrame.cpp:325 win32/PublicHubsFrame.cpp:502
+#: win32/FavHubsFrame.cpp:326 win32/PublicHubsFrame.cpp:509
 msgid "Please enter a nickname in the settings dialog!"
 msgstr "Vinsamlegast settu notendanafn inn í stillingunum!"
 
-#: win32/HubFrame.cpp:530
+#: win32/HubFrame.cpp:523
 msgid "Please enter a password"
 msgstr "Vinsamlegast tilgreindu lykilorð"
 
@@ -1807,7 +1832,7 @@ msgstr "Port"
 msgid "Ports"
 msgstr "Port"
 
-#: win32/HubFrame.cpp:854
+#: win32/HubFrame.cpp:847
 #, boost-format
 msgid "Press the follow redirect button to connect to %1%"
 msgstr ""
@@ -1824,12 +1849,12 @@ msgstr ""
 msgid "Private message"
 msgstr ""
 
-#: win32/HubFrame.cpp:548 win32/HubFrame.cpp:556 win32/HubFrame.cpp:562
+#: win32/HubFrame.cpp:541 win32/HubFrame.cpp:549 win32/HubFrame.cpp:555
 #, boost-format
 msgid "Private message from %1%: %2%"
 msgstr ""
 
-#: win32/WindowsPage.cpp:44 win32/MainWindow.cpp:284
+#: win32/WindowsPage.cpp:44 win32/MainWindow.cpp:287
 #: win32/PublicHubsFrame.cpp:93
 msgid "Public Hubs"
 msgstr "Listi tengipunkta"
@@ -1842,7 +1867,7 @@ msgstr "Höbbalisti"
 msgid "Public Hubs list URL"
 msgstr "Vefslóð lista tengipunkta"
 
-#: win32/SearchFrame.cpp:151
+#: win32/SearchFrame.cpp:156
 msgid "Purge"
 msgstr "Hreinsa"
 
@@ -1854,7 +1879,7 @@ msgstr ""
 msgid "Queued"
 msgstr ""
 
-#: win32/MainWindow.cpp:377
+#: win32/MainWindow.cpp:392
 msgid "Quick Connect"
 msgstr "Beintenging"
 
@@ -1862,7 +1887,7 @@ msgstr "Beintenging"
 msgid "Rating"
 msgstr "Einkunn"
 
-#: win32/AboutDlg.cpp:67
+#: win32/AboutDlg.cpp:69
 #, c-format, boost-format
 msgid "Ratio (up/down): %1$0.2f"
 msgstr ""
@@ -1871,33 +1896,33 @@ msgstr ""
 msgid "Raw"
 msgstr "Raw"
 
-#: win32/QueueFrame.cpp:1006
+#: win32/QueueFrame.cpp:1012
 msgid "Re-add source"
 msgstr "Les uppruna"
 
-#: win32/SearchFrame.cpp:1056
+#: win32/SearchFrame.cpp:1102
 msgid "Ready to search..."
 msgstr "Tilbúin til að leita..."
 
-#: win32/MainWindow.cpp:490
+#: win32/MainWindow.cpp:505
 msgid "Really exit?"
 msgstr "Ertu viss um að þú viljir hætta?"
 
-#: win32/QueueFrame.cpp:693 win32/QueueFrame.cpp:698
+#: win32/QueueFrame.cpp:699 win32/QueueFrame.cpp:704
 #: win32/FavHubsFrame.cpp:237
 msgid "Really remove?"
 msgstr "Viltu virkilega fjarlægja ?"
 
-#: win32/MainWindow.cpp:286
+#: win32/MainWindow.cpp:289
 #, fuzzy
 msgid "Reconnect"
 msgstr "Tengdur"
 
-#: win32/HubFrame.cpp:847 win32/HubFrame.cpp:1385
+#: win32/HubFrame.cpp:840 win32/HubFrame.cpp:1396
 msgid "Redirect request received to a hub that's already connected"
 msgstr "Beiðni um áframsendingu á höbb sem þú ert þegar tengd/ur"
 
-#: win32/MainWindow.cpp:199
+#: win32/MainWindow.cpp:201
 msgid "Refresh file list\tCtrl+E"
 msgstr ""
 
@@ -1915,11 +1940,12 @@ msgstr ""
 msgid "Reliability"
 msgstr "Tengdur neti"
 
-#: win32/QueueFrame.cpp:484 win32/TransferView.cpp:671
+#: win32/QueueFrame.cpp:490 win32/TransferView.cpp:677
 msgid "Remote client does not fully support TTH - cannot download"
 msgstr ""
 
-#: win32/FinishedFrameBase.h:229 win32/FinishedFrameBase.h:245
+#: win32/FinishedFrameBase.h:453 win32/FinishedFrameBase.h:471
+#: win32/FinishedFrameBase.h:490
 msgid "Remove &all"
 msgstr ""
 
@@ -1927,11 +1953,11 @@ msgstr ""
 msgid "Remove slow filelists"
 msgstr ""
 
-#: win32/QueueFrame.cpp:1016
+#: win32/QueueFrame.cpp:1022
 msgid "Remove source"
 msgstr "Fjarlægja uppruna"
 
-#: win32/QueueFrame.cpp:1025 win32/UserInfoBase.h:107
+#: win32/QueueFrame.cpp:1031 win32/WinUtil.cpp:1145 win32/UserInfoBase.h:106
 msgid "Remove user from queue"
 msgstr "Fjarlægja notanda frá biðlista"
 
@@ -1939,15 +1965,15 @@ msgstr "Fjarlægja notanda frá biðlista"
 msgid "Rename"
 msgstr "Endurskýra"
 
-#: win32/MainWindow.cpp:255
+#: win32/MainWindow.cpp:258
 msgid "Report a bug"
 msgstr "Tilkynna villu"
 
-#: win32/MainWindow.cpp:254
+#: win32/MainWindow.cpp:257
 msgid "Request a feature"
 msgstr "Biðja um eiginleika"
 
-#: win32/TransferView.cpp:713
+#: win32/TransferView.cpp:719
 #, boost-format
 msgid "Requesting %1%"
 msgstr ""
@@ -1956,7 +1982,7 @@ msgstr ""
 msgid "Run in background"
 msgstr "Keyra í bakrunni"
 
-#: win32/QueueFrame.cpp:436
+#: win32/QueueFrame.cpp:442
 msgid "Running..."
 msgstr "Í gangi..."
 
@@ -1964,18 +1990,18 @@ msgstr "Í gangi..."
 msgid "SOCKS5"
 msgstr "SOCKS5"
 
-#: win32/TabsPage.cpp:35 win32/MainWindow.cpp:297 win32/SearchFrame.cpp:86
-#: win32/SearchFrame.cpp:157
+#: win32/TabsPage.cpp:35 win32/MainWindow.cpp:300 win32/SearchFrame.cpp:90
+#: win32/SearchFrame.cpp:162
 msgid "Search"
 msgstr "Leit"
 
-#: win32/SearchFrame.cpp:1022 win32/SearchFrame.cpp:1037
-#: win32/SearchFrame.cpp:1052
+#: win32/SearchFrame.cpp:1068 win32/SearchFrame.cpp:1083
+#: win32/SearchFrame.cpp:1098
 #, fuzzy, boost-format
 msgid "Search - %1%"
 msgstr "Leit"
 
-#: win32/SearchFrame.cpp:1057
+#: win32/SearchFrame.cpp:1103
 #, fuzzy
 msgid "Search - Ready to search..."
 msgstr "Tilbúin til að leita..."
@@ -1984,24 +2010,24 @@ msgstr "Tilbúin til að leita..."
 msgid "Search Menu"
 msgstr "Leit"
 
-#: win32/WindowsPage.cpp:41 win32/MainWindow.cpp:222 win32/MainWindow.cpp:299
-#: win32/SpyFrame.cpp:40
+#: win32/WindowsPage.cpp:41 win32/MainWindow.cpp:224 win32/MainWindow.cpp:302
+#: win32/SpyFrame.cpp:42
 msgid "Search Spy"
 msgstr "Leitarspæjari"
 
-#: win32/SpyFrame.cpp:34 win32/ADLSProperties.cpp:75
+#: win32/SpyFrame.cpp:36 win32/ADLSProperties.cpp:75
 msgid "Search String"
 msgstr "Leitarstrengur"
 
-#: win32/SearchFrame.cpp:118
+#: win32/SearchFrame.cpp:122
 msgid "Search for"
 msgstr "Leita að"
 
-#: win32/WinUtil.cpp:389
+#: win32/WinUtil.cpp:390
 msgid "Search for alternates"
 msgstr "Leita að eins skrám"
 
-#: win32/DirectoryListingFrame.cpp:800 win32/DirectoryListingFrame.cpp:863
+#: win32/DirectoryListingFrame.cpp:801 win32/DirectoryListingFrame.cpp:866
 msgid "Search for file"
 msgstr "Leita að skrá"
 
@@ -2009,21 +2035,21 @@ msgstr "Leita að skrá"
 msgid "Search history"
 msgstr "Skrá leitarniðurstöður"
 
-#: win32/SearchFrame.cpp:130
+#: win32/SearchFrame.cpp:134
 msgid "Search options"
 msgstr "Leitarmöguleikar"
 
-#: win32/HubFrame.cpp:903
+#: win32/HubFrame.cpp:896
 #, boost-format
 msgid "Search spam detected from %1%"
 msgstr ""
 
-#: win32/SearchFrame.cpp:1016
+#: win32/SearchFrame.cpp:1062
 #, fuzzy, boost-format
 msgid "Searching for %1%..."
 msgstr "Leita að"
 
-#: win32/SearchFrame.cpp:1031 win32/SearchFrame.cpp:1050
+#: win32/SearchFrame.cpp:1077 win32/SearchFrame.cpp:1096
 #, boost-format
 msgid "Searching too soon, next search in %1% second"
 msgid_plural "Searching too soon, next search in %1% seconds"
@@ -2062,7 +2088,7 @@ msgstr "Þjónn"
 msgid "Set lowest prio for newly added files larger than Low prio size"
 msgstr ""
 
-#: win32/QueueFrame.cpp:981
+#: win32/QueueFrame.cpp:987
 msgid "Set priority"
 msgstr "Setja forgang"
 
@@ -2071,11 +2097,11 @@ msgid "Set timestamps"
 msgstr "Tegund tímastimpla"
 
 #: win32/SettingsDialog.cpp:68 win32/SettingsDialog.cpp:155
-#: win32/MainWindow.cpp:303
+#: win32/MainWindow.cpp:306
 msgid "Settings"
 msgstr "Stillingar"
 
-#: win32/MainWindow.cpp:203 win32/MainWindow.cpp:1010
+#: win32/MainWindow.cpp:205 win32/MainWindow.cpp:1025
 msgid "Settings..."
 msgstr "Stillingar..."
 
@@ -2095,7 +2121,7 @@ msgstr "Deildar möppur"
 msgid "Sharing"
 msgstr "Deiling"
 
-#: win32/MainWindow.cpp:1007
+#: win32/MainWindow.cpp:1022
 msgid "Show"
 msgstr "Sýna"
 
@@ -2112,9 +2138,8 @@ msgid "Show timestamps in chat by default"
 msgstr "Sýnir tímastimpla í spjalli"
 
 #: win32/UploadPage.cpp:89 win32/QueueFrame.cpp:40
-#: win32/DirectoryListingFrame.cpp:43 win32/SearchFrame.cpp:36
-#: win32/SearchFrame.cpp:122 win32/TransferView.cpp:60
-#: win32/FinishedFrameBase.h:340
+#: win32/DirectoryListingFrame.cpp:43 win32/SearchFrame.cpp:37
+#: win32/SearchFrame.cpp:126 win32/TransferView.cpp:60
 msgid "Size"
 msgstr "Stærð"
 
@@ -2122,8 +2147,8 @@ msgstr "Stærð"
 msgid "Size Type"
 msgstr ""
 
-#: win32/QueueFrame.cpp:285 win32/QueueFrame.cpp:289
-#: win32/DirectoryListingFrame.cpp:640 win32/DirectoryListingFrame.cpp:657
+#: win32/QueueFrame.cpp:291 win32/QueueFrame.cpp:295
+#: win32/DirectoryListingFrame.cpp:641 win32/DirectoryListingFrame.cpp:658
 #, fuzzy, boost-format
 msgid "Size: %1%"
 msgstr "Stærð"
@@ -2132,19 +2157,19 @@ msgstr "Stærð"
 msgid "Skip zero-byte files"
 msgstr "Sleppa tómum skrám"
 
-#: win32/PrivateFrame.cpp:289
+#: win32/PrivateFrame.cpp:294
 msgid "Slot granted"
 msgstr "Hleðsluhólf gefið"
 
-#: win32/SearchFrame.cpp:38
+#: win32/SearchFrame.cpp:39
 msgid "Slots"
 msgstr "Hleðsluhólf"
 
-#: win32/WinUtil.cpp:265
+#: win32/WinUtil.cpp:266
 msgid "Slots set"
 msgstr "Hleðsluhólf stillt"
 
-#: win32/MainWindow.cpp:583
+#: win32/MainWindow.cpp:598
 #, boost-format
 msgid "Slots: %1%/%2%"
 msgstr ""
@@ -2179,28 +2204,28 @@ msgstr "Hljóð"
 msgid "Source Type"
 msgstr "Flokkur"
 
-#: win32/QueueFrame.cpp:482
+#: win32/QueueFrame.cpp:488
 msgid "Source too slow"
 msgstr ""
 
-#: win32/WinUtil.cpp:307
+#: win32/WinUtil.cpp:308
 msgid "Specify a URL"
 msgstr ""
 
-#: win32/WinUtil.cpp:274 win32/WinUtil.cpp:295 win32/WinUtil.cpp:301
+#: win32/WinUtil.cpp:275 win32/WinUtil.cpp:296 win32/WinUtil.cpp:302
 msgid "Specify a search string"
 msgstr "Setja inn leitarstreng"
 
-#: win32/HubFrame.cpp:307
+#: win32/HubFrame.cpp:309
 msgid "Specify a server to connect to"
 msgstr "sjálfvelja þjón sem á að tengjast"
 
 #: win32/TransferView.cpp:45 win32/TransferView.cpp:58
-#: win32/FinishedFrameBase.h:341
+#: win32/FinishedFrameBase.h:673 win32/FinishedFrameBase.h:703
 msgid "Speed"
 msgstr "Hraði"
 
-#: win32/DirectoryListingFrame.cpp:641
+#: win32/DirectoryListingFrame.cpp:642
 #, boost-format
 msgid "Speed: %1%/s"
 msgstr ""
@@ -2217,16 +2242,16 @@ msgstr ""
 msgid "Status"
 msgstr "Staða"
 
-#: win32/HubFrame.cpp:522
+#: win32/HubFrame.cpp:515
 msgid "Stored password sent..."
 msgstr "Lykilorð sent..."
 
-#: win32/DirectoryListingFrame.cpp:159 win32/DirectoryListingFrame.cpp:183
+#: win32/DirectoryListingFrame.cpp:162 win32/DirectoryListingFrame.cpp:186
 msgid "Subtract list"
 msgstr ""
 
-#: win32/TabsPage.cpp:36 win32/WindowsPage.cpp:35 win32/SystemFrame.cpp:26
-#: win32/MainWindow.cpp:225
+#: win32/TabsPage.cpp:36 win32/WindowsPage.cpp:35 win32/SystemFrame.cpp:28
+#: win32/MainWindow.cpp:227
 msgid "System Log"
 msgstr ""
 
@@ -2238,16 +2263,20 @@ msgstr "TCP Port"
 msgid "TLS"
 msgstr ""
 
-#: win32/SearchFrame.cpp:206
+#: win32/SearchFrame.cpp:211
 msgid "TTH"
 msgstr ""
 
 #: win32/QueueFrame.cpp:48 win32/DirectoryListingFrame.cpp:44
-#: win32/SearchFrame.cpp:43
+#: win32/SearchFrame.cpp:44
 msgid "TTH Root"
 msgstr "TTH Rót"
 
-#: win32/TransferView.cpp:682
+#: win32/AboutDlg.cpp:63
+msgid "TTH:"
+msgstr ""
+
+#: win32/TransferView.cpp:688
 #, boost-format
 msgid "TTH: %1%"
 msgstr ""
@@ -2268,15 +2297,16 @@ msgstr "Tag"
 msgid "Text sent to hub"
 msgstr ""
 
-#: win32/HubFrame.cpp:986
+#: win32/HubFrame.cpp:979
 msgid "This hub is not a favorite hub"
 msgstr ""
 
-#: win32/WinUtil.cpp:1052
+#: win32/WinUtil.cpp:1157
 msgid "TiB"
 msgstr ""
 
-#: win32/SpyFrame.cpp:36 win32/FinishedFrameBase.h:336
+#: win32/SpyFrame.cpp:38 win32/FinishedFrameBase.h:675
+#: win32/FinishedFrameBase.h:705
 msgid "Time"
 msgstr "Tími"
 
@@ -2288,11 +2318,11 @@ msgstr "Sást seinast"
 msgid "Time left"
 msgstr "Tími eftir"
 
-#: win32/HubFrame.cpp:316
+#: win32/HubFrame.cpp:318
 msgid "Timestamps disabled"
 msgstr "Tímastimplar gerðir óvirkir"
 
-#: win32/HubFrame.cpp:314
+#: win32/HubFrame.cpp:316
 msgid "Timestamps enabled"
 msgstr "Tímastimplar virkjaðir"
 
@@ -2308,13 +2338,17 @@ msgstr "Toggle window when selecting an active tab"
 msgid "Total size:"
 msgstr "Stærð samtals"
 
-#: win32/SpyFrame.cpp:153
+#: win32/SpyFrame.cpp:160
 #, boost-format
 msgid "Total: %1%"
 msgstr ""
 
-#: win32/AboutDlg.cpp:63
+#: win32/AboutDlg.cpp:65
 msgid "Totals"
+msgstr ""
+
+#: win32/FinishedFrameBase.h:672 win32/FinishedFrameBase.h:702
+msgid "Transferred"
 msgstr ""
 
 #: win32/TransferView.cpp:47
@@ -2326,16 +2360,16 @@ msgid "Trusted certificates path"
 msgstr ""
 
 #: win32/QueueFrame.cpp:49 win32/DirectoryListingFrame.cpp:41
-#: win32/SearchFrame.cpp:35
+#: win32/SearchFrame.cpp:36
 msgid "Type"
 msgstr "Gerð"
 
-#: win32/MainWindow.cpp:585
+#: win32/MainWindow.cpp:600
 #, boost-format
 msgid "U: %1%"
 msgstr ""
 
-#: win32/MainWindow.cpp:587
+#: win32/MainWindow.cpp:602
 #, boost-format
 msgid "U: %1%/s (%2%)"
 msgstr ""
@@ -2344,21 +2378,25 @@ msgstr ""
 msgid "UDP"
 msgstr "UDP Port"
 
-#: win32/WinUtil.cpp:819
+#: win32/WinUtil.cpp:826
 msgid "URL:MAGNET URI"
 msgstr "URL:MAGNET URI"
 
-#: win32/MainWindow.cpp:642
+#: win32/MainWindow.cpp:657
 msgid ""
 "Unable to open TCP/TLS port. File transfers will not work correctly until "
 "you change settings or turn off any application that might be using the TCP/"
 "TLS port"
 msgstr ""
 
-#: win32/MainWindow.cpp:647
+#: win32/MainWindow.cpp:662
 msgid ""
 "Unable to open UDP port. Searching will not work correctly until you change "
 "settings or turn off any application that might be using the UDP port"
+msgstr ""
+
+#: win32/CertificatesPage.cpp:47
+msgid "Under construction, restart DC++ to see effects..."
 msgstr ""
 
 #: win32/FavoriteDirsPage.cpp:131 win32/FavoriteDirsPage.cpp:162
@@ -2369,11 +2407,11 @@ msgstr "Nafn uppáhalds möppu"
 msgid "Unfinished downloads directory"
 msgstr "Mappa fyrir ókláruð niðurhöl  (tómt = niðurhleður beint á stað)"
 
-#: win32/QueueFrame.cpp:440 win32/QueueFrame.cpp:441
+#: win32/QueueFrame.cpp:446 win32/QueueFrame.cpp:447
 msgid "Unknown"
 msgstr "Óþekkt"
 
-#: win32/HubFrame.cpp:391
+#: win32/HubFrame.cpp:388
 #, boost-format
 msgid "Unknown command: %1%"
 msgstr ""
@@ -2382,12 +2420,12 @@ msgstr ""
 msgid "Upload slots"
 msgstr "Upphleðsluhólf"
 
-#: win32/AboutDlg.cpp:61
+#: win32/AboutDlg.cpp:62
 #, boost-format
 msgid "Upload: %1%, Download: %2%"
 msgstr ""
 
-#: win32/TransferView.cpp:819
+#: win32/TransferView.cpp:825
 #, fuzzy, boost-format
 msgid "Uploading %1%"
 msgstr "Upphleðsla"
@@ -2412,7 +2450,7 @@ msgstr "Notar OEM monospaced stafastærð til að skoða textaskjöl"
 msgid "Use SOCKS5 server to resolve host names"
 msgstr "Nota SOCKS5 þjón til að finna slóð"
 
-#: win32/CertificatesPage.cpp:58
+#: win32/CertificatesPage.cpp:60
 msgid "Use TLS when remote client supports it"
 msgstr ""
 
@@ -2424,7 +2462,7 @@ msgstr ""
 msgid "Use system icons when browsing files (slows browsing down a bit)"
 msgstr "Nota skráartákn þegar verið er að skoða skrár (hægir á skoðun)"
 
-#: win32/SearchFrame.cpp:34 win32/TransferView.cpp:42
+#: win32/SearchFrame.cpp:35 win32/TransferView.cpp:42
 msgid "User"
 msgstr "Notandi"
 
@@ -2441,11 +2479,11 @@ msgstr "Lýsing notanda"
 msgid "User Menu"
 msgstr "Notendalisti"
 
-#: win32/QueueFrame.cpp:430 win32/DirectoryListingFrame.cpp:703
+#: win32/QueueFrame.cpp:436 win32/DirectoryListingFrame.cpp:704
 msgid "User offline"
 msgstr "Notandi ekki tengdur"
 
-#: win32/PrivateFrame.cpp:319
+#: win32/PrivateFrame.cpp:317
 msgid "User went offline"
 msgstr "Notandinn aftengdist"
 
@@ -2453,12 +2491,12 @@ msgstr "Notandinn aftengdist"
 msgid "Users"
 msgstr "Notendur"
 
-#: win32/PublicHubsFrame.cpp:275
+#: win32/PublicHubsFrame.cpp:282
 #, fuzzy, boost-format
 msgid "Users: %1%"
 msgstr "Notendur"
 
-#: win32/SearchFrame.cpp:204
+#: win32/SearchFrame.cpp:209
 msgid "Video"
 msgstr "Video"
 
@@ -2470,28 +2508,32 @@ msgstr "Sýnir stöðu í spjalli"
 msgid "Virtual name"
 msgstr "Stafrænt nafn"
 
-#: win32/QueueFrame.cpp:424
+#: win32/QueueFrame.cpp:430
 #, fuzzy, boost-format
 msgid "Waiting (%1% of %2% users online)"
 msgstr "Bíð (Notandi tengdur)"
 
-#: win32/QueueFrame.cpp:422
+#: win32/QueueFrame.cpp:428
 msgid "Waiting (User online)"
 msgstr "Bíð (Notandi tengdur)"
 
 #: win32/TabsPage.cpp:39 win32/WindowsPage.cpp:39
-#: win32/WaitingUsersFrame.cpp:33 win32/MainWindow.cpp:217
-#: win32/MainWindow.cpp:294
+#: win32/WaitingUsersFrame.cpp:33 win32/MainWindow.cpp:219
+#: win32/MainWindow.cpp:297
 #, fuzzy
 msgid "Waiting Users"
 msgstr "Bíð (Notandi tengdur)"
 
-#: win32/TransferView.cpp:637
+#: win32/TransferView.cpp:643
 msgid "Waiting for slot"
 msgstr ""
 
-#: win32/TransferView.cpp:659
+#: win32/TransferView.cpp:665
 msgid "Waiting to retry"
+msgstr ""
+
+#: win32/MainWindow.cpp:309
+msgid "What's This?"
 msgstr ""
 
 #: win32/Appearance2Page.cpp:59
@@ -2511,15 +2553,15 @@ msgstr ""
 msgid "Write buffer size"
 msgstr "minkun skrifstærðar"
 
-#: win32/FinishedFrameBase.h:142
+#: win32/FinishedFrameBase.h:262
 msgid "Yes"
 msgstr ""
 
-#: win32/HubFrame.cpp:899
+#: win32/HubFrame.cpp:892
 msgid "Your nick was already taken, please change to something else!"
 msgstr "Notendanafnið þitt er þegar í notkun, vinsamlegast breyttu því"
 
-#: win32/MainWindow.cpp:147
+#: win32/MainWindow.cpp:149
 msgid ""
 "Your version of windows common controls is too old for DC++ to run "
 "correctly, and you will most probably experience problems with the user "
@@ -2527,7 +2569,7 @@ msgid ""
 "or from Microsoft directly."
 msgstr ""
 
-#: win32/TransferView.cpp:684
+#: win32/TransferView.cpp:690
 msgid "file list"
 msgstr ""
 
