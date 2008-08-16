@@ -7,47 +7,47 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcpp\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2008-06-20 23:05+0200\n"
+"POT-Creation-Date: 2008-08-16 10:33+0200\n"
 "PO-Revision-Date: 2008-03-13 23:10+0000\n"
 "Last-Translator: Jacek Sieka <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2008-06-20 21:08+0000\n"
+"X-Launchpad-Export-Date: 2008-08-16 08:17+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
-#: dcpp/Util.cpp:387
+#: dcpp/Util.cpp:378
 #, c-format, boost-format
 msgid "%'lld B"
 msgstr ""
 
-#: dcpp/Util.cpp:349
+#: dcpp/Util.cpp:340
 #, c-format, boost-format
 msgid "%.02f GiB"
 msgstr ""
 
-#: dcpp/Util.cpp:345
+#: dcpp/Util.cpp:336
 #, c-format, boost-format
 msgid "%.02f KiB"
 msgstr ""
 
-#: dcpp/Util.cpp:347
+#: dcpp/Util.cpp:338
 #, c-format, boost-format
 msgid "%.02f MiB"
 msgstr ""
 
-#: dcpp/Util.cpp:353
+#: dcpp/Util.cpp:344
 #, c-format, boost-format
 msgid "%.02f PiB"
 msgstr ""
 
-#: dcpp/Util.cpp:351
+#: dcpp/Util.cpp:342
 #, c-format, boost-format
 msgid "%.02f TiB"
 msgstr ""
 
-#: dcpp/AdcHub.cpp:139
+#: dcpp/AdcHub.cpp:141
 #, boost-format
 msgid "%1% (%2%) has same CID {%3%} as %4% (%5%), ignoring"
 msgstr ""
@@ -57,23 +57,23 @@ msgstr ""
 msgid "%1% (Nick unknown)"
 msgstr ""
 
-#: dcpp/HashManager.cpp:767
+#: dcpp/HashManager.cpp:769
 #, boost-format
 msgid ""
 "%1% not shared; calculated CRC32 does not match the one found in SFV file."
 msgstr ""
 
-#: dcpp/QueueManager.cpp:333
+#: dcpp/QueueManager.cpp:329
 #, boost-format
 msgid "%1% renamed to %2%"
 msgstr ""
 
-#: dcpp/AdcHub.cpp:281
+#: dcpp/AdcHub.cpp:283
 #, boost-format
 msgid "%1% was kicked by %2%: %3%"
 msgstr ""
 
-#: dcpp/AdcHub.cpp:284
+#: dcpp/AdcHub.cpp:286
 #, boost-format
 msgid "%1% was kicked: %2%"
 msgstr ""
@@ -83,30 +83,34 @@ msgstr ""
 msgid "%1%: File not available"
 msgstr "파일이 유효하지 않음"
 
-#: dcpp/Util.cpp:343
+#: dcpp/Util.cpp:334
 #, c-format, boost-format
 msgid "%d B"
 msgstr ""
 
-#: dcpp/Util.cpp:383
+#: dcpp/Util.cpp:374
 #, c-format, boost-format
 msgid "%s B"
 msgstr ""
 
-#: dcpp/QueueManager.cpp:535
+#: dcpp/ADLSearch.h:48
+msgid "<Enter string>"
+msgstr ""
+
+#: dcpp/QueueManager.cpp:522
 msgid "A file of equal or larger size already exists at the target location"
 msgstr "크기가 같거나 큰 파일이 이미 대상 위치에 있음"
 
-#: dcpp/QueueManager.cpp:478
+#: dcpp/QueueManager.cpp:458
 msgid "A file with a different size already exists in the queue"
 msgstr "다른 크기의 파일이 이미 '다운로드 대기열'에 있음"
 
-#: dcpp/QueueManager.cpp:481
+#: dcpp/QueueManager.cpp:461
 msgid "A file with different tth root already exists in the queue"
 msgstr ""
 "다른 TTH(Tigertree Hash) Root 값을 갖는 파일이 이미 '다운로드 대기열'에 있음"
 
-#: dcpp/QueueManager.cpp:450
+#: dcpp/QueueManager.cpp:423
 msgid "A file with the same hash already exists in your share"
 msgstr "동일한 Hash를 갖는 파일이 이미 공유 디렉토리에 존재함"
 
@@ -123,18 +127,24 @@ msgstr "32-bit CRC 코드 불일치 (SFV-검사)"
 msgid "CRC32 inconsistency (SFV-Check) (File: %1%)"
 msgstr "32-bit CRC 코드 불일치 (SFV-검사)"
 
-#: dcpp/ConnectionManager.cpp:376
-msgid "Certificate not trusted, unable to connect"
-msgstr "인증이 신뢰되지 않으므로 연결(접속)할 수 없음"
-
-#: dcpp/BufferedSocket.cpp:148
+#: dcpp/BufferedSocket.cpp:165 dcpp/SSLSocket.cpp:154
 #, fuzzy
 msgid "Connection closed"
 msgstr "연결 시간 초과"
 
 #: dcpp/Socket.cpp:154 dcpp/ConnectionManager.cpp:182
-#: dcpp/BufferedSocket.cpp:131
+#: dcpp/BufferedSocket.cpp:130 dcpp/BufferedSocket.cpp:150
 msgid "Connection timeout"
+msgstr "연결 시간 초과"
+
+#: dcpp/ConnectionManager.cpp:250
+#, boost-format
+msgid "Connectivity error: %1%"
+msgstr ""
+
+#: dcpp/ConnectionManager.cpp:243
+#, fuzzy
+msgid "Connectivity restored"
 msgstr "연결 시간 초과"
 
 #: dcpp/DownloadManager.cpp:231
@@ -146,11 +156,15 @@ msgstr ""
 msgid "Directory already shared"
 msgstr "디렉토리가 이미 공유됨"
 
-#: dcpp/ADLSearch.h:281
+#: dcpp/DirectoryListing.cpp:165
+msgid "Directory missing name attribute"
+msgstr ""
+
+#: dcpp/ADLSearch.h:277
 msgid "Discard"
 msgstr ""
 
-#: dcpp/BufferedSocket.cpp:405
+#: dcpp/BufferedSocket.cpp:422
 msgid "Disconnected"
 msgstr "끊어짐"
 
@@ -159,7 +173,7 @@ msgstr "끊어짐"
 msgid "Disconnected user leaving the hub: %1%"
 msgstr ""
 
-#: dcpp/DCPlusPlus.cpp:111
+#: dcpp/DCPlusPlus.cpp:107
 msgid "Download Queue"
 msgstr "다운로드 대기열"
 
@@ -170,12 +184,12 @@ msgid ""
 "against: %4%%5%"
 msgstr ""
 
-#: dcpp/QueueManager.cpp:548 dcpp/QueueManager.cpp:552
+#: dcpp/QueueManager.cpp:532 dcpp/QueueManager.cpp:536
 #, boost-format
 msgid "Duplicate source: %1%"
 msgstr ""
 
-#: dcpp/HashManager.cpp:456
+#: dcpp/HashManager.cpp:458
 #, fuzzy, boost-format
 msgid "Error creating hash data file: %1%"
 msgstr "Hash 데이터 파일을 읽을 수 없음"
@@ -191,12 +205,16 @@ msgstr "압축 도중 오류"
 msgid "Error during decompression"
 msgstr "압축 해제 도중 오류"
 
-#: dcpp/HashManager.cpp:772
+#: dcpp/CryptoManager.cpp:153
+msgid "Error generating certificate"
+msgstr ""
+
+#: dcpp/HashManager.cpp:774
 #, boost-format
 msgid "Error hashing %1%: %2%"
 msgstr ""
 
-#: dcpp/HashManager.cpp:118 dcpp/HashManager.cpp:333
+#: dcpp/HashManager.cpp:118 dcpp/HashManager.cpp:332
 #, boost-format
 msgid "Error saving hash data: %1%"
 msgstr ""
@@ -211,11 +229,11 @@ msgstr "인증 파일을 불러오는데 실패함"
 msgid "Failed to load private key"
 msgstr "비밀(Private) 키를 불러오는데 실패함"
 
-#: dcpp/AdcHub.cpp:206
+#: dcpp/AdcHub.cpp:208
 msgid "Failed to negotiate base protocol"
 msgstr ""
 
-#: dcpp/Socket.cpp:408
+#: dcpp/Socket.cpp:402
 msgid ""
 "Failed to set up the socks server for UDP relay (check socks address and "
 "port)"
@@ -243,7 +261,7 @@ msgstr ""
 msgid "File list refresh initiated"
 msgstr "파일-목록 갱신 시작..."
 
-#: dcpp/DirectoryListing.cpp:101
+#: dcpp/DirectoryListing.cpp:102
 msgid "File not available"
 msgstr "파일이 유효하지 않음"
 
@@ -265,20 +283,24 @@ msgstr "받은 파일-목록의 TTH(Tigertree Hash) Root 값이 일치하지 않
 msgid "Generated new TLS certificate"
 msgstr ""
 
-#: dcpp/DCPlusPlus.cpp:105
+#: dcpp/DirectoryListing.cpp:95
+msgid "Greater than maximum filelist size"
+msgstr ""
+
+#: dcpp/DCPlusPlus.cpp:101
 msgid "Hash database"
 msgstr "Hash 데이터베이스"
 
-#: dcpp/HashManager.cpp:677
+#: dcpp/HashManager.cpp:679
 msgid "Hash database rebuilt"
 msgstr "Hash 데이터베이스가 모두 완성되었음"
 
-#: dcpp/HashManager.cpp:73 dcpp/HashManager.cpp:277
+#: dcpp/HashManager.cpp:73 dcpp/HashManager.cpp:276
 #, boost-format
 msgid "Hashing failed: %1%"
 msgstr ""
 
-#: dcpp/AdcHub.cpp:212
+#: dcpp/AdcHub.cpp:214
 msgid ""
 "Hub probably uses an old version of ADC, please encourage the owner to "
 "upgrade"
@@ -288,7 +310,7 @@ msgstr ""
 msgid "Invalid size"
 msgstr ""
 
-#: dcpp/QueueManager.cpp:518 dcpp/QueueManager.cpp:526
+#: dcpp/QueueManager.cpp:505 dcpp/QueueManager.cpp:513
 msgid ""
 "Invalid target file (missing directory, check default download directory "
 "setting)"
@@ -298,12 +320,7 @@ msgstr "대상 파일이 잘못됨 ('다운로드 디렉토리' 설정을 확인
 msgid "Kick user(s)"
 msgstr "추방하기"
 
-#: dcpp/ConnectionManager.cpp:230
-#, boost-format
-msgid "Listening socket failed (you need to restart %1%): %2%"
-msgstr ""
-
-#: dcpp/BufferedSocket.cpp:237
+#: dcpp/BufferedSocket.cpp:254
 msgid "Maximum command length exceeded"
 msgstr "최대 명령어 길이를 초과함"
 
@@ -312,22 +329,31 @@ msgstr "최대 명령어 길이를 초과함"
 msgid "More bytes written than requested"
 msgstr "예상되었던 것보다 많은 양의 데이터가 보내졌음"
 
+#: dcpp/CryptoManager.cpp:142
+#, fuzzy
+msgid "No certificate file chosen"
+msgstr "TLS를 사용할 수 없음, 인증 파일 셋이 없음"
+
 #: dcpp/ShareManager.cpp:414
 msgid "No directory specified"
 msgstr "디렉토리가 지정되지 않았음"
+
+#: dcpp/CryptoManager.cpp:139
+msgid "No private key file chosen"
+msgstr ""
 
 #: dcpp/DownloadManager.cpp:424
 msgid "No slots available"
 msgstr "남은 슬롯이 없음"
 
-#: dcpp/AdcHub.cpp:573
+#: dcpp/AdcHub.cpp:575
 #, fuzzy, boost-format
 msgid "Not listening for connections - please restart %1%"
 msgstr "연결을 위한 소켓 청취를 하지 않음 - DC++를 재시작하세요"
 
 #: dcpp/Transfer.cpp:81 dcpp/Transfer.cpp:85 dcpp/ClientManager.cpp:121
-#: dcpp/SearchManager.cpp:210 dcpp/SearchManager.cpp:272
-#: dcpp/SearchManager.cpp:274
+#: dcpp/SearchManager.cpp:227 dcpp/SearchManager.cpp:289
+#: dcpp/SearchManager.cpp:291
 msgid "Offline"
 msgstr "오프라인"
 
@@ -348,11 +374,25 @@ msgstr ""
 msgid "Response does not match request"
 msgstr "받은 파일-목록의 TTH(Tigertree Hash) Root 값이 일치하지 않음"
 
-#: dcpp/DCPlusPlus.cpp:108
+#: dcpp/SSLSocket.cpp:160
+#, boost-format
+msgid "SSL Error: %1% (%2%, %3%)"
+msgstr ""
+
+#: dcpp/SearchManager.cpp:125
+#, boost-format
+msgid "Search disabled: %1%"
+msgstr ""
+
+#: dcpp/SearchManager.cpp:118
+msgid "Search enabled again"
+msgstr ""
+
+#: dcpp/DCPlusPlus.cpp:104
 msgid "Shared Files"
 msgstr "파일 공유!"
 
-#: dcpp/Socket.cpp:269 dcpp/Socket.cpp:273
+#: dcpp/Socket.cpp:263 dcpp/Socket.cpp:267
 msgid "Socks server authentication failed (bad login / password?)"
 msgstr "소켓 서버 인증이 실패함 (잘못된 로그인이름/비밀번호?)"
 
@@ -369,24 +409,29 @@ msgstr "TLS를 사용할 수 없음, 인증 파일 셋이 없음"
 msgid "TTH inconsistency"
 msgstr ""
 
-#: dcpp/QueueManager.cpp:513 dcpp/QueueManager.cpp:522
+#: dcpp/QueueManager.cpp:809
+#, fuzzy
+msgid "Target file is missing or wrong size"
+msgstr "대상 파일 이름이 너무 김"
+
+#: dcpp/QueueManager.cpp:500 dcpp/QueueManager.cpp:509
 msgid "Target filename too long"
 msgstr "대상 파일 이름이 너무 김"
 
-#: dcpp/QueueManager.cpp:824
+#: dcpp/QueueManager.cpp:801
 msgid "Target removed"
 msgstr ""
 
-#: dcpp/Socket.cpp:255
+#: dcpp/Socket.cpp:249
 msgid "The socks server doesn't support login / password authentication"
 msgstr "소켓 서버가 '로그인이름/비밀번호' 인증을 지원하지 않음"
 
-#: dcpp/Socket.cpp:162 dcpp/Socket.cpp:173 dcpp/Socket.cpp:206
-#: dcpp/Socket.cpp:210 dcpp/Socket.cpp:237 dcpp/Socket.cpp:252
+#: dcpp/Socket.cpp:162 dcpp/Socket.cpp:170 dcpp/Socket.cpp:203
+#: dcpp/Socket.cpp:207 dcpp/Socket.cpp:231 dcpp/Socket.cpp:246
 msgid "The socks server failed establish a connection"
 msgstr "소켓 서버가 연결 구성에 실패함"
 
-#: dcpp/Socket.cpp:241
+#: dcpp/Socket.cpp:235
 msgid "The socks server requires authentication"
 msgstr "소켓 서버가 인증을 필요로 함"
 
@@ -394,7 +439,7 @@ msgstr "소켓 서버가 인증을 필요로 함"
 msgid "The temporary download directory cannot be shared"
 msgstr "'미완료 다운로드 디렉토리'는 공유할 수 없음"
 
-#: dcpp/QueueManager.cpp:470
+#: dcpp/QueueManager.cpp:450
 msgid "This file is already queued"
 msgstr "이 파일은 이미 '다운로드 대기열'에 추가되었음"
 
@@ -402,7 +447,7 @@ msgstr "이 파일은 이미 '다운로드 대기열'에 추가되었음"
 msgid "Unable to create thread"
 msgstr "Thread를 생성할 수 없음"
 
-#: dcpp/QueueManager.cpp:1021
+#: dcpp/QueueManager.cpp:999
 #, boost-format
 msgid "Unable to open filelist: %1%"
 msgstr ""
@@ -411,7 +456,7 @@ msgstr ""
 msgid "Unable to read hash data file"
 msgstr "Hash 데이터 파일을 읽을 수 없음"
 
-#: dcpp/QueueManager.cpp:335
+#: dcpp/QueueManager.cpp:331
 #, fuzzy, boost-format
 msgid "Unable to rename %1%: %2%"
 msgstr "Thread를 생성할 수 없음"
@@ -426,17 +471,20 @@ msgstr ""
 msgid "Unknown error: 0x%1$x"
 msgstr ""
 
-#: dcpp/QueueManager.cpp:420 dcpp/QueueManager.cpp:444
+#: dcpp/QueueManager.cpp:417
 msgid "You're trying to download from yourself!"
 msgstr "자신의 파일을 다운로드할 수 없음"
 
-#: dcpp/SettingsManager.cpp:157
+#: dcpp/SettingsManager.cpp:166
 msgid "downloaded from"
 msgstr ""
 
-#: dcpp/SettingsManager.cpp:158
+#: dcpp/SettingsManager.cpp:167
 msgid "uploaded to"
 msgstr ""
+
+#~ msgid "Certificate not trusted, unable to connect"
+#~ msgstr "인증이 신뢰되지 않으므로 연결(접속)할 수 없음"
 
 #~ msgid "More data was sent than was expected"
 #~ msgstr "예상되었던 것보다 많은 양의 데이터가 보내졌음"
