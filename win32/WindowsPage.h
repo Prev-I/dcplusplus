@@ -34,11 +34,9 @@ public:
 private:
 	GridPtr grid;
 
-	static ListItem autoOpenItems[];
 	static ListItem optionItems[];
 	static ListItem confirmItems[];
 
-	TablePtr autoOpen;
 	TablePtr options;
 	TablePtr confirm;
 };
