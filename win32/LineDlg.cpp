@@ -24,16 +24,13 @@
 
 #include "WinUtil.h"
 
-LineDlg::LineDlg(dwt::Widget* parent, const tstring& title_, const tstring& desc_, const tstring& text_, bool password_) :
+LineDlg::LineDlg(dwt::Widget* parent, const tstring& title, const tstring& desc, const tstring& text_, bool password) :
 dwt::ModalDialog(parent),
 grid(0),
 line(0),
-title(title_),
-desc(desc_),
-text(text_),
-password(password_)
+text(text_)
 {
-	onInitDialog(std::tr1::bind(&LineDlg::initDialog, this));
+	onInitDialog(std::tr1::bind(&LineDlg::initDialog, this, title, desc, password));
 }
 
 int LineDlg::run() {
@@ -41,7 +38,7 @@ int LineDlg::run() {
 	return show();
 }
 
-bool LineDlg::initDialog() {
+bool LineDlg::initDialog(const tstring& title, const tstring& desc, bool password) {
 	grid = addChild(Grid::Seed(1, 2));
 	grid->column(0).mode = GridInfo::FILL;
 

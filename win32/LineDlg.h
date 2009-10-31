@@ -24,7 +24,7 @@
 class LineDlg : public dwt::ModalDialog
 {
 public:
-	LineDlg(dwt::Widget* parent, const tstring& title_, const tstring& desc_, const tstring& text_ = Util::emptyStringT, bool password_ = false);
+	LineDlg(dwt::Widget* parent, const tstring& title, const tstring& desc, const tstring& text_ = Util::emptyStringT, bool password = false);
 
 	int run();
 
@@ -34,12 +34,9 @@ private:
 	GridPtr grid;
 	TextBoxPtr line;
 
-	tstring title;
-	tstring desc;
 	tstring text;
-	bool password;
 
-	bool initDialog();
+	bool initDialog(const tstring& title, const tstring& desc, bool password);
 	void okClicked();
 
 	void layout();
