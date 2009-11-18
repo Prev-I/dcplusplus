@@ -28,7 +28,7 @@ public:
 
 	int run();
 
-	tstring getLine() const { return text; }
+	const tstring& getLine() const { return text; }
 
 private:
 	GridPtr grid;
