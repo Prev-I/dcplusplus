@@ -47,9 +47,7 @@ class AspectContextMenu {
 		ContextMenuDispatcher(const F& f_) : BaseType(f_) { }
 
 		bool operator()(const MSG& msg, LRESULT& ret) const {
-			bool shown = f(ScreenCoordinate(Point::fromLParam(msg.lParam)));
-			ret = shown;
-			return shown;
+			return f(ScreenCoordinate(Point::fromLParam(msg.lParam)));
 		}
 	};
 
