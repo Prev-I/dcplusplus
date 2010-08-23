@@ -21,7 +21,9 @@
 
 #include "PropPage.h"
 
-class NetworkPage : public PropPage
+#include <dcpp/ConnectivityManager.h>
+
+class NetworkPage : public PropPage, private ConnectivityManagerListener
 {
 public:
 	NetworkPage(dwt::Widget* parent);
@@ -34,6 +36,11 @@ private:
 	ItemList items;
 
 	GridPtr grid;
+	GroupBoxPtr incoming;
+
+	CheckBoxPtr autoDetect;
+	ButtonPtr detectNow;
+	RichTextBoxPtr log;
 
 	RadioButtonPtr directIn;
 	RadioButtonPtr upnp;
@@ -41,19 +48,23 @@ private:
 	RadioButtonPtr passive;
 
 	TextBoxPtr externalIP;
+	CheckBoxPtr overrideIP;
 
 	TextBoxPtr tcp;
 	TextBoxPtr udp;
 	TextBoxPtr tls;
 
-	RadioButtonPtr directOut;
-	RadioButtonPtr socks5;
+	void setRadioButtons();
 
-	GroupBoxPtr socksSettings;
-	TextBoxPtr socksServer;
-	CheckBoxPtr socksResolve;
+	void handleAutoClicked();
+	void handleDetectClicked();
 
-	void fixControlsOut();
+	void addLogLine(const tstring& msg);
+	void detectionFinished();
+
+	//ConnectivityManagerListener
+	virtual void on(Message, const string& message) throw();
+	virtual void on(Finished) throw();
 };
 
 #endif // !defined(DCPLUSPLUS_WIN32_NETWORK_PAGE_H)
