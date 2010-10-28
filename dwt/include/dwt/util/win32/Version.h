@@ -33,7 +33,8 @@ namespace dwt { namespace util { namespace win32 {
 
 enum Version {
 	XP,
-	VISTA
+	VISTA,
+	SEVEN
 };
 
 bool ensureVersion(Version version);
