@@ -26,6 +26,8 @@ class Mapper_MiniUPnPc : public Mapper
 public:
 	Mapper_MiniUPnPc() : Mapper(), initialized(false) { }
 
+	static const string name;
+
 private:
 	bool init();
 	void uninit();
@@ -38,7 +40,6 @@ private:
 	string getDeviceName();
 	string getExternalIP();
 
-	static const string name;
 	const string& getName() const { return name; }
 
 	bool initialized;
