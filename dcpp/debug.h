@@ -27,6 +27,9 @@
 
 #define dcdebug printf
 #ifdef _MSC_VER
+
+#include <crtdbg.h>
+
 #define dcassert(exp) \
 do { if (!(exp)) { \
 	dcdebug("Assertion hit in %s(%d): " #exp "\n", __FILE__, __LINE__); \
