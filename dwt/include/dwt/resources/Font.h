@@ -43,9 +43,9 @@
 namespace dwt {
 
 /// Class for creating a Font object.
-/** This class is the type sent to the AspectFont realizing classes. <br>
+/** This class is the type sent to the aspects::Font realizing classes. <br>
   * Normally you would make an instance of this class and then stuff it into any
-  * class object that realizes the AspectFont Aspect. <br>
+  * class object that realizes the aspects::Font Aspect. <br>
   * One instance of this class can be shared among different Widgets ( even different
   * types of Widgets )
   */
