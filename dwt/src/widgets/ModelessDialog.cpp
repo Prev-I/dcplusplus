@@ -33,7 +33,7 @@
 
 namespace dwt {
 
-LPCTSTR ModelessDialog::windowClass = WC_DIALOG;
+const TCHAR *ModelessDialog::windowClass = WC_DIALOG;
 
 ModelessDialog::Seed::Seed(const Point& size, DWORD styles_) :
 BaseType::Seed(tstring(), styles_ | DS_CONTROL | WS_CHILD, WS_EX_CONTROLPARENT)
