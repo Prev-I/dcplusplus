@@ -28,14 +28,21 @@ namespace dcpp {
 using std::string;
 
 struct ChatMessage {
-	string text;
+	ChatMessage(const string& text, const OnlineUser* from,
+		const OnlineUser* to = nullptr, const OnlineUser* replyTo = nullptr,
+		bool thirdPerson = false, time_t timestamp = 0);
+
+	string message;
+	string htmlMessage;
 
 	UserPtr from;
 	UserPtr to;
 	UserPtr replyTo;
 
-	bool thirdPerson;
 	time_t timestamp;
+
+	bool thirdPerson;
+	time_t messageTimestamp;
 };
 
 } // namespace dcpp
