@@ -21,20 +21,11 @@
 
 #include <unordered_map>
 
+#include "HubSettings.h"
+
 namespace dcpp {
 
-struct FavHubGroupProperties {
-	/**
-	* Designates a private group; hubs in a private group don't share their users with any other
-	* hub when trying to match an online user, and are not shared with any peer.
-	*/
-	bool priv;
-
-	/** Connect to all hubs in this group when the program starts. */
-	bool connect;
-};
-
-typedef std::unordered_map<string, FavHubGroupProperties> FavHubGroups;
+typedef std::unordered_map<string, HubSettings> FavHubGroups;
 typedef FavHubGroups::value_type FavHubGroup;
 
 } // namespace dcpp
