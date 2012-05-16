@@ -37,6 +37,8 @@ private:
 	TextBoxPtr password;
 	TextBoxPtr description;
 	TextBoxPtr email;
+	ComboBoxPtr showJoins;
+	ComboBoxPtr favShowJoins;
 	ComboBoxPtr groups;
 
 	FavoriteHubEntry *entry;
