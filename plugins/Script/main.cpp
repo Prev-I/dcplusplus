@@ -18,7 +18,6 @@
 
 #include "stdafx.h"
 #include "Plugin.h"
-#include "version.h"
 
 extern "C" {
 
