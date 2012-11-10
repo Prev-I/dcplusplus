@@ -19,8 +19,14 @@
 #ifndef PLUGIN_H
 #define PLUGIN_H
 
-#ifdef _WIN32
-extern HINSTANCE hInst;
+#ifdef _MSC_VER
+# define snprintf _snprintf
+# define snwprintf _snwprintf
+#elif __GNUC__
+# define stricmp strcasecmp
+# define strnicmp strncasecmp
+#else
+# error No supported compiler found
 #endif
 
 /* Event handlers */
