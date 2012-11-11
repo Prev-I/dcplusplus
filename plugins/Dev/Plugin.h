@@ -42,7 +42,7 @@ private:
 
 	void refreshSwitchCommand();
 
-	void onLoad(DCCorePtr core, bool install, Bool& loadRes);
+	bool onLoad(DCCorePtr core, bool install);
 	void onSwitched();
 	bool onHubDataIn(HubDataPtr hHub, char* message);
 	bool onHubDataOut(HubDataPtr hHub, char* message);
@@ -50,13 +50,9 @@ private:
 	bool onClientDataOut(ConnectionDataPtr hConn, char* message);
 	bool onChatCommand(HubDataPtr hub, CommandDataPtr cmd);
 
-	DCHubPtr hubs;
-
 	Dialog dialog;
 
 	string commandName;
-
-	static Plugin* instance;
 };
 
 #endif
