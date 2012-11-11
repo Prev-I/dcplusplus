@@ -70,7 +70,7 @@ Bool DCAPI Plugin::main(PluginState state, DCCorePtr core, dcptr_t) {
 
 bool Plugin::onLoad(DCCorePtr core, bool install) {
 	Core::init(core);
-	if(!Config::init() || !Hooks::init() || !Logger::init() || !Tagger::init() || !UI::init() || !Util::init()) {
+	if(!Config::init(PLUGIN_GUID) || !Hooks::init() || !Logger::init() || !Tagger::init() || !UI::init() || !Util::init()) {
 		return false;
 	}
 

@@ -19,9 +19,6 @@
 #ifndef PLUGINS_TEST_PLUGIN_H
 #define PLUGINS_TEST_PLUGIN_H
 
-#include <map>
-
-using std::map;
 using std::string;
 
 class Plugin
