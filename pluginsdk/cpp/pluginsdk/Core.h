@@ -34,6 +34,7 @@ class Core
 {
 public:
 	static void init(DCCorePtr corePtr);
+	static DCCorePtr handle();
 
 	static string appName;
 
