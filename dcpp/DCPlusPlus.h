@@ -19,8 +19,6 @@
 #ifndef DCPLUSPLUS_DCPP_DCPLUSPLUS_H
 #define DCPLUSPLUS_DCPP_DCPLUSPLUS_H
 
-#include "compiler.h"
-
 #include <functional>
 #include <string>
 
@@ -29,8 +27,9 @@ namespace dcpp {
 using std::function;
 using std::string;
 
-extern void startup(function<void (const string&)> f);
-extern void shutdown();
+void startup();
+void load(function<void (const string&)> f);
+void shutdown();
 
 } // namespace dcpp
 
