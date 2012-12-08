@@ -32,19 +32,21 @@
 #ifndef DWT_TEXTS_H
 #define DWT_TEXTS_H
 
+#include <functional>
+
 #include "tstring.h"
 
 namespace dwt {
 
+/** Texts used throughout DWT. The host can override the getter by modifying the "get" variable. */
 struct Texts {
-	/** Texts used by DWT that the calling application should define. */
 	enum Text {
 		undo, cut, copy, paste, del, selAll, // text-box menu commands
 		resize, // tooltip for splitters
 		close // tooltip for closing an owner-drawn tab
 	};
 
-	static tstring get(Text text);
+	static std::function<tstring (Text)> get;
 };
 
 }
