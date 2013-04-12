@@ -19,9 +19,10 @@
 #ifndef DCPLUSPLUS_DCPP_HTTP_CONNECTION_LISTENER_H
 #define DCPLUSPLUS_DCPP_HTTP_CONNECTION_LISTENER_H
 
+#include <string>
+
 #include "forward.h"
 #include "noexcept.h"
-#include <string>
 
 namespace dcpp {
 
@@ -40,9 +41,9 @@ public:
 
 	virtual void on(Data, HttpConnection*, const uint8_t*, size_t) noexcept = 0;
 	virtual void on(Failed, HttpConnection*, const string&) noexcept = 0;
-	virtual void on(Complete, HttpConnection*, const string&, bool) noexcept = 0;
-	virtual void on(Redirected, HttpConnection*, const string&) noexcept { }
-	virtual void on(Retried, HttpConnection*, bool) noexcept { }
+	virtual void on(Complete, HttpConnection*) noexcept = 0;
+	virtual void on(Redirected, HttpConnection*) noexcept = 0;
+	virtual void on(Retried, HttpConnection*, bool) noexcept = 0;
 };
 
 } // namespace dcpp
