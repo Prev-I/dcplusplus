@@ -33,6 +33,7 @@ public:
 	Archive(const string& path);
 	~Archive();
 
+	/** Extract all the files in the archive to the specified directory. Throws on errors. */
 	void extract(const string& path);
 
 private:
