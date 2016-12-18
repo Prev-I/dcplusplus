@@ -1,3 +1,5 @@
+* [L#1649066] Validate UTF-8 data when parsing XML (maksis)
+
 -- 0.863 2016-11-12 --
 * [L#1628615] Add user nick coloring to the Search window (iceman50)
 * Build with SSE3 support; Intel Core or AMD A64 X2 or newer CPU required, with some older steppings also working (cologic) 
