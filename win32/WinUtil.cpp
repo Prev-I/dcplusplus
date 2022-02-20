@@ -57,6 +57,7 @@
 #include "SearchFrame.h"
 #include "MainWindow.h"
 #include "PrivateFrame.h"
+#include "ACFrame.h"
 
 #ifdef HAVE_HTMLHELP_H
 #include <htmlhelp.h>
@@ -561,7 +562,8 @@ const char* command_strings[] = {
 	"/f <search string>",
 	"/download #",
 	"/upload #",
-	"/close"
+	"/close",
+	"/about:config, /a:c, /ac"
 };
 
 const char* command_helps[] = {
@@ -584,7 +586,8 @@ const char* command_helps[] = {
 	N_("Highlights the last occourrence of the specified search string in the chat window."),
 	N_("Set the download speed limit in KiBs. Zero or omitted value disables the limit."),
 	N_("Set the upload speed limit in KiBs. Zero or omitted value disables the limit."),
-	N_("Closes the current window.")
+	N_("Closes the current window."),
+	N_("Opens the internal settings list debugging tool window.")
 };
 
 tstring WinUtil::getDescriptiveCommands() {
@@ -602,7 +605,7 @@ tstring WinUtil::getDescriptiveCommands() {
 
 tstring
 	WinUtil::commands =
-		_T("/refresh, /me <msg>, /slots #, /dslots #, /search <string>, /clear [lines to keep], /dc++, /away <msg>, /back, /d <searchstring>, /g <searchstring>, /imdb <imdbquery>, /rebuild, /log [type], /help [brief], /u <url>, /f <string>, /download [#], /upload [#], /close");
+		_T("/refresh, /me <msg>, /slots #, /dslots #, /search <string>, /clear [lines to keep], /dc++, /away <msg>, /back, /d <searchstring>, /g <searchstring>, /imdb <imdbquery>, /rebuild, /log [type], /help [brief], /u <url>, /f <string>, /download [#], /upload [#], /close, /a[bout][:]c[onfig]");
 
 bool WinUtil::checkCommand(tstring& cmd, tstring& param, tstring& message, tstring& status, bool& thirdPerson) {
 	string::size_type i = cmd.find(' ');
@@ -705,6 +708,8 @@ bool WinUtil::checkCommand(tstring& cmd, tstring& param, tstring& message, tstri
 		auto value = Util::toInt(Text::fromT(param));
 		ThrottleManager::setSetting(ThrottleManager::getCurSetting(SettingsManager::MAX_DOWNLOAD_SPEED_MAIN), value);
 		status = value ? str(TF_("Download limit set to %1% KiB/s") % value) : T_("Download limit disabled");
+	} else if(Util::stricmp(cmd.c_str(), _T("about:config")) == 0 || Util::stricmp(cmd.c_str(), _T("ac")) == 0 || Util::stricmp(cmd.c_str(), _T("a:c")) == 0) {
+		ACFrame::openWindow(mainWindow->getTabView());
 	} else {
 		return false;
 	}

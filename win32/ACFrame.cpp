@@ -18,7 +18,7 @@
 
 #include "stdafx.h"
 
-#include "AboutConfig.h"
+#include "ACFrame.h"
 
 #include <dwt/widgets/Grid.h>
 #include <dwt/widgets/SaveDialog.h>
@@ -259,7 +259,7 @@ void ACFrame::fillList() {
 			upper->layout();
 		} else {
 			disclaimer->setText(T_("Warning!\r\n"
-				"Changing these settings can be harmful to the stability, security, and performance of this application.\r\n"
+				"Changing these settings can be harmful to the stability, security and performance of this application.\r\n"
 				"You should only continue if you know what you're doing!\r\n"
 				"Click here to proceed."
 			));

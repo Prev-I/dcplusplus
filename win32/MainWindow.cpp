@@ -54,7 +54,7 @@
 #include <dwt/widgets/SplitterContainer.h>
 #include <dwt/widgets/ToolBar.h>
 
-#include "AboutConfig.h"
+#include "ACFrame.h"
 #include "AboutDlg.h"
 #include "ADLSearchFrame.h"
 #include "CrashLogger.h"
@@ -357,8 +357,10 @@ void MainWindow::initMenu() {
 			[this] { SystemFrame::openWindow(getTabView()); });
 		viewIndexes[StatsFrame::id] = viewMenu->appendItem(T_("Network Statistics"),
 			[this] { StatsFrame::openWindow(getTabView()); }, WinUtil::menuIcon(IDI_NET_STATS));
+#ifdef DEBUG
 		viewIndexes[ACFrame::id] = viewMenu->appendItem(T_("About:config"),
 			[this] { ACFrame::openWindow(getTabView()); }, WinUtil::menuIcon(IDI_DCPP));
+#endif
 
 		viewMenu->appendItem(T_("Indexing progress"), [this] { handleHashProgress(); }, WinUtil::menuIcon(IDI_INDEXING));
 		viewMenu->appendSeparator();
