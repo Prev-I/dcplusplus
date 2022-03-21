@@ -1,4 +1,5 @@
 -- 0.8xx ---
+* Update OpenSSL to version 1.1.1n
 * [L#1965620] Restore TLS connections to certain servers with multiple hostnames (fix adapted from AirDC++) (emtee)
 * Add AboutConfig frame for testing and debugging purposes (iceman50, emtee)
 * [L#1682791] Block possible unencrypted direct private message connection attempts (fix adapted from AirDC++) (emtee)
