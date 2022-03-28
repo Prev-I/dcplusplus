@@ -1,3 +1,4 @@
+* Offer the current testing release to a random subset of users at start (emtee)
 * [L#1965620] Restore TLS connections to certain servers with multiple hostnames (fix adapted from AirDC++) (emtee)
 
 -- 0.870 2021-09-09 --
