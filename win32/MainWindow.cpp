@@ -249,14 +249,12 @@ fullSlots(false)
 			::ShowWindow(handle(), cmdShow);
 		}
 
+		handleActivate(true); //Now as it is already visible, set the proper focus for the active restored window.
+
 		if(cmdShow == SW_MINIMIZE || cmdShow == SW_SHOWMINIMIZED || cmdShow == SW_SHOWMINNOACTIVE)
 			handleMinimized();
 	});
 
-	callAsync([this] {
-		handleActivate(true); //Now as it is already visible, set the proper focus for the active restored window.
-	});
-	
 	if(SETTING(NICK).empty()) {
 		callAsync([this] {
 			SystemFrame::openWindow(getTabView(), false, false);

@@ -1,6 +1,6 @@
 # vim: set filetype: py
 
-EnsureSConsVersion(3, 0, 0)
+EnsureSConsVersion(4, 0, 0)
 
 import os
 import sys
@@ -313,8 +313,6 @@ env.Append(CXXFLAGS=xxflags['common'])
 
 env.Append(LINKFLAGS=link_flags[env['mode']])
 env.Append(LINKFLAGS=link_flags['common'])
-
-env.SourceCode('.', None)
 
 import SCons.Scanner
 SWIGScanner = SCons.Scanner.ClassicCPP(
