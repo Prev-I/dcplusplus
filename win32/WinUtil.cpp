@@ -1080,7 +1080,7 @@ void WinUtil::helpId(dwt::Control* widget, unsigned id) {
 		// context-sensitive help
 		new HelpPopup<false>(widget, Text::toT(getHelpText(id).second));
 
-	} else {
+	} else if (!helpPath.empty()) {
 #ifdef HAVE_HTMLHELP_H
 		if(id < IDH_BEGIN || id > IDH_END)
 			id = IDH_INDEX;
