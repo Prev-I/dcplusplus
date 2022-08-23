@@ -52,8 +52,13 @@
 		Make sure that asciidoc3 is in your PATH environment variable.
 
 		* NSIS - 3.0 or later (only needed to build the installer)
-		<http://nsis.sourceforge.net> 
+		<https://nsis.sourceforge.io> 
 
+		After installing NSIS, download the CPUFeatures plug-in from <https://nsis.sourceforge.io/CPUFeatures_plug-in>. 
+		From the .zip archive you have to unpack the following files:
+		 - Plugins\Release_Unicode\CPUFeatures.dll to <NSIS installation folder>\Plugins\x86-unicode\
+		 - Include\CPUFeatures.nsh to <NSIS installation folder>\Include\
+		 
 		Make sure that makensis.exe is in your PATH environment variable.
 
 		* zip from MSYS / Cygwin or 7-Zip (only needed to build the official distro)
