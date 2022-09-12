@@ -561,6 +561,12 @@ void SettingsManager::load(string const& aFileName)
 		}
 
 		if(v <= 0.868) {
+			// Move back to default as this is now true by default:
+			// We assume TLS is commonplace enough among ADC clients.
+			unset(REQUIRE_TLS);
+		}
+
+		if(v <= 0.871) {
 			// add all the newly introduced default hublist servers automatically. 
 			// change this to the version number of the previous release each time a new default hublist server entry added.
 			string lists = get(HUBLIST_SERVERS);
@@ -571,10 +577,6 @@ void SettingsManager::load(string const& aFileName)
 					lists += ";" + i;
 			}
 			set(HUBLIST_SERVERS, lists);
-
-			// Move back to default as this is now true by default:
-			// We assume TLS is commonplace enough among ADC clients.
-			unset(REQUIRE_TLS);
 		}
 
 		if(SETTING(SET_MINISLOT_SIZE) < 512)
