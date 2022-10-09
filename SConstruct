@@ -243,12 +243,14 @@ if 'gcc' in env['TOOLS']:
 
     # require i686 instructions for atomic<int64_t>, used by boost::lockfree
     # (otherwise lockfree lists won't actually be lock-free).
-    # Require SSE2 for e.g., significantly faster Tiger hashing
+    # Require SSE2 for e.g., significantly faster Tiger hashing and generally
+    # to allow 32-bit builds to perform 64-bit arithmetic with more facility
     # https://www.cryptopp.com/benchmarks.html
-    # Require SSE3 for FISTTP
+    # Require SSE3 for fisttp
     if env['arch'] == 'x86':
         env.Append(CCFLAGS=['-march=nocona', '-mtune=generic']) # Through SSE3
     elif env['arch'] == 'x64':
+        # Require SSSE3 for pshufb, which, e.g., helps bzip2 compression speed
         env.Append(CCFLAGS=['-march=core2',  '-mtune=generic']) # Through SSSE3
 
 if 'msvc' in env['TOOLS']:
