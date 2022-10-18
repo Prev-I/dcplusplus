@@ -7,19 +7,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2018-11-12 00:08+0100\n"
-"PO-Revision-Date: 2018-11-11 11:36+0000\n"
+"POT-Creation-Date: 2022-09-18 17:19+0300\n"
+"PO-Revision-Date: 2022-10-15 09:18+0000\n"
 "Last-Translator: eMTee <Unknown>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2018-11-11 22:50+0000\n"
-"X-Generator: Launchpad (build 18816)\n"
+"X-Launchpad-Export-Date: 2022-10-18 11:21+0000\n"
+"X-Generator: Launchpad (build 25877e98ba44ca75f9c22db1fc37efee03e4606a)\n"
 
-#. type: Content of: <html><body><ul><li><div><placeholder><a>
-#: help/chat_commands.html:9 help/index.html:148
+#. type: Content of: <html><body><dl><dd><dl><dd><div><placeholder><a>
+#: help/chat_commands.html:9 help/index.html:148 help/window_main.html:116
 msgid "Chat Commands"
 msgstr "Chat parancsok"
 
@@ -132,16 +132,16 @@ msgstr ""
 
 #. type: Content of: <html><body><dl><dd><placeholder><a>
 #: help/chat_commands.html:49
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:11 help/index.html:30
-#: help/keyboard_commands.html:41 help/keyboard_commands.html:68
-#: help/keyboard_commands.html:70 help/keyboard_commands.html:72
-#: help/keyboard_commands.html:76 help/keyboard_commands.html:79
-#: help/keyboard_commands.html:80 help/keyboard_commands.html:84
-#: help/settings_appearance.html:102 help/settings_expert.html:51
-#: help/settings_expert.html:53 help/settings_history.html:25
-#: help/settings_history.html:43 help/settings_notifications.html:37
-#: help/window_main.html:151 help/window_main.html:153 help/window_pm.html:10
-#: help/window_pm.html:11
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:11
+#: help/index.html:30 help/keyboard_commands.html:41
+#: help/keyboard_commands.html:68 help/keyboard_commands.html:70
+#: help/keyboard_commands.html:72 help/keyboard_commands.html:76
+#: help/keyboard_commands.html:79 help/keyboard_commands.html:80
+#: help/keyboard_commands.html:84 help/settings_appearance.html:102
+#: help/settings_expert.html:51 help/settings_expert.html:53
+#: help/settings_history.html:25 help/settings_history.html:43
+#: help/settings_notifications.html:37 help/window_main.html:155
+#: help/window_main.html:157 help/window_pm.html:10 help/window_pm.html:11
 msgid "Private Message"
 msgstr "Privát üzenet"
 
@@ -219,6 +219,11 @@ msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:80
+msgid "Speak as a third person."
+msgstr "Beszélés harmadik személyként."
+
+#. type: Content of: <html><body><dl><dd>
+#: help/chat_commands.html:82
 msgid ""
 "Sets the current number of upload slots to the number you specify. If this "
 "is less than the current number of slots, no uploads are cancelled."
@@ -228,7 +233,7 @@ msgstr ""
 "slotszám."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:84
+#: help/chat_commands.html:86
 msgid ""
 "Sets the current number of download slots to the number you specify. If this "
 "is less than the current number of slots, no downloads are cancelled."
@@ -238,7 +243,7 @@ msgstr ""
 "slotszám."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:88
+#: help/chat_commands.html:90
 msgid ""
 "Opens a new search window with the specified search string.  It does <u>not</"
 "u> automatically send the search."
@@ -247,12 +252,12 @@ msgstr ""
 "automatikusan <u>nem</u> indul el."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:92
+#: help/chat_commands.html:94
 msgid "Closes the current window."
 msgstr "Bezárja az aktuális ablakot"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:94
+#: help/chat_commands.html:96
 msgid ""
 "Clears the current window of all text. Optionally, you can specify how many "
 "of the latest (most recent) lines should be kept."
@@ -261,7 +266,7 @@ msgstr ""
 "a szöveg utolsó hány sorát tartsa meg."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:97
+#: help/chat_commands.html:99
 msgid ""
 "Sends a random DC++ advertising message to the chat, including a link to the "
 "DC++ homepage and the version number."
@@ -271,7 +276,7 @@ msgstr ""
 "verziószám."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:100
+#: help/chat_commands.html:102
 msgid ""
 "Sets Away status. New private message windows will be responded to, once, "
 "with the message you specified, or the default away message configured in "
@@ -283,12 +288,12 @@ msgstr ""
 "üzenetet."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:105
+#: help/chat_commands.html:107
 msgid "Un-sets Away status."
 msgstr "Kikapcsolja a Távolléti módot"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:107
+#: help/chat_commands.html:109
 msgid ""
 "Launches your default web browser to the DuckDuckGo search engine with the "
 "specified search."
@@ -297,7 +302,7 @@ msgstr ""
 "megadott keresési kulcsszavakkal."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:110
+#: help/chat_commands.html:112
 msgid ""
 "Launches your default web browser to the Google search engine with the "
 "specified search."
@@ -306,7 +311,7 @@ msgstr ""
 "keresési kulcsszavakkal."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:113
+#: help/chat_commands.html:115
 msgid ""
 "Launches your default web browser to the Internet Movie Database (imdb) with "
 "the specified query."
@@ -315,7 +320,7 @@ msgstr ""
 "megadott keresési kulcsszavakkal."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:116
+#: help/chat_commands.html:118
 msgid ""
 "Rebuilds the HashIndex.xml and HashData.dat files, removing entries to files "
 "that are no longer shared, or old hashes for files that have since changed. "
@@ -329,7 +334,7 @@ msgstr ""
 "be nem fejeződik."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:121
+#: help/chat_commands.html:123
 msgid ""
 "If no parameter is specified, it launches the log for the hub or private "
 "chat with the associated application in Windows. If one of the parameters is "
@@ -343,7 +348,7 @@ msgstr ""
 "chatba beírt paranccsal van lehetőség."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:126
+#: help/chat_commands.html:128
 msgid ""
 "Displays available commands. (The ones listed on this page.) Optionally, you "
 "can specify &quot;brief&quot; to have a brief listing."
@@ -352,17 +357,48 @@ msgstr ""
 "brief&quot paraméter megadása rövid listát eredményez."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:128
+#: help/chat_commands.html:130
 msgid "Launches your default web browser with the given URL."
 msgstr "A megadott URL-t megnyitja az alapértelmezett web böngészőben."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:130
+#: help/chat_commands.html:132
 msgid ""
 "Highlights the last occourrence of the specified search string in the chat "
 "window."
 msgstr ""
 "Megjelöli a keresett szöveg legutolsó előfordulási helyét a chat ablakban."
+
+#. type: Content of: <html><body><dl><dd>
+#: help/chat_commands.html:135
+msgid ""
+"Set the download speed limit in KiBs. Zero or omitted value disables the "
+"limit."
+msgstr ""
+"Letöltési sebesség limit KiB/s-ben. Nulla vagy hiányzó érték kikapcsolja a "
+"limitert."
+
+#. type: Content of: <html><body><dl><dd>
+#: help/chat_commands.html:137
+msgid ""
+"Set the upload speed limit in KiBs. Zero or omitted value disables the limit."
+msgstr ""
+"Feltöltési sebesség limit KiB/s-ben. Nulla vagy hiányzó érték kikapcsolja a "
+"limitert."
+
+#. type: Content of: <html><body><dl><dd>
+#: help/chat_commands.html:141
+msgid ""
+"Opens the <a po4a-id=0>internal settings list</a> debugging and testing tool "
+"window. Note that this tool provides bulk access to the low level "
+"application settings; incorrect use can be harmful to the stability, "
+"security, and performance of the application."
+msgstr ""
+"Megnyitja a <a po4a-id=0>belső beállításlista</a> debug és tesztelő eszköz "
+"ablakát. Fontos tudni, hogy ez az eszköz teljes elérést nyújt a program "
+"alacsony szintű beállításaihoz így a nem megfelelő használat és a "
+"beállítások változtatása veszélyeztetheti a program stabilitását, "
+"biztonságát és sebességét."
 
 #. type: Content of: <html><body><h1>
 #: help/commands_file.html:10
@@ -381,12 +417,12 @@ msgstr ""
 "parancsok leírása az adott ablak Segítség lapján olvasható."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_file_general.inc:2
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:2
 msgid "Search for alternates"
 msgstr "Alternatívák keresése"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_file_general.inc:3
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:3
 msgid ""
 "Will open a new <a po4a-id=0>Search window</a> to search for alternate "
 "sources for the selected file."
@@ -395,12 +431,12 @@ msgstr ""
 "egy újonnan megnyíló <a po4a-id=0>Keresés</a> ablakban."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_file_general.inc:5
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:5
 msgid "Lookup TTH at Bitzi.com"
 msgstr "TTH keresése a Bitzi.com-on"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_file_general.inc:6
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:6
 msgid ""
 "Will trigger the default browser to lookup the TTH of the selected file at "
 "Bitzi.com."
@@ -409,22 +445,22 @@ msgstr ""
 "Az oldal az alapértelmezett web böngészőben jelenik meg."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_file_general.inc:8
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:8
 msgid "Copy magnet link to clipboard"
 msgstr "Magnet link másolása a vágólapra"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_file_general.inc:9
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:9
 msgid "Will copy the file's <a po4a-id=0>magnet link</a> to the clipboard."
 msgstr "A kiejölt fájl <a po4a-id=0>magnet link-jét</a> a vágólapra helyezi."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_file_download.inc:2
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_download.inc:2
 msgid "Download"
 msgstr "Letöltés"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_file_download.inc:3
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_download.inc:3
 msgid ""
 "Adds the selected file(s) or director(ies) to the Download Queue. They will "
 "be downloaded to the <a po4a-id=0>Default download directory</a>."
@@ -433,12 +469,12 @@ msgstr ""
 "<a po4a-id=0>Alapértelmezett letöltési könyvtárba</a> lesznek letöltve."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_file_download.inc:6
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_download.inc:6
 msgid "Download to..."
 msgstr "Letöltés ide..."
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_file_download.inc:7
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_download.inc:7
 msgid ""
 "Adds the selected file(s) or director(ies) to the Download Queue. The "
 "download target can be selected using the submenu elements : either a "
@@ -451,12 +487,12 @@ msgstr ""
 "almenüt választva."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_file_management.inc:2
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:2
 msgid "Open"
 msgstr "Megnyitás"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_file_management.inc:3
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:3
 msgid ""
 "Opens the file with its respective external viewer software. You should have "
 "the appropriate viewer / player software installed and correctly registered "
@@ -467,12 +503,12 @@ msgstr ""
 "fájltípushoz regisztrálva kell lennie."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_file_management.inc:6
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:6
 msgid "Open folder"
 msgstr "Mappa megnyitása"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_file_management.inc:7
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:7
 msgid ""
 "Opens the selected folder (or the folder containing the selected file) in "
 "Windows Explorer."
@@ -481,12 +517,12 @@ msgstr ""
 "a Windows Intézőben."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_file_management.inc:9
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:9
 msgid "Shell menu"
 msgstr "Rendszermenü"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_file_management.inc:10
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:10
 msgid ""
 "Opens the Windows shell menu as submenu items. This menu contains the same "
 "items as in the context menu of Windows Explorer. Note that the submenu "
@@ -519,7 +555,7 @@ msgstr ""
 "olvasható."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_listview.inc:2
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_listview.inc:2
 #: help/dialog_fav_hub_groups.html:16 help/dialog_public_hub_lists.html:28
 #: help/dialog_string_list.html:29 help/settings_favoritedirs.html:22
 #: help/settings_plugins.html:51 help/settings_search_types.html:28
@@ -530,7 +566,7 @@ msgid "Remove"
 msgstr "Eltávolítás"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_listview.inc:3
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_listview.inc:3
 msgid ""
 "Deletes the actual item from the list. If the corresponding setting in <a "
 "po4a-id=0>Confirm dialog options</a> is enabled, you will be prompted before "
@@ -541,12 +577,12 @@ msgstr ""
 "megerősítési párbeszédablak jelenik meg."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_listview.inc:6
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_listview.inc:6
 msgid "Remove all"
 msgstr "Összes eltávolítása"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_listview.inc:7
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_listview.inc:7
 msgid ""
 "Deletes all the selected items from the list. If the corresponding setting "
 "in <a po4a-id=0>Confirm dialog options</a> is enabled, you will be prompted "
@@ -573,22 +609,22 @@ msgstr ""
 "parancsok leírása az adott ablak Segítség lapján olvasható."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:2
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:2
 msgid "Get file list"
 msgstr "Fájl-lista letöltése"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:3
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:3
 msgid "Download the file list of the selected users."
 msgstr "A kijelölt felhasználó(k) fájl-listáinak letöltése."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:4
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:4
 msgid "Browse file list"
 msgstr "Fájl-lista böngészése"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:5
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:5
 msgid ""
 "Download only the required pieces of the file lists of the selected users in "
 "form of a partial file list. Note that you may not able to fully exploit "
@@ -602,13 +638,13 @@ msgstr ""
 "lista letöltése\" gombbal lehetséges."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:6
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:6
 #: help/window_file_list.html:24
 msgid "Match queue"
 msgstr "Egyeztetés a Letöltési Sorral"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:7
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:7
 msgid ""
 "Matches the files in your download queue to the file lists of the selected "
 "users. 2 files are considered to be the same if their TTH is the same. If "
@@ -620,12 +656,12 @@ msgstr ""
 "adva, mint forrás."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:10
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:10
 msgid "Send private message"
 msgstr "Privát üzenet küldése"
 
 #. type: Content of: <html><body><dl><dd><placeholder>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:11
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:11
 #: help/dialog_fav_hub_groups.html:10 help/dialog_fav_hub_groups.html:15
 #: help/dialog_favorite_hub.html:38 help/dialog_favorite_hub.html:42
 #: help/dialog_favorite_hub.html:43 help/dialog_user_matching.html:13
@@ -678,30 +714,31 @@ msgstr "Privát üzenet küldése"
 #: help/window_favorite_hubs.html:30 help/window_favorite_hubs.html:50
 #: help/window_favorite_hubs.html:51 help/window_hub.html:91
 #: help/window_main.html:28 help/window_main.html:29 help/window_main.html:47
-#: help/window_main.html:58 H:/Dev/DC++/repo/help/menu_plugins.inc:6
+#: help/window_main.html:58 C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:6
 #: help/window_main.html:71 help/window_main.html:75 help/window_main.html:79
 #: help/window_main.html:83 help/window_main.html:87 help/window_main.html:91
 #: help/window_main.html:95 help/window_main.html:99 help/window_main.html:103
 #: help/window_main.html:107 help/window_main.html:111
-#: help/window_main.html:115 help/window_main.html:139
-#: help/window_main.html:142 help/window_main.html:143
-#: help/window_main.html:147 help/window_main.html:148
-#: help/window_main.html:151 help/window_main.html:153
-#: help/window_main.html:157 help/window_main.html:236
-#: help/window_main.html:243 help/window_main.html:244
-#: help/window_main.html:245 help/window_main.html:249
-#: help/window_main.html:252 help/window_main.html:255
-#: help/window_main.html:258 help/window_main.html:261
-#: help/window_main.html:264 help/window_main.html:267
-#: help/window_main.html:297 help/window_main.html:302
-#: help/window_main.html:365 help/window_main.html:369
-#: help/window_main.html:373 help/window_main.html:377 help/window_pm.html:27
+#: help/window_main.html:115 help/window_main.html:116
+#: help/window_main.html:119 help/window_main.html:143
+#: help/window_main.html:146 help/window_main.html:147
+#: help/window_main.html:151 help/window_main.html:152
+#: help/window_main.html:155 help/window_main.html:157
+#: help/window_main.html:161 help/window_main.html:240
+#: help/window_main.html:247 help/window_main.html:248
+#: help/window_main.html:249 help/window_main.html:253
+#: help/window_main.html:256 help/window_main.html:259
+#: help/window_main.html:262 help/window_main.html:265
+#: help/window_main.html:268 help/window_main.html:271
+#: help/window_main.html:301 help/window_main.html:306
+#: help/window_main.html:369 help/window_main.html:373
+#: help/window_main.html:377 help/window_main.html:381 help/window_pm.html:27
 #: help/window_pm.html:69
 msgid "<placeholder id=0/>"
 msgstr "<placeholder id=0/>"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:11
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:11
 msgid ""
 "Open <placeholder id=0/> windows to chat privately with the selected users."
 msgstr ""
@@ -709,12 +746,12 @@ msgstr ""
 "chat céljából."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:13
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:13
 msgid "Grant extra slot"
 msgstr "Extra slot biztosítása"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:14
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:14
 msgid ""
 "In addition to your regular upload slots, an extra upload slot will be given "
 "to the selected users until the end of the current DC++ session."
@@ -723,13 +760,13 @@ msgstr ""
 "kijelölt felhasználónak, amely a program bezárásáig érvényes."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:16
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:16
 #: help/window_download_queue.html:139
 msgid "Remove user from queue"
 msgstr "Felhasználó eltávolítása a sorból"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:17
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:17
 msgid ""
 "Remove the selected users from the source list of all queued files. Pending "
 "file list requests will be removed as well."
@@ -739,12 +776,12 @@ msgstr ""
 "lista is el lesz távolítva."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:19
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:19
 msgid "Ignore chat"
 msgstr "Chat üzenetek mellőzése"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:20
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:20
 msgid ""
 "Add user matching definitions (or modify existing ones, if possible) to "
 "ignore chat messages from the selected users."
@@ -753,12 +790,12 @@ msgstr ""
 "létezik) a kijelölt felhasználók chat üzeneteinek mellőzésére."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:22
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:22
 msgid "Un-ignore chat"
 msgstr "Üzenetek újra engedélyezése"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:23
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:23
 msgid ""
 "Add user matching definitions (or modify existing ones, if possible) to stop "
 "ignoring chat messages from the selected users."
@@ -767,12 +804,12 @@ msgstr ""
 "létezik) a kijelölt felhasználók chat üzeneteinek újbóli engedélyezésére."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:25
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:25
 msgid "Copy user information"
 msgstr "Felhasználói információk másolása"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_general.inc:26
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:26
 msgid ""
 "Copy a few lines containing user information to the clipboard. The data may "
 "include: the user's nick(s), her hub address(es), her IP, country, email, "
@@ -786,13 +823,13 @@ msgstr ""
 "elválasztva."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_user_favorites.inc:2
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_favorites.inc:2
 #: help/window_public_hubs.html:42
 msgid "Add to favorites"
 msgstr "Kedvencekhez ad"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_user_favorites.inc:3
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_favorites.inc:3
 msgid "Adds the selected users to your <a po4a-id=0>Favorite Users</a> list."
 msgstr ""
 "A <a po4a-id=0>Kedvenc felhasználók</a> listájához adja a felhasználót."
@@ -1287,16 +1324,16 @@ msgstr ""
 #: help/dialog_favorite_hub.html:42 help/dialog_favorite_hub.html:43
 #: help/index.html:62 help/window_favorite_hubs.html:30
 #: help/window_favorite_hubs.html:50 help/window_favorite_hubs.html:51
-#: help/window_main.html:29 help/window_main.html:143 help/window_main.html:148
-#: help/window_main.html:245
+#: help/window_main.html:29 help/window_main.html:147 help/window_main.html:152
+#: help/window_main.html:249
 msgid "Favorite hub groups"
 msgstr "Kedvenc hub csoportok"
 
 #. type: Content of: <html><body><dl><dd><div><placeholder><a>
 #: help/dialog_fav_hub_groups.html:10 help/index.html:33
 #: help/keyboard_commands.html:46 help/window_main.html:74
-#: help/window_main.html:75 help/window_main.html:208 help/window_main.html:241
-#: help/window_main.html:243 help/window_main.html:244
+#: help/window_main.html:75 help/window_main.html:212 help/window_main.html:245
+#: help/window_main.html:247 help/window_main.html:248
 msgid "Favorite Hubs"
 msgstr "Kedvenc Hubok"
 
@@ -1306,12 +1343,12 @@ msgid "Connect to a favorite hub group"
 msgstr "Kapcsolódás egy kedvenc hub csoporthoz"
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/dialog_fav_hub_groups.html:10 help/window_main.html:140
+#: help/dialog_fav_hub_groups.html:10 help/window_main.html:144
 msgid "Close all hubs of a favorite group"
 msgstr "Egy kedvenc csoport összes hubjának bezárása"
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/dialog_fav_hub_groups.html:10 help/window_main.html:145
+#: help/dialog_fav_hub_groups.html:10 help/window_main.html:149
 msgid "Close hubs not in a favorite group"
 msgstr "Egy kedvenc csoporton kívüli összes hub bezárása"
 
@@ -1390,7 +1427,7 @@ msgstr ""
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_fav_hub_groups.html:21 help/dialog_favorite_hub.html:12
 #: help/dialog_user_command.html:37 help/dialog_user_matching.html:17
-#: H:/Dev/DC++/repo/help/window_hublists.inc:9
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:9
 msgid "Name"
 msgstr "Név"
 
@@ -1432,12 +1469,13 @@ msgstr "Kedvenc Hub Tulajdonságai"
 #: help/keyboard_commands.html:84 help/settings_appearance.html:102
 #: help/settings_expert.html:55 help/settings_history.html:17
 #: help/settings_history.html:36 help/settings_notifications.html:26
-#: help/settings_tabs.html:41 H:/Dev/DC++/repo/help/window_hublists.inc:4
-#: H:/Dev/DC++/repo/help/window_hublists.inc:5
+#: help/settings_tabs.html:41
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:4
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:5
 #: help/window_finished_downloads.html:36 help/window_finished_uploads.html:36
 #: help/window_hub.html:10 help/window_hub.html:11 help/window_main.html:28
-#: help/window_main.html:139 help/window_main.html:142
-#: help/window_main.html:147 help/window_search.html:81
+#: help/window_main.html:143 help/window_main.html:146
+#: help/window_main.html:151 help/window_search.html:81
 #: help/window_transfers.html:46
 msgid "Hub"
 msgstr "Hub"
@@ -1459,7 +1497,8 @@ msgstr "A hub címe."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:16 help/dialog_favorite_hub.html:27
-#: help/settings_general.html:25 H:/Dev/DC++/repo/help/window_hublists.inc:11
+#: help/settings_general.html:25
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:11
 #: help/window_hub.html:49 help/window_users.html:28 help/window_users.html:38
 msgid "Description"
 msgstr "Leírás"
@@ -1613,7 +1652,7 @@ msgstr ""
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
 #: help/dialog_indexing_progress.html:9 help/index.html:58
-#: help/window_main.html:114
+#: help/window_main.html:118
 msgid "Indexing progress"
 msgstr "Indexelés folyamata"
 
@@ -2278,8 +2317,8 @@ msgstr "Kedvenc felhasználók megfeleltetése"
 #: help/keyboard_commands.html:60 help/keyboard_commands.html:89
 #: help/settings_styles.html:47 help/window_download_queue.html:74
 #: help/window_hub.html:113 help/window_main.html:78 help/window_main.html:79
-#: help/window_main.html:209 help/window_main.html:248
-#: help/window_main.html:249 help/window_public_hubs.html:16
+#: help/window_main.html:213 help/window_main.html:252
+#: help/window_main.html:253 help/window_public_hubs.html:16
 #: help/window_public_hubs.html:84 help/window_users.html:10
 #: help/window_users.html:11
 msgid "Users"
@@ -4624,8 +4663,8 @@ msgstr "Megoldás: próbálj több forrást találni a letöltéseidhez:"
 #. type: Content of: <html><body><dl><dd><placeholder><a>
 #: help/faq_slowdownload.html:70 help/index.html:35
 #: help/keyboard_commands.html:35 help/settings_tabs.html:56
-#: help/window_main.html:82 help/window_main.html:83 help/window_main.html:210
-#: help/window_main.html:251 help/window_main.html:252
+#: help/window_main.html:82 help/window_main.html:83 help/window_main.html:214
+#: help/window_main.html:255 help/window_main.html:256
 msgid "Download Queue"
 msgstr "Letöltési sor"
 
@@ -4633,9 +4672,9 @@ msgstr "Letöltési sor"
 #: help/faq_slowdownload.html:73 help/index.html:38
 #: help/keyboard_commands.html:58 help/settings_history.html:58
 #: help/settings_search_types.html:12 help/settings_tabs.html:50
-#: help/window_main.html:94 help/window_main.html:95 help/window_main.html:157
-#: help/window_main.html:213 help/window_main.html:260
-#: help/window_main.html:261 help/window_search.html:10
+#: help/window_main.html:94 help/window_main.html:95 help/window_main.html:161
+#: help/window_main.html:217 help/window_main.html:264
+#: help/window_main.html:265 help/window_search.html:10
 #: help/window_search.html:11 help/window_search.html:42
 msgid "Search"
 msgstr "Keresés"
@@ -4886,9 +4925,8 @@ msgid ""
 "Windows become infected with spy/adware.  Even they are disinfected, their "
 "destructive modifications usually still remain. You can follow the official "
 "guided help from Microsoft how to restore these settings <a po4a-id=0>in "
-"Windows 7 and 8.x</a>.  If you're running Windows 10 Anniversary Update or "
-"later you can try <a po4a-id=1>this tool</a> to fix network settings and "
-"more."
+"Windows 7 and 8.x</a>.  If you're running Windows 10 you can try <a po4a-"
+"id=1>this guide</a> to fix network settings."
 msgstr ""
 "A számítógéped rosszindulatú programmal fertőzött és ez elállította az "
 "operációs rendszer alacsony színtű hálózati beállításait. Ez gyakori ha a "
@@ -4896,10 +4934,9 @@ msgstr ""
 "rendszer fertőtlenítése után is megmaradhatnak és gátolhatják a hálózatot "
 "használó programok normális működését. A Microsoft oldalán található "
 "hivatalos segítség lépésenként mutatja be, hogy mi módon lehet ezt a "
-"problémát megszüntetni <a po4a-id=0>Windows 7 vagy 8.x alatt</a>. Ha Windows "
-"10 Anniversary Update vagy újabb van a gépeden akkor megpróbálhatod <a po4a-"
-"id=1>ezt az eszközt</a> futtatni a hálózati és egyéb beállítások "
-"kijavítására."
+"problémát megszüntetni <a po4a-id=0>Windows 7 és 8.x</a> alatt. Ha Windows "
+"10 vagy újabb verzió van a gépeden akkor megpróbálhatod <a po4a-id=1>ezt a "
+"segítséget</a> a hálózati és egyéb beállítások kijavítására."
 
 #. type: Content of: <html><body><h1>
 #: help/faq_unblock.html:10
@@ -5566,7 +5603,7 @@ msgstr ""
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
 #: help/get_started.html:4 help/get_started.html:11 help/index.html:16
-#: help/window_main.html:166
+#: help/window_main.html:170
 msgid "Get started"
 msgstr "Kezdőknek"
 
@@ -5591,20 +5628,23 @@ msgstr ""
 #: help/get_started.html:18
 msgid ""
 "The newest version of DC++ should work well on any officially supported "
-"Windows client operating system, including Windows 7 SP1, 8.x and 10. Some "
-"older versions will run on Windows XP or Vista, but using DC++ on these old, "
+"Windows client operating systems, including Windows 8.1, 10 and 11; also "
+"runs on Windows 7 as unsupported for the time being. Some older versions "
+"will run even on Windows XP or Vista, but using DC++ on these old, "
 "discontinued and vulnerable operating systems is neither recommended nor "
 "supported.  As long as it downloaded from the <a po4a-id=0>official site</"
 "a>, DC++ contains no viruses or adware of any kind. DC++ is free; if you "
 "paid for it, ask for a refund!"
 msgstr ""
 "A DC++ legújabb verziója az összes hivatalosan támogatott Windows operációs "
-"rendszeren (Windows 7 SP1, 8.x és 10) futtatható. A korábbi verziók egy "
-"része fut Windows XP  vagy Vista alatt is, de a DC++ használata ezeken a "
-"sérülékeny őskövületeken nem ajánlott és főképp nem támogatott. A <a po4a-"
-"id=0>hivatalos weboldalról</a> letöltött DC++ garantáltan nem tartalmaz "
-"vírusokat, kémprogramokat vagy más kártékony elemeket. A DC++ ingyenes, így "
-"ha bármilyen módon bárhol fizettél érte, kérj visszatérítést!"
+"rendszeren (Windows 8.1, 10 és 11) futtatható, valamint fut még a jelenleg "
+"már nem támogatott Windows 7 SP1 verzión is. A korábbi verziók egy része "
+"használható még Windows XP vagy Vista alatt is, de a DC++ használata ezeken "
+"a régi, nem támogatott és sérülékeny őskövületeken nem ajánlott és főképp "
+"nem támogatott. A <a po4a-id=0>hivatalos weboldalról</a> letöltött DC++ "
+"garantáltan nem tartalmaz vírusokat, kémprogramokat vagy más kártékony "
+"elemeket. A DC++ ingyenes, így ha bármilyen módon bárhol fizettél érte, kérj "
+"visszatérítést!"
 
 #. type: Content of: <html><body><h2>
 #: help/get_started.html:26
@@ -6019,22 +6059,22 @@ msgstr "Fájl-lista"
 #. type: Content of: <html><body><dl><dd><placeholder><a>
 #: help/index.html:32 help/keyboard_commands.html:52
 #: help/keyboard_commands.html:89 help/window_main.html:70
-#: help/window_main.html:71 help/window_main.html:206 help/window_main.html:235
-#: help/window_main.html:236
+#: help/window_main.html:71 help/window_main.html:210 help/window_main.html:239
+#: help/window_main.html:240
 msgid "Public Hubs"
 msgstr "Publikus Hubok"
 
 #. type: Content of: <html><body><dl><dd><placeholder><a>
 #: help/index.html:36 help/settings_tabs.html:59 help/window_main.html:86
-#: help/window_main.html:87 help/window_main.html:211 help/window_main.html:254
-#: help/window_main.html:255
+#: help/window_main.html:87 help/window_main.html:215 help/window_main.html:258
+#: help/window_main.html:259
 msgid "Finished Downloads"
 msgstr "Befejezett letöltések"
 
 #. type: Content of: <html><body><dl><dd><placeholder><a>
 #: help/index.html:37 help/settings_tabs.html:62 help/window_main.html:90
-#: help/window_main.html:91 help/window_main.html:212 help/window_main.html:257
-#: help/window_main.html:258
+#: help/window_main.html:91 help/window_main.html:216 help/window_main.html:261
+#: help/window_main.html:262
 msgid "Finished Uploads"
 msgstr "Befejezett feltöltések"
 
@@ -6045,8 +6085,8 @@ msgstr "ADL keresés"
 
 #. type: Content of: <html><body><h1>
 #: help/index.html:40 help/keyboard_commands.html:48 help/window_main.html:102
-#: help/window_main.html:103 help/window_main.html:222
-#: help/window_main.html:296 help/window_main.html:297
+#: help/window_main.html:103 help/window_main.html:226
+#: help/window_main.html:300 help/window_main.html:301
 #: help/window_notepad.html:10 help/window_notepad.html:11
 msgid "Notepad"
 msgstr "Jegyzettömb"
@@ -6064,10 +6104,10 @@ msgstr "Rendszernapló"
 
 #. type: Content of: <html><body><dl><dd><div><placeholder><a>
 #: help/index.html:43 help/window_main.html:110 help/window_main.html:111
-#: help/window_main.html:215 help/window_main.html:266
-#: help/window_main.html:267 help/window_main.html:365
-#: help/window_main.html:369 help/window_main.html:373
-#: help/window_main.html:377
+#: help/window_main.html:219 help/window_main.html:270
+#: help/window_main.html:271 help/window_main.html:369
+#: help/window_main.html:373 help/window_main.html:377
+#: help/window_main.html:381
 msgid "Network Statistics"
 msgstr "Hálózati Statisztika"
 
@@ -6097,8 +6137,8 @@ msgid "Dialogs"
 msgstr "Párbeszédablakok"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/index.html:70 help/window_main.html:49 help/window_main.html:221
-#: help/window_main.html:293
+#: help/index.html:70 help/window_main.html:49 help/window_main.html:225
+#: help/window_main.html:297
 msgid "Settings"
 msgstr "Beállítások"
 
@@ -6132,7 +6172,7 @@ msgstr "Proxy"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
 #: help/index.html:80 help/links.html:17 help/settings_downloads.html:9
-#: help/settings_styles.html:29 help/window_main.html:178
+#: help/settings_styles.html:29 help/window_main.html:182
 msgid "Downloads"
 msgstr "Letöltések"
 
@@ -6162,7 +6202,7 @@ msgid "Appearance"
 msgstr "Megjelenés"
 
 #. type: Content of: <html><body><h2>
-#: help/index.html:96 help/window_main.html:317
+#: help/index.html:96 help/window_main.html:321
 msgid "Tabs"
 msgstr "Fülek"
 
@@ -6203,8 +6243,8 @@ msgstr "Keresés típusok"
 
 #. type: Content of: <html><body><dl><dd><ul><li><placeholder><a>
 #: help/index.html:117 help/window_main.html:57 help/window_main.html:58
-#: H:/Dev/DC++/repo/help/menu_plugins.inc:6 help/window_main.html:223
-#: help/window_main.html:299 help/window_main.html:302
+#: C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:6 help/window_main.html:227
+#: help/window_main.html:303 help/window_main.html:306
 msgid "Plugins"
 msgstr "Bővítmények"
 
@@ -6297,7 +6337,7 @@ msgstr ""
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
 #: help/index.html:166 help/links.html:9 help/settings_styles.html:35
-#: help/window_main.html:172
+#: help/window_main.html:176
 msgid "Links"
 msgstr "Hivatkozások"
 
@@ -6408,7 +6448,7 @@ msgid "Ctrl + 0"
 msgstr "Ctrl + 0"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/keyboard_commands.html:25 help/window_main.html:120
+#: help/keyboard_commands.html:25 help/window_main.html:124
 msgid ""
 "Toggle the permanent visibility of the main menu bar. When it is hidden, the "
 "menu bar can be temporarily brought back into view with standard Windows "
@@ -6423,7 +6463,7 @@ msgid "Ctrl + 1"
 msgstr "Ctrl+1"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/keyboard_commands.html:29 help/window_main.html:125
+#: help/keyboard_commands.html:29 help/window_main.html:129
 msgid "Enable or disable the toolbar."
 msgstr "Az eszköztár engedélyezése vagy letiltása."
 
@@ -6433,7 +6473,7 @@ msgid "Ctrl + 2"
 msgstr "Ctrl+2"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/keyboard_commands.html:31 help/window_main.html:128
+#: help/keyboard_commands.html:31 help/window_main.html:132
 msgid "Enable or disable the transfer view."
 msgstr "Átviteli nézet engedélyezése vagy tiltása."
 
@@ -6443,7 +6483,7 @@ msgid "Ctrl + 3"
 msgstr "Ctrl+3"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/keyboard_commands.html:33 help/window_main.html:131
+#: help/keyboard_commands.html:33 help/window_main.html:135
 msgid "Enable or disable the status bar."
 msgstr "Az állapotsor engedélyezése vagy tiltása."
 
@@ -6460,11 +6500,12 @@ msgstr "Ctrl+D"
 #: help/window_main.html:83 help/window_main.html:87 help/window_main.html:91
 #: help/window_main.html:95 help/window_main.html:99 help/window_main.html:103
 #: help/window_main.html:107 help/window_main.html:111
-#: help/window_main.html:236 help/window_main.html:243
-#: help/window_main.html:249 help/window_main.html:252
-#: help/window_main.html:255 help/window_main.html:258
-#: help/window_main.html:261 help/window_main.html:264
-#: help/window_main.html:267 help/window_main.html:297
+#: help/window_main.html:115 help/window_main.html:240
+#: help/window_main.html:247 help/window_main.html:253
+#: help/window_main.html:256 help/window_main.html:259
+#: help/window_main.html:262 help/window_main.html:265
+#: help/window_main.html:268 help/window_main.html:271
+#: help/window_main.html:301
 msgid "Open the <placeholder id=0/> window."
 msgstr "Megnyitja a(z) <placeholder id=0/> ablakot."
 
@@ -6584,7 +6625,7 @@ msgid "Ctrl + F3"
 msgstr "Ctrl + F3"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:62 help/window_main.html:294
+#: help/keyboard_commands.html:62 help/window_main.html:298
 msgid "Open the Settings dialog."
 msgstr "Megnyitja a Beállítások párbeszédablakot"
 
@@ -6744,7 +6785,7 @@ msgid "DC++ Homepage"
 msgstr "DC++ Honlap"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
-#: help/links.html:21 help/window_main.html:180
+#: help/links.html:21 help/window_main.html:184
 msgid "Frequently asked questions"
 msgstr "Gyakran ismételt kérdések"
 
@@ -6759,22 +6800,22 @@ msgid "DC++ discussion forum"
 msgstr "DC++ fórum"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
-#: help/links.html:33 help/window_main.html:186
+#: help/links.html:33 help/window_main.html:190
 msgid "Request a feature"
 msgstr "Új funkció kérése"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
-#: help/links.html:37 help/window_main.html:188
+#: help/links.html:37 help/window_main.html:192
 msgid "Report a bug"
 msgstr "Hiba jelentése"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
-#: help/links.html:41 help/window_main.html:190
+#: help/links.html:41 help/window_main.html:194
 msgid "Donate (paypal)"
 msgstr "Adományok (paypal)"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
-#: help/links.html:45 help/window_main.html:192
+#: help/links.html:45 help/window_main.html:196
 msgid "Blog"
 msgstr "Blog"
 
@@ -7446,19 +7487,24 @@ msgstr ""
 "elindul."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/settings_advanced.html:132
-msgid "Display testing nags"
-msgstr "Tesztelési infók megjelenítése"
+#: help/settings_advanced.html:131
+msgid "Show testing release announcements and information"
+msgstr ""
+"Bejelentések és egyéb Információk megjelenítése új tesztverzió elérhetősége "
+"esetén"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/settings_advanced.html:134
+#: help/settings_advanced.html:133
 msgid ""
-"Display bug report / etc information when using a testing version of DC++ "
-"(one that has not yet been marked as stable by the DC++ team)."
+"Display occasional announcements of available new testing versions (that has "
+"not yet been marked as stable by the DC++ team) at startup as well as show "
+"bug reporting / etc. information when you're currently using a testing "
+"version of DC++."
 msgstr ""
-"Hibajelentés és egyéb információk megjelenítését engedélyezi (egy, még a DC+"
-"+ fejlesztői csapat által nem stabil kiadásnak jelölt) DC++ teszt verzió "
-"használata esetén."
+"Ezt engdélyezve esetenként indításkor bejelentés jelenhet meg ha új teszt DC+"
+"+ verzió érhető el (amely még nem kapta meg a stabil státuszt a DC++ "
+"fejlleszőitől). Ezen kívül ha már teszt verziót futtatsz, ilyenkor a program "
+"további információkat jelenít meg a hibajelentési lehetőségekről, stb..."
 
 #. type: Content of: <html><body><p>
 #: help/settings_appearance.html:10
@@ -9115,11 +9161,11 @@ msgstr "Socket olvasási puffer"
 #. type: Content of: <html><body><dl><dd>
 #: help/settings_expert.html:44
 msgid ""
-"The size of the buffer DC++ use to read sockets. Measured in bytes. "
-"(default: 8192 bytes)"
+"The size of the buffer DC++ uses to read sockets. Measured in bytes. "
+"(default: operating system default)"
 msgstr ""
 "A socket-ek olvasásához használt puffer mérete. Byte-ban kell megadni, "
-"alapértelmezetten 8192 byte."
+"alapértelmezetten az operációs rendszer alapértékét használja."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/settings_expert.html:46
@@ -9129,11 +9175,11 @@ msgstr "Socket írási puffer"
 #. type: Content of: <html><body><dl><dd>
 #: help/settings_expert.html:47
 msgid ""
-"The size of the buffer DC++ use to write to sockets.  Measured in bytes. "
-"(default: 8192 bytes)"
+"The size of the buffer DC++ uses to write to sockets.  Measured in bytes. "
+"(default: operating system default)"
 msgstr ""
 "A socket-ek írásához használt puffer mérete. Byte-ban kell megadni, "
-"alapértelmezetten 8192 byte."
+"alapértelmezetten az operációs rendszer alapértékét használja."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/settings_expert.html:49
@@ -9414,7 +9460,7 @@ msgid "Chat lines to recall from history when opening a window"
 msgstr "Chat előzmények sorainak száma ablak megnyitásakor"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/settings_history.html:14 help/window_main.html:350
+#: help/settings_history.html:14 help/window_main.html:354
 #: help/window_public_hubs.html:81 help/window_search.html:58
 msgid "Hubs"
 msgstr "Hubok"
@@ -10162,6 +10208,22 @@ msgstr "Feltöltött szálak: Uploads.log"
 #: help/settings_logs.html:236
 msgid "System: system.log"
 msgstr "Rendszerüzenetek : system.log"
+
+#. type: Content of: <html><body><dl><dt>
+#: help/settings_logs.html:239
+msgid "Do not log the direct encrypted secure private chat"
+msgstr "A közvetlen titkosított biztonságos privát chat naplózásának mellőzése"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/settings_logs.html:240
+msgid ""
+"Excludes secure Private Messages from logging. This applies only to messages "
+"going through a successfully estabilished secure private message channel."
+msgstr ""
+"Ha engedélyezett, akkor a biztonságos privát chat üzenetek naplózása nem "
+"történik meg. Ez a beállítás csak a sikeresen létrejött közvetlen "
+"titkosított biztonságos privát csatornán keresztül haladó üzenetekre "
+"vonatkozik."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/settings_notifications.html:13
@@ -12039,6 +12101,265 @@ msgstr ""
 "Engedélyezésekor a DC++ megerősítést kér <a po4a-id=0>ADL keresés(ek)</a> "
 "eltávolítása előtt."
 
+#. type: Content of: <html><body><dl><dd><dl><dd><div><placeholder><a>
+#: help/window_about_config.html:11 help/window_about_config.html:12
+#: help/window_main.html:114 help/window_main.html:115
+msgid "About:config"
+msgstr "About:config"
+
+#. type: Content of: <html><body><p>
+#: help/window_about_config.html:15
+msgid ""
+"This is an internal settings list debugging and testing tool intended for "
+"mainly developers and application testers."
+msgstr ""
+"Ez egy belső beállításlista, debug és tesztelő eszköz ami főképp fejlesztők "
+"és program tesztelők számára készült."
+
+#. type: Content of: <html><body><p>
+#: help/window_about_config.html:16
+msgid ""
+"<b>Warning:</b> this tool provides bulk access to the low level application "
+"settings; incorrect use can be harmful to the stability, security and "
+"performance of the application. Please be cautious and use the tool only if "
+"you know what you're doing!"
+msgstr ""
+"<b>Figyelem:</b> ez az eszköz teljes elérést nyújt a program alacsony szintű "
+"beállításaihoz így a nem megfelelő használat és a beállítások változtatása "
+"veszélyeztetheti a program stabilitását, biztonságát és sebességét. Kérjük "
+"légy óvatos és csak akkor használd ezt az eszközt ha tisztában vagy vele mit "
+"teszel!"
+
+#. type: Content of: <html><body><p>
+#: help/window_about_config.html:17
+msgid ""
+"The list of settings in the top contains all the items from the internal "
+"settings database, including ones that aren't propagated in the user "
+"interface. Settings that have non-default values assigned are shown in bold. "
+"Pressing the Enter key or double clicking on a list item allows the user to "
+"modify or toggle the value of the setting and the change happens real time "
+"in the in-memory settings database. Note that in case of some settings in DC+"
+"+ there is code associated with the value change and that such code should "
+"be run the change to properly take effect. This tool changes the settings "
+"values ONLY and does not execute any further code. Any settings change made "
+"with this tool will be permanent though; they'll be saved to the settings "
+"database file by either the timely settings save function or at the time of "
+"a proper shutdown of the application."
+msgstr ""
+"A felül elhelyezkedő beállítások listája a belső beállíás adatbázis összes "
+"elemét tartalmazza, azokat is amelyek a felhasználói felületen nem jelennek "
+"meg. Az alapértelmezettől eltérő értékű beállítások félkövéren jelennek meg. "
+"Egy lista elemen történő jobb klikk vagy Enter gomb nyomására változtatható "
+"vagy váltható a beállítás értéke, mely változás valós időben, közvetlenül a "
+"memóriában tárolt értéket változtatja. Fontos megjegyezni, hogy a DC++ "
+"néhány beállítása esetén változtatásakor a tökéletes eredmény érdekében a "
+"hozzárendelt kód lefutása is szükséges. Ez az eszköz CSAK a beállítás "
+"értékeket változtatja és nem futtat egyéb további kódokat. Ezen eszközzel "
+"történő minden változtatás végleges lesz ha az idönkénti beállítás fájlba "
+"mentés megtörténik vagy ha az alkalmazás normál módon bezárásra kerül."
+
+#. type: Content of: <html><body><h2>
+#: help/window_about_config.html:19
+msgid "Settings list columns"
+msgstr "Beállításlista oszlopai"
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:21
+msgid "Setting name"
+msgstr "Beállítás neve"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:22
+msgid "Internal name of the setting."
+msgstr "A beállítás belső elnevezése."
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:23 help/window_download_queue.html:47
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:1
+#: help/window_transfers.html:26
+msgid "Status"
+msgstr "Állapot"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:24
+msgid ""
+"Shows whether the setting has its default value or has been changed (user "
+"set)."
+msgstr ""
+"Mutatja, hogy a beállítás értéke alapértelmezett vagy meg van változtatva."
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:25 help/window_download_queue.html:116
+#: help/window_file_list.html:68 help/window_search.html:71
+msgid "Type"
+msgstr "Típus"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:26
+msgid "Data type of the setting."
+msgstr "A beállítás adattípusa."
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:27
+msgid "Value"
+msgstr "Érték"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:28
+msgid "The setting's current value in the in-memory settings database."
+msgstr "A beállítás aktuális értéke a memóriában lévő adatbázisban."
+
+#. type: Content of: <html><body><h2>
+#: help/window_about_config.html:31
+msgid "Settings list context menu commands"
+msgstr "A beállításlista jobbclick menü parancsai"
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:33
+msgid "Modify / Toggle"
+msgstr "Módosítás / Váltás"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:34 help/window_about_config.html:57
+msgid ""
+"This function toggles the value of the selected setting if its type is "
+"boolean; for any other type it opens an input dialog where the new setting "
+"value can be entered."
+msgstr ""
+"Ez a funkció átváltja a kiválaszott beállítás értékét ha az bináris típusú, "
+"minden más típus esetén megnyit egy beviteli párbeszédablakot, ahol az új "
+"beállítási értéket meg lehet adni."
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:35
+msgid "Copy Name"
+msgstr "Név másolása"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:36
+msgid "Copies the selected internal setting name to the clipboard."
+msgstr "A kiválasztott belső beállítás nevet a vágólapra másolja."
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:37
+msgid "Copy Value"
+msgstr "Érték másolása"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:38
+msgid "Copies the selected setting's current value to the clipboard."
+msgstr "A kiválasztott belső beállítás aktuális értékét a vágólapra másolja."
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:39
+msgid "Set Default Value"
+msgstr "Alapérték beállítás"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:40 help/window_about_config.html:59
+msgid "Sets the selected setting's value to the default one."
+msgstr "A kiválasztott beállítás értékét alapértelmezettre állítja."
+
+#. type: Content of: <html><body><h2>
+#: help/window_about_config.html:43 help/window_users.html:51
+msgid "Filters (bottom)"
+msgstr "Szűrők (lent)"
+
+#. type: Content of: <html><body><p>
+#: help/window_about_config.html:44
+msgid ""
+"The settings list can be filtered by any data displayed in any column of the "
+"settings list. The following options are available:"
+msgstr ""
+"A beállításlista szűrhető bármely a lista oszlopában megjelenő adat szerint. "
+"A következő lehetőségek állnak rendelkezésre:"
+
+#. type: Content of: <html><body><h2>
+#: help/window_about_config.html:46 help/window_public_hubs.html:47
+msgid "Filter"
+msgstr "Szűrő"
+
+#. type: Content of: <html><body><dl><dd><p><div>
+#: C:/DCDev/dcpphg/dcplusplus/help/window_list_filter.inc:1
+msgid ""
+"The filter, consisting of an input box, a column selection box and a method "
+"selection box, can help filter the list on the fly based on textual "
+"matching. You can filter the contents of any individual column or the whole "
+"list. There are three filtering methods available to choose from: exact word "
+"match, partial word match or match a <a po4a-id=0>regular expression</a>. "
+"Note that filtered results are not removed from the list; they can at any "
+"time be restored by just clearing the filter out."
+msgstr ""
+"A szűrő egy beviteli mezőből, egy oszlop választó és egy összehasonlitási "
+"módszer választó legördülő menüből áll és segítségével a lista azonnal "
+"szűrhető a szöveg összehasonlítás módszerét alkalmazva. Szűrhetsz csak egy "
+"oszlop vagy akár a lista teljes tartalma alapján. Három szűrési módszer "
+"választható: teljes szó egyezés, részleges szó egyezés vagy <a po4a-"
+"id=0>reguláris kifejezés</a> alapján. A kiszűrt elemek nem tűnnek el a "
+"listából, a szűrő törlésével az eredeti lista bármikor visszakapható."
+
+#. type: Content of: <html><body><dl><dd><p><div>
+#: C:/DCDev/dcpphg/dcplusplus/help/window_list_filter.inc:2
+#: help/window_public_hubs.html:56
+msgid "The filter input box can be focused with Alt+I."
+msgstr "A szűrési beviteli mezőre az Alt+I kombinációval lehet fókuszálni."
+
+#. type: Content of: <html><body><h2>
+#: help/window_about_config.html:54
+msgid "Options button set (bottom right)"
+msgstr "Funkciók gombsora (jobbra alul)"
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:56
+msgid "Modify value"
+msgstr "Érték módosítása"
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:58
+msgid "Set default value"
+msgstr "Alapérték beállítá&s"
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:60
+msgid "Save settings now"
+msgstr "Beállítások mentése"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:61
+msgid ""
+"Saves the current set of settings to the persistent settings file "
+"(DCPlusPlus.xml)."
+msgstr ""
+"Kimenti az aktuális beállításokat a háttértáron lévő beállítás fájlba "
+"(DCPlusPlus.xml)."
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:62
+msgid "Export settings"
+msgstr "Beállítások exportja"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:63
+msgid ""
+"Exports the current set of settings to a specifc persistent settings file "
+"anywhere in the file system."
+msgstr ""
+"Exportálja az aktuális beállításokat egy megadott, bárhol a fájlrendszerben "
+"lévő beállítás fájlba."
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_about_config.html:64
+msgid "Refresh settings"
+msgstr "Beállítások frissítése"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_about_config.html:65
+msgid ""
+"Reloads all the settings from the persistent settings file (DCPlusPlus.xml)."
+msgstr ""
+"Visszatölti az összes beállítást a háttértáron lévő beállítás fájlból "
+"(DCPlusPlus.xml)."
+
 #. type: Content of: <html><body><h1>
 #: help/window_adlsearch.html:10 help/window_adlsearch.html:11
 msgid "Automatic Directory Listing Search"
@@ -12229,7 +12550,7 @@ msgstr "Letöltési sor"
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
 #: help/window_download_queue.html:13 help/window_file_list.html:14
-#: help/window_main.html:124
+#: help/window_main.html:128
 msgid "Toolbar"
 msgstr "Eszköztár"
 
@@ -12343,12 +12664,6 @@ msgstr "Jobb oldali rész"
 #: help/window_download_queue.html:46
 msgid "The name of the queued file."
 msgstr "A sorba helyezett fájl neve."
-
-#. type: Content of: <html><body><dl><dt>
-#: help/window_download_queue.html:47
-#: H:/Dev/DC++/repo/help/window_hublists.inc:1 help/window_transfers.html:26
-msgid "Status"
-msgstr "Állapot"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/window_download_queue.html:48
@@ -12669,12 +12984,6 @@ msgstr "TTH"
 msgid "The file's TTH root."
 msgstr "A fájl TTH gyökere."
 
-#. type: Content of: <html><body><dl><dt>
-#: help/window_download_queue.html:116 help/window_file_list.html:68
-#: help/window_search.html:71
-msgid "Type"
-msgstr "Típus"
-
 #. type: Content of: <html><body><dl><dd>
 #: help/window_download_queue.html:117
 msgid "The extension (file type) of the queued file."
@@ -12758,12 +13067,12 @@ msgid "Removes the user from all files in the queue."
 msgstr "Eltávolítja a felhasználót az összes a sorban lévő fájlból."
 
 #. type: Content of: <html><body><dl><dt>
-#: H:/Dev/DC++/repo/help/commands_copy.inc:2
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_copy.inc:2
 msgid "Copy"
 msgstr "Másolás"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/commands_copy.inc:3
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_copy.inc:3
 msgid ""
 "Allows copying the content of any column to the clipboard. An &quot;All "
 "columns&quot;\r command is available as well to gather all the columns in "
@@ -12776,7 +13085,7 @@ msgstr ""
 #. type: Content of: <html><body><h2>
 #: help/window_download_queue.html:146 help/window_finished_downloads.html:58
 #: help/window_finished_uploads.html:58 help/window_hub.html:96
-#: help/window_main.html:130 help/window_pm.html:31
+#: help/window_main.html:134 help/window_pm.html:31
 #: help/window_public_hubs.html:69 help/window_search.html:127
 msgid "Status bar"
 msgstr "Állapotsor"
@@ -12840,34 +13149,34 @@ msgid "Favorite hubs"
 msgstr "Kedvenc hubok"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/window_hublists.inc:2
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:2
 msgid "Connection status of the hub. Possible indicators:"
 msgstr "A hub kapcsolat állapotát jelzi. Lehetséges állapotok:"
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: H:/Dev/DC++/repo/help/window_hublists.inc:4
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:4
 msgid "Connected - Hub is connected, hub window is open."
 msgstr "Kapcsolódva - A hub kapcsolódott és nyitva van egy hub ablakban."
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: H:/Dev/DC++/repo/help/window_hublists.inc:5
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:5
 msgid "Disconnected - Hub is disconnected, but the hub window is still open."
 msgstr ""
 "Szétkapcsolódott -  A hub szétkapcsolva, de a hub ablak még mindíg nyitva "
 "van."
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: H:/Dev/DC++/repo/help/window_hublists.inc:6
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:6
 msgid "Empty - No window opened for the hub."
 msgstr "Üres - A hub nincs megnyitva egy ablakban sem."
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/window_hublists.inc:10
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:10
 msgid "The name of the hub."
 msgstr "A hub neve"
 
 #. type: Content of: <html><body><dl><dd>
-#: H:/Dev/DC++/repo/help/window_hublists.inc:12
+#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:12
 msgid "The hub's description."
 msgstr "A hub leírása"
 
@@ -12911,7 +13220,7 @@ msgstr ""
 
 #. type: Content of: <html><body><dl><dd><dl><dd><div>
 #: help/window_favorite_hubs.html:30 help/window_favorite_hubs.html:51
-#: help/window_main.html:29 help/window_main.html:143 help/window_main.html:148
+#: help/window_main.html:29 help/window_main.html:147 help/window_main.html:152
 msgid ""
 "More information about the use of favorite hub groups in the help topics "
 "associated to the <placeholder id=0/> dialog."
@@ -13208,7 +13517,7 @@ msgid "View as text"
 msgstr "Megtekintés szövegként"
 
 #. type: Content of: <html><body><dl><dd><p>
-#: H:/Dev/DC++/repo/help/commands_viewastext.inc:1
+#: C:/DCDev/dcpphg/dcplusplus/help/commands_viewastext.inc:1
 msgid ""
 "This function is useful for previewing small text based info files as they "
 "may contain more information about other files in the same folder.  Note "
@@ -13231,7 +13540,7 @@ msgid "User <b>&gt;</b>"
 msgstr "Felhasználó <b>&gt;</b>"
 
 #. type: Content of: <html><body><h2>
-#: help/window_file_list.html:96 help/window_main.html:340
+#: help/window_file_list.html:96 help/window_main.html:344
 msgid "Status bar (bottom)"
 msgstr "Állapotsor (alul)"
 
@@ -13636,10 +13945,10 @@ msgstr ""
 #. type: Content of: <html><body><p>
 #: help/window_hub.html:32 help/window_pm.html:18
 msgid ""
-"Double-click on links (that start with http://, ftp://, www, etc) shown in "
+"Click on links (URLs that start with https://, ftp://, www, etc) shown in "
 "the chat window to open them with the registered browser/viewer software."
 msgstr ""
-"A chat-ben bárhol megjelenő hívatkozásokra (ezek http://, ftp://, www, "
+"A chat-ben bárhol megjelenő hívatkozásokra (amelyek https://, ftp://, www, "
 "stb... kezdődnek) duplán kattintva a hívatkozások megnyílnak a megfelelő "
 "regisztrált böngésző vagy megjelenítő programban."
 
@@ -13798,31 +14107,6 @@ msgid ""
 msgstr ""
 "Itt szűrhető a felhasználói lista, ezzel csak megadott felhasználók "
 "láthatóak a listában."
-
-#. type: Content of: <html><body><dl><dd><p><div>
-#: H:/Dev/DC++/repo/help/window_list_filter.inc:1
-msgid ""
-"The filter, consisting of an input box, a column selection box and a method "
-"selection box, can help filter the list on the fly based on textual "
-"matching. You can filter the contents of any individual column or the whole "
-"list. There are three filtering methods available to choose from: exact word "
-"match, partial word match or match a <a po4a-id=0>regular expression</a>. "
-"Note that filtered results are not removed from the list; they can at any "
-"time be restored by just clearing the filter out."
-msgstr ""
-"A szűrő egy beviteli mezőből, egy oszlop választó és egy összehasonlitási "
-"módszer választó legördülő menüből áll és segítségével a lista azonnal "
-"szűrhető a szöveg összehasonlítás módszerét alkalmazva. Szűrhetsz csak egy "
-"oszlop vagy akár a lista teljes tartalma alapján. Három szűrési módszer "
-"választható: teljes szó egyezés, részleges szó egyezés vagy <a po4a-"
-"id=0>reguláris kifejezés</a> alapján. A kiszűrt elemek nem tűnnek el a "
-"listából, a szűrő törlésével az eredeti lista bármikor visszakapható."
-
-#. type: Content of: <html><body><dl><dd><p><div>
-#: H:/Dev/DC++/repo/help/window_list_filter.inc:2
-#: help/window_public_hubs.html:56
-msgid "The filter input box can be focused with Alt+I."
-msgstr "A szűrési beviteli mezőre az Alt+I kombinációval lehet fókuszálni."
 
 #. type: Content of: <html><body><p><div>
 #: help/window_hub.html:80
@@ -14060,7 +14344,7 @@ msgstr ""
 "egy-egy új <placeholder id=0/> ablakban."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:31 help/window_main.html:207 help/window_main.html:238
+#: help/window_main.html:31 help/window_main.html:211 help/window_main.html:242
 msgid "Reconnect"
 msgstr "Újracsatlakozás"
 
@@ -14074,8 +14358,8 @@ msgstr ""
 "hubhoz. Ha az aktív ablak nem hub ablak, akkor semmi nem történik."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:33 help/window_main.html:155 help/window_main.html:217
-#: help/window_main.html:274
+#: help/window_main.html:33 help/window_main.html:159 help/window_main.html:221
+#: help/window_main.html:278
 msgid "Open file list..."
 msgstr "Fájl-lista megnyitása..."
 
@@ -14091,12 +14375,12 @@ msgstr ""
 "letöltött fájl-listákat tartalmazó FileLists nevű alkönyvtár nyílik meg."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:35 help/window_main.html:218 help/window_main.html:279
+#: help/window_main.html:35 help/window_main.html:222 help/window_main.html:283
 msgid "Open own list"
 msgstr "Saját fájl-lista megnyitása"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:36 help/window_main.html:281
+#: help/window_main.html:36 help/window_main.html:285
 msgid ""
 "You can open and check how your own file list looks like. Useful to see "
 "what's displayed to others when they get your file list."
@@ -14122,12 +14406,12 @@ msgstr ""
 "mappa</a> alatt található FileLists nevű könyvtárban vannak eltárolva)."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:39 help/window_main.html:219 help/window_main.html:285
+#: help/window_main.html:39 help/window_main.html:223 help/window_main.html:289
 msgid "Refresh file list"
 msgstr "Fájl-lista frissítése"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:40 help/window_main.html:286
+#: help/window_main.html:40 help/window_main.html:290
 msgid ""
 "This will immediately rescan your shared directories for new or changed "
 "content and updates your file list."
@@ -14136,7 +14420,7 @@ msgstr ""
 "megváltozott tartalmat keresve majd frissíti a fájl-listádat."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:41 help/window_main.html:216 help/window_main.html:269
+#: help/window_main.html:41 help/window_main.html:220 help/window_main.html:273
 msgid "Open downloads directory"
 msgstr "Letöltési könyvtár megnyitása"
 
@@ -14207,21 +14491,21 @@ msgstr ""
 "parancsokat tartalmazza:"
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: H:/Dev/DC++/repo/help/menu_plugins.inc:3
+#: C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:3
 msgid "\"Add\" displays a file selection dialog to install a new plugin."
 msgstr ""
 "A \"Hozzáadás\" menüvel új bővítmény telepítése lehetséges egy fájl-választó "
 "ablakon keresztül."
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: H:/Dev/DC++/repo/help/menu_plugins.inc:6
+#: C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:6
 msgid "\"Configure\" opens the <placeholder id=0/> configuration page."
 msgstr ""
 "A \"Beállítások\" menü megnyítja a <placeholder id=0/> konifigurációs "
 "ablakot."
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: H:/Dev/DC++/repo/help/menu_plugins.inc:9
+#: C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:9
 msgid ""
 "Installed plugins are listed below. They can be selectively enabled or "
 "disabled. A \"Configure\" command is also available for each of them (the "
@@ -14309,8 +14593,8 @@ msgid "This is the place where you can search for files to download."
 msgstr "Itt lehet fájlokra lehet keresni letöltés céljából."
 
 #. type: Content of: <html><body><dl><dd><placeholder><a>
-#: help/window_main.html:98 help/window_main.html:99 help/window_main.html:214
-#: help/window_main.html:263 help/window_main.html:264
+#: help/window_main.html:98 help/window_main.html:99 help/window_main.html:218
+#: help/window_main.html:267 help/window_main.html:268
 msgid "ADL Search"
 msgstr "ADL Keresés"
 
@@ -14345,18 +14629,30 @@ msgstr ""
 "Az ablakban egy valós idejű grafikus diagram mutatja az adatküdés- és "
 "fogadás átlagos sebességét."
 
+#. type: Content of: <html><body><dl><dd><dl><dd><div>
+#: help/window_main.html:116
+msgid ""
+"It is an internal settings list debugging and testing helper tool window. "
+"This menu item exists only in development builds of DC++. See the /about:"
+"config command in the <placeholder id=0/> list for more information."
+msgstr ""
+"Ez egy belső beállításokat tartalmazó lista ablak amely a hibakeresés és "
+"tesztelés segítésére szolgál. A menüpont csak a DC++ fejlesztői verzióiban "
+"található meg. További információkért keresd az  /about:config parancsot a "
+"<placeholder id=0/> listájában."
+
 #. type: Content of: <html><body><dl><dd><dl><dd><div><placeholder><a>
-#: help/window_main.html:115
+#: help/window_main.html:119
 msgid "Indexing progess"
 msgstr "Indexelés folyamata"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><div>
-#: help/window_main.html:115
+#: help/window_main.html:119
 msgid "Open the <placeholder id=0/> dialog."
 msgstr "Megnyitja a(z) <placeholder id=0/> párbeszédablakot."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><div>
-#: help/window_main.html:116
+#: help/window_main.html:120
 msgid ""
 "It shows you the current state of file hashing operation and how much time "
 "there is left from it."
@@ -14365,22 +14661,22 @@ msgstr ""
 "mennyi idő van hátra a folyamatból."
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:118
+#: help/window_main.html:122
 msgid "Menu bar"
 msgstr "Menü léc"
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:127
+#: help/window_main.html:131
 msgid "Transfer view"
 msgstr "Fájl-átvitel nézet"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:134
+#: help/window_main.html:138
 msgid "Window Menu"
 msgstr "Ablak menü"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:136
+#: help/window_main.html:140
 msgid ""
 "You can find options here to close all instance of specific groups of tabs "
 "by one click."
@@ -14389,17 +14685,17 @@ msgstr ""
 "használhatóak."
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:138
+#: help/window_main.html:142
 msgid "Close disconnected hubs"
 msgstr "Szétkapcsolódott hubok bezárása"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:139
+#: help/window_main.html:143
 msgid "Closes all disconnected <placeholder id=0/> windows."
 msgstr "Bezár minden szétkapcsolódott <placeholder id=0/> ablakot."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><div>
-#: help/window_main.html:142
+#: help/window_main.html:146
 msgid ""
 "Opens a dialog asking to select a favorite hub group; after pressing \"OK\" "
 "in that dialog, all opened <placeholder id=0/> windows that are part of the "
@@ -14410,7 +14706,7 @@ msgstr ""
 "ablak, amely a kiválasztott csoportban van."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><div>
-#: help/window_main.html:147
+#: help/window_main.html:151
 msgid ""
 "Opens a dialog asking to select a favorite hub group; after pressing \"OK\" "
 "in that dialog, all opened <placeholder id=0/> windows that are <b>not</b> "
@@ -14421,33 +14717,33 @@ msgstr ""
 "ablak, amely <b>nincs</b> a kiválasztott csoportban."
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:150
+#: help/window_main.html:154
 msgid "Close all PM windows"
 msgstr "Minden privát ablak bezárása"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:151
+#: help/window_main.html:155
 msgid ""
 "Closes all <placeholder id=0/> windows regardless of their online status."
 msgstr "Bezár minden <placeholder id=0/> ablakot függetlenül azok állapotától."
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:152
+#: help/window_main.html:156
 msgid "Close all offline PM windows"
 msgstr "Minden offline privát ablak bezárása"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:153
+#: help/window_main.html:157
 msgid "Closes all offline <placeholder id=0/> windows."
 msgstr "Bezár minden offline <placeholder id=0/> ablakot."
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:154
+#: help/window_main.html:158
 msgid "Close all file list windows"
 msgstr "Minden fájl-lista ablak bezárása"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:155
+#: help/window_main.html:159
 msgid ""
 "Closes all opened file list windows. Saved file lists can be reopened by "
 "selecting \"<placeholder id=0/>\" from the <a po4a-id=0>File menu</a>."
@@ -14457,22 +14753,22 @@ msgstr ""
 "menüből</a>."
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:156
+#: help/window_main.html:160
 msgid "Close all search windows"
 msgstr "Minden kereső-ablak bezárása"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:157
+#: help/window_main.html:161
 msgid "Closes all opened <placeholder id=0/> windows."
 msgstr "Bezárja az összes megnyitott <placeholder id=0/> ablakot."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:160
+#: help/window_main.html:164
 msgid "Help Menu"
 msgstr "Súgó menü"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:162
+#: help/window_main.html:166
 msgid ""
 "Here you can access the built-in Help, FAQs, guides and some documentation. "
 "It also contains hotlinks to reach the different parts of the DC++ online "
@@ -14483,27 +14779,27 @@ msgstr ""
 "online közösség különböző oldalainak eléréséhez."
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:164
+#: help/window_main.html:168
 msgid "Help Contents"
 msgstr "Segítség"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:165
+#: help/window_main.html:169
 msgid "Opens the Overview page of the built-in Help."
 msgstr "Megnyitja a Súgó tartalomjegyzékét"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:167
+#: help/window_main.html:171
 msgid "The best way to start here if you are new to DC++."
 msgstr "Ha először használod a DC++-t, a legjobb itt kezdeni az ismerkedést."
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:168
+#: help/window_main.html:172
 msgid "Change Log"
 msgstr "Változásnapló"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:169
+#: help/window_main.html:173
 msgid ""
 "You can follow what's been changed in the different DC++ versions since the "
 "development started."
@@ -14512,12 +14808,12 @@ msgstr ""
 "fejlesztés elkezdődött."
 
 #. type: Content of: <html><body><dl><dd><dl><dt>
-#: help/window_main.html:170
+#: help/window_main.html:174
 msgid "About DC++"
 msgstr "A DC++-ról"
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:171
+#: help/window_main.html:175
 msgid ""
 "You can see the copyrights, list of all names who ever contributed to DC++ "
 "as well as some useful statistical information about your up/download ratio. "
@@ -14531,65 +14827,65 @@ msgstr ""
 "a legújabb elérhető stabil DC++ verzió száma."
 
 #. type: Content of: <html><body><dl><dd><dl><dd>
-#: help/window_main.html:173
+#: help/window_main.html:177
 msgid "Web links that will open in your web browser."
 msgstr "Web-es hivatkozások, melyek a böngésződben nyílnak meg."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
-#: help/window_main.html:176
+#: help/window_main.html:180
 msgid "Homepage"
 msgstr "Honlap"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:177
+#: help/window_main.html:181
 msgid "Opens the DC++ home page in your web browser."
 msgstr "A DC++ honlapjának megnyitása az alapértelmezett böngészővel."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:179
+#: help/window_main.html:183
 msgid "Opens the trusted DC++ download page in your web browser."
 msgstr ""
 "A megbízható DC++ letöltési lap megnyitása az alapértelmezett web "
 "böngészővel."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:181
+#: help/window_main.html:185
 msgid "Opens the DC++ FAQ page in your web browser."
 msgstr "Megnyitja a DC++ GYIK oldalt a böngésződben."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
-#: help/window_main.html:182
+#: help/window_main.html:186
 msgid "Help center"
 msgstr "Segítségközpont"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:183
+#: help/window_main.html:187
 msgid "Points to the DC++ support forum."
 msgstr "A DC++ támogatási fórumra vezet el."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
-#: help/window_main.html:184
+#: help/window_main.html:188
 msgid "Discussion forum"
 msgstr "Vitafórum"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:185
+#: help/window_main.html:189
 msgid "Points to the DC++ discussion forum."
 msgstr "A DC++ vitafórum oldalára vezet el."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:187
+#: help/window_main.html:191
 msgid "You can propose modifications or request new features here."
 msgstr ""
 "Itt lehet bármilyen módosítási javaslatot tenni vagy új funkciókat kérni."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:189
+#: help/window_main.html:193
 msgid "You can report problems about DC++ here."
 msgstr "Itt jelentheted a DC++-al kapcsolatos problémákat."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:191
+#: help/window_main.html:195
 msgid ""
 "Found this free program useful? Then you please consider donating some "
 "money... You can do it here, through the author's Paypal account."
@@ -14599,33 +14895,31 @@ msgstr ""
 "számláját."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:193
+#: help/window_main.html:197
 msgid "Opens the DC++ blog in your web browser."
 msgstr "A DC++ blog megnyitása az alapértelmezett böngészővel."
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dt>
-#: help/window_main.html:194
+#: help/window_main.html:198
 msgid "Community news"
 msgstr "Közösségi hírek"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><dl><dd>
-#: help/window_main.html:195
+#: help/window_main.html:199
 msgid "Opens the DCBase portal in your web browser."
 msgstr "A DCBase portál megnyitása az alapértelmezett böngészővel."
 
 #. type: Content of: <html><body><h2>
-#: help/window_main.html:204
+#: help/window_main.html:208
 msgid "Toolbar (top, icons below menus)"
 msgstr "Ikonsor (fent, a menük alatt)"
 
 #. type: Content of: <html><body><p><a>
-#: help/window_main.html:206
+#: help/window_main.html:210
 msgid "<a po4a-id=0>"
 msgstr "<a po4a-id=0>"
 
 #. type: Content of: <html><body><p><a>
-#: help/window_main.html:206 help/window_main.html:207
-#: help/window_main.html:208 help/window_main.html:209
 #: help/window_main.html:210 help/window_main.html:211
 #: help/window_main.html:212 help/window_main.html:213
 #: help/window_main.html:214 help/window_main.html:215
@@ -14633,26 +14927,28 @@ msgstr "<a po4a-id=0>"
 #: help/window_main.html:218 help/window_main.html:219
 #: help/window_main.html:220 help/window_main.html:221
 #: help/window_main.html:222 help/window_main.html:223
+#: help/window_main.html:224 help/window_main.html:225
+#: help/window_main.html:226 help/window_main.html:227
 msgid "</a> <a po4a-id=0>"
 msgstr "</a> <a po4a-id=0>"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:220 help/window_main.html:288
+#: help/window_main.html:224 help/window_main.html:292
 msgid "Recent windows"
 msgstr "Utóljára megnyitott ablakok"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:224 help/window_main.html:311
+#: help/window_main.html:228 help/window_main.html:315
 msgid "What's This?"
 msgstr "Mi ez?"
 
 #. type: Content of: <html><body><p>
-#: help/window_main.html:224
+#: help/window_main.html:228
 msgid "</a>"
 msgstr "</a>"
 
 #. type: Content of: <html><body><p>
-#: help/window_main.html:226
+#: help/window_main.html:230
 msgid ""
 "The toolbar provides quick access to some regularly used parts and functions "
 "of DC++. You can customize the toolbar for yourself, add, remove and group "
@@ -14663,7 +14959,7 @@ msgstr ""
 "gombokat vagy tetszés szerinti csoportokba rendezheted őket."
 
 #. type: Content of: <html><body><ul><li>
-#: help/window_main.html:229
+#: help/window_main.html:233
 msgid ""
 "Holding the \"shift\" key you can drag &amp; drop toolbar buttons wherever "
 "you want."
@@ -14672,7 +14968,7 @@ msgstr ""
 "vidd módszerrel bárhová áthelyezhetőek."
 
 #. type: Content of: <html><body><ul><li>
-#: help/window_main.html:230
+#: help/window_main.html:234
 msgid ""
 "Right-click to the toolbar will bring up the toolbar context menu with a "
 "\"Customize\" item to open the <a po4a-id=0>Customize Toolbar dialog</a>."
@@ -14682,7 +14978,7 @@ msgstr ""
 "párbeszédablak</a>."
 
 #. type: Content of: <html><body><ul><li>
-#: help/window_main.html:231
+#: help/window_main.html:235
 msgid ""
 "As a shortcut, double-click to the empty area of the toolbar will also open "
 "the <a po4a-id=0>Customize Toolbar dialog</a>."
@@ -14691,12 +14987,12 @@ msgstr ""
 "megnyitható az eszköztár üres részére történő dupla egérkattintásssal."
 
 #. type: Content of: <html><body><p>
-#: help/window_main.html:233
+#: help/window_main.html:237
 msgid "The toolbar can hold the following available icons:"
 msgstr "Az eszköztáron a következő ikonok jelenhetnek meg:"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:239
+#: help/window_main.html:243
 msgid ""
 "Reconnect (disconnect and connect again) the hub which is currently in the "
 "foreground."
@@ -14705,7 +15001,7 @@ msgstr ""
 "hubhoz."
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:244
+#: help/window_main.html:248
 msgid ""
 "Use the arrow placed on the right of the icon to easily connect to one of "
 "your favorite hubs without having to open the <placeholder id=0/> window."
@@ -14715,7 +15011,7 @@ msgstr ""
 "ablakot."
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:245
+#: help/window_main.html:249
 msgid ""
 "Consult the help topic associated to the <placeholder id=0/> dialog to find "
 "out how to add sub-menus to the menu that appears under the arrow."
@@ -14724,7 +15020,7 @@ msgstr ""
 "megnyíló menühöz további almenüket hozzáadni."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:271
+#: help/window_main.html:275
 msgid ""
 "Opens your default finished downloads folder in Windows Explorer. Useful for "
 "quick accessing your downloaded files."
@@ -14733,7 +15029,7 @@ msgstr ""
 "Intézőben. A letöltődött fájlok gyors elérésére használható."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:276
+#: help/window_main.html:280
 msgid ""
 "Open a file list previously saved on your disk (a dialog will appear so you "
 "can pick the one you wish to open)."
@@ -14742,7 +15038,7 @@ msgstr ""
 "párbeszédablak jelenik meg, ahol kiválasztható a kívánt fájl-lista)."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:290
+#: help/window_main.html:294
 msgid ""
 "Open menus with <acronym po4a-id=0>MRU</acronym> lists of recently opened "
 "windows. The list is saved across DC++ restarts."
@@ -14752,17 +15048,17 @@ msgstr ""
 "id=0></acronym>"
 
 #. type: Content of: <html><body><dl><dd><p>
-#: help/window_main.html:302
+#: help/window_main.html:306
 msgid "Open the <placeholder id=0/> configuration page."
 msgstr "Megnyitja a <placeholder id=0/> konfigurációs panelt."
 
 #. type: Content of: <html><body><dl><dd><p>
-#: help/window_main.html:306
+#: help/window_main.html:310
 msgid "Use the arrow placed on the right of the icon to manage plugins:"
 msgstr "Kattints az ikon mellett jobbra lévő nyílra a bővítmények kezeléséhez:"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:313
+#: help/window_main.html:317
 msgid ""
 "You can get help on specific parts of DC++ by using the &quot;What's This?"
 "&quot; help button: click it once, and your mouse cursor will change into a "
@@ -14774,7 +15070,7 @@ msgstr ""
 "segítség kapható az adott rész funkciójáról."
 
 #. type: Content of: <html><body><p>
-#: help/window_main.html:318
+#: help/window_main.html:322
 msgid ""
 "Each window opened in DC++ has a corresponding tab, which appears in the "
 "global tab control."
@@ -14783,7 +15079,7 @@ msgstr ""
 "fülsoron jelenik meg."
 
 #. type: Content of: <html><body><p>
-#: help/window_main.html:319
+#: help/window_main.html:323
 msgid ""
 "Tabs in DC++ behave the same as in standard Windows applications; moreover, "
 "they have the following additional features:"
@@ -14792,12 +15088,12 @@ msgstr ""
 "működnek. Ezen felül az alábbi kiegészítő funkciókkal rendelkeznek:"
 
 #. type: Content of: <html><body><ul><li>
-#: help/window_main.html:322
+#: help/window_main.html:326
 msgid "They can be moved around in a drag-and-drop fashion."
 msgstr "Ide-oda húzhatóak fogd és vidd módszerrel."
 
 #. type: Content of: <html><body><ul><li>
-#: help/window_main.html:323
+#: help/window_main.html:327
 msgid ""
 "There are some easy ways to switch between them: with mouse extra buttons or "
 "using Ctrl+Tab."
@@ -14806,7 +15102,7 @@ msgstr ""
 "billentyűkombinációval is lehetséges."
 
 #. type: Content of: <html><body><ul><li>
-#: help/window_main.html:324
+#: help/window_main.html:328
 msgid ""
 "When many tabs are opened, and they can't fit into a single row, they will "
 "automatically occupy more rows."
@@ -14815,7 +15111,7 @@ msgstr ""
 "jelennek meg."
 
 #. type: Content of: <html><body><ul><li>
-#: help/window_main.html:325
+#: help/window_main.html:329
 msgid ""
 "Each tab has its own context-menu which provides commands related to the "
 "window the tab belongs to.  Description of the common context menu options "
@@ -14826,32 +15122,32 @@ msgstr ""
 "id=0>Általános menü parancsok</a> oldalon."
 
 #. type: Content of: <html><body><ul><li>
-#: help/window_main.html:328
+#: help/window_main.html:332
 msgid "Tabs can be closed with:"
 msgstr "A fülek a következő módokon zárhatók be:"
 
 #. type: Content of: <html><body><ul><li><ul><li>
-#: help/window_main.html:329
+#: help/window_main.html:333
 msgid "Middle mouse click"
 msgstr "Középső egérgombbal"
 
 #. type: Content of: <html><body><ul><li><ul><li>
-#: help/window_main.html:330
+#: help/window_main.html:334
 msgid "Shift + left mouse click"
 msgstr "Bal egérgombbal a Shift gomb nyomvatartása mellett"
 
 #. type: Content of: <html><body><ul><li><ul><li>
-#: help/window_main.html:331
+#: help/window_main.html:335
 msgid "Left mouse click on the"
 msgstr "Bal egérkattintással a fül jobb oldalán lévő"
 
 #. type: Attribute 'alt' of: <html><body><ul><li><ul><li><img>
-#: help/window_main.html:331
+#: help/window_main.html:335
 msgid "Close tab button"
 msgstr "Fül bezárása gomb"
 
 #. type: Content of: <html><body><ul><li><ul><li>
-#: help/window_main.html:331
+#: help/window_main.html:335
 msgid ""
 "button on the right of the tabs (appears only if <a po4a-id=0>DC++'s own tab "
 "style</a> is used)"
@@ -14860,22 +15156,22 @@ msgstr ""
 "jelenik meg)"
 
 #. type: Content of: <html><body><ul><li><ul><li>
-#: help/window_main.html:332
+#: help/window_main.html:336
 msgid "The &quot;Close&quot; command from the tab context-menu"
 msgstr "A &quot;Bezárás&quot; parancsot választva a jobb-click menüből"
 
 #. type: Content of: <html><body><ul><li><ul><li>
-#: help/window_main.html:333
+#: help/window_main.html:337
 msgid "Ctrl+W"
 msgstr "Ctrl+W kombinációval"
 
 #. type: Content of: <html><body><ul><li><ul><li>
-#: help/window_main.html:334
+#: help/window_main.html:338
 msgid "Ctrl+F4"
 msgstr "Ctrl+F4 megnyomásával"
 
 #. type: Content of: <html><body>
-#: help/window_main.html:337
+#: help/window_main.html:341
 msgid ""
 "You can customize the look and behavior of tabs from the <a po4a-id=0>Tabs "
 "settings</a> and <a po4a-id=1>Windows settings</a> respectively."
@@ -14884,7 +15180,7 @@ msgstr ""
 "<a po4a-id=1>Ablakok beállításai</a> oldalakon leírtak alapján állítható."
 
 #. type: Content of: <html><body>
-#: help/window_main.html:341
+#: help/window_main.html:345
 msgid ""
 "The main status bar is always visible in the bottom of the DC++ window. You "
 "can get information from the current state of several parameters of DC++ "
@@ -14896,12 +15192,12 @@ msgstr ""
 "az állapotsor részekre van bontva. Az egyes részek jelentése balról jobbra:"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:343
+#: help/window_main.html:347
 msgid "System messages"
 msgstr "Rendszerüzenetek"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:344
+#: help/window_main.html:348
 msgid ""
 "The first part of the status bar contains the last system message with a "
 "timestamp. To see more from the recent system messages you can move the "
@@ -14919,22 +15215,22 @@ msgstr ""
 "egyszerüen kattints kétszer az állapotsor ezen részére."
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:346
+#: help/window_main.html:350
 msgid "Online user"
 msgstr "Online felhasználó"
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:346
+#: help/window_main.html:350
 msgid "Away user"
 msgstr "Távol lévő felhasználó"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:346
+#: help/window_main.html:350
 msgid "Away indicator"
 msgstr "Távollét jelző"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:347
+#: help/window_main.html:351
 msgid ""
 "The user icon turns from green to grey when DC++ is in <a po4a-id=0>away "
 "mode</a>."
@@ -14943,36 +15239,36 @@ msgstr ""
 "id=0>távolléti módban</a> van."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:348
+#: help/window_main.html:352
 msgid "Double-click to switch away mode on and off."
 msgstr ""
 "Az Elérhető és a Távollét mód közötti váltáshoz kattints kétszer az "
 "állapotsor ezen részére!"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:351
+#: help/window_main.html:355
 msgid ""
 "Shows the number of hubs you are currently connected to in the following "
 "format: x/y/z, where:"
 msgstr "A kapcsolódott hubok számát mutatja x/y/z formában, ahol :"
 
 #. type: Content of: <html><body><dl><dd><p>
-#: help/window_main.html:353
+#: help/window_main.html:357
 msgid "x = number of connected hubs where you're not a registered user;"
 msgstr "x = azon hubok száma, ahol nem vagy regisztrált"
 
 #. type: Content of: <html><body><dl><dd><p>
-#: help/window_main.html:354
+#: help/window_main.html:358
 msgid "y = number of connected hubs where you're registered in;"
 msgstr "y = azon hubok száma, ahol regisztrált vagy"
 
 #. type: Content of: <html><body><dl><dd><p>
-#: help/window_main.html:355
+#: help/window_main.html:359
 msgid "z = number of connected hubs where you're an operator;"
 msgstr "z = azon hubok száma, ahol operátor vagy"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:357
+#: help/window_main.html:361
 msgid ""
 "just the same way as in the <a po4a-id=0>DC++ tags</a> of the users listed "
 "on a hub."
@@ -14981,17 +15277,17 @@ msgstr ""
 "ekben</a> ."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:360 help/window_search.html:75
+#: help/window_main.html:364 help/window_search.html:75
 msgid "Slots"
 msgstr "Slot-ok"
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:360
+#: help/window_main.html:364
 msgid "Slots full"
 msgstr "Nincs szabad slot"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:361
+#: help/window_main.html:365
 msgid ""
 "Indicates the number of currently free upload slots out of the total number "
 "of slots opened."
@@ -15000,17 +15296,17 @@ msgstr ""
 "megnyitott slot-ok száma mellett."
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:363
+#: help/window_main.html:367
 msgid "Downloaded bytes"
 msgstr "Letöltött byte-ok"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:363
+#: help/window_main.html:367
 msgid "Total downloaded bytes"
 msgstr "Összes letöltött byte"
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:364
+#: help/window_main.html:368
 msgid ""
 "Shows the total number of bytes received in the current session, including "
 "file transfers, hub-client communication and hublists."
@@ -15019,23 +15315,23 @@ msgstr ""
 "kommunikáció és a hublisták mérete."
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:365 help/window_main.html:369
-#: help/window_main.html:373 help/window_main.html:377
+#: help/window_main.html:369 help/window_main.html:373
+#: help/window_main.html:377 help/window_main.html:381
 msgid "Double-click to open the <placeholder id=0/> window."
 msgstr "Kattints rá duplán a(z) <placeholder id=0/> ablak megnyitásához."
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:367
+#: help/window_main.html:371
 msgid "Uploaded bytes"
 msgstr "Feltöltött byte-ok"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:367
+#: help/window_main.html:371
 msgid "Total uploaded bytes"
 msgstr "Összes feltöltött byte"
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:368
+#: help/window_main.html:372
 msgid ""
 "Shows the total number of bytes sent in the current session, including file "
 "transfers and hub-client communication."
@@ -15044,17 +15340,17 @@ msgstr ""
 "fájlokból és a hub-kliens kommunikációból áll."
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:371
+#: help/window_main.html:375
 msgid "Download speed"
 msgstr "Letöltési sebesség"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:371
+#: help/window_main.html:375
 msgid "Current download speed"
 msgstr "Aktuális letöltési sebesség"
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:372
+#: help/window_main.html:376
 msgid ""
 "Shows the current overall download speed and the number of current download "
 "connections in parentheses (updated in every second)."
@@ -15063,17 +15359,17 @@ msgstr ""
 "kapcsolatok számát mutatja (másodpercenként frissül)."
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:375
+#: help/window_main.html:379
 msgid "Upload speed"
 msgstr "Feltöltési sebesség"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:375
+#: help/window_main.html:379
 msgid "Current upload speed"
 msgstr "Aktuális feltöltési sebesség"
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:376
+#: help/window_main.html:380
 msgid ""
 "Shows the current overall upload speed and the number of current upload "
 "connections in parentheses (updated in every second)."
@@ -15082,17 +15378,17 @@ msgstr ""
 "feltöltési kapcsolatok számát mutatja (másodpercenként frissül)."
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:379
+#: help/window_main.html:383
 msgid "Download speed limit"
 msgstr "Aktuális letötlési korlát értéke"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:379
+#: help/window_main.html:383
 msgid "Current download limit"
 msgstr "Aktuális letötlési korlát értéke"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:380
+#: help/window_main.html:384
 msgid ""
 "Shows the current maximum download rate. Zero speed value means that "
 "download limiting is disabled."
@@ -15101,17 +15397,17 @@ msgstr ""
 "azt jelenti hogy a letöltés korlátozása ki van kapcsolva."
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:382
+#: help/window_main.html:386
 msgid "Upload speed limit"
 msgstr "Aktuális feltötlési korlát értéke"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:382
+#: help/window_main.html:386
 msgid "Current upload limit"
 msgstr "Aktuális feltötlési korlát értéke"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:383
+#: help/window_main.html:387
 msgid ""
 "Shows the current maximum upload rate. Zero speed value means that upload "
 "limiting is disabled."
@@ -15444,11 +15740,6 @@ msgstr ""
 msgid "Will add the selected hub to the <a po4a-id=0>Favorite hubs</a>."
 msgstr ""
 "Hozzáadja az aktuális hubot a <a po4a-id=0>Kedvenc Hubok</a> listájához."
-
-#. type: Content of: <html><body><h2>
-#: help/window_public_hubs.html:47
-msgid "Filter"
-msgstr "Szűrő"
 
 #. type: Content of: <html><body><p><div>
 #: help/window_public_hubs.html:50
@@ -17301,11 +17592,6 @@ msgstr ""
 "használ, stb... Például a legtöbb információ az ADC kliensekkel rendelkező "
 "felhasználóktól kapható, míg a hub botoktól érkező információk mennyisége "
 "általában nagyon kevés."
-
-#. type: Content of: <html><body><h2>
-#: help/window_users.html:51
-msgid "Filters (bottom)"
-msgstr "Szűrők (lent)"
 
 #. type: Content of: <html><body><p>
 #: help/window_users.html:52
