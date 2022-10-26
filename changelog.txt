@@ -1,3 +1,6 @@
+-- 0.88x --
+* Fix saving preferred port mapper setting for IPv4 (emtee) 
+
 -- 0.880 2022-10-20 --
 * Upgrade license to GPLv3 for future license compatibility with some libraries
 * Add OS and UAC compatibility manifests (emtee, iceman50)
