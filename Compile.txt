@@ -9,6 +9,7 @@
 		* A modern C++ compiler. We are currently using these 2 packages by the MinGW-w64 project:
 		- 64-bit: <https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-win32/seh/x86_64-8.1.0-release-win32-seh-rt_v6-rev0.7z>
 		- 32-bit: <https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/8.1.0/threads-win32/dwarf/i686-8.1.0-release-win32-dwarf-rt_v6-rev0.7z>
+		- MSVC is also supported with Visual Studio 2022 <https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022>		
 
 		Make sure that the compiler's "bin" directory is in your PATH environment variable.
 
@@ -79,12 +80,14 @@
 		<https://msdn.microsoft.com/en-US/windows/desktop/hh852363>; it installs into
 		"C:\Program Files (x86)\Windows Kits\8.0".
 
-	b. OpenSSL (currently only for MinGW)
+	b. OpenSSL
 
 		Download OpenSSL from www.openssl.org, copy the 'openssl-*.tar.gz' archive to the openssl/build folder
 		and compile it using the build.bat script. It will copy the compiled libraries to openssl/lib.
 		The build process needs Cygwin and above the basic (default) packages it requires the following 
 		additional packages to be installed under Cygwin:
+
+		* Compiling with MinGW
 
 		- perl (Perl builds for Windows are unsuitable for this process)
 		- make
@@ -96,6 +99,20 @@
 
 		You'll also need a GNU Patch executable for the operation in your PATH. It can be either the GNU Win32 binary
 		or a package installed under Cygwin or even any patch executable that may come with your versioning system.
+
+		* Compiling with MSVC
+
+		- Strawberry perl - v5.32.1 ( Must be in Path )
+		- NASM 2.15 ( Must be in Path )
+
+		For x64 use [x64 Native Tools Command Prompt for VS 2022] prompt
+		perl Configure no-shared no-capieng -DOPENSSL_SYS_WIN32 -DOPENSSL_NO_CAPIENG VC-WIN64A --prefix=%CD%
+
+		For x86 use [x86 Native Tools Command Prompt for VS 2022] prompt
+		perl Configure no-shared no-capieng -DOPENSSL_SYS_WIN32 -DOPENSSL_NO_CAPIENG VC-WIN32 --prefix=%CD%
+
+		nmake - which will compile the makefile and generate your libs
+		nmake install_sw - this will move all of your libs to the path specified in --openssldir switch
 
 		You may also ask around in the DCDev hub; someone might have already built a package.
 
@@ -154,20 +171,10 @@
 		Make sure that Cygwin\bin is in your PATH environment variable.
 		Note that building with MinGW compilers provided by Cygwin is not often tested.
 
-	b. Microsoft Visual Studio 2013:
-	<https://msdn.microsoft.com/en-us/visualc/default.aspx>
-
-		Note: the following information is outdated; we accept patches to the build system
-		that would allow building DC++ on any supported edition of MSVS.
-
-		Make sure VS is up-to-date; in particular, you will need the Nov 2013 CTP from
-		<https://www.microsoft.com/en-us/download/details.aspx?id=41151>. Use the patch in
-		msvc/nov2013ctp.patch to patch your VC/vcvarsall.bat file to make use of it (if you
-		generate project files and compile from the VS GUI, that won't be necessary).
+	b. Microsoft Visual Studio 2022:
+	<https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022>
 
 		To generate project files for MSVC, run "scons" with "msvcproj=1" and "tools=default".
-		[Temporary until SCons fully supports VS 2013: the above command has to be run from a VS
-		command prompt.]
 		The resulting solution file (DCPlusPlus.sln) will be in msvc/[mode-arch]/.
 
 

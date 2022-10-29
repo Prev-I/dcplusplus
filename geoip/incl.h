@@ -12,7 +12,9 @@
 #include <ws2tcpip.h> 
 #include <windows.h> 
 #include <io.h>
-#define snprintf _snprintf 
+#if _MSC_VER < 1700
+#define snprintf _snprintf
+#endif
 #define FILETIME_TO_USEC(ft) (((unsigned __int64) ft.dwHighDateTime << 32 | ft.dwLowDateTime) / 10) 
 #endif /* !defined(_WIN32) */ 
 
