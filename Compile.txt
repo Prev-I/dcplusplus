@@ -6,10 +6,10 @@
 		Some tools can be found on <https://sourceforge.net/projects/dcplusplus/files/Dev/>,
 		although I recommend getting them directly from their hosts.
 
-		* A modern C++ compiler. We are currently using these 2 packages by the MinGW-w64 project:
+		* A modern C++ compiler. We are currently using these 2 packages by the MinGW-w64 project for official releases :
+
 		- 64-bit: <https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-win32/seh/x86_64-8.1.0-release-win32-seh-rt_v6-rev0.7z>
 		- 32-bit: <https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/8.1.0/threads-win32/dwarf/i686-8.1.0-release-win32-dwarf-rt_v6-rev0.7z>
-		- MSVC is also supported with Visual Studio 2022 <https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022>		
 
 		Make sure that the compiler's "bin" directory is in your PATH environment variable.
 
@@ -82,39 +82,50 @@
 
 	b. OpenSSL
 
-		Download OpenSSL from www.openssl.org, copy the 'openssl-*.tar.gz' archive to the openssl/build folder
-		and compile it using the build.bat script. It will copy the compiled libraries to openssl/lib.
-		The build process needs Cygwin and above the basic (default) packages it requires the following 
-		additional packages to be installed under Cygwin:
+		Download OpenSSL from www.openssl.org, copy the 'openssl-*.tar.gz' archive to the openssl/build folder.
+		
+		Compiling with MinGW
 
-		* Compiling with MinGW
+			Use the build_mingw.bat script provided in the openssl/build folder. It will copy the compiled libraries to openssl/lib.
+			The build process needs Cygwin installed. Above the basic (default) packages the following additional packages needs
+			to be installed under Cygwin:
 
-		- perl (Perl builds for Windows are unsuitable for this process)
-		- make
+			* perl (Perl builds for Windows are unsuitable for this process)
+			* make
 
-		<https://bennierobinson.com/programming/2016/01/24/perl-windows-2016.html> explains how to set up these
-		packages in detail.
+			<https://bennierobinson.com/programming/2016/01/24/perl-windows-2016.html> explains how to set up these
+			packages in detail.
 
-		Make sure that Cygwin's 'bin' folder is in your PATH environment variable.
+			You'll also need a GNU Patch executable for the operation in your PATH. It can be either the GNU Win32 binary
+			or a package installed under Cygwin or even any patch executable that may come with your versioning system.
 
-		You'll also need a GNU Patch executable for the operation in your PATH. It can be either the GNU Win32 binary
-		or a package installed under Cygwin or even any patch executable that may come with your versioning system.
+			Make sure that Cygwin's 'bin' folder is in your PATH environment variable.
 
-		* Compiling with MSVC
+		Compiling with MSVC
 
-		- Strawberry perl - v5.32.1 ( Must be in Path )
-		- NASM 2.15 ( Must be in Path )
+			Compilation requires the following additional packages to be installed above MSVS 2022:
 
-		For x64 use [x64 Native Tools Command Prompt for VS 2022] prompt
-		perl Configure no-shared no-capieng -DOPENSSL_SYS_WIN32 -DOPENSSL_NO_CAPIENG VC-WIN64A --prefix=%CD%
+			* Perl v5.32.1 or later (from Strawberry [tested] or ActiveState)
+			  <https://www.perl.org/get.html>
 
-		For x86 use [x86 Native Tools Command Prompt for VS 2022] prompt
-		perl Configure no-shared no-capieng -DOPENSSL_SYS_WIN32 -DOPENSSL_NO_CAPIENG VC-WIN32 --prefix=%CD%
+			* NASM version 2.15 or later 
+			  <https://www.nasm.us>
 
-		nmake - which will compile the makefile and generate your libs
-		nmake install_sw - this will move all of your libs to the path specified in --openssldir switch
+			Make sure both tools' executables are added in your PATH environment variable.
 
-		You may also ask around in the DCDev hub; someone might have already built a package.
+			For generating the 64-bit library open [x64 Native Tools Command Prompt for VS 2022] prompt and run:
+				perl Configure no-shared no-capieng -DOPENSSL_SYS_WIN32 -DOPENSSL_NO_CAPIENG VC-WIN64A --prefix=%CD%
+
+			For generating the 32-bit library open [x86 Native Tools Command Prompt for VS 2022] prompt and run:
+				perl Configure no-shared no-capieng -DOPENSSL_SYS_WIN32 -DOPENSSL_NO_CAPIENG VC-WIN32 --prefix=%CD%
+
+			Then run:
+				nmake 
+			which will compile the makefile and generate your libs and
+				nmake install_sw 
+			This will move all of your libs to the path specified in --openssldir switch
+
+		You may also ask around for help and pre-compiled libs in the DCDev hub; someone might have already built a package.
 
 
 3. Starting the build process
