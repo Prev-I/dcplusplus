@@ -76,6 +76,8 @@ bool PrivateFrame::gotMessage(TabViewPtr parent, const ChatMessage& message, con
 			}
 		}
 
+		p->addStatus(Text::toT(str(F_("Message through hub - %1%") % hubHint)));
+
 		WinUtil::notify(WinUtil::NOTIFICATION_PM_WINDOW, Text::toT(message.message), [user] { activateWindow(user); });
 
 	} else {
