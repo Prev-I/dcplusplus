@@ -62,9 +62,13 @@ bool PrivateFrame::gotMessage(TabViewPtr parent, const ChatMessage& message, con
 			return false;
 		}
 
-		auto p = new PrivateFrame(parent, HintedUser(user, hubHint));
+		auto hintedUser = HintedUser(user, hubHint);
+
+		auto p = new PrivateFrame(parent, hintedUser);
 		if(!SETTING(POPUNDER_PM))
 			p->activate();
+
+		p->addStatus(Text::toT(str(F_("Message through hub: %1%") % ClientManager::getInstance()->getHubName(hintedUser))));
 
 		p->addChat(message);
 		p->lastMessageTime = message.timestamp;
@@ -75,8 +79,6 @@ bool PrivateFrame::gotMessage(TabViewPtr parent, const ChatMessage& message, con
 				p->sendMessage(Text::toT(awayMessage));
 			}
 		}
-
-		p->addStatus(Text::toT(str(F_("Message through hub - %1%") % hubHint)));
 
 		WinUtil::notify(WinUtil::NOTIFICATION_PM_WINDOW, Text::toT(message.message), [user] { activateWindow(user); });
 

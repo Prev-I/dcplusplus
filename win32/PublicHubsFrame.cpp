@@ -492,8 +492,7 @@ void PublicHubsFrame::on(DownloadFinished, const string& l) noexcept {
 }
 
 void PublicHubsFrame::on(LoadedFromCache, const string& l, const string& d, bool isForced) noexcept {
-	// @todo strings are already frozen - add "HTTP download failed." here w/o param duplication later
-	tstring s = isForced ? (str(TF_("Download failed: %1%") % Text::toT(l)) + Text::toT(" - ")) : Util::emptyStringT;
+	tstring s = isForced ? str(TF_("Download failed")) + _T(" - ") : Util::emptyStringT;
 	callAsync([=] { onFinished(s + str(TF_("Locally cached (as of %1%) version of the hub list loaded (%2%)") % Text::toT(d) % Text::toT(l)), true, false); });
 }
 

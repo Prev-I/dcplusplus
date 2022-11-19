@@ -1,4 +1,5 @@
 -- 0.88x --
+* Display originating hub info on new incoming private messages (iceman50)
 * [L#1494814] Support MSVC project generation for Visual Studio 2022 (iceman50)
 * Fix saving preferred port mapper setting for IPv4 (emtee) 
 * Update OpenSSL to version 1.1.1q
