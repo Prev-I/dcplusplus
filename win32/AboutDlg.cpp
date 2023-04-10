@@ -94,7 +94,7 @@ bool AboutDlg::handleInitDialog() {
 	ls.style |= SS_CENTER;
 
 	{
-		auto cur = grid->addChild(gs)->addChild(Grid::Seed(5, 1));
+		auto cur = grid->addChild(gs)->addChild(Grid::Seed(6, 1));
 		cur->column(0).mode = GridInfo::FILL;
 		cur->column(0).align = GridInfo::CENTER;
 
@@ -133,6 +133,10 @@ bool AboutDlg::handleInitDialog() {
 #ifdef _WIN64
 		ts.caption += _T(" (x64)");
 #endif
+		cur->addChild(gs)->addChild(ts);
+
+		gs.caption = T_("OpenSSL");
+		ts.caption = Text::toT(OpenSSL_version(OPENSSL_VERSION));
 		cur->addChild(gs)->addChild(ts);
 	}
 
