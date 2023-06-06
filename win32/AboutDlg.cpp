@@ -25,7 +25,7 @@
 #include <dcpp/SimpleXML.h>
 #include <dcpp/Streams.h>
 #include <dcpp/version.h>
-#include <openssl/crypto.h>
+#include <openssl/opensslv.h>
 
 #include <dwt/widgets/Grid.h>
 #include <dwt/widgets/Label.h>
@@ -137,7 +137,7 @@ bool AboutDlg::handleInitDialog() {
 		cur->addChild(gs)->addChild(ts);
 
 		gs.caption = T_("OpenSSL version");
-		ts.caption = Text::toT(OpenSSL_version(OPENSSL_VERSION));
+		ts.caption = Text::toT(OPENSSL_VERSION_TEXT);
 		cur->addChild(gs)->addChild(ts);
 	}
 

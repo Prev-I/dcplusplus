@@ -31,5 +31,18 @@ cd ..
 
 rm -rf openssl*/
 
+cd ..\include\openssl
+
+hg revert opensslconf-msvc-x64.h
+hg revert opensslconf-msvc-x86.h
+
+cd ..\..\lib
+
+hg revert libcrypto.lib
+hg revert libssl.lib
+cd x64
+hg revert libcrypto.lib
+hg revert libssl.lib
+
 :end
 pause
