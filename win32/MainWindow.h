@@ -212,6 +212,7 @@ private:
 	void handleSlotsMenu();
 	void handleReconnect();
 	void forwardHub(void (HubFrame::*f_t)());
+	void handleTaskbarOverlay();
 
 	// Other events
 	void handleSized(const dwt::SizedEvent& sz);
