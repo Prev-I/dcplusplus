@@ -65,6 +65,9 @@ private:
 		COLUMN_FAVORITE = COLUMN_FIRST,
 		COLUMN_SLOT,
 		COLUMN_NICK,
+		COLUMN_CLIENT,
+		COLUMN_VERSION,
+		COLUMN_PROTOCOL,
 		COLUMN_HUB,
 		COLUMN_SEEN,
 		COLUMN_DESCRIPTION,
@@ -76,7 +79,10 @@ private:
 		FAVORITE_OFF_ICON,
 		FAVORITE_ON_ICON,
 		GRANT_OFF_ICON,
-		GRANT_ON_ICON
+		GRANT_ON_ICON,
+		NORMAL_USER_ICON,
+		UNKNOWN_USER_ICON,
+		BOT_USER_ICON
 	};
 
 	class UserInfo : public UserInfoBase {
@@ -91,9 +97,13 @@ private:
 			switch(col) {
 			case COLUMN_FAVORITE: return isFavorite ? FAVORITE_ON_ICON : FAVORITE_OFF_ICON;
 			case COLUMN_SLOT: return grantSlot ? GRANT_ON_ICON : GRANT_OFF_ICON;
+			case COLUMN_CLIENT: return isUnknown ? UNKNOWN_USER_ICON : isBot ? BOT_USER_ICON : NORMAL_USER_ICON;
+			case COLUMN_PROTOCOL: return isNMDC ? GRANT_OFF_ICON : GRANT_ON_ICON;
 			default: return -1;
 			}
 		}
+
+		int getStyle(HFONT& font, COLORREF& textColor, COLORREF& bgColor, int) const;
 
 		static int compareItems(const UserInfo* a, const UserInfo* b, int col) {
 			switch(col) {
@@ -111,6 +121,13 @@ private:
 
 		bool isFavorite;
 		bool grantSlot;
+
+		bool isUnknown;
+		bool isBot;
+		bool isNMDC;
+
+		string app;
+		string ver;
 	};
 
 	GridPtr grid;
@@ -121,8 +138,10 @@ private:
 	typedef WidgetUsers* WidgetUsersPtr;
 	WidgetUsersPtr users;
 
-	dwt::ScrolledContainerPtr scroll;
 	GridPtr userInfo;
+	TextBoxPtr infoBox;
+
+	tstring infoText;
 
 	ListFilter filter;
 
