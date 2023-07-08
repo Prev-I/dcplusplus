@@ -257,7 +257,7 @@ void UsersFrame::postClosing() {
 }
 
 UsersFrame::UserInfo::UserInfo(const UserPtr& u, bool visible) :
-UserInfoBase(HintedUser(u, Util::emptyString))
+UserInfoBase(HintedUser(u, Util::emptyString)),
 isUnknown(false),
 isBot(false),
 isNMDC(u->isNMDC())
