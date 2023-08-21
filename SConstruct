@@ -252,8 +252,7 @@ if 'gcc' in env['TOOLS']:
     if env['arch'] == 'x86':
         env.Append(CCFLAGS=['-march=nocona', '-mtune=generic']) # Through SSE3
     elif env['arch'] == 'x64':
-        # Require SSSE3 for pshufb, which, e.g., helps bzip2 compression speed
-        env.Append(CCFLAGS=['-march=core2',  '-mtune=generic']) # Through SSSE3
+        env.Append(CCFLAGS=['-march=nehalem',  '-mtune=generic']) # Through SSE4
 
 if 'msvc' in env['TOOLS']:
     env['pch'] = True
