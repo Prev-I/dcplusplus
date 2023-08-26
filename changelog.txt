@@ -1,4 +1,5 @@
 -- 0.88x --
+* Update Boost to version 1.83
 * Require SSSE4.2 for 64-bit builds (cologic)
 * Modernize UsersFrame to show expanded user information (iceman50)
 * Add SetOverlayIcon to dwt::Taskbar, DC++ will now show a green or red icon overlay on the taskbar icon
