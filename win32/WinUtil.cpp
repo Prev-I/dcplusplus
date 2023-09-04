@@ -63,6 +63,7 @@
 
 #ifndef _MSC_VER
 // HTML Help libs from recent MS SDKs are compiled with /GS, so link in the following.
+// See https://bugs.launchpad.net/dcplusplus/+bug/2028276 for __security_cookie 
 #ifdef _WIN64
 #define HH_GS_CALL __cdecl
 #else
@@ -71,7 +72,7 @@
 extern "C" {
 	void HH_GS_CALL __GSHandlerCheck() { }
 	void HH_GS_CALL __security_check_cookie(uintptr_t) { }
-#ifdef HAVE_OLD_MINGW
+#if __MINGW64_VERSION_MAJOR > 7 
 	uintptr_t __security_cookie;
 #endif
 }

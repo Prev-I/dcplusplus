@@ -16,13 +16,13 @@
  */
 
 #if defined(__GNUC__)
-#if __GNUC__ < 6 || (__GNUC__ == 6 && __GNUC_MINOR__ < 2)
-#error GCC 6.2 is required
+#if __GNUC__ < 8 || (__GNUC__ == 8 && __GNUC_MINOR__ < 1)
+#error GCC 8.1 is required
 #endif
 
 #ifdef HAVE_OLD_MINGW
-#error Regular MinGW has stability problems; use a MinGW package from mingw-w64
-// see <https://bugs.launchpad.net/dcplusplus/+bug/1029629> for details
+#error Regular MinGW may have stability problems; use a MinGW package from mingw-w64
+// see <https://bugs.launchpad.net/dcplusplus/+bug/2032940> for details
 #endif
 
 #elif defined(_MSC_VER)
