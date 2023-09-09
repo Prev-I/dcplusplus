@@ -154,6 +154,7 @@ private:
 	void addUser(const UserPtr& aUser);
 	void updateUser(const UserPtr& aUser);
 	void updateUserInfo();
+	void updateAllUsers();
 
 	void handleDescription();
 	void handleRemove();

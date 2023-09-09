@@ -151,6 +151,7 @@ selected(-1)
 		users->onContextMenu([this](dwt::ScreenCoordinate pt) { return handleContextMenu(pt); });
 		users->setSmallImageList(userIcons);
 		users->onLeftMouseDown([this](const dwt::MouseEvent &me) { return handleClick(me); });
+		users->setTimer([this] { updateAllUsers(); return true; }, 5000);
 
 		userInfo = splitter->addChild(Grid::Seed(1,1));
 		userInfo->column(0).mode = GridInfo::FILL;
@@ -316,6 +317,7 @@ void UsersFrame::UserInfo::update(const UserPtr& u, bool visible) {
 	if(application.empty() && !isBot) {
 		isUnknown = true;
 	} else {
+		isUnknown = false;
 		const auto& idx = application.find(' ');
 		app = application.substr(0, idx);
 		if(app == "++") {
@@ -465,6 +467,17 @@ void UsersFrame::updateUserInfo() {
 	}
 
 	infoBox->setText(infoText);
+}
+
+void UsersFrame::updateAllUsers() {
+	auto size = users->size();
+	HoldRedraw hold { users };
+	for(int i = 0; i <= static_cast<int>(size); ++i) {
+		auto ui = users->getData(i);
+		if(!ui) continue;
+		auto &user = ui->getUser();
+		updateUser(user);
+	}
 }
 
 void UsersFrame::handleDescription() {
