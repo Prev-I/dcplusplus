@@ -30,6 +30,9 @@ extern "C" {
 #ifndef STATICLIB
 #define STATICLIB
 #endif
+#ifndef NATPMP_STATICLIB
+#define NATPMP_STATICLIB
+#endif
 #if defined(_WIN32) && !defined(WIN32)
 #define WIN32
 #endif
