@@ -485,8 +485,8 @@ void UsersFrame::updateAllUsers(bool force) {
 			if(!ui) continue;
 			auto &user = ui->getUser();
 			updateUser(user);
-			status->setText(STATUS_STATUS, T_("All users have been updated."));
 		}
+		status->setText(STATUS_STATUS, T_("All users have been updated."));
 		tick = GET_TICK();
 	} else {
 		status->setText(STATUS_STATUS, T_("You are refreshing too soon, please wait 5 seconds"));
