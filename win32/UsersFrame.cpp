@@ -115,7 +115,8 @@ users(0),
 userInfo(0),
 infoBox(0),
 filter(usersColumns, COLUMN_LAST, [this] { updateList(); }),
-selected(-1)
+selected(-1),
+tick(GET_TICK())
 {
 	grid = addChild(Grid::Seed(2, 1));
 	grid->column(0).mode = GridInfo::FILL;
@@ -151,7 +152,6 @@ selected(-1)
 		users->onContextMenu([this](dwt::ScreenCoordinate pt) { return handleContextMenu(pt); });
 		users->setSmallImageList(userIcons);
 		users->onLeftMouseDown([this](const dwt::MouseEvent &me) { return handleClick(me); });
-		users->setTimer([this] { updateAllUsers(); return true; }, 5000);
 
 		userInfo = splitter->addChild(Grid::Seed(1,1));
 		userInfo->column(0).mode = GridInfo::FILL;
@@ -167,7 +167,7 @@ selected(-1)
 	}
 
 	{
-		auto cur = grid->addChild(Grid::Seed(1, 8));
+		auto cur = grid->addChild(Grid::Seed(1, 9));
 		cur->column(1).mode = GridInfo::FILL;
 
 		auto ls = WinUtil::Seeds::label;
@@ -203,6 +203,11 @@ selected(-1)
 		addFilterBox(T_("Favorite"), SettingsManager::USERS_FILTER_FAVORITE, IDH_USERS_FILTER_FAVORITE);
 		addFilterBox(T_("Pending download"), SettingsManager::USERS_FILTER_QUEUE, IDH_USERS_FILTER_QUEUE);
 		addFilterBox(T_("Pending upload"), SettingsManager::USERS_FILTER_WAITING, IDH_USERS_FILTER_WAITING);
+
+		ButtonPtr refresh = cur->addChild(WinUtil::Seeds::button);
+		refresh->setHelpId(/*IDH_USERS_REFRESH*/0);
+		refresh->setText(T_("Refresh"));
+		refresh->onClicked([=] { updateAllUsers(); });
 	}
 
 	{
@@ -219,8 +224,10 @@ selected(-1)
 
 	initStatus();
 
-	setTimer([this]() -> bool { updateUserInfo(); return true; }, 500);
+	setTimer([this]() -> bool { updateUserInfo(); return true; }, 500, TIMER_SINGLE);
+	setTimer([this]() -> bool { updateAllUsers(true); return false; }, 5000, TIMER_ALL);
 
+	addAccel(0, VK_F5, [this] { updateAllUsers(); });
 	addAccel(FALT, 'I', [this] { filter.text->setFocus(); });
 	initAccels();
 
@@ -469,14 +476,21 @@ void UsersFrame::updateUserInfo() {
 	infoBox->setText(infoText);
 }
 
-void UsersFrame::updateAllUsers() {
-	auto size = users->size();
-	HoldRedraw hold { users };
-	for(int i = 0; i <= static_cast<int>(size); ++i) {
-		auto ui = users->getData(i);
-		if(!ui) continue;
-		auto &user = ui->getUser();
-		updateUser(user);
+void UsersFrame::updateAllUsers(bool force) {
+	if(ready() || force) {
+		auto size = users->size();
+		HoldRedraw hold { users };
+		for(int i = 0; i <= static_cast<int>(size); ++i) {
+			auto ui = users->getData(i);
+			if(!ui) continue;
+			auto &user = ui->getUser();
+			updateUser(user);
+			status->setText(STATUS_STATUS, T_("All users have been updated."));
+		}
+		tick = GET_TICK();
+	} else {
+		status->setText(STATUS_STATUS, T_("You are refreshing too soon, please wait 5 seconds"));
+		setTimer([this]() -> bool { return !ready(); }, 1000);
 	}
 }
 
@@ -610,6 +624,15 @@ bool UsersFrame::show(const UserPtr &u, bool any) const {
 	}
 
 	return true;
+}
+
+bool UsersFrame::ready() {
+	if((GET_TICK() - tick >= 5000)) {
+		status->setText(STATUS_STATUS, T_("Ready to refresh"));
+		tick = 0;
+		return true;
+	}
+	return false;
 }
 
 UsersFrame::UserInfoList UsersFrame::selectedUsersImpl() const {

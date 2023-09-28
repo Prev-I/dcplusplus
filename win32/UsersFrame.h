@@ -47,6 +47,11 @@ public:
 		STATUS_LAST
 	};
 
+	enum Timer {
+		TIMER_SINGLE,
+		TIMER_ALL
+	};
+
 	static const string id;
 	const string& getId() const;
 
@@ -147,6 +152,8 @@ private:
 
 	int selected;
 
+	uint64_t tick;
+
 	static dwt::ImageListPtr userIcons;
 
 	std::unordered_map<UserPtr, UserInfo, User::Hash> userInfos;
@@ -154,18 +161,19 @@ private:
 	void addUser(const UserPtr& aUser);
 	void updateUser(const UserPtr& aUser);
 	void updateUserInfo();
-	void updateAllUsers();
+	void updateAllUsers(bool force = false);
 
 	void handleDescription();
 	void handleRemove();
 	bool handleKeyDown(int c);
-	LRESULT handleItemChanged(LPARAM lParam);
 	bool handleContextMenu(dwt::ScreenCoordinate pt);
 	bool handleClick(const dwt::MouseEvent &me);
 
 	void updateList();
 	bool matches(const UserInfo& ui);
 	bool show(const UserPtr& u, bool any) const;
+
+	bool ready();
 
 	// AspectUserInfo
 	UserInfoList selectedUsersImpl() const;
