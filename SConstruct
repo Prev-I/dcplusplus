@@ -10,9 +10,8 @@ from build_util import Dev, gen_po_name
 # TODO enable "-fdebug-types-section" when
 # <https://sourceware.org/bugzilla/show_bug.cgi?id=20645> is resolved.
 
-# TODO enable LTO once we move to a compiler based on gcc 8.2.1 or later
-# where https://www.mail-archive.com/gcc-bugs@gcc.gnu.org/msg580583.html
-# is fixed.
+# TODO enable LTO once feasible.
+# See <https://bugs.launchpad.net/dcplusplus/+bug/2031546>
 
 # Disabled GCC warnings:
 #   -Wno-missing-field-initializers: Overzealous; makes sense to disable.
