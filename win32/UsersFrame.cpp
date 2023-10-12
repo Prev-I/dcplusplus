@@ -305,38 +305,39 @@ void UsersFrame::UserInfo::remove() {
 
 void UsersFrame::UserInfo::update(const UserPtr& u, bool visible) {
 	auto ident = ClientManager::getInstance()->getIdentities(u);
-	if(ident.empty()) {
-		return;
-	}
 
-	auto info = ident[0].getInfo();
-	for(size_t i = 1; i < ident.size(); ++i) {
-		for(auto& j: ident[i].getInfo()) {
-			info[j.first] = j.second;
+	if(!ident.empty()) {
+
+		auto info = ident[0].getInfo();
+		for(size_t i = 1; i < ident.size(); ++i) {
+			for(auto& j: ident[i].getInfo()) {
+				info[j.first] = j.second;
+			}
 		}
-	}	
 
-	if(ident[0].isBot() || ident[0].isHub() || ident[0].isHidden()) {
-		isBot = true;
-	}
-
-	auto application = ident[0].getApplication();
-	if(application.empty() && !isBot) {
-		isUnknown = true;
-	} else {
-		isUnknown = false;
-		const auto& idx = application.find(' ');
-		app = application.substr(0, idx);
-		if(app == "++") {
-			app = APPNAME;//++ is DC++ let's make it look nicer in the table
+		if(ident[0].isBot() || ident[0].isHub() || ident[0].isHidden()) {
+			isBot = true;
 		}
-		ver = application.substr(idx + 1);
+
+		auto application = ident[0].getApplication();
+		if(application.empty() && !isBot) {
+			isUnknown = true;
+		} else {
+			isUnknown = false;
+			const auto& idx = application.find(' ');
+			app = application.substr(0, idx);
+			if(app == "++") {
+				app = APPNAME;//++ is DC++ let's make it look nicer in the table
+		}
+			ver = application.substr(idx + 1);
+		}
+
+		columns[COLUMN_CLIENT] = app.empty() ? T_("Bot") : Text::toT(app);
+		columns[COLUMN_VERSION] = ver.empty() ? T_("Bot") : Text::toT(ver);
+		columns[COLUMN_PROTOCOL] = isNMDC ? T_("NMDC") : T_("ADC");
+
 	}
-
-	columns[COLUMN_CLIENT] = app.empty() ? T_("Bot") : Text::toT(app);
-	columns[COLUMN_VERSION] = ver.empty() ? T_("Bot") : Text::toT(ver);
-	columns[COLUMN_PROTOCOL] = isNMDC ? T_("NMDC") : T_("ADC");
-
+	
 	auto fu = FavoriteManager::getInstance()->getFavoriteUser(u);
 	if(fu) {
 		isFavorite = true;
