@@ -102,8 +102,8 @@ private:
 			switch(col) {
 			case COLUMN_FAVORITE: return isFavorite ? FAVORITE_ON_ICON : FAVORITE_OFF_ICON;
 			case COLUMN_SLOT: return grantSlot ? GRANT_ON_ICON : GRANT_OFF_ICON;
-			case COLUMN_CLIENT: return isUnknown ? UNKNOWN_USER_ICON : isBot ? BOT_USER_ICON : NORMAL_USER_ICON;
-			case COLUMN_PROTOCOL: return isNMDC ? GRANT_OFF_ICON : GRANT_ON_ICON;
+			case COLUMN_CLIENT: return isOnline ? (isUnknown ? UNKNOWN_USER_ICON : (isBot ? BOT_USER_ICON : NORMAL_USER_ICON)) : -1;
+			case COLUMN_PROTOCOL: return isOnline ? (isNMDC ? GRANT_OFF_ICON : GRANT_ON_ICON) : -1;
 			default: return -1;
 			}
 		}
@@ -130,6 +130,7 @@ private:
 		bool isUnknown;
 		bool isBot;
 		bool isNMDC;
+		bool isOnline;
 
 		string app;
 		string ver;

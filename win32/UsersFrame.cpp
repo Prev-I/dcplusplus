@@ -205,7 +205,7 @@ tick(GET_TICK())
 		addFilterBox(T_("Pending upload"), SettingsManager::USERS_FILTER_WAITING, IDH_USERS_FILTER_WAITING);
 
 		ButtonPtr refresh = cur->addChild(WinUtil::Seeds::button);
-		refresh->setHelpId(/*IDH_USERS_REFRESH*/0);
+		refresh->setHelpId(IDH_USERS_REFRESH);
 		refresh->setText(T_("Refresh"));
 		refresh->onClicked([=] { updateAllUsers(); });
 	}
@@ -268,7 +268,8 @@ UsersFrame::UserInfo::UserInfo(const UserPtr& u, bool visible) :
 UserInfoBase(HintedUser(u, Util::emptyString)),
 isUnknown(false),
 isBot(false),
-isNMDC(u->isNMDC())
+isNMDC(u->isNMDC()),
+isOnline(u->isOnline())
 {
 	ver = app = _("Unknown");
 	update(u, visible);
@@ -348,7 +349,7 @@ void UsersFrame::UserInfo::update(const UserPtr& u, bool visible) {
 		}
 		columns[COLUMN_DESCRIPTION] = Text::toT(fu->getDescription());
 
-		if(u->isOnline()) {
+		if(isOnline) {
 			columns[COLUMN_SEEN] = T_("Online");
 			columns[COLUMN_HUB] = WinUtil::getHubNames(u->getCID()).first;
 		} else {
@@ -363,7 +364,8 @@ void UsersFrame::UserInfo::update(const UserPtr& u, bool visible) {
 		if(!visible) {
 			return;
 		}
-		if(u->isOnline()) {
+		
+		if(isOnline) {
 			columns[COLUMN_SEEN] = T_("Online");
 			columns[COLUMN_HUB] = WinUtil::getHubNames(u->getCID()).first;
 		} else {
