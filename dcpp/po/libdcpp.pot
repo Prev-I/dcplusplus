@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdcpp\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2022-09-18 17:19+0200\n"
+"POT-Creation-Date: 2023-10-16 14:01+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -222,7 +222,7 @@ msgid "Connection closed"
 msgstr ""
 
 #: dcpp\BufferedSocket.cpp:169 dcpp\BufferedSocket.cpp:187
-#: dcpp\ConnectionManager.cpp:220 dcpp\Socket.cpp:388
+#: dcpp\ConnectionManager.cpp:220 dcpp\Socket.cpp:390
 msgid "Connection timeout"
 msgstr ""
 
@@ -262,7 +262,7 @@ msgstr ""
 msgid "Connectivity settings are being configured; try again later"
 msgstr ""
 
-#: dcpp\Socket.cpp:339
+#: dcpp\Socket.cpp:341
 msgid "Could not open port for listening"
 msgstr ""
 
@@ -349,14 +349,14 @@ msgid "Error creating hash data file: %1%"
 msgstr ""
 
 #: dcpp\BZUtils.cpp:34 dcpp\BZUtils.cpp:55 dcpp\BZUtils.cpp:63
-#: dcpp\ZUtils.cpp:36 dcpp\ZUtils.cpp:72 dcpp\ZUtils.cpp:99 dcpp\ZUtils.cpp:109
+#: dcpp\ZUtils.cpp:36 dcpp\ZUtils.cpp:69 dcpp\ZUtils.cpp:93 dcpp\ZUtils.cpp:103
 msgid "Error during compression"
 msgstr ""
 
 #: dcpp\BZUtils.cpp:75 dcpp\BZUtils.cpp:97 dcpp\BZUtils.cpp:100
 #: dcpp\CryptoManager.cpp:717 dcpp\CryptoManager.cpp:736
-#: dcpp\CryptoManager.cpp:750 dcpp\ZUtils.cpp:123 dcpp\ZUtils.cpp:148
-#: dcpp\ZUtils.cpp:162
+#: dcpp\CryptoManager.cpp:750 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
+#: dcpp\ZUtils.cpp:156
 msgid "Error during decompression"
 msgstr ""
 
@@ -428,7 +428,7 @@ msgstr ""
 msgid "Failed to remove port mappings from the %1% device with the %2% interface"
 msgstr ""
 
-#: dcpp\Socket.cpp:620
+#: dcpp\Socket.cpp:622
 msgid "Failed to set up the socks server for UDP relay (check socks address and port)"
 msgstr ""
 
@@ -511,7 +511,7 @@ msgstr ""
 msgid "Ignore"
 msgstr ""
 
-#: dcpp\FavoriteManager.cpp:724
+#: dcpp\FavoriteManager.cpp:734
 #, boost-format
 msgid "Invalid URL: %1%"
 msgstr ""
@@ -551,7 +551,7 @@ msgstr ""
 msgid "Invalid target file (missing directory, check default download directory setting)"
 msgstr ""
 
-#: dcpp\FavoriteManager.cpp:466
+#: dcpp\FavoriteManager.cpp:476
 msgid "Kick user(s)"
 msgstr ""
 
@@ -629,7 +629,7 @@ msgstr ""
 msgid "Public IP address detected, selecting active mode with direct connection"
 msgstr ""
 
-#: dcpp\FavoriteManager.cpp:470
+#: dcpp\FavoriteManager.cpp:480
 msgid "Redirect user(s)"
 msgstr ""
 
@@ -671,7 +671,7 @@ msgstr ""
 msgid "Shared Files"
 msgstr ""
 
-#: dcpp\Socket.cpp:496 dcpp\Socket.cpp:500
+#: dcpp\Socket.cpp:498 dcpp\Socket.cpp:502
 msgid "Socks server authentication failed (bad login / password?)"
 msgstr ""
 
@@ -737,16 +737,16 @@ msgstr ""
 msgid "The queued file %1% already exists in your share, removing from the queue"
 msgstr ""
 
-#: dcpp\Socket.cpp:482
+#: dcpp\Socket.cpp:484
 msgid "The socks server doesn't support login / password authentication"
 msgstr ""
 
-#: dcpp\Socket.cpp:395 dcpp\Socket.cpp:403 dcpp\Socket.cpp:436
-#: dcpp\Socket.cpp:440 dcpp\Socket.cpp:464 dcpp\Socket.cpp:479
+#: dcpp\Socket.cpp:397 dcpp\Socket.cpp:405 dcpp\Socket.cpp:438
+#: dcpp\Socket.cpp:442 dcpp\Socket.cpp:466 dcpp\Socket.cpp:481
 msgid "The socks server failed establish a connection"
 msgstr ""
 
-#: dcpp\Socket.cpp:468
+#: dcpp\Socket.cpp:470
 msgid "The socks server requires authentication"
 msgstr ""
 
@@ -826,12 +826,12 @@ msgstr ""
 msgid "Unable to send file %1%: %2%"
 msgstr ""
 
-#: dcpp\Socket.cpp:199
+#: dcpp\Socket.cpp:201
 #, c-format, boost-format
 msgid "Unknown error: 0x%1$x"
 msgstr ""
 
-#: dcpp\Socket.cpp:218
+#: dcpp\Socket.cpp:220
 #, c-format, boost-format
 msgid "Unknown protocol %d"
 msgstr ""
