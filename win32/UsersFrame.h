@@ -47,11 +47,6 @@ public:
 		STATUS_LAST
 	};
 
-	enum Timer {
-		TIMER_SINGLE,
-		TIMER_ALL
-	};
-
 	static const string id;
 	const string& getId() const;
 
@@ -102,8 +97,8 @@ private:
 			switch(col) {
 			case COLUMN_FAVORITE: return isFavorite ? FAVORITE_ON_ICON : FAVORITE_OFF_ICON;
 			case COLUMN_SLOT: return grantSlot ? GRANT_ON_ICON : GRANT_OFF_ICON;
-			case COLUMN_CLIENT: return isOnline ? (isUnknown ? UNKNOWN_USER_ICON : (isBot ? BOT_USER_ICON : NORMAL_USER_ICON)) : -1;
-			case COLUMN_PROTOCOL: return isOnline ? (isNMDC ? GRANT_OFF_ICON : GRANT_ON_ICON) : -1;
+			case COLUMN_CLIENT: return isOnline || (!isFavorite && !isOnline) ? (isUnknown ? UNKNOWN_USER_ICON : (isBot ? BOT_USER_ICON : NORMAL_USER_ICON)) : -1;
+			case COLUMN_PROTOCOL: return isOnline || (!isFavorite && !isOnline) ? (isNMDC ? GRANT_OFF_ICON : GRANT_ON_ICON) : -1;
 			default: return -1;
 			}
 		}
@@ -153,8 +148,6 @@ private:
 
 	int selected;
 
-	uint64_t tick;
-
 	static dwt::ImageListPtr userIcons;
 
 	std::unordered_map<UserPtr, UserInfo, User::Hash> userInfos;
@@ -162,7 +155,6 @@ private:
 	void addUser(const UserPtr& aUser);
 	void updateUser(const UserPtr& aUser);
 	void updateUserInfo();
-	void updateAllUsers(bool force = false);
 
 	void handleDescription();
 	void handleRemove();
@@ -173,8 +165,6 @@ private:
 	void updateList();
 	bool matches(const UserInfo& ui);
 	bool show(const UserPtr& u, bool any) const;
-
-	bool ready();
 
 	// AspectUserInfo
 	UserInfoList selectedUsersImpl() const;

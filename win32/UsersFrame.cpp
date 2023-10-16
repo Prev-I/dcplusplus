@@ -115,8 +115,7 @@ users(0),
 userInfo(0),
 infoBox(0),
 filter(usersColumns, COLUMN_LAST, [this] { updateList(); }),
-selected(-1),
-tick(GET_TICK())
+selected(-1)
 {
 	grid = addChild(Grid::Seed(2, 1));
 	grid->column(0).mode = GridInfo::FILL;
@@ -167,7 +166,7 @@ tick(GET_TICK())
 	}
 
 	{
-		auto cur = grid->addChild(Grid::Seed(1, 9));
+		auto cur = grid->addChild(Grid::Seed(1, 8));
 		cur->column(1).mode = GridInfo::FILL;
 
 		auto ls = WinUtil::Seeds::label;
@@ -203,11 +202,6 @@ tick(GET_TICK())
 		addFilterBox(T_("Favorite"), SettingsManager::USERS_FILTER_FAVORITE, IDH_USERS_FILTER_FAVORITE);
 		addFilterBox(T_("Pending download"), SettingsManager::USERS_FILTER_QUEUE, IDH_USERS_FILTER_QUEUE);
 		addFilterBox(T_("Pending upload"), SettingsManager::USERS_FILTER_WAITING, IDH_USERS_FILTER_WAITING);
-
-		ButtonPtr refresh = cur->addChild(WinUtil::Seeds::button);
-		refresh->setHelpId(IDH_USERS_REFRESH);
-		refresh->setText(T_("Refresh"));
-		refresh->onClicked([=] { updateAllUsers(); });
 	}
 
 	{
@@ -224,10 +218,8 @@ tick(GET_TICK())
 
 	initStatus();
 
-	setTimer([this]() -> bool { updateUserInfo(); return true; }, 500, TIMER_SINGLE);
-	setTimer([this]() -> bool { updateAllUsers(true); return false; }, 5000, TIMER_ALL);
+	setTimer([this]() -> bool { updateUserInfo(); return true; }, 500);
 
-	addAccel(0, VK_F5, [this] { updateAllUsers(); });
 	addAccel(FALT, 'I', [this] { filter.text->setFocus(); });
 	initAccels();
 
@@ -308,7 +300,6 @@ void UsersFrame::UserInfo::update(const UserPtr& u, bool visible) {
 	auto ident = ClientManager::getInstance()->getIdentities(u);
 
 	if(!ident.empty()) {
-
 		auto info = ident[0].getInfo();
 		for(size_t i = 1; i < ident.size(); ++i) {
 			for(auto& j: ident[i].getInfo()) {
@@ -336,9 +327,9 @@ void UsersFrame::UserInfo::update(const UserPtr& u, bool visible) {
 		columns[COLUMN_CLIENT] = app.empty() ? T_("Bot") : Text::toT(app);
 		columns[COLUMN_VERSION] = ver.empty() ? T_("Bot") : Text::toT(ver);
 		columns[COLUMN_PROTOCOL] = isNMDC ? T_("NMDC") : T_("ADC");
-
 	}
-	
+
+	isOnline = u->isOnline();
 	auto fu = FavoriteManager::getInstance()->getFavoriteUser(u);
 	if(fu) {
 		isFavorite = true;
@@ -348,14 +339,8 @@ void UsersFrame::UserInfo::update(const UserPtr& u, bool visible) {
 			return;
 		}
 		columns[COLUMN_DESCRIPTION] = Text::toT(fu->getDescription());
-
-		if(isOnline) {
-			columns[COLUMN_SEEN] = T_("Online");
-			columns[COLUMN_HUB] = WinUtil::getHubNames(u->getCID()).first;
-		} else {
-			columns[COLUMN_SEEN] = fu->getLastSeen() > 0 ? Text::toT(Util::formatTime("%Y-%m-%d %H:%M", fu->getLastSeen())) : T_("Offline");
-			columns[COLUMN_HUB] = Text::toT(fu->getUrl());
-		}
+		columns[COLUMN_SEEN] = isOnline ? T_("Online") : fu->getLastSeen() > 0 ? Text::toT(Util::formatTime("%Y-%m-%d %H:%M", fu->getLastSeen())) : T_("Offline");
+		columns[COLUMN_HUB] = isOnline ?  WinUtil::getHubNames(u->getCID()).first : Text::toT(fu->getUrl());
 	} else {
 		isFavorite = false;
 		grantSlot = false;
@@ -364,11 +349,11 @@ void UsersFrame::UserInfo::update(const UserPtr& u, bool visible) {
 		if(!visible) {
 			return;
 		}
-		
+
 		if(isOnline) {
 			columns[COLUMN_SEEN] = T_("Online");
 			columns[COLUMN_HUB] = WinUtil::getHubNames(u->getCID()).first;
-		} else {
+		}  else {
 			columns[COLUMN_SEEN] = T_("Offline");
 		}
 	}
@@ -426,6 +411,7 @@ void UsersFrame::updateUserInfo() {
 		return;
 
 	infoText.clear();
+	infoBox->setText(T_("No information available"));
 
 	if(users->countSelected() != 1) {
 		return;
@@ -477,24 +463,6 @@ void UsersFrame::updateUserInfo() {
 	}
 
 	infoBox->setText(infoText);
-}
-
-void UsersFrame::updateAllUsers(bool force) {
-	if(ready() || force) {
-		auto size = users->size();
-		HoldRedraw hold { users };
-		for(int i = 0; i <= static_cast<int>(size); ++i) {
-			auto ui = users->getData(i);
-			if(!ui) continue;
-			auto &user = ui->getUser();
-			updateUser(user);
-		}
-		status->setText(STATUS_STATUS, T_("All users have been updated."));
-		tick = GET_TICK();
-	} else {
-		status->setText(STATUS_STATUS, T_("You are refreshing too soon, please wait 5 seconds"));
-		setTimer([this]() -> bool { return !ready(); }, 1000);
-	}
 }
 
 void UsersFrame::handleDescription() {
@@ -627,15 +595,6 @@ bool UsersFrame::show(const UserPtr &u, bool any) const {
 	}
 
 	return true;
-}
-
-bool UsersFrame::ready() {
-	if((GET_TICK() - tick >= 5000)) {
-		status->setText(STATUS_STATUS, T_("Ready to refresh"));
-		tick = 0;
-		return true;
-	}
-	return false;
 }
 
 UsersFrame::UserInfoList UsersFrame::selectedUsersImpl() const {
