@@ -20,7 +20,7 @@ from build_util import Dev, gen_po_name
 #   -Wno-unused-but-set-variable: dwarf/dwarf_arange.c:113:13
 gcc_flags = {
     'common': [
-        '-g', '-Wall', '-Wextra',
+        '-gdwarf-4', '-Wall', '-Wextra',
         '-Wno-missing-field-initializers',
         '-Wno-unknown-pragmas',
         '-Wno-unused-parameter', '-Wno-unused-value',
@@ -75,8 +75,15 @@ msvc_xxflags = {
 }
 
 gcc_link_flags = {
+	# ASLR with high entropy and all the other required options for it to work
+	# are all on by default on any mingw-w64 toolchains built after mid 2020. 
+	# --dynamicbase left here for compatibility with old mingw-w64 builds
+	# where ASLR doesn't work at all due to bad defaults but at least it sets
+	# the Dynamic Base bit in the EXE header which satisfies modern Windows'
+	# security so the EXE won't be outright blocked. See L#2039677.
+	# @todo remove when we drop support for older mingw-w64 builds / versions
     'common': [
-        '-g', '-Wl,--no-undefined,--nxcompat,--dynamicbase', '-time'
+        '-gdwarf-4', '-Wl,--no-undefined,--nxcompat,--dynamicbase', '-time'
     ],
     'debug': [],
     'release': ['-O3']

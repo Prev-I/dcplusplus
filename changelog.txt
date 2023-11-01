@@ -1,6 +1,7 @@
 -- 0.881 2023-10-xx --
 * Require SSE4.2 for 64-bit builds (cologic)
 * Upgrade compiler for better performance (emtee)
+* [L#2039677] Fix crash logging to work with modern compilers' defaults - allows enabling (HE)ASLR properly (emtee)
 * Modernize Users frame to show expanded and copyable user information (iceman50)
 * Add new icon set with a modern look and feel, partly based on https://github.com/elementary/icons (iceman50)
 * Add SetOverlayIcon to dwt::Taskbar, DC++ will now show a green or red icon overlay on the taskbar icon
