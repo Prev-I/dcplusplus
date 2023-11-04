@@ -7,26 +7,26 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2022-09-18 17:19+0300\n"
-"PO-Revision-Date: 2022-09-19 19:16+0000\n"
+"POT-Creation-Date: 2023-10-16 14:01+0300\n"
+"PO-Revision-Date: 2023-10-17 13:56+0000\n"
 "Last-Translator: Kcchouette <Unknown>\n"
 "Language-Team: French <fr@li.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2022-10-18 11:21+0000\n"
-"X-Generator: Launchpad (build 25877e98ba44ca75f9c22db1fc37efee03e4606a)\n"
+"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
+"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><div><placeholder><a>
 #: help/chat_commands.html:9 help/index.html:148 help/window_main.html:116
 msgid "Chat Commands"
-msgstr "Commandes de chat"
+msgstr "Commandes de discussion"
 
 #. type: Content of: <html><body><h2>
 #: help/chat_commands.html:10
 msgid "Main Chat"
-msgstr "Chat central"
+msgstr "Discussion principale"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:13
@@ -34,7 +34,7 @@ msgid ""
 "Joins &lt;hub-ip&gt;. See also <a po4a-id=0>Open new window when using /"
 "join</a>."
 msgstr ""
-"Se connecte à &lt;hub-ip&gt;. Voir aussi <a po4a-id=0>Ouvrir une nouvelle "
+"Se connecter à &lt;hub-ip&gt;. Voir aussi <a po4a-id=0>Ouvrir une nouvelle "
 "fenêtre lors de l'utilisation de /join</a>."
 
 #. type: Content of: <html><body><dl><dd>
@@ -129,7 +129,7 @@ msgstr ""
 
 #. type: Content of: <html><body><dl><dd><placeholder><a>
 #: help/chat_commands.html:49
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:11
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:11
 #: help/index.html:30 help/keyboard_commands.html:41
 #: help/keyboard_commands.html:68 help/keyboard_commands.html:70
 #: help/keyboard_commands.html:72 help/keyboard_commands.html:76
@@ -390,6 +390,10 @@ msgid ""
 "application settings; incorrect use can be harmful to the stability, "
 "security, and performance of the application."
 msgstr ""
+"Ouvrir la fenêtre de l'outil de débogage et de test de la <a po4a-id=0>liste "
+"des paramètres internes</a>. Notez que cet outil fournit un accès groupé aux "
+"paramètres de bas niveau de l'application ; une utilisation incorrecte peut "
+"nuire à la stabilité, à la sécurité et aux performances de l’application."
 
 #. type: Content of: <html><body><h1>
 #: help/commands_file.html:10
@@ -408,12 +412,12 @@ msgstr ""
 "fenêtres, reportez-vous à la page d'aide de la fenêtre correspondante."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:2
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:2
 msgid "Search for alternates"
 msgstr "Rechercher des sources alternatives"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:3
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:3
 msgid ""
 "Will open a new <a po4a-id=0>Search window</a> to search for alternate "
 "sources for the selected file."
@@ -422,12 +426,12 @@ msgstr ""
 "rechercher des fichiers à télécharger."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:5
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:5
 msgid "Lookup TTH at Bitzi.com"
 msgstr "Rechercher la clé TTH sur Bitzi.com"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:6
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:6
 msgid ""
 "Will trigger the default browser to lookup the TTH of the selected file at "
 "Bitzi.com."
@@ -436,23 +440,23 @@ msgstr ""
 "navigateur par défaut."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:8
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:8
 msgid "Copy magnet link to clipboard"
 msgstr "Copier le lien Magnet dans le presse-papiers"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_general.inc:9
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:9
 msgid "Will copy the file's <a po4a-id=0>magnet link</a> to the clipboard."
 msgstr ""
 "Copiera le <a po4a-id=0>lien magnet</a> du fichier dans le presse-papiers."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_download.inc:2
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_download.inc:2
 msgid "Download"
 msgstr "Télécharger"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_download.inc:3
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_download.inc:3
 msgid ""
 "Adds the selected file(s) or director(ies) to the Download Queue. They will "
 "be downloaded to the <a po4a-id=0>Default download directory</a>."
@@ -462,12 +466,12 @@ msgstr ""
 "téléchargements</a>."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_download.inc:6
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_download.inc:6
 msgid "Download to..."
 msgstr "Télécharger vers..."
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_download.inc:7
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_download.inc:7
 msgid ""
 "Adds the selected file(s) or director(ies) to the Download Queue. The "
 "download target can be selected using the submenu elements : either a "
@@ -481,12 +485,12 @@ msgstr ""
 "dossier spécifié à l'aide du sous-menu <i>Parcourir...</ i> ."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:2
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:2
 msgid "Open"
 msgstr "Ouvrir"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:3
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:3
 msgid ""
 "Opens the file with its respective external viewer software. You should have "
 "the appropriate viewer / player software installed and correctly registered "
@@ -497,12 +501,12 @@ msgstr ""
 "correctement enregistré pour pouvoir ouvrir le fichier."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:6
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:6
 msgid "Open folder"
 msgstr "Ouvrir un dossier"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:7
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:7
 msgid ""
 "Opens the selected folder (or the folder containing the selected file) in "
 "Windows Explorer."
@@ -511,12 +515,12 @@ msgstr ""
 "sélectionné) dans l'explorateur de Windows."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:9
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:9
 msgid "Shell menu"
 msgstr "Menu du Shell"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_file_management.inc:10
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:10
 msgid ""
 "Opens the Windows shell menu as submenu items. This menu contains the same "
 "items as in the context menu of Windows Explorer. Note that the submenu "
@@ -551,7 +555,7 @@ msgstr ""
 "fenêtre."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_listview.inc:2
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_listview.inc:2
 #: help/dialog_fav_hub_groups.html:16 help/dialog_public_hub_lists.html:28
 #: help/dialog_string_list.html:29 help/settings_favoritedirs.html:22
 #: help/settings_plugins.html:51 help/settings_search_types.html:28
@@ -562,7 +566,7 @@ msgid "Remove"
 msgstr "Enlever"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_listview.inc:3
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_listview.inc:3
 msgid ""
 "Deletes the actual item from the list. If the corresponding setting in <a "
 "po4a-id=0>Confirm dialog options</a> is enabled, you will be prompted before "
@@ -573,12 +577,12 @@ msgstr ""
 "votre action devra être confirmée."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_listview.inc:6
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_listview.inc:6
 msgid "Remove all"
 msgstr "Enlever tout"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_listview.inc:7
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_listview.inc:7
 msgid ""
 "Deletes all the selected items from the list. If the corresponding setting "
 "in <a po4a-id=0>Confirm dialog options</a> is enabled, you will be prompted "
@@ -605,22 +609,22 @@ msgstr ""
 "particulier, se référer à la page d'aide de la fenêtre en question."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:2
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:2
 msgid "Get file list"
 msgstr "Télécharger la liste de fichiers"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:3
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:3
 msgid "Download the file list of the selected users."
 msgstr "Télécharge la liste des fichiers des utilisateurs sélectionnés."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:4
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:4
 msgid "Browse file list"
 msgstr "Parcourir la liste de fichiers"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:5
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:5
 msgid ""
 "Download only the required pieces of the file lists of the selected users in "
 "form of a partial file list. Note that you may not able to fully exploit "
@@ -635,27 +639,32 @@ msgstr ""
 "complète\"."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:6
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:6
 #: help/window_file_list.html:24
 msgid "Match queue"
 msgstr "Correspondances aux téléchargements"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:7
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:7
 msgid ""
 "Matches the files in your download queue to the file lists of the selected "
 "users. 2 files are considered to be the same if their TTH is the same. If "
 "matches are found in one user's file list, she will be added as a source for "
 "the relevant downloads."
 msgstr ""
+"Faire correspondre les fichiers de votre file d'attente de téléchargement "
+"aux listes de fichiers des utilisateurs sélectionnés. 2 fichiers sont "
+"considérés comme identiques si leur TTH est le même. Si des correspondances "
+"sont trouvées dans la liste des fichiers d'un utilisateur, elle sera ajoutée "
+"comme source pour les téléchargements concernés."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:10
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:10
 msgid "Send private message"
 msgstr "Envoyer un message privé"
 
 #. type: Content of: <html><body><dl><dd><placeholder>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:11
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:11
 #: help/dialog_fav_hub_groups.html:10 help/dialog_fav_hub_groups.html:15
 #: help/dialog_favorite_hub.html:38 help/dialog_favorite_hub.html:42
 #: help/dialog_favorite_hub.html:43 help/dialog_user_matching.html:13
@@ -708,7 +717,7 @@ msgstr "Envoyer un message privé"
 #: help/window_favorite_hubs.html:30 help/window_favorite_hubs.html:50
 #: help/window_favorite_hubs.html:51 help/window_hub.html:91
 #: help/window_main.html:28 help/window_main.html:29 help/window_main.html:47
-#: help/window_main.html:58 C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:6
+#: help/window_main.html:58 C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:6
 #: help/window_main.html:71 help/window_main.html:75 help/window_main.html:79
 #: help/window_main.html:83 help/window_main.html:87 help/window_main.html:91
 #: help/window_main.html:95 help/window_main.html:99 help/window_main.html:103
@@ -732,7 +741,7 @@ msgid "<placeholder id=0/>"
 msgstr "<placeholder id=0/>"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:11
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:11
 msgid ""
 "Open <placeholder id=0/> windows to chat privately with the selected users."
 msgstr ""
@@ -740,37 +749,43 @@ msgstr ""
 "utilisateurs sélectionnés."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:13
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:13
 msgid "Grant extra slot"
 msgstr "Accorder un extra slot"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:14
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:14
 msgid ""
 "In addition to your regular upload slots, an extra upload slot will be given "
 "to the selected users until the end of the current DC++ session."
 msgstr ""
+"En plus de vos slots d'émission habituels, un slot d'émission supplémentaire "
+"sera accordé aux utilisateurs sélectionnés jusqu'à la fin de la session DC++ "
+"en cours."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:16
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:16
 #: help/window_download_queue.html:139
 msgid "Remove user from queue"
 msgstr "Enlever l'utilisateur des téléchargements"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:17
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:17
 msgid ""
 "Remove the selected users from the source list of all queued files. Pending "
 "file list requests will be removed as well."
 msgstr ""
+"Supprimer les utilisateurs sélectionnés de la liste de la source de tous les "
+"fichiers en file d'attente. Les demandes de liste de fichiers en attente "
+"seront également supprimées."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:19
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:19
 msgid "Ignore chat"
 msgstr "Ignorer (chat)"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:20
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:20
 msgid ""
 "Add user matching definitions (or modify existing ones, if possible) to "
 "ignore chat messages from the selected users."
@@ -780,12 +795,12 @@ msgstr ""
 "sélectionnés."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:22
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:22
 msgid "Un-ignore chat"
 msgstr "Désignorer (chat)"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:23
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:23
 msgid ""
 "Add user matching definitions (or modify existing ones, if possible) to stop "
 "ignoring chat messages from the selected users."
@@ -795,27 +810,32 @@ msgstr ""
 "utilisateurs sélectionnés."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:25
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:25
 msgid "Copy user information"
 msgstr "Copier les infos de l'utilisateur"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_general.inc:26
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:26
 msgid ""
 "Copy a few lines containing user information to the clipboard. The data may "
 "include: the user's nick(s), her hub address(es), her IP, country, email, "
 "CID (not exhaustive). When multiple users are selected, each user "
 "information blob is separated with a blank line."
 msgstr ""
+"Copiez les quelques lignes contenant des informations utilisateur dans le "
+"presse-papiers. Les données peuvent inclure : le(s) pseudo(s) de "
+"l'utilisateur, sa(ses) adresse(s) de hub, son IP, son pays, son email, son "
+"CID (non exhaustif). Lorsque plusieurs utilisateurs sont sélectionnés, "
+"chaque ensemble d’informations utilisateur est séparé par une ligne vide."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_favorites.inc:2
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_favorites.inc:2
 #: help/window_public_hubs.html:42
 msgid "Add to favorites"
 msgstr "Ajouter aux favoris"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_user_favorites.inc:3
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_favorites.inc:3
 msgid "Adds the selected users to your <a po4a-id=0>Favorite Users</a> list."
 msgstr ""
 "Ajoute les utilisateurs sélectionnés à votre liste d'<a po4a-"
@@ -921,6 +941,8 @@ msgid ""
 "1. Download and place <a po4a-id=0>GNU patch</a> in the directory you want "
 "to patch."
 msgstr ""
+"1. Téléchargez et placez le <a po4a-id=0>patch GNU</a> dans le répertoire "
+"dans-lequel vous souhaitez l'appliquer."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dev_applypatch.html:19
@@ -966,6 +988,9 @@ msgid ""
 "documentation for GNU Diff which should have come included with GNU Diff. "
 "Otherwise, the manual can be found at the <a po4a-id=0>GNU Diff manual</a>"
 msgstr ""
+"Paramètres et autres sur la façon d'utiliser GNU Diff peuvent être trouvés "
+"dans la documentation de GNU Diff qui aurait dû être incluse avec GNU Diff. "
+"Sinon, le manuel peut être trouvé dans le <a po4a-id=0>Manuel GNU Diff</a>"
 
 #. type: Content of: <html><body><ul><li><ul><li><placeholder><a>
 #: help/dev_createpatch.html:9 help/index.html:144
@@ -997,6 +1022,9 @@ msgid ""
 "3. Write <i>diff -[parameter(s)] &lt;path to the untouched file or "
 "folder&gt; &lt;path to the changed file or folder&gt; &gt; my-diff.diff</i>"
 msgstr ""
+"3. Écrivez <i>diff -[paramètre(s)] &lt;chemin d'accès au fichier ou dossier "
+"non modifié&gt; &lt;chemin d'accès au fichier ou dossier modifié&gt; &gt; "
+"mon-diff.diff</i>"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dev_createpatch.html:23
@@ -1031,6 +1059,11 @@ msgid ""
 "in one of the two folders.  <i po4a-id=2>r</i> means that GNU Diff will go "
 "through subdirectories and give output on which directory and file differ."
 msgstr ""
+"Le paramètre <i po4a-id=0>u</i> signifie que le diff sera unifié. <i po4a-"
+"id=1>N</i> signifie que GNU Diff affichera la sortie même si un fichier "
+"n'existe pas dans l'un des deux dossiers. <i po4a-id=2>r</i> signifie que "
+"GNU Diff parcourra les sous-répertoires et donnera en sortie quel répertoire "
+"et quel fichier diffèrent."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dev_createpatch.html:38
@@ -1083,9 +1116,8 @@ msgstr "Chaîne de Recherche"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_adls_properties.html:12
-#, fuzzy
 msgid "This is the set of search strings or expressions to search for."
-msgstr "Les chaînes de recherche qui seront recherchées."
+msgstr "Il s'agit de l'ensemble des expressions à rechercher."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_adls_properties.html:13
@@ -1098,6 +1130,9 @@ msgid ""
 "If enabled then the Search String is interpreted as a <a po4a-id=0>regular "
 "expression</a>; otherwise it will be used for normal textual search."
 msgstr ""
+"Si cette option est activée, la chaîne de recherche est interprétée comme "
+"une <a po4a-id=0>expression régulière</a> ; sinon, il sera utilisé pour la "
+"recherche textuelle normale."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_adls_properties.html:15 help/window_adlsearch.html:23
@@ -1235,12 +1270,18 @@ msgid ""
 "You can use a standard Windows toolbar customizaton dialog box to customize "
 "(add, remove, and rearrange) the toolbar items in the main DC++ window."
 msgstr ""
+"Vous pouvez utiliser une boîte de dialogue de personnalisation de la barre "
+"d'outils Windows standard pour personnaliser (ajouter, supprimer et "
+"réorganiser) les éléments de la barre d'outils dans la fenêtre principale de "
+"DC++."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_customize_tb.html:12
 msgid ""
 "Step by step instructions for using the toolbar customization dialog box"
 msgstr ""
+"Instructions étape par étape pour utiliser la boîte de dialogue de "
+"personnalisation de la barre d'outils"
 
 #. type: Content of: <html><body><ol><li>
 #: help/dialog_customize_tb.html:14
@@ -1248,6 +1289,8 @@ msgid ""
 "To add a button or a separator to the toolbar, select one from the "
 "\"Available buttons\" list box and click \"Add -&gt;\"."
 msgstr ""
+"Pour ajouter un bouton ou un séparateur à la barre d'outils, sélectionnez-en "
+"un dans la liste \"Boutons disponibles\" et cliquez sur \"Ajouter -&gt;\"."
 
 #. type: Content of: <html><body><ol><li>
 #: help/dialog_customize_tb.html:15
@@ -1255,6 +1298,9 @@ msgid ""
 "To remove a button or a separator from the toolbar, select it from the "
 "\"Toolbar buttons\" list box and click \"&lt;- Remove\"."
 msgstr ""
+"Pour supprimer un bouton ou un séparateur de la barre d'outils, sélectionnez-"
+"le dans la liste \"Boutons de la barre d'outils\" et cliquez sur \"&lt;- "
+"Supprimer\"."
 
 #. type: Content of: <html><body><ol><li>
 #: help/dialog_customize_tb.html:16
@@ -1263,6 +1309,9 @@ msgid ""
 "\" list box and click either \"Move Up\" or \"Move Down\" to move the button "
 "accordingly."
 msgstr ""
+"Pour repositionner un bouton dans la barre d'outils, sélectionnez-le dans la "
+"zone de liste \"Boutons de la barre d'outils\" et cliquez sur \"Déplacer "
+"vers le haut\" ou \"Descendre\" pour déplacer le bouton en conséquence."
 
 #. type: Content of: <html><body><ol><li>
 #: help/dialog_customize_tb.html:17
@@ -1270,14 +1319,17 @@ msgid ""
 "To return the toolbar to the state it was in when the dialog box was opened "
 "(undo changes), click the Reset button."
 msgstr ""
+"Pour remettre la barre d'outils dans l'état dans lequel elle se trouvait "
+"lors de l'ouverture de la boîte de dialogue (annuler les modifications), "
+"cliquez sur le bouton Réinitialiser."
 
 #. type: Content of: <html><body><ol><li>
 #: help/dialog_customize_tb.html:18
 msgid ""
 "When your changes are complete, click the Close button to save your changes."
 msgstr ""
-"Quand vos changements sont terminés, cliquer sur le bouton Fermer pour "
-"sauvegarder vos changements"
+"Une fois vos modifications terminées, cliquez sur le bouton Fermer pour "
+"enregistrer vos modifications."
 
 #. type: Content of: <html><body><dl><dd><div><placeholder><a>
 #: help/dialog_fav_hub_groups.html:9 help/dialog_favorite_hub.html:38
@@ -1384,7 +1436,7 @@ msgstr ""
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_fav_hub_groups.html:21 help/dialog_favorite_hub.html:12
 #: help/dialog_user_command.html:37 help/dialog_user_matching.html:17
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:9
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:9
 msgid "Name"
 msgstr "Nom"
 
@@ -1428,8 +1480,8 @@ msgstr "Propriétés du Hub Favori"
 #: help/settings_expert.html:55 help/settings_history.html:17
 #: help/settings_history.html:36 help/settings_notifications.html:26
 #: help/settings_tabs.html:41
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:4
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:5
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:4
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:5
 #: help/window_finished_downloads.html:36 help/window_finished_uploads.html:36
 #: help/window_hub.html:10 help/window_hub.html:11 help/window_main.html:28
 #: help/window_main.html:143 help/window_main.html:146
@@ -1456,8 +1508,8 @@ msgstr "L'adresse du hub."
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:16 help/dialog_favorite_hub.html:27
 #: help/settings_general.html:25
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:11
-#: help/window_hub.html:49 help/window_users.html:28 help/window_users.html:38
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:11
+#: help/window_hub.html:49 help/window_users.html:34 help/window_users.html:44
 msgid "Description"
 msgstr "Description"
 
@@ -1648,6 +1700,11 @@ msgid ""
 "will finish the files currently beeing indexed. When hashing large files or "
 "directories it may take up to a minute to stop the operation completely."
 msgstr ""
+"Vous pouvez faire une pause puis reprendre le hachage à tout moment en "
+"utilisant le bouton en bas à droite. Appuyer sur le bouton ne mettra peut-"
+"être pas l'indexation en pause immédiatement, cela terminera les fichiers en "
+"cours d'indexation. Lors du hachage de fichiers ou de répertoires "
+"volumineux, l'arrêt complet de l'opération peut prendre jusqu'à une minute."
 
 #. type: Content of: <html><body><p>
 #: help/dialog_indexing_progress.html:20
@@ -1890,9 +1947,8 @@ msgstr "Menu Hub"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_user_command.html:27
-#, fuzzy
 msgid "Hub tab (at the top of the screen) context menu"
-msgstr "Menu contextuel pour l'onglet du hub (en haut de l'écran)"
+msgstr "Menu contextuel de l'onglet Hub (en haut de l'écran)"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_user_command.html:28
@@ -1901,10 +1957,8 @@ msgstr "Menu Utilisateur"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_user_command.html:29
-#, fuzzy
 msgid "User context menu in chat and PM tab menu"
-msgstr ""
-"Menu contextuel pour l'utilisateur dans le chat ou sur son onglet de PM"
+msgstr "Menu contextuel de l'utilisateur dans le menu de l'onglet Chat et MP"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_user_command.html:30
@@ -1913,9 +1967,8 @@ msgstr "Menu Recherche"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_user_command.html:31
-#, fuzzy
 msgid "Search context menu"
-msgstr "Menu Recherche"
+msgstr "Menu contextuel de recherche"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_user_command.html:32
@@ -1924,9 +1977,8 @@ msgstr "Menu liste de fichiers"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_user_command.html:33
-#, fuzzy
 msgid "File list context menu"
-msgstr "Menu liste de fichiers"
+msgstr "Menu contextuel de la liste de fichiers"
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_user_command.html:35
@@ -1939,6 +1991,8 @@ msgid ""
 "Name as displayed in the menu (use '/' to create sub-menus, and '//' to "
 "actually write a slash)"
 msgstr ""
+"Nom tel qu'affiché dans le menu (utilisez '/' pour créer des sous-menus et "
+"'//' pour écrire une barre oblique)"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_user_command.html:39
@@ -1961,7 +2015,6 @@ msgstr "Adresse du hub"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_user_command.html:43
-#, fuzzy
 msgid ""
 "Hub address as typed when connecting. \"op\" = NMDC hubs where you are an "
 "operator, \"adc://\" = all ADC hubs, \"adc://op\" = ADC hubs where you are "
@@ -1970,10 +2023,13 @@ msgid ""
 "and the \"Chat\" or \"Private Message\" types are selected, then all hubs "
 "will match regardless of their protocol."
 msgstr ""
-"IP du hub telle qu'utilisée lors de la connexion (vide = tous les hubs NMDC, "
-"\"op\" = hubs NMDC dans lesquels vous êtes opérateur, \"adc://\" = tous les "
-"hubs ADC, \"adc://op\" = tous les hubs ADC hubs dans lesquels vous êtes "
-"opérateur, \"adcs://\" = tous les hubs qui ont <a po4a-id=0>TLS</a> activé)"
+"Adresse du hub telle que saisie lors de la connexion. \"op\" = hubs NMDC où "
+"vous êtes opérateur, \"adc://\" = tous les hubs ADC, \"adc://op\" = hubs ADC "
+"où vous êtes opérateur, \"adcs://\" = tous les <a po4a-id=0>hubs ADC "
+"sécurisés</a>. S'il le champs est vide et que le type « Raw » est "
+"sélectionné, alors ça correspondra qu'aux seuls hubs NMDC ; s'il est vide et "
+"que les types « Chat » ou « Message privé » sont sélectionnés, alors ça "
+"correspondra à tous les hubs, quel que soit leur protocole."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_user_command.html:48
@@ -1987,19 +2043,18 @@ msgstr "Destinataire du Message Privé"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_user_command.html:50
-#, fuzzy
 msgid "Send once per nick."
-msgstr "En envoyer une par pseudo"
+msgstr "Envoyez une fois par pseudo."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_user_command.html:52
-#, fuzzy
 msgid ""
 "Send only once per user from search or file lists, regardless of how many "
 "files have been selected per user."
 msgstr ""
-"Envoyer la commande une seule fois par utilisateur dans la recherche, même "
-"si vous avez sélectionné plusieurs fichiers appartenant à cet utilisateur"
+"Envoyez une seule fois par utilisateur à partir des listes de recherche ou "
+"de fichiers, quel que soit le nombre de fichiers sélectionnés par "
+"utilisateur."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_user_command.html:55
@@ -2051,13 +2106,12 @@ msgstr ""
 
 #. type: Content of: <html><body><ul><li>
 #: help/dialog_user_command.html:67
-#, fuzzy
 msgid ""
 "%[fileMN]: <a po4a-id=0>magnet link</a> to the file (search, file list "
 "contexts only)"
 msgstr ""
-"%[fileTR] : TTH du fichier, ou \"NONE\" (seulement dans les contextes de "
-"recherche, liste de fichiers)"
+"%[fileMN] : <a po4a-id=0>lien magnet</a> vers le fichier (recherche, "
+"contextes de liste de fichiers uniquement)"
 
 #. type: Content of: <html><body><ul><li>
 #: help/dialog_user_command.html:70
@@ -2068,12 +2122,11 @@ msgstr ""
 
 #. type: Content of: <html><body><ul><li>
 #: help/dialog_user_command.html:72
-#, fuzzy
 msgid ""
 "%[line:<i>caption</i>]: Opens up a dialog asking for \"<i>caption</i>\"."
 msgstr ""
-"%[line:<i>reason</i>]: Ouvre une boîte de dialogue vous demandant d'entrer "
-"la \"<i>reason</i>\""
+"%[line:<i>caption</i>] : Ouvre une boîte de dialogue demandant \"<i>caption</"
+"i>\"."
 
 #. type: Content of: <html><body><ul><li>
 #: help/dialog_user_command.html:73
@@ -4979,25 +5032,16 @@ msgstr ""
 
 #. type: Content of: <html><body><p>
 #: help/get_started.html:18
-#, fuzzy
 msgid ""
 "The newest version of DC++ should work well on any officially supported "
-"Windows client operating systems, including Windows 8.1, 10 and 11; also "
-"runs on Windows 7 as unsupported for the time being. Some older versions "
+"Windows client operating systems, including Windows 10 and 11; also runs on "
+"Windows 7 and 8.1 as unsupported for the time being. Some older versions "
 "will run even on Windows XP or Vista, but using DC++ on these old, "
 "discontinued and vulnerable operating systems is neither recommended nor "
 "supported.  As long as it downloaded from the <a po4a-id=0>official site</"
 "a>, DC++ contains no viruses or adware of any kind. DC++ is free; if you "
 "paid for it, ask for a refund!"
 msgstr ""
-"La dernière version de DC++ devrait fonctionner correctement sur tout "
-"système d'exploitation Windows officiellement supporté, ce qui inclut "
-"Windows 7 SP1, 8.x et 10. Certaines anciennes versions peuvent marcher sur "
-"Windows XP ou Vista, mais il est déconseillé et non-supporté d'utiliser DC++ "
-"sur ces anciens systèmes d'exploitation. À condition de le télécharger à "
-"partir du <a po4a-id=0>site officiel</a>, DC++ ne contient aucun virus ni "
-"publicité. DC++ est gratuit ; si vous avez eu à payer pour l'avoir, demandez "
-"un remboursement !"
 
 #. type: Content of: <html><body><h2>
 #: help/get_started.html:26
@@ -5571,7 +5615,7 @@ msgstr "Catégories de recherche"
 
 #. type: Content of: <html><body><dl><dd><ul><li><placeholder><a>
 #: help/index.html:117 help/window_main.html:57 help/window_main.html:58
-#: C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:6 help/window_main.html:227
+#: C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:6 help/window_main.html:227
 #: help/window_main.html:303 help/window_main.html:306
 msgid "Plugins"
 msgstr ""
@@ -11285,7 +11329,7 @@ msgstr "Le nom du hub."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/window_about_config.html:23 help/window_download_queue.html:47
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:1
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:1
 #: help/window_transfers.html:26
 msgid "Status"
 msgstr "État"
@@ -11369,7 +11413,7 @@ msgid "Sets the selected setting's value to the default one."
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/window_about_config.html:43 help/window_users.html:51
+#: help/window_about_config.html:43 help/window_users.html:58
 #, fuzzy
 msgid "Filters (bottom)"
 msgstr "Barre d'état (en bas)"
@@ -11387,7 +11431,7 @@ msgid "Filter"
 msgstr "Filtre"
 
 #. type: Content of: <html><body><dl><dd><p><div>
-#: C:/DCDev/dcpphg/dcplusplus/help/window_list_filter.inc:1
+#: C:/dcdev/dcpphg/dcplusplus/help/window_list_filter.inc:1
 msgid ""
 "The filter, consisting of an input box, a column selection box and a method "
 "selection box, can help filter the list on the fly based on textual "
@@ -11399,7 +11443,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><p><div>
-#: C:/DCDev/dcpphg/dcplusplus/help/window_list_filter.inc:2
+#: C:/dcdev/dcpphg/dcplusplus/help/window_list_filter.inc:2
 #: help/window_public_hubs.html:56
 #, fuzzy
 msgid "The filter input box can be focused with Alt+I."
@@ -12131,12 +12175,12 @@ msgstr ""
 "Enlève l'utilisateur de tous les fichiers dans la liste de téléchargement."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_copy.inc:2
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_copy.inc:2
 msgid "Copy"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_copy.inc:3
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_copy.inc:3
 msgid ""
 "Allows copying the content of any column to the clipboard. An &quot;All "
 "columns&quot;\r command is available as well to gather all the columns in "
@@ -12208,32 +12252,32 @@ msgid "Favorite hubs"
 msgstr "Hubs favoris"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:2
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:2
 msgid "Connection status of the hub. Possible indicators:"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:4
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:4
 msgid "Connected - Hub is connected, hub window is open."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:5
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:5
 msgid "Disconnected - Hub is disconnected, but the hub window is still open."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:6
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:6
 msgid "Empty - No window opened for the hub."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:10
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:10
 msgid "The name of the hub."
 msgstr "Le nom du hub."
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/DCDev/dcpphg/dcplusplus/help/window_hublists.inc:12
+#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:12
 msgid "The hub's description."
 msgstr "La description du hub."
 
@@ -12542,7 +12586,7 @@ msgid "View as text"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><p>
-#: C:/DCDev/dcpphg/dcplusplus/help/commands_viewastext.inc:1
+#: C:/dcdev/dcpphg/dcplusplus/help/commands_viewastext.inc:1
 msgid ""
 "This function is useful for previewing small text based info files as they "
 "may contain more information about other files in the same folder.  Note "
@@ -13091,7 +13135,7 @@ msgid "Their E-Mail address. Normally blank or false."
 msgstr "Leur adresse E-Mail. Généralement vide ou fausse."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:62 help/window_search.html:89 help/window_users.html:30
+#: help/window_hub.html:62 help/window_search.html:89 help/window_users.html:36
 msgid "CID"
 msgstr "CID"
 
@@ -13481,17 +13525,17 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:3
+#: C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:3
 msgid "\"Add\" displays a file selection dialog to install a new plugin."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:6
+#: C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:6
 msgid "\"Configure\" opens the <placeholder id=0/> configuration page."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/DCDev/dcpphg/dcplusplus/help/menu_plugins.inc:9
+#: C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:9
 msgid ""
 "Installed plugins are listed below. They can be selectively enabled or "
 "disabled. A \"Configure\" command is also available for each of them (the "
@@ -16212,7 +16256,7 @@ msgid "User list columns"
 msgstr "Icônes Utilisateur"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_users.html:18 help/window_users.html:68
+#: help/window_users.html:18 help/window_users.html:75
 #, fuzzy
 msgid "Favorite"
 msgstr "Hubs Favoris"
@@ -16247,22 +16291,58 @@ msgstr "Le pseudo de l'utilisateur connecté"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/window_users.html:24
+msgid "Client"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_users.html:25
+msgid ""
+"The name of the DC client the user is logged in with. This column is empty "
+"for offline users."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_users.html:26
+msgid "Version"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_users.html:27
+msgid ""
+"The version of the DC client the user logged in with. This column is empty "
+"for offline users."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_users.html:28
+msgid "Protocol"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_users.html:29
+msgid ""
+"The DC protocol of the connection to the hub (ADC or NMDC) where the user is "
+"logged in. This column is empty for offline users."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_users.html:30
 msgid "Hub (last seen in, if offline)"
 msgstr "Hub (dernière connexion, si déconnecté)"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:25
+#: help/window_users.html:31
 msgid "Which hub you saw this user the last time."
 msgstr "Le dernier hub dans lequel vous avez vu cet utilisateur connecté."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_users.html:26
+#: help/window_users.html:32
 #, fuzzy
 msgid "Status / Time last seen"
 msgstr "Dernière connexion"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:27
+#: help/window_users.html:33
 #, fuzzy
 msgid ""
 "For normal users this column shows the online status. For favorite users it "
@@ -16274,7 +16354,7 @@ msgstr ""
 "ce moment."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:29
+#: help/window_users.html:35
 #, fuzzy
 msgid ""
 "Brief description for the user. You can change this description by either "
@@ -16286,23 +16366,23 @@ msgstr ""
 "appuyant sur la touche Entrée."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:31
+#: help/window_users.html:37
 msgid "Client ID of the user."
 msgstr "Identifiant Client (Client ID) de l'utilisateur."
 
 #. type: Content of: <html><body><h2>
-#: help/window_users.html:34
+#: help/window_users.html:40
 #, fuzzy
 msgid "User list context menu commands"
 msgstr "Commandes utilisateur"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_users.html:36
+#: help/window_users.html:42
 msgid "Connect to hub"
 msgstr "Connexion au hub"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:37
+#: help/window_users.html:43
 msgid ""
 "This menu item shows only for favorite users. If the user is online this "
 "will select the first hub where he/she is connected. If the user is offline "
@@ -16311,42 +16391,43 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:39
+#: help/window_users.html:45
 msgid ""
 "Edit the brief description of the user (shown in the Description column)."
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/window_users.html:46
+#: help/window_users.html:52
 #, fuzzy
 msgid "Details pane (right)"
 msgstr "Fichiers (à droite)"
 
 #. type: Content of: <html><body><p>
-#: help/window_users.html:48
+#: help/window_users.html:54
 msgid ""
 "This pane shows you all the available details sent by the DC client of the "
 "selected user. The number of records shown can heavily depend on what kind "
 "of user selected, what protocol it uses, etc... For example you can get the "
 "most information from an ADC client user while the amount of available "
-"information from a hub bot is usually very small."
+"information from a hub bot is usually very small.  The content displayed in "
+"the pane is selectable and there's a right click menu function which allows "
+"you to select all the data and / or to copy the selection to the clipboard."
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_users.html:52
+#: help/window_users.html:59
 msgid ""
 "The user list can be filtered by text, online status and file transfer "
 "activity. The following options are available:"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_users.html:54
-#, fuzzy
+#: help/window_users.html:61
 msgid "Text filter"
-msgstr "Visualisateur de texte"
+msgstr "Filtre de texte"
 
 #. type: Content of: <html><body><dl><dd><p><div>
-#: help/window_users.html:59
+#: help/window_users.html:66
 #, fuzzy
 msgid ""
 "Eg writing \"foo\" in the filter input box, selecting \"Nick\" and \"Partial "
@@ -16358,46 +16439,56 @@ msgstr ""
 "utilisateurs qui ont \"foo\" dans leur pseudo."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_users.html:64
+#: help/window_users.html:71
 msgid "Online"
-msgstr ""
+msgstr "Connecté"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:66
+#: help/window_users.html:73
 msgid ""
 "If enabled the user list shows online users only, it will filter out all "
 "users who are currently offline (not connected to any hub where you are "
 "currently logged in)."
 msgstr ""
+"Si activée, la liste des utilisateurs affiche uniquement les utilisateurs en "
+"ligne, elle filtrera tous les utilisateurs actuellement hors ligne (non "
+"connectés à un hub sur lequel vous êtes actuellement connecté)."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:70
+#: help/window_users.html:77
 msgid "If enabled the user list shows only your favorite users."
 msgstr ""
+"Si activée, la liste des utilisateurs affiche uniquement vos utilisateurs "
+"favoris."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_users.html:72
-#, fuzzy
+#: help/window_users.html:79
 msgid "Pending download"
-msgstr "Garder un journal des téléchargements"
+msgstr "Téléchargement en attente"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:74
+#: help/window_users.html:81
 msgid ""
 "If enabled the user list will show those users whom you're currently "
 "downloading from."
 msgstr ""
+"Si activée, la liste des utilisateurs affichera les utilisateurs à partir "
+"desquels vous téléchargez."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_users.html:76
+#: help/window_users.html:83
 msgid "Pending upload"
 msgstr "Envoi en attente"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_users.html:78
+#: help/window_users.html:85
 msgid ""
 "If enabled the user list will show those users who are waiting for a free "
 "slot to be able to start downloading from you (functionality of the former "
 "Waiting Users window). These users have have queued one more files from you, "
 "but haven't been able to get a slot."
 msgstr ""
+"Si activée, la liste des utilisateurs affichera les utilisateurs qui "
+"attendent un slot libre pour pouvoir télécharger (fonctionnalité de "
+"l'ancienne fenêtre Utilisateurs en attente). Ces utilisateurs ont mis en "
+"file d'attente un fichier que vous avez, mais n'ont pas pu obtenir de slot."

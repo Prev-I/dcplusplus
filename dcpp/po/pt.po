@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcpp\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2022-09-18 17:19+0200\n"
+"POT-Creation-Date: 2023-10-16 14:01+0200\n"
 "PO-Revision-Date: 2012-01-16 14:30+0000\n"
 "Last-Translator: Sérgio Marques <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2018-11-11 22:49+0000\n"
-"X-Generator: Launchpad (build 18816)\n"
+"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
+"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
 
 #: dcpp\DownloadManager.cpp:359
 #, boost-format
@@ -232,7 +232,7 @@ msgid "Connection closed"
 msgstr "A ligação foi fechada"
 
 #: dcpp\BufferedSocket.cpp:169 dcpp\BufferedSocket.cpp:187
-#: dcpp\ConnectionManager.cpp:220 dcpp\Socket.cpp:388
+#: dcpp\ConnectionManager.cpp:220 dcpp\Socket.cpp:390
 msgid "Connection timeout"
 msgstr "O tempo de ligação foi excedido"
 
@@ -272,7 +272,7 @@ msgstr "A ligação foi restaurada"
 msgid "Connectivity settings are being configured; try again later"
 msgstr ""
 
-#: dcpp\Socket.cpp:339
+#: dcpp\Socket.cpp:341
 msgid "Could not open port for listening"
 msgstr "Incapaz de abrir a porta"
 
@@ -364,14 +364,14 @@ msgid "Error creating hash data file: %1%"
 msgstr "Erro ao criar o ficheiro de dados hash: %1%"
 
 #: dcpp\BZUtils.cpp:34 dcpp\BZUtils.cpp:55 dcpp\BZUtils.cpp:63
-#: dcpp\ZUtils.cpp:36 dcpp\ZUtils.cpp:72 dcpp\ZUtils.cpp:99 dcpp\ZUtils.cpp:109
+#: dcpp\ZUtils.cpp:36 dcpp\ZUtils.cpp:69 dcpp\ZUtils.cpp:93 dcpp\ZUtils.cpp:103
 msgid "Error during compression"
 msgstr "Erro durante a compressão"
 
 #: dcpp\BZUtils.cpp:75 dcpp\BZUtils.cpp:97 dcpp\BZUtils.cpp:100
 #: dcpp\CryptoManager.cpp:717 dcpp\CryptoManager.cpp:736
-#: dcpp\CryptoManager.cpp:750 dcpp\ZUtils.cpp:123 dcpp\ZUtils.cpp:148
-#: dcpp\ZUtils.cpp:162
+#: dcpp\CryptoManager.cpp:750 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
+#: dcpp\ZUtils.cpp:156
 msgid "Error during decompression"
 msgstr "Erro durante a descompressão"
 
@@ -444,7 +444,7 @@ msgid ""
 "Failed to remove port mappings from the %1% device with the %2% interface"
 msgstr "Falha ao remover o mapeamento do dispositivo %1% com a interface %2%"
 
-#: dcpp\Socket.cpp:620
+#: dcpp\Socket.cpp:622
 msgid ""
 "Failed to set up the socks server for UDP relay (check socks address and "
 "port)"
@@ -539,7 +539,7 @@ msgstr ""
 msgid "Ignore"
 msgstr "Ignorar"
 
-#: dcpp\FavoriteManager.cpp:724
+#: dcpp\FavoriteManager.cpp:734
 #, fuzzy, boost-format
 msgid "Invalid URL: %1%"
 msgstr "ativo - %1%"
@@ -584,7 +584,7 @@ msgstr ""
 "O ficheiro de destino é inválido (diretório inexistente. Verifique as "
 "definições)"
 
-#: dcpp\FavoriteManager.cpp:466
+#: dcpp\FavoriteManager.cpp:476
 msgid "Kick user(s)"
 msgstr "Expulsar utilizador(es)"
 
@@ -663,7 +663,7 @@ msgid ""
 "Public IP address detected, selecting active mode with direct connection"
 msgstr "Foi detetado um IP público. A escolher o modo ativo com ligação direta"
 
-#: dcpp\FavoriteManager.cpp:470
+#: dcpp\FavoriteManager.cpp:480
 msgid "Redirect user(s)"
 msgstr "Redirecionar utilizador(es)"
 
@@ -705,7 +705,7 @@ msgstr ""
 msgid "Shared Files"
 msgstr "Ficheiros partilhados"
 
-#: dcpp\Socket.cpp:496 dcpp\Socket.cpp:500
+#: dcpp\Socket.cpp:498 dcpp\Socket.cpp:502
 msgid "Socks server authentication failed (bad login / password?)"
 msgstr "Falha ao autenticar o servidor socks (utilizador/senha inválido(a) ?)"
 
@@ -781,16 +781,16 @@ msgid ""
 "The queued file %1% already exists in your share, removing from the queue"
 msgstr ""
 
-#: dcpp\Socket.cpp:482
+#: dcpp\Socket.cpp:484
 msgid "The socks server doesn't support login / password authentication"
 msgstr "O servidor socks não suporta autenticação"
 
-#: dcpp\Socket.cpp:395 dcpp\Socket.cpp:403 dcpp\Socket.cpp:436
-#: dcpp\Socket.cpp:440 dcpp\Socket.cpp:464 dcpp\Socket.cpp:479
+#: dcpp\Socket.cpp:397 dcpp\Socket.cpp:405 dcpp\Socket.cpp:438
+#: dcpp\Socket.cpp:442 dcpp\Socket.cpp:466 dcpp\Socket.cpp:481
 msgid "The socks server failed establish a connection"
 msgstr "Falha ao estabelecer a ligação ao servidor socks"
 
-#: dcpp\Socket.cpp:468
+#: dcpp\Socket.cpp:470
 msgid "The socks server requires authentication"
 msgstr "O servidor socks requer autenticação"
 
@@ -877,12 +877,12 @@ msgstr "Incapaz de ler os dados hash"
 msgid "Unable to send file %1%: %2%"
 msgstr "Incapaz de enviar o ficheiro %1%: %2%"
 
-#: dcpp\Socket.cpp:199
+#: dcpp\Socket.cpp:201
 #, c-format, boost-format
 msgid "Unknown error: 0x%1$x"
 msgstr "Erro desconhecido: 0x%1$x"
 
-#: dcpp\Socket.cpp:218
+#: dcpp\Socket.cpp:220
 #, c-format, boost-format
 msgid "Unknown protocol %d"
 msgstr "Protocolo desconhecido %d"

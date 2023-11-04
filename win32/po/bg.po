@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2022-09-18 17:19+0200\n"
+"POT-Creation-Date: 2023-10-16 14:01+0200\n"
 "PO-Revision-Date: 2017-08-20 16:50+0000\n"
 "Last-Translator: Hafo <hafo@abv.bg>\n"
 "Language-Team: Bulgarian <bg@li.org>\n"
@@ -16,10 +16,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2018-11-11 22:49+0000\n"
-"X-Generator: Launchpad (build 18816)\n"
+"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
+"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
 "X-Poedit-Country: BULGARIA\n"
 "X-Poedit-Language: Bulgarian\n"
+
+#: build\debug-mingw\win32\DCPlusPlus.o:2818
+msgid "<b*{6w/w/{7a)W#:"
+msgstr ""
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -34,7 +38,7 @@ msgstr "Настройки на звука"
 msgid "% transferred"
 msgstr "% прехвърлени"
 
-#: win32\MainWindow.cpp:1507
+#: win32\MainWindow.cpp:1521
 #, boost-format
 msgid ""
 "%1%\n"
@@ -81,7 +85,7 @@ msgid "%1% dropped"
 msgstr "%1% отпаднали"
 
 #: win32\PluginApiWin.cpp:70 win32\PluginApiWin.cpp:71 win32\QueueFrame.cpp:948
-#: win32\WinUtil.cpp:880 win32\FinishedFrameBase.h:460
+#: win32\WinUtil.cpp:852 win32\FinishedFrameBase.h:460
 #, boost-format
 msgid "%1% files"
 msgstr "%1% файлове"
@@ -91,7 +95,7 @@ msgstr "%1% файлове"
 msgid "%1% files/h, %2% files left"
 msgstr "%1% файлa/ч, %2% оставащи файла"
 
-#: win32\MainWindow.cpp:1190
+#: win32\MainWindow.cpp:1202
 #, boost-format
 msgid "%1% free slots of %2% total upload slots - Click to adjust"
 msgstr ""
@@ -130,7 +134,7 @@ msgstr "порт за %1%"
 msgid "%1% port cannot be the same as the %2% port"
 msgstr ""
 
-#: win32\MainWindow.cpp:874
+#: win32\MainWindow.cpp:882
 #, boost-format
 msgid "%1% recent items will be saved from now on."
 msgstr "%1% скорошни елемента ще бъдат запаметени от сега нататък."
@@ -152,26 +156,26 @@ msgid_plural "%1% users"
 msgstr[0] "%1% потребител"
 msgstr[1] "%1% потребители"
 
-#: win32\HubFrame.cpp:1287 win32\TransferView.cpp:354 win32\UsersFrame.cpp:461
+#: win32\HubFrame.cpp:1287 win32\TransferView.cpp:354 win32\UsersFrame.cpp:506
 #: win32\FinishedFrameBase.h:489
 #, boost-format
 msgid "%1% users"
 msgstr "%1% потребители"
 
-#: win32\MainWindow.cpp:1656
+#: win32\MainWindow.cpp:1670
 #, boost-format
 msgid "%1%-level %2%"
 msgstr "%1%-ниво %2%"
 
-#: win32\MainWindow.cpp:1189 win32\UserInfoBase.cpp:139
+#: win32\MainWindow.cpp:1201 win32\UserInfoBase.cpp:139
 #, boost-format
 msgid "%1%/%2%"
 msgstr "%1%/%2%"
 
-#: win32\MainWindow.cpp:919 win32\MainWindow.cpp:1205 win32\MainWindow.cpp:1209
-#: win32\MainWindow.cpp:1213 win32\MainWindow.cpp:1217
+#: win32\MainWindow.cpp:927 win32\MainWindow.cpp:1217 win32\MainWindow.cpp:1221
+#: win32\MainWindow.cpp:1225 win32\MainWindow.cpp:1229
 #: win32\TransferView.cpp:226 win32\TransferView.cpp:366
-#: win32\TransferView.cpp:451 win32\UsersFrame.cpp:72
+#: win32\TransferView.cpp:451 win32\UsersFrame.cpp:75
 #: win32\FinishedFrameBase.h:573
 #, boost-format
 msgid "%1%/s"
@@ -183,7 +187,7 @@ msgid "%1%/s, %2% left"
 msgstr "Скорост: %1%/в секунда;   Оставащ размер: %2%"
 
 #: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:115
-#: win32\UserInfoBase.cpp:140 win32\WinUtil.cpp:1738
+#: win32\UserInfoBase.cpp:140 win32\WinUtil.cpp:1710
 #, boost-format
 msgid "%1%: %2%"
 msgstr "%1%: %2%"
@@ -198,7 +202,7 @@ msgstr "&Добави"
 msgid "&Add folder"
 msgstr "&Добави папка"
 
-#: win32\WinUtil.cpp:1670 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1642 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "&Прегледай списъка с файлове"
 
@@ -221,7 +225,7 @@ msgstr "&Затвори"
 msgid "&Configure"
 msgstr "&Конфигуриране"
 
-#: win32\MainWindow.cpp:828
+#: win32\MainWindow.cpp:836
 msgid "&Configure..."
 msgstr "&Конфигуриране..."
 
@@ -238,7 +242,7 @@ msgstr "&Копирай"
 msgid "&Copy\tCtrl+C"
 msgstr "&Копирай \t Ctrl+C"
 
-#: win32\MainWindow.cpp:1806
+#: win32\MainWindow.cpp:1820
 msgid "&Customize\tDouble-click"
 msgstr "&Персонализирай\tДвойно щракване"
 
@@ -250,7 +254,7 @@ msgstr "&По подразбиране"
 msgid "&Delete\tDel"
 msgstr "&Изтрий\tDel"
 
-#: win32\UsersFrame.cpp:464
+#: win32\UsersFrame.cpp:509
 msgid "&Description"
 msgstr "&Описание"
 
@@ -263,7 +267,7 @@ msgstr "&Разкачване"
 msgid "&Download"
 msgstr "&Сваляне"
 
-#: win32\MainWindow.cpp:344
+#: win32\MainWindow.cpp:352
 msgid "&Download Queue\tCtrl+D"
 msgstr "&Опашка за сваляне\tCtrl+D"
 
@@ -271,11 +275,11 @@ msgstr "&Опашка за сваляне\tCtrl+D"
 msgid "&Edit"
 msgstr "&Редактирай"
 
-#: win32\MainWindow.cpp:339
+#: win32\MainWindow.cpp:347
 msgid "&Favorite Hubs\tCtrl+H"
 msgstr "&Любими хъбове\tCtrl+H"
 
-#: win32\MainWindow.cpp:302
+#: win32\MainWindow.cpp:310
 msgid "&File"
 msgstr "&Файл"
 
@@ -287,7 +291,7 @@ msgstr "&Търсене...\tCtrl+F"
 msgid "&Force attempt"
 msgstr "&Форсирай задачата"
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1667 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1639 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "&Извлечи списъка с файлове"
 
@@ -295,15 +299,15 @@ msgstr "&Извлечи списъка с файлове"
 msgid "&Go to directory"
 msgstr "&Отиди в директорията"
 
-#: win32\MainWindow.cpp:397
+#: win32\MainWindow.cpp:405
 msgid "&Help"
 msgstr "&Помощ"
 
-#: win32\MainWindow.cpp:1822
+#: win32\MainWindow.cpp:1836
 msgid "&Hide\tCtrl+1"
 msgstr "&Скрий\tCtrl+1"
 
-#: win32\WinUtil.cpp:1673 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1645 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr "&Сравни с опашката"
 
@@ -326,7 +330,7 @@ msgstr "&Премести/Преименувай"
 msgid "&New..."
 msgstr "&Нов..."
 
-#: win32\MainWindow.cpp:355
+#: win32\MainWindow.cpp:363
 msgid "&Notepad\tCtrl+N"
 msgstr "&Бележник\tCtrl+N"
 
@@ -344,15 +348,15 @@ msgstr "&Постави\tCtrl+V"
 msgid "&Properties"
 msgstr "&Свойства"
 
-#: win32\MainWindow.cpp:337
+#: win32\MainWindow.cpp:345
 msgid "&Public Hubs\tCtrl+P"
 msgstr "&Публични хъбове\tCtrl+P"
 
-#: win32\MainWindow.cpp:304
+#: win32\MainWindow.cpp:312
 msgid "&Quick connect...\tCtrl+Q"
 msgstr "&Бързо свързване...\tCtrl+Q"
 
-#: win32\HubFrame.cpp:1308 win32\MainWindow.cpp:308
+#: win32\HubFrame.cpp:1308 win32\MainWindow.cpp:316
 msgid "&Reconnect\tCtrl+R"
 msgstr "&Свържи отново\tCtrl+R"
 
@@ -366,7 +370,7 @@ msgstr "&Опресняване"
 #: win32\PluginPage.cpp:119 win32\PluginPage.cpp:262 win32\QueueFrame.cpp:940
 #: win32\QueueFrame.cpp:954 win32\QueueFrame.cpp:968 win32\SearchFrame.cpp:887
 #: win32\SearchTypesPage.cpp:93 win32\StringListDlg.cpp:159 win32\UCPage.cpp:75
-#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:465
+#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:510
 #: win32\FinishedFrameBase.h:466 win32\FinishedFrameBase.h:491
 msgid "&Remove"
 msgstr "&Премахни"
@@ -375,7 +379,7 @@ msgstr "&Премахни"
 msgid "&Remove file from queue"
 msgstr "&Изтрий файла от опашката"
 
-#: win32\MainWindow.cpp:351
+#: win32\MainWindow.cpp:359
 msgid "&Search\tCtrl+S"
 msgstr "&Търсене\tCtrl+S"
 
@@ -383,7 +387,7 @@ msgstr "&Търсене\tCtrl+S"
 msgid "&Search hub"
 msgstr "&Търси в хъба"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1676 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1648 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "&Изпрати лично съобщение"
 
@@ -403,11 +407,11 @@ msgstr "&Стъпка назад\tCtrl+Z"
 msgid "&Update"
 msgstr "&Обновяване"
 
-#: win32\MainWindow.cpp:341
+#: win32\MainWindow.cpp:349
 msgid "&Users\tCtrl+U"
 msgstr "&Потребители\tCtrl+U"
 
-#: win32\MainWindow.cpp:335
+#: win32\MainWindow.cpp:343
 msgid "&View"
 msgstr "&Изглед"
 
@@ -416,7 +420,7 @@ msgstr "&Изглед"
 msgid "&View as text"
 msgstr "&Виж като текст"
 
-#: win32\MainWindow.cpp:375
+#: win32\MainWindow.cpp:383
 msgid "&Window"
 msgstr "&Прозорец"
 
@@ -425,17 +429,17 @@ msgstr "&Прозорец"
 msgid "(%1%)"
 msgstr "(%1%)"
 
-#: win32\MainWindow.cpp:835
+#: win32\MainWindow.cpp:843
 msgid "(No recent item found)"
 msgstr "(Не е открит елемент)"
 
-#: win32\PrivateFrame.cpp:491
+#: win32\PrivateFrame.cpp:495
 #, fuzzy
 msgid "(User offline)"
 msgstr "Потребителят е офлайн"
 
-#: win32\HubFrame.cpp:520 win32\HubFrame.cpp:530 win32\PrivateFrame.cpp:393
-#: win32\PrivateFrame.cpp:400
+#: win32\HubFrame.cpp:520 win32\HubFrame.cpp:530 win32\PrivateFrame.cpp:397
+#: win32\PrivateFrame.cpp:404
 #, fuzzy
 msgid "*** Keyboard commands:"
 msgstr "Потребителски команди"
@@ -458,7 +462,7 @@ msgstr "-:--:--"
 msgid "<Information unavailable>"
 msgstr "<недостъпна информация>"
 
-#: win32\WinUtil.cpp:1571
+#: win32\WinUtil.cpp:1543
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -466,15 +470,15 @@ msgstr ""
 "DC++ осъществи MAGNET връзка, но тя не съдържа валиден хеш файл за употреба "
 "в Direct Connect мрежата. Няма да се предприеме никакво действие."
 
-#: win32\PrivateFrame.cpp:555
+#: win32\PrivateFrame.cpp:559
 msgid "A direct encrypted channel has been established"
 msgstr "Създаден е директен криптиран канал"
 
-#: win32\PrivateFrame.cpp:303
+#: win32\PrivateFrame.cpp:307
 msgid "A direct encrypted channel is already available"
 msgstr "Директен криптиран канал вече е на разположение"
 
-#: win32\PrivateFrame.cpp:315
+#: win32\PrivateFrame.cpp:319
 msgid ""
 "A secure ADC hub is required; this feature is not supported on NMDC hubs"
 msgstr ""
@@ -489,7 +493,11 @@ msgstr ""
 "Виртуална директория с име %1% вече съществува, желаете ли да обедините "
 "съдържанието?"
 
-#: win32\MainWindow.cpp:352 win32\MainWindow.cpp:462
+#: win32\UsersFrame.cpp:329
+msgid "ADC"
+msgstr ""
+
+#: win32\MainWindow.cpp:360 win32\MainWindow.cpp:470
 msgid "ADL Search"
 msgstr "ADL Търсене"
 
@@ -497,11 +505,11 @@ msgstr "ADL Търсене"
 msgid "ADLSearch Properties"
 msgstr "Свойства на ADL Търсенето"
 
-#: win32\AboutDlg.cpp:172 win32\MainWindow.cpp:403
+#: win32\AboutDlg.cpp:173 win32\MainWindow.cpp:411
 msgid "About DC++"
 msgstr "Относно DC++"
 
-#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:362
+#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:370
 msgid "About:config"
 msgstr ""
 
@@ -521,11 +529,11 @@ msgstr "Активен режим (Аз нямам рутер / Аз сам ко
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr "Активен режим (нека DC++ конфигурира моя рутер с NAT-PMP / UPnP)"
 
-#: win32\MainWindow.cpp:716
+#: win32\MainWindow.cpp:724
 msgid "Add"
 msgstr "Добави"
 
-#: win32\HubFrame.cpp:1305 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1679
+#: win32\HubFrame.cpp:1305 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1651
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr "Прибави Към &Любими"
@@ -555,7 +563,7 @@ msgstr "Добавяне на приставка"
 msgid "Address"
 msgstr "Адреси"
 
-#: win32\PrivateFrame.cpp:413
+#: win32\PrivateFrame.cpp:417
 msgid ""
 "Adds a user matching definition (or modifies an existing one, if possible) "
 "to ignore chat messages from the current user."
@@ -571,7 +579,7 @@ msgstr ""
 "Добавя дефиниция за \"съвпадащ потребител\" (или модифицира съществуваща, "
 "ако е възможно), за да се игнорират чат съобщенията от определен потребител."
 
-#: win32\PrivateFrame.cpp:415
+#: win32\PrivateFrame.cpp:419
 msgid ""
 "Adds a user matching definition (or modifies an existing one, if possible) "
 "to stop ignoring chat messages from the current user."
@@ -597,11 +605,11 @@ msgstr ""
 "Добавя текущия хъб (заедно с вашия псевдоним и парола, ако се използва) към "
 "списъка на любимите хъбове."
 
-#: win32\PrivateFrame.cpp:411
+#: win32\PrivateFrame.cpp:415
 msgid "Adds the current user to the list of Favorite Users."
 msgstr "Добавя текущия потребител към списъка с любими потребители."
 
-#: win32\PrivateFrame.cpp:406
+#: win32\PrivateFrame.cpp:410
 msgid "Adds the current user's list to the Download Queue."
 msgstr ""
 "Добавя текущия потребителски файлов списък в опашката от файлове за сваляне."
@@ -616,7 +624,7 @@ msgstr ""
 msgid "Advanced"
 msgstr "Разширени"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1634
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1606
 msgid "All"
 msgstr "Всички"
 
@@ -625,11 +633,11 @@ msgstr "Всички"
 msgid "All %1% users offline"
 msgstr "Всички %1% потребители са извън линия"
 
-#: win32\WinUtil.cpp:1732
+#: win32\WinUtil.cpp:1704
 msgid "All columns"
 msgstr "Всички колони"
 
-#: win32\WinUtil.cpp:883 win32\WinUtil.cpp:890
+#: win32\WinUtil.cpp:855 win32\WinUtil.cpp:862
 msgid "All files"
 msgstr "Всички файлове"
 
@@ -666,7 +674,7 @@ msgstr "Друга група с име \"%1%\" вече съществува"
 msgid "Any"
 msgstr "Което и де е"
 
-#: win32\WinUtil.cpp:1595
+#: win32\WinUtil.cpp:1567
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr ""
 
@@ -674,11 +682,11 @@ msgstr ""
 msgid "Appearance"
 msgstr "Изглед"
 
-#: win32\UsersFrame.cpp:96
+#: win32\UsersFrame.cpp:99
 msgid "Application"
 msgstr "Програма"
 
-#: win32\UsersFrame.cpp:95
+#: win32\UsersFrame.cpp:98
 msgid "Application version"
 msgstr "Версия на програмата"
 
@@ -778,7 +786,7 @@ msgstr "Автоматично търси алтернативни източн�
 msgid "Average: %1%"
 msgstr "Средно: %1%"
 
-#: win32\UsersFrame.cpp:78
+#: win32\UsersFrame.cpp:81
 msgid "Away"
 msgstr "Отсъстващ"
 
@@ -790,11 +798,11 @@ msgstr "Съобщение при отсъствие (празно = без съ
 msgid "Away mode"
 msgstr "Режим \"Отсъстващ\""
 
-#: win32\WinUtil.cpp:666 win32\WinUtil.cpp:675
+#: win32\WinUtil.cpp:638 win32\WinUtil.cpp:647
 msgid "Away mode off"
 msgstr "Режим \"Отсъстващ\" е изключен"
 
-#: win32\WinUtil.cpp:671
+#: win32\WinUtil.cpp:643
 #, boost-format
 msgid "Away mode on: %1%"
 msgstr "Режим \"Отсъстващ\" е включен: %1%"
@@ -842,11 +850,11 @@ msgstr "По-малки от: (максимален размер)"
 msgid "Bind Address"
 msgstr "Привържи адреса"
 
-#: win32\MainWindow.cpp:416
+#: win32\MainWindow.cpp:424
 msgid "Blog"
 msgstr "Блог"
 
-#: win32\UserInfoBase.cpp:121
+#: win32\UserInfoBase.cpp:121 win32\UsersFrame.cpp:327 win32\UsersFrame.cpp:328
 msgid "Bot"
 msgstr "Бот"
 
@@ -868,7 +876,7 @@ msgstr "Стил \"бутон\""
 
 #: win32\HubFrame.cpp:66 win32\SearchFrame.cpp:61 win32\UserInfoBase.cpp:143
 #: win32\UserMatchDlg.cpp:222 win32\UserMatchPage.cpp:215
-#: win32\UsersFrame.cpp:58 win32\UsersFrame.cpp:97
+#: win32\UsersFrame.cpp:61 win32\UsersFrame.cpp:100
 msgid "CID"
 msgstr "CID"
 
@@ -880,11 +888,11 @@ msgstr "CRC-проверка"
 msgid "CRC32 inconsistency (SFV-Check)"
 msgstr "CRC32 грешка (SFV-Проверка)"
 
-#: win32\PublicHubsFrame.cpp:495
+#: win32\PublicHubsFrame.cpp:501
 msgid "Cached hub list is corrupted or unsupported"
 msgstr "Кешираният списък с хъбове е повреден или не се поддържа"
 
-#: win32\WinUtil.cpp:1155
+#: win32\WinUtil.cpp:1127
 msgid "Cancel"
 msgstr "Отказ"
 
@@ -896,7 +904,7 @@ msgstr "Не може да се активира приставката:"
 msgid "Cannot install the plugin:"
 msgstr "Не може да се инсталира приставката:"
 
-#: win32\PrivateFrame.cpp:319
+#: win32\PrivateFrame.cpp:323
 #, boost-format
 msgid "Cannot start the direct encrypted channel: %1%"
 msgstr "Не може да се стартира директен криптиран канал %1%"
@@ -905,7 +913,7 @@ msgstr "Не може да се стартира директен криптир
 msgid "Certificate generation"
 msgstr ""
 
-#: win32\MainWindow.cpp:402
+#: win32\MainWindow.cpp:410
 msgid "Change Log"
 msgstr "Списък с промените"
 
@@ -938,7 +946,7 @@ msgstr ""
 msgid "Clear search box after each search"
 msgstr "Изчисти полето за търсене след всяко търсене"
 
-#: win32\WinUtil.cpp:574
+#: win32\WinUtil.cpp:549
 msgid ""
 "Clears the current window of all text. Optionally, you can specify how many "
 "of the latest (most recent) lines should be kept."
@@ -954,7 +962,11 @@ msgstr "Щракнете и плъзнете, за да преоразмерит
 msgid "Clickable chat links (disable on Wine)"
 msgstr ""
 
-#: win32\UsersFrame.cpp:100
+#: win32\UsersFrame.cpp:55
+msgid "Client"
+msgstr ""
+
+#: win32\UsersFrame.cpp:103
 msgid "Client type"
 msgstr "Тип клиент"
 
@@ -962,39 +974,39 @@ msgstr "Тип клиент"
 msgid "Close"
 msgstr "Затвори"
 
-#: win32\MainWindow.cpp:386
+#: win32\MainWindow.cpp:394
 msgid "Close all PM windows"
 msgstr "Затвори всички прозорци с лични съобщения"
 
-#: win32\MainWindow.cpp:390
+#: win32\MainWindow.cpp:398
 msgid "Close all file list windows"
 msgstr "Затвори прозорците с файлови списъци"
 
-#: win32\MainWindow.cpp:380
+#: win32\MainWindow.cpp:388
 msgid "Close all hubs"
 msgstr "Затвори всички хъбове"
 
-#: win32\MainWindow.cpp:382 win32\MainWindow.cpp:1772
+#: win32\MainWindow.cpp:390 win32\MainWindow.cpp:1786
 msgid "Close all hubs of a favorite group"
 msgstr "Затвори хъбовете от любима група"
 
-#: win32\MainWindow.cpp:387
+#: win32\MainWindow.cpp:395
 msgid "Close all offline PM windows"
 msgstr "Затвори прозорците с офлайн лични съобщения"
 
-#: win32\MainWindow.cpp:393
+#: win32\MainWindow.cpp:401
 msgid "Close all search windows"
 msgstr "Затвори всички прозорци с търсения"
 
-#: win32\MainWindow.cpp:381
+#: win32\MainWindow.cpp:389
 msgid "Close disconnected hubs"
 msgstr "Затвори изключените хъбове"
 
-#: win32\MainWindow.cpp:383 win32\MainWindow.cpp:1772
+#: win32\MainWindow.cpp:391 win32\MainWindow.cpp:1786
 msgid "Close hubs not in a favorite group"
 msgstr "Затвори хъбовете, които не са от любима група"
 
-#: win32\WinUtil.cpp:588
+#: win32\WinUtil.cpp:563
 #, fuzzy
 msgid "Closes the current window."
 msgstr "Затвори всички прозорци с лични съобщения"
@@ -1007,15 +1019,15 @@ msgstr "Команда"
 msgid "Command Type"
 msgstr "Тип команда"
 
-#: win32\PrivateFrame.cpp:486
+#: win32\PrivateFrame.cpp:490
 msgid "Communication channel"
 msgstr "Комуникационен канал"
 
-#: win32\AboutDlg.cpp:117
+#: win32\AboutDlg.cpp:118
 msgid "Compiler"
 msgstr "Компилатор"
 
-#: win32\MainWindow.cpp:717 win32\MainWindow.cpp:735
+#: win32\MainWindow.cpp:725 win32\MainWindow.cpp:743
 msgid "Configure"
 msgstr "Настройки"
 
@@ -1065,15 +1077,15 @@ msgstr "Потвърди затварянето на хъба"
 msgid "Confirm item removal in download queue"
 msgstr "Потвърди премахването на обект от опашката за сваляне"
 
-#: win32\MainWindow.cpp:305
+#: win32\MainWindow.cpp:313
 msgid "Connect to a favorite hub &group...\tCtrl+G"
 msgstr "Свържи хъбовете от &групата с любими...\tCtrl+G"
 
-#: win32\MainWindow.cpp:969
+#: win32\MainWindow.cpp:981
 msgid "Connect to a favorite hub group"
 msgstr "Свържи хъбовете от групата с любими"
 
-#: win32\MainWindow.cpp:807
+#: win32\MainWindow.cpp:815
 msgid "Connect to all hubs in this group"
 msgstr "Свържи се към всички хъбове в тази група"
 
@@ -1081,7 +1093,7 @@ msgstr "Свържи се към всички хъбове в тази груп�
 msgid "Connect to hub"
 msgstr "Свързване с Хъб"
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1772
 msgid "Connected"
 msgstr "Свързан"
 
@@ -1095,7 +1107,7 @@ msgid "Connecting to %1%..."
 msgstr "Свързване към %1%..."
 
 #: win32\HubFrame.cpp:62 win32\SearchFrame.cpp:56 win32\UserInfoBase.cpp:130
-#: win32\UsersFrame.cpp:99
+#: win32\UsersFrame.cpp:102
 msgid "Connection"
 msgstr "Връзка"
 
@@ -1107,11 +1119,11 @@ msgstr "Свързване"
 msgid "Context"
 msgstr "Контекстно меню"
 
-#: win32\MainWindow.cpp:415
+#: win32\MainWindow.cpp:423
 msgid "Contribute"
 msgstr ""
 
-#: win32\WinUtil.cpp:1714
+#: win32\WinUtil.cpp:1686
 msgid "Copy"
 msgstr "Копирай"
 
@@ -1133,7 +1145,7 @@ msgstr "Копирай &Адреса към клипборда"
 msgid "Copy address with &keyprint to clipboard"
 msgstr "Копирай &Адреса към клипборда"
 
-#: win32\WinUtil.cpp:833
+#: win32\WinUtil.cpp:805
 msgid "Copy magnet link to clipboard"
 msgstr "Копирай Magnet-хипервръзката в клипборда..."
 
@@ -1162,7 +1174,7 @@ msgstr "Създаване на индекс с файловете..."
 msgid "Cu&t\tCtrl+X"
 msgstr "&Изрежи\tCtrl+X"
 
-#: win32\PrivateFrame.cpp:163
+#: win32\PrivateFrame.cpp:167
 msgid "Current communication channel - click to change"
 msgstr "Текущ комуникационен канал - кликнете за да промените"
 
@@ -1187,21 +1199,21 @@ msgstr "Потребителски шрифт"
 msgid "Custom text color"
 msgstr "Потребителски цвят на текста"
 
-#: win32\MainWindow.cpp:928
+#: win32\MainWindow.cpp:936
 msgid "Custom..."
 msgstr "Потребителски..."
 
-#: win32\MainWindow.cpp:1198
+#: win32\MainWindow.cpp:1210
 #, boost-format
 msgid "D: %1%"
 msgstr "Общ размер на входящия трафик: %1%"
 
-#: win32\MainWindow.cpp:1206
+#: win32\MainWindow.cpp:1218
 #, boost-format
 msgid "D: %1%/s (%2%)"
 msgstr "Скорост на сваляне: %1%/s (%2%)"
 
-#: win32\MainWindow.cpp:1969
+#: win32\MainWindow.cpp:1983
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
@@ -1210,11 +1222,11 @@ msgstr ""
 "D: %1%/s (%2%)\r\n"
 "U: %3%/s (%4%)"
 
-#: win32\MainWindow.cpp:417
+#: win32\MainWindow.cpp:425
 msgid "DC Network Foundation community"
 msgstr ""
 
-#: win32\MainWindow.cpp:754
+#: win32\MainWindow.cpp:762
 #, boost-format
 msgid "DC++ - %1%"
 msgstr "DC++ - %1%"
@@ -1234,7 +1246,7 @@ msgstr "Сложи приоритет"
 
 #: win32\AppearancePage.cpp:141 win32\AppearancePage.cpp:174
 #: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
-#: win32\WinUtil.cpp:1199 win32\ACFrame.h:140
+#: win32\WinUtil.cpp:1171 win32\ACFrame.h:140
 msgid "Default"
 msgstr "По подразбиране"
 
@@ -1254,7 +1266,7 @@ msgstr "Тема по подразбиране"
 #: win32\FavHubProperties.cpp:131 win32\FavHubsFrame.cpp:50
 #: win32\GeneralPage.cpp:59 win32\HubFrame.cpp:60 win32\HubFrame.cpp:440
 #: win32\PublicHubsFrame.cpp:45 win32\UserInfoBase.cpp:128
-#: win32\UsersFrame.cpp:57 win32\UsersFrame.cpp:79 win32\UsersFrame.cpp:427
+#: win32\UsersFrame.cpp:60 win32\UsersFrame.cpp:82 win32\UsersFrame.cpp:472
 msgid "Description"
 msgstr "Описание"
 
@@ -1278,7 +1290,7 @@ msgstr "Регистър на откритите"
 msgid "Direct connection"
 msgstr "Директна връзка"
 
-#: win32\PrivateFrame.cpp:296
+#: win32\PrivateFrame.cpp:300
 msgid "Direct encrypted channel"
 msgstr "Директен криптиран канал"
 
@@ -1300,7 +1312,7 @@ msgstr "Папка"
 msgid "Directory or directory name already exists"
 msgstr "Вече съществуват споделени данни с такова име!"
 
-#: win32\MainWindow.cpp:732 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
+#: win32\MainWindow.cpp:740 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
 msgid "Disable"
 msgstr "Изключи"
 
@@ -1309,24 +1321,24 @@ msgstr "Изключи"
 msgid "Disable connectivity"
 msgstr "Свързване"
 
-#: win32\MainWindow.cpp:919
+#: win32\MainWindow.cpp:927
 msgid "Disabled"
 msgstr "Изключено"
 
-#: win32\PrivateFrame.cpp:510
+#: win32\PrivateFrame.cpp:514
 msgid "Disconnect the direct encrypted channel"
 msgstr "Изключи директния криптиран канал"
 
-#: win32\WinUtil.cpp:1805
+#: win32\WinUtil.cpp:1777
 #, fuzzy
 msgid "Disconnected"
 msgstr "&Разкачване"
 
-#: win32\PrivateFrame.cpp:330
+#: win32\PrivateFrame.cpp:334
 msgid "Disconnecting the direct encrypted channel..."
 msgstr "Изключване на директен криптиран канал ..."
 
-#: win32\MainWindow.cpp:411
+#: win32\MainWindow.cpp:419
 msgid "Discussion forum"
 msgstr "Дискусионен форум"
 
@@ -1338,7 +1350,7 @@ msgstr "Показвай в изскачащия балон"
 msgid "Display the balloon only when DC++ is in the background"
 msgstr "Покажи балона само когато DC ++ е на заден план"
 
-#: win32\WinUtil.cpp:583
+#: win32\WinUtil.cpp:558
 msgid ""
 "Displays available commands. (The ones listed on this page.) Optionally, you "
 "can specify \"brief\" to have a brief listing."
@@ -1372,7 +1384,7 @@ msgstr ""
 msgid "Do you really want to delete this search type?"
 msgstr "Найстина ли желаете да изтриете този вид търсене?"
 
-#: win32\WinUtil.cpp:1597
+#: win32\WinUtil.cpp:1569
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 
@@ -1408,7 +1420,7 @@ msgstr "Не премахвай източника при автоматично
 msgid "Don't send the away message to bots"
 msgstr "Не изпращай съобщение \"отсъстващ\" на ботове"
 
-#: win32\MainWindow.cpp:414
+#: win32\MainWindow.cpp:422
 msgid "Donate (paypal)"
 msgstr "Дарение (чрез paypal)"
 
@@ -1428,16 +1440,20 @@ msgstr "Свали & в"
 msgid "Download Matches"
 msgstr "Сваляй намереното"
 
-#: win32\MainWindow.cpp:454 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
+#: win32\MainWindow.cpp:462 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
 msgid "Download Queue"
 msgstr "Опашка от файлове за сваляне"
 
-#: win32\PublicHubsFrame.cpp:482
+#: win32\PublicHubsFrame.cpp:495
+msgid "Download failed"
+msgstr ""
+
+#: win32\PublicHubsFrame.cpp:487
 #, boost-format
 msgid "Download failed: %1%"
 msgstr "Свалянето провалено: %1%"
 
-#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:91
+#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:92
 msgid "Download finished"
 msgstr "Изтеглянето приключи"
 
@@ -1445,29 +1461,29 @@ msgstr "Изтеглянето приключи"
 msgid "Download full list"
 msgstr "Изтеглете пълния списък"
 
-#: win32\MainWindow.cpp:895 win32\MainWindow.cpp:1950
+#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1964
 msgid "Download limit"
 msgstr "Ограничение за Download"
 
-#: win32\WinUtil.cpp:714
+#: win32\WinUtil.cpp:686
 msgid "Download limit disabled"
 msgstr "Лимитът за сваляне е деактивиран"
 
-#: win32\WinUtil.cpp:714
+#: win32\WinUtil.cpp:686
 #, boost-format
 msgid "Download limit set to %1% KiB/s"
 msgstr "Ограничението за Download е настроено на %1% KiB/s"
 
-#: win32\MainWindow.cpp:1214
+#: win32\MainWindow.cpp:1226
 #, boost-format
 msgid "Download limit: %1%/s - Click to adjust"
 msgstr "Ограничение за Download: %1%/s - Щракни за настройка"
 
-#: win32\WinUtil.cpp:651
+#: win32\WinUtil.cpp:623
 msgid "Download slots set"
 msgstr "Даунлоуд слотовете са зададени"
 
-#: win32\UsersFrame.cpp:84
+#: win32\UsersFrame.cpp:87
 msgid "Download speed"
 msgstr "Скорост на Download"
 
@@ -1487,7 +1503,7 @@ msgstr "Свали цялата папка в..."
 msgid "Downloaded"
 msgstr "Свалено"
 
-#: win32\PublicHubsFrame.cpp:497
+#: win32\PublicHubsFrame.cpp:503
 #, boost-format
 msgid "Downloaded hub list is corrupted or unsupported (%1%)"
 msgstr "Списъкът със свалените хъбове е повреден или не се поддържа (%1%)"
@@ -1514,16 +1530,16 @@ msgstr "Сваляне на списъка..."
 msgid "Downloading public hub list..."
 msgstr "Сваляне на списък с публични хъбове..."
 
-#: win32\PublicHubsFrame.cpp:478
+#: win32\PublicHubsFrame.cpp:483
 #, boost-format
 msgid "Downloading public hub list... (%1%)"
 msgstr "Сваляне на списък с публични хъбове ...(%1%)"
 
-#: win32\AboutDlg.cpp:163
+#: win32\AboutDlg.cpp:164
 msgid "Downloading..."
 msgstr "Сваляне..."
 
-#: win32\MainWindow.cpp:408 win32\SettingsDialog.cpp:166
+#: win32\MainWindow.cpp:416 win32\SettingsDialog.cpp:166
 #: win32\StylesPage.cpp:164
 msgid "Downloads"
 msgstr "Сваляния"
@@ -1536,11 +1552,11 @@ msgstr "Все още има задачи за сваляне, моля спре
 msgid "Drop sources below"
 msgstr "Прекъсни под"
 
-#: win32\MainWindow.cpp:331
+#: win32\MainWindow.cpp:339
 msgid "E&xit\tAlt+F4"
 msgstr "&Изход\tAlt+F4"
 
-#: win32\HubFrame.cpp:65 win32\UsersFrame.cpp:80
+#: win32\HubFrame.cpp:65 win32\UsersFrame.cpp:83
 msgid "E-Mail"
 msgstr "И-Мейл"
 
@@ -1565,7 +1581,7 @@ msgstr "Електронна поща"
 msgid "Empty hub address specified"
 msgstr ""
 
-#: win32\MainWindow.cpp:731 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
+#: win32\MainWindow.cpp:739 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
 msgid "Enable"
 msgstr "Включи"
 
@@ -1631,25 +1647,25 @@ msgstr "Проблем при генериане на сертификата."
 msgid "Error loading the notepad file: %1%"
 msgstr "Грешка при зареждане на бележниковия файл: %1%"
 
-#: win32\AboutDlg.cpp:208
+#: win32\AboutDlg.cpp:209
 msgid "Error processing version information"
 msgstr "Грешка при обработка на информацията с версия"
 
-#: win32\WinUtil.cpp:1478
+#: win32\WinUtil.cpp:1450
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1488
+#: win32\WinUtil.cpp:1460
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1420
+#: win32\WinUtil.cpp:1392
 #, fuzzy, boost-format
 msgid "Error registering the %1% handler"
 msgstr "Грешка при регистриране на %1%:// манипулатор на връзката"
 
-#: win32\WinUtil.cpp:1523
+#: win32\WinUtil.cpp:1495
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1658,7 +1674,7 @@ msgstr ""
 msgid "Errors"
 msgstr "Грешки"
 
-#: win32\PrivateFrame.cpp:324
+#: win32\PrivateFrame.cpp:328
 msgid "Establishing a direct encrypted channel..."
 msgstr "Създаване на директен криптиран канал ..."
 
@@ -1666,7 +1682,7 @@ msgstr "Създаване на директен криптиран канал .
 msgid "Event"
 msgstr "Събитие"
 
-#: win32\AboutDlg.cpp:104
+#: win32\AboutDlg.cpp:105
 msgid ""
 "Ex-main project contributors: Todd Pederzani, poy\n"
 "Ex-codeveloper: Per Lindén\n"
@@ -1676,7 +1692,7 @@ msgid ""
 "DC++ is licenced under GPL."
 msgstr ""
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1194
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
 msgid "Exact match"
 msgstr "Пълно съвпадение"
 
@@ -1689,7 +1705,7 @@ msgstr "Точна големина"
 msgid "Example hub tab"
 msgstr "Примерна секция на център"
 
-#: win32\MainWindow.cpp:1953
+#: win32\MainWindow.cpp:1967
 msgid "Exit"
 msgstr "Изход"
 
@@ -1728,7 +1744,7 @@ msgstr "Външно IP/WAN IP"
 msgid "External / WAN IP address"
 msgstr "Външно IP/WAN IP"
 
-#: win32\WinUtil.cpp:1598
+#: win32\WinUtil.cpp:1570
 msgid "External protocol request"
 msgstr ""
 
@@ -1744,7 +1760,7 @@ msgstr ""
 "Не може да се създаде нов прозорец за ЛС; проверете стойността за\"Максимум "
 "прозорци за ЛС\" в Настройки > Само за експерти"
 
-#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:186
+#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:202
 msgid "Favorite"
 msgstr "Любими"
 
@@ -1752,7 +1768,7 @@ msgstr "Любими"
 msgid "Favorite Hub Properties"
 msgstr "Свойства на любим хъб"
 
-#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:449
+#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:457
 msgid "Favorite Hubs"
 msgstr "Любими Хъбове"
 
@@ -1777,11 +1793,11 @@ msgstr "Хъбът е премахнат от списъка с любими х�
 msgid "Favorite name"
 msgstr "Име на любимата папка"
 
-#: win32\PrivateFrame.cpp:377
+#: win32\PrivateFrame.cpp:381
 msgid "Favorite user added"
 msgstr "Добавен към \"Любими Потребители\""
 
-#: win32\WinUtil.cpp:449
+#: win32\WinUtil.cpp:450
 #, boost-format
 msgid "Favorite users (added by %1%)"
 msgstr "Любими потребители (добавено от %1%)"
@@ -1790,11 +1806,11 @@ msgstr "Любими потребители (добавено от %1%)"
 msgid "Favorites"
 msgstr "Любими"
 
-#: win32\UsersFrame.cpp:94
+#: win32\UsersFrame.cpp:97
 msgid "Features"
 msgstr "Характеристики"
 
-#: win32\MainWindow.cpp:1522 win32\MainWindow.cpp:1533
+#: win32\MainWindow.cpp:1536 win32\MainWindow.cpp:1547
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 
@@ -1811,7 +1827,7 @@ msgstr "Файл (хеш)"
 msgid "File List"
 msgstr "Списък с файлове"
 
-#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:890
+#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:862
 msgid "File Lists"
 msgstr "Файлови списъци"
 
@@ -1827,7 +1843,7 @@ msgstr "Файлови разширения"
 msgid "File is already finished"
 msgstr "Файлът вече е свален"
 
-#: win32\WinUtil.cpp:92
+#: win32\WinUtil.cpp:93
 msgid "File list downloaded"
 msgstr "Списъкът с файлове е изтеглен"
 
@@ -1856,11 +1872,11 @@ msgid "Filelist Menu"
 msgstr "във файлов списък"
 
 #: win32\ADLSProperties.cpp:75 win32\LogPage.cpp:94 win32\QueueFrame.cpp:51
-#: win32\UsersFrame.cpp:417 win32\FinishedFrameBase.h:727
+#: win32\FinishedFrameBase.h:727
 msgid "Filename"
 msgstr "Име на файл"
 
-#: win32\MagnetDlg.cpp:91
+#: win32\MagnetDlg.cpp:91 win32\UsersFrame.cpp:461
 msgid "Filename:"
 msgstr "Име на файла:"
 
@@ -1899,11 +1915,11 @@ msgstr "Филтриране"
 msgid "Filter spam messages"
 msgstr "Филтрирай спам съобщенията"
 
-#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:162
+#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:178
 msgid "Filter users"
 msgstr "Филтриране на потребители"
 
-#: win32\UsersFrame.cpp:157
+#: win32\UsersFrame.cpp:173
 msgid "Filter:"
 msgstr "Филтър:"
 
@@ -1935,13 +1951,13 @@ msgstr "Предишно търсене"
 msgid "Finished"
 msgstr "Завършено"
 
-#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:346
-#: win32\MainWindow.cpp:456 win32\TabsPage.cpp:42
+#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:354
+#: win32\MainWindow.cpp:464 win32\TabsPage.cpp:42
 msgid "Finished Downloads"
 msgstr "Завършени сваляния"
 
-#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:348
-#: win32\MainWindow.cpp:458 win32\TabsPage.cpp:43
+#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:356
+#: win32\MainWindow.cpp:466 win32\TabsPage.cpp:43
 msgid "Finished Uploads"
 msgstr "Завършени качвания"
 
@@ -1957,11 +1973,11 @@ msgstr "Формат"
 msgid "Forward"
 msgstr "Напред"
 
-#: win32\UsersFrame.cpp:86
+#: win32\UsersFrame.cpp:89
 msgid "Free slots"
 msgstr "Свободни слотове"
 
-#: win32\MainWindow.cpp:409
+#: win32\MainWindow.cpp:417
 msgid "Frequently asked questions"
 msgstr "Често задавани въпроси"
 
@@ -1981,10 +1997,6 @@ msgstr "GB"
 msgid "General"
 msgstr "Общ"
 
-#: win32\UsersFrame.cpp:374
-msgid "General information"
-msgstr "Обща информация"
-
 #: win32\CertificatesPage.cpp:97
 msgid "Generate certificates"
 msgstr "Генерираи сертификат"
@@ -1994,11 +2006,11 @@ msgstr "Генерираи сертификат"
 msgid "Generated by %1%"
 msgstr "Генериран от %1%"
 
-#: win32\MainWindow.cpp:324
+#: win32\MainWindow.cpp:332
 msgid "GeoIP database update"
 msgstr "Актуализация на GeoIP база данни"
 
-#: win32\MainWindow.cpp:400
+#: win32\MainWindow.cpp:408
 msgid "Get started"
 msgstr "Нека да започваме"
 
@@ -2011,11 +2023,11 @@ msgstr "ГБ"
 msgid "Global application style"
 msgstr "Общ стил на програмата"
 
-#: win32\WinUtil.cpp:1682 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1654 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr "Дай допълнителен слот"
 
-#: win32\PrivateFrame.cpp:408
+#: win32\PrivateFrame.cpp:412
 msgid ""
 "Grants the remote user a slot. Once they connect, or if they don't connect "
 "in 10 minutes, the granted slot is removed."
@@ -2023,7 +2035,7 @@ msgstr ""
 "Дава се допълнителен слот за отдалечения потребител. След като той се свърже "
 "или ако не се свърже до 10 минути, предоставеният слот се премахва."
 
-#: win32\AboutDlg.cpp:140
+#: win32\AboutDlg.cpp:141
 msgid "Greetz and Contributors"
 msgstr "Greetz и Автори"
 
@@ -2059,15 +2071,15 @@ msgstr "HTTP Прокси (само за списък с хъбове)"
 msgid "Height of the message editing box"
 msgstr "Височина на прозореца на съобщения за редактиране"
 
-#: win32\WinUtil.cpp:1167
+#: win32\WinUtil.cpp:1139
 msgid "Help"
 msgstr "Помощ"
 
-#: win32\MainWindow.cpp:399
+#: win32\MainWindow.cpp:407
 msgid "Help &Contents\tF1"
 msgstr "Помощ и Съдържание\tF1"
 
-#: win32\MainWindow.cpp:410
+#: win32\MainWindow.cpp:418
 msgid "Help center"
 msgstr "Помощен център"
 
@@ -2099,7 +2111,7 @@ msgstr "Най-голям приоритет"
 msgid "Highlighted tab"
 msgstr "Маркирана секция"
 
-#: win32\WinUtil.cpp:585
+#: win32\WinUtil.cpp:560
 msgid ""
 "Highlights the last occourrence of the specified search string in the chat "
 "window."
@@ -2113,7 +2125,7 @@ msgstr "История"
 msgid "Hits"
 msgstr "Резултати"
 
-#: win32\MainWindow.cpp:407
+#: win32\MainWindow.cpp:415
 msgid "Homepage"
 msgstr "Начална страница"
 
@@ -2143,7 +2155,7 @@ msgstr "Адрес на хъба (виж помощника за употреб�
 msgid "Hub address cannot be empty"
 msgstr "Хъб адреса неможе да е празен"
 
-#: win32\MainWindow.cpp:958
+#: win32\MainWindow.cpp:970
 msgid "Hub address or Magnet link"
 msgstr "Адрес на хъб или Magnet връзка"
 
@@ -2151,7 +2163,7 @@ msgstr "Адрес на хъб или Magnet връзка"
 msgid "Hub already exists as a favorite"
 msgstr "Хъбът вече е добавен към \"Любими Хъбове\"!"
 
-#: win32\PublicHubsFrame.cpp:486
+#: win32\PublicHubsFrame.cpp:491
 #, fuzzy, boost-format
 msgid "Hub list downloaded (%1%)"
 msgstr "Списъкът с хъбове е свален%1% (%2%)"
@@ -2164,7 +2176,7 @@ msgstr "Хъбът е офлайн"
 msgid "Hub operator"
 msgstr "Оператор на центъра"
 
-#: win32\UsersFrame.cpp:55
+#: win32\UsersFrame.cpp:58
 msgid "Hub(s)"
 msgstr "Хъб"
 
@@ -2176,15 +2188,15 @@ msgstr "Хъб-Листа"
 msgid "Hubs"
 msgstr "Хъбове"
 
-#: win32\UsersFrame.cpp:87
+#: win32\UsersFrame.cpp:90
 msgid "Hubs (normal)"
 msgstr "Хъбове (нормални)"
 
-#: win32\UsersFrame.cpp:89
+#: win32\UsersFrame.cpp:92
 msgid "Hubs (op)"
 msgstr "Хубове (оператор)"
 
-#: win32\UsersFrame.cpp:88
+#: win32\UsersFrame.cpp:91
 msgid "Hubs (registered)"
 msgstr "Хъбове (регистрирани)"
 
@@ -2197,7 +2209,7 @@ msgstr "Само където съм оператор"
 msgid "Hubs with secure transfers"
 msgstr ""
 
-#: win32\MainWindow.cpp:1185 win32\PublicHubsFrame.cpp:260
+#: win32\MainWindow.cpp:1197 win32\PublicHubsFrame.cpp:260
 #: win32\UserInfoBase.cpp:105
 #, boost-format
 msgid "Hubs: %1%"
@@ -2214,15 +2226,15 @@ msgstr "Хъбове: %1% / %2%"
 msgid "IP"
 msgstr "(АйПи) IP"
 
-#: win32\UsersFrame.cpp:90
+#: win32\UsersFrame.cpp:93
 msgid "IP (v4)"
 msgstr "IP (v4)"
 
-#: win32\UsersFrame.cpp:91
+#: win32\UsersFrame.cpp:94
 msgid "IP (v6)"
 msgstr "IP (v6)"
 
-#: win32\MainWindow.cpp:1650
+#: win32\MainWindow.cpp:1664
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2259,7 +2271,7 @@ msgstr "Идентификация (оставете празно за подр�
 msgid "Idle"
 msgstr "Свободен"
 
-#: win32\WinUtil.cpp:582
+#: win32\WinUtil.cpp:557
 msgid ""
 "If no parameter is specified, it launches the log for the hub or private "
 "chat with the associated application in Windows. If one of the parameters is "
@@ -2301,7 +2313,7 @@ msgstr "Режим: Отсъстващ"
 msgid "Increase priority"
 msgstr "Сложи приоритет"
 
-#: win32\MainWindow.cpp:366
+#: win32\MainWindow.cpp:374
 msgid "Indexing progress"
 msgstr "Прогрес на индексирането"
 
@@ -2327,7 +2339,7 @@ msgstr "Проверка на цялостта: %1% (%2%)"
 msgid "Invalid extension: %1%"
 msgstr "Невалидно разширение: %1%"
 
-#: win32\MainWindow.cpp:1394
+#: win32\MainWindow.cpp:1408
 msgid "Invalid file list name"
 msgstr "Невалидно име на списъка с файлове."
 
@@ -2335,11 +2347,11 @@ msgstr "Невалидно име на списъка с файлове."
 msgid "Invalid input value for TTH search"
 msgstr "Въведена е невалидна стойност за търсене по TTH"
 
-#: win32\WinUtil.cpp:645 win32\WinUtil.cpp:653
+#: win32\WinUtil.cpp:617 win32\WinUtil.cpp:625
 msgid "Invalid number of slots"
 msgstr "Невалиден брой слотове"
 
-#: win32\WinUtil.cpp:708 win32\WinUtil.cpp:716
+#: win32\WinUtil.cpp:680 win32\WinUtil.cpp:688
 #, fuzzy
 msgid "Invalid speed value"
 msgstr "Невалидна стойност"
@@ -2418,28 +2430,28 @@ msgstr "КБ/с"
 msgid "Language"
 msgstr "Език:"
 
-#: win32\PrivateFrame.cpp:387
+#: win32\PrivateFrame.cpp:391
 #, fuzzy, boost-format
 msgid "Last message occured %1%"
 msgstr "Лично съобщение от %1%: %2%"
 
-#: win32\AboutDlg.cpp:162
+#: win32\AboutDlg.cpp:163
 msgid "Latest stable version"
 msgstr "Последната стандартна версия"
 
-#: win32\WinUtil.cpp:578
+#: win32\WinUtil.cpp:553
 msgid ""
 "Launches your default web browser to the DuckDuckGo search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:579
+#: win32\WinUtil.cpp:554
 msgid ""
 "Launches your default web browser to the Google search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:580
+#: win32\WinUtil.cpp:555
 msgid ""
 "Launches your default web browser to the Internet Movie Database (imdb) with "
 "the specified query."
@@ -2447,7 +2459,7 @@ msgstr ""
 "Стартира вашия уеб браузър по подразбиране с Internet Movie Database (imdb) "
 "с определена заявка."
 
-#: win32\WinUtil.cpp:584
+#: win32\WinUtil.cpp:559
 msgid "Launches your default web browser with the given URL."
 msgstr "Стартира Вашия уеб браузър, по подразбиране, с дадения URL адрес."
 
@@ -2468,7 +2480,7 @@ msgstr "Лимити"
 msgid "Line speed (upload)"
 msgstr "Скорост на качване"
 
-#: win32\MainWindow.cpp:406 win32\StylesPage.cpp:167
+#: win32\MainWindow.cpp:414 win32\StylesPage.cpp:167
 msgid "Links"
 msgstr "Връзки"
 
@@ -2476,7 +2488,7 @@ msgstr "Връзки"
 msgid "List configuration"
 msgstr "Конфигурационен списък"
 
-#: win32\PrivateFrame.cpp:417
+#: win32\PrivateFrame.cpp:421
 msgid "Lists the date and time when the last message was sent or received."
 msgstr ""
 
@@ -2490,7 +2502,11 @@ msgstr "Зареждам DC++, моля изчакайте... (%1%)"
 msgid "Loading file list: %1%"
 msgstr "Зареждане на файловия списък: %1%"
 
-#: win32\PublicHubsFrame.cpp:490
+#: win32\UsersFrame.cpp:105
+msgid "Locale"
+msgstr ""
+
+#: win32\PublicHubsFrame.cpp:496
 #, boost-format
 msgid "Locally cached (as of %1%) version of the hub list loaded (%2%)"
 msgstr ""
@@ -2559,7 +2575,7 @@ msgstr "Най-нисък"
 msgid "M&odify"
 msgstr "&Модифицирай"
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1572
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1544
 msgid "MAGNET Link detected"
 msgstr "Засечена MAGNET хипервръзка"
 
@@ -2567,7 +2583,7 @@ msgstr "Засечена MAGNET хипервръзка"
 msgid "MB"
 msgstr "MB"
 
-#: win32\WinUtil.cpp:93
+#: win32\WinUtil.cpp:94
 msgid "Main chat message received"
 msgstr "Получено съобщение в главния чат"
 
@@ -2580,7 +2596,7 @@ msgstr "&Организиране на групи"
 msgid "Manual configuration"
 msgstr "Ръчно конфигуриране"
 
-#: win32\WinUtil.cpp:569
+#: win32\WinUtil.cpp:544
 msgid ""
 "Manually refreshes DC++'s share list by going through the shared directories "
 "and adding new folders and files. DC++ automatically refreshes once an hour "
@@ -2595,7 +2611,7 @@ msgstr ""
 msgid "Match bots"
 msgstr "Съвпадение на ботове"
 
-#: win32\MainWindow.cpp:313
+#: win32\MainWindow.cpp:321
 msgid "Match downloaded lists"
 msgstr "Съвпадение с изтеглените списъци"
 
@@ -2671,7 +2687,7 @@ msgstr "Максимална скорост на сваляне (KiB/s) (0 = б�
 msgid "Maximum Upload Rate (KiB/s) (0 = infinite)"
 msgstr "Максимална скорост на качване (KiB/s) (0 = без ограничение)"
 
-#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:870
+#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:878
 msgid "Maximum number of recent items to save"
 msgstr "Максимален брой на обекти за запаметяване"
 
@@ -2679,9 +2695,14 @@ msgstr "Максимален брой на обекти за запаметяв�
 msgid "Maximum simultaneous downloads (0 = infinite)"
 msgstr "Максимален брой едновременни сваляния (0 = безкрай)"
 
-#: win32\MainWindow.cpp:368
+#: win32\MainWindow.cpp:376
 msgid "Menu bar\tCtrl+0"
 msgstr "Лента с менюта \tCtrl+0"
+
+#: win32\PrivateFrame.cpp:71
+#, boost-format
+msgid "Message through hub: %1%"
+msgstr ""
 
 #: win32\ADLSProperties.cpp:101 win32\ExpertsPage.cpp:49
 #: win32\ListFilter.cpp:156 win32\SearchFrame.cpp:205
@@ -2758,6 +2779,10 @@ msgstr "Премести на&долу"
 msgid "Move &Up"
 msgstr "Премести на&горе"
 
+#: win32\UsersFrame.cpp:329
+msgid "NMDC"
+msgstr ""
+
 #: win32\DirectoryListingFrame.cpp:1563
 msgid "NONE"
 msgstr "Никой"
@@ -2789,7 +2814,7 @@ msgstr "Име: "
 msgid "Name: %1%"
 msgstr "Име: %1%"
 
-#: win32\MainWindow.cpp:359 win32\MainWindow.cpp:464 win32\StatsFrame.cpp:31
+#: win32\MainWindow.cpp:367 win32\MainWindow.cpp:472 win32\StatsFrame.cpp:31
 msgid "Network Statistics"
 msgstr "Мрежова статистика"
 
@@ -2797,7 +2822,7 @@ msgstr "Мрежова статистика"
 msgid "New certificates are successfully generated."
 msgstr ""
 
-#: win32\MainWindow.cpp:930
+#: win32\MainWindow.cpp:938
 msgid "New limit (KiB/s) (0 = infinite)"
 msgstr "Ново ограничение (KiB/s) (0 = без ограничение)"
 
@@ -2816,7 +2841,7 @@ msgstr "Новото виртуално име е същото като стар
 #: win32\FavHubGroupsDlg.cpp:135 win32\FavHubProperties.cpp:118
 #: win32\FavHubsFrame.cpp:51 win32\GeneralPage.cpp:53 win32\HubFrame.cpp:58
 #: win32\HubFrame.cpp:439 win32\UserMatchDlg.cpp:222
-#: win32\UserMatchPage.cpp:215 win32\UsersFrame.cpp:54 win32\UsersFrame.cpp:77
+#: win32\UserMatchPage.cpp:215 win32\UsersFrame.cpp:54 win32\UsersFrame.cpp:80
 #: win32\FinishedFrameBase.h:741
 msgid "Nick"
 msgstr "Псевдоним"
@@ -2826,16 +2851,16 @@ msgid "Nicks"
 msgstr "Псевдоними"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:280
-#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1201
+#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1173
 #: win32\FinishedFrameBase.h:262
 msgid "No"
 msgstr "Не"
 
-#: win32\WinUtil.cpp:671
+#: win32\WinUtil.cpp:643
 msgid "No away message"
 msgstr "Без съобщение при отсъствие"
 
-#: win32\PrivateFrame.cpp:333
+#: win32\PrivateFrame.cpp:337
 msgid "No direct encrypted channel available"
 msgstr ""
 
@@ -2843,7 +2868,7 @@ msgstr ""
 msgid "No errors"
 msgstr "Няма грешки"
 
-#: win32\MainWindow.cpp:1025
+#: win32\MainWindow.cpp:1037
 msgid "No favorite hub group found"
 msgstr "Не бяха намерени центрове от любимата група"
 
@@ -2855,9 +2880,13 @@ msgstr ""
 msgid "No full tree available"
 msgstr "Няма налично пълно дърво"
 
-#: win32\WinUtil.cpp:1132
+#: win32\WinUtil.cpp:1104
 msgid "No help information available"
 msgstr "Няма помощна информация на разположение"
+
+#: win32\UsersFrame.cpp:414
+msgid "No information available"
+msgstr ""
 
 #: win32\DirectoryListingFrame.cpp:1535
 #, boost-format
@@ -2873,7 +2902,7 @@ msgstr ""
 msgid "No plugin has been selected"
 msgstr "Не е избрана приставка"
 
-#: win32\AboutDlg.cpp:158
+#: win32\AboutDlg.cpp:159
 msgid "No transfers yet"
 msgstr "Още не е трансфериран"
 
@@ -2921,7 +2950,7 @@ msgstr "Файловете се споделят само след индекс�
 msgid "Note; because of changing download speeds, this is not 100% accurate..."
 msgstr "Поради променливи скорости на сваляне не е 100% точно!"
 
-#: win32\MainWindow.cpp:476 win32\NotepadFrame.cpp:32
+#: win32\MainWindow.cpp:484 win32\NotepadFrame.cpp:32
 msgid "Notepad"
 msgstr "Бележник"
 
@@ -2929,15 +2958,15 @@ msgstr "Бележник"
 msgid "Notifications"
 msgstr "Съобщения"
 
-#: win32\WinUtil.cpp:1147
+#: win32\WinUtil.cpp:1119
 msgid "OK"
 msgstr "OK"
 
-#: win32\UsersFrame.cpp:268 win32\UsersFrame.cpp:283 win32\WinUtil.cpp:769
+#: win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:357 win32\WinUtil.cpp:741
 msgid "Offline"
 msgstr "Офлайн"
 
-#: win32\UsersFrame.cpp:185 win32\UsersFrame.cpp:265 win32\UsersFrame.cpp:280
+#: win32\UsersFrame.cpp:201 win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:354
 msgid "Online"
 msgstr "Онлайн"
 
@@ -2966,19 +2995,19 @@ msgstr "Само потребители със свободни слотове"
 msgid "Open &folder"
 msgstr "Отвори &папката"
 
-#: win32\MainWindow.cpp:318
+#: win32\MainWindow.cpp:326
 msgid "Open crash log"
 msgstr "Отвори дневника със сривове"
 
-#: win32\MainWindow.cpp:317 win32\MainWindow.cpp:466 win32\MainWindow.cpp:1947
+#: win32\MainWindow.cpp:325 win32\MainWindow.cpp:474 win32\MainWindow.cpp:1961
 msgid "Open downloads directory"
 msgstr "Отвори папката за свалените файлове"
 
-#: win32\MainWindow.cpp:468
+#: win32\MainWindow.cpp:476
 msgid "Open file list..."
 msgstr "Отвори файлов списък..."
 
-#: win32\MainWindow.cpp:311
+#: win32\MainWindow.cpp:319
 msgid "Open file list...\tCtrl+L"
 msgstr "Отвори файлов списък...\tCtrl+L"
 
@@ -2995,7 +3024,7 @@ msgstr "Не фокусирай при отваряне на нови прозо
 msgid "Open new window when using /join"
 msgstr "Отваряй нов таб (прозорец), когато използвам /join"
 
-#: win32\MainWindow.cpp:312 win32\MainWindow.cpp:470
+#: win32\MainWindow.cpp:320 win32\MainWindow.cpp:478
 msgid "Open own list"
 msgstr "Отвори собствения си списък"
 
@@ -3011,7 +3040,11 @@ msgstr "Отваряй личните съобщения от хъба в тех
 msgid "Open private messages in their own window"
 msgstr "Отваряй личните съобщения в отделен прозорец"
 
-#: win32\WinUtil.cpp:573
+#: win32\AboutDlg.cpp:135
+msgid "OpenSSL version"
+msgstr ""
+
+#: win32\WinUtil.cpp:548
 msgid ""
 "Opens a new search window with the specified search string. It does not "
 "automatically send the search."
@@ -3027,11 +3060,11 @@ msgstr ""
 "Отваря се прозорец за лично съобщение към потребителя и по желание се "
 "изпраща съобщение, ако има конкретизирано такова."
 
-#: win32\WinUtil.cpp:589
+#: win32\WinUtil.cpp:564
 msgid "Opens the internal settings list debugging tool window."
 msgstr ""
 
-#: win32\WinUtil.cpp:460
+#: win32\WinUtil.cpp:461
 #, boost-format
 msgid "Operators (added by %1%)"
 msgstr "Оператори (добавено от %1%)"
@@ -3065,7 +3098,7 @@ msgstr "Параметри:"
 msgid "Partial file list loaded"
 msgstr "Частично зареден файлов списък"
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1194
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
 msgid "Partial match"
 msgstr "Частично съвпадение"
 
@@ -3114,21 +3147,21 @@ msgstr "Пауза на хеширането"
 msgid "Paused"
 msgstr "На пауза"
 
-#: win32\UsersFrame.cpp:187
+#: win32\UsersFrame.cpp:203
 msgid "Pending download"
 msgstr "В очакване на download"
 
-#: win32\UsersFrame.cpp:397
-msgid "Pending downloads information"
-msgstr "Информация за изчакващите задачи за Download"
+#: win32\UsersFrame.cpp:452
+msgid "Pending downloads"
+msgstr ""
 
-#: win32\UsersFrame.cpp:188
+#: win32\UsersFrame.cpp:204
 msgid "Pending upload"
 msgstr "В очакване на upload"
 
-#: win32\UsersFrame.cpp:412
-msgid "Pending uploads information"
-msgstr "Информация за изчакващите за Upload"
+#: win32\UsersFrame.cpp:459
+msgid "Pending uploads"
+msgstr ""
 
 #: win32\GeneralPage.cpp:45 win32\SettingsDialog.cpp:156
 msgid "Personal information"
@@ -3142,7 +3175,7 @@ msgstr "Възпроизведи"
 msgid "Play a sound"
 msgstr "Възпроизведи звук"
 
-#: win32\WinUtil.cpp:504
+#: win32\WinUtil.cpp:505
 msgid "Please enter a nickname in the settings dialog!"
 msgstr "Моля, въведете псевдоним в прозореца с настройки!"
 
@@ -3162,11 +3195,11 @@ msgstr ""
 msgid "Plugin information"
 msgstr "Информация за приставката"
 
-#: win32\MainWindow.cpp:418
+#: win32\MainWindow.cpp:426
 msgid "Plugin repository"
 msgstr "Хранилище за приставки"
 
-#: win32\MainWindow.cpp:327 win32\MainWindow.cpp:480 win32\MainWindow.cpp:883
+#: win32\MainWindow.cpp:335 win32\MainWindow.cpp:488 win32\MainWindow.cpp:891
 #: win32\PluginPage.cpp:252 win32\PluginPage.cpp:337
 #: win32\SettingsDialog.cpp:199
 msgid "Plugins"
@@ -3219,17 +3252,21 @@ msgstr "Лично Съобщение"
 msgid "Private message from %1%: %2%"
 msgstr "Лично съобщение от %1%: %2%"
 
-#: win32\WinUtil.cpp:94
+#: win32\WinUtil.cpp:95
 msgid "Private message received"
 msgstr "Получено лично съобщение"
 
-#: win32\WinUtil.cpp:95
+#: win32\WinUtil.cpp:96
 msgid "Private message window opened"
 msgstr "Лично съобщение в отворен прозорец"
 
 #: win32\HistoryPage.cpp:81
 msgid "Private messages"
 msgstr "Лични съобщения"
+
+#: win32\UsersFrame.cpp:57
+msgid "Protocol"
+msgstr ""
 
 #: win32\SettingsDialog.cpp:162
 msgid "Proxy"
@@ -3239,7 +3276,7 @@ msgstr "Прокси"
 msgid "Proxy settings for outgoing connections"
 msgstr "Прокси настройки за изходящи връзки"
 
-#: win32\MainWindow.cpp:445 win32\PublicHubsFrame.cpp:88
+#: win32\MainWindow.cpp:453 win32\PublicHubsFrame.cpp:88
 msgid "Public Hubs"
 msgstr "Публични Хъбове"
 
@@ -3259,15 +3296,17 @@ msgstr "Изчисти"
 msgid "Queue"
 msgstr "Опашка"
 
-#: win32\UsersFrame.cpp:405
-msgid "Queued bytes"
-msgstr "Байтове в опашката"
+#: win32\UsersFrame.cpp:454
+#, boost-format
+msgid "Queued bytes: %1%"
+msgstr ""
 
-#: win32\UsersFrame.cpp:401
-msgid "Queued files"
-msgstr "Файлове в опашката"
+#: win32\UsersFrame.cpp:453
+#, boost-format
+msgid "Queued files: %1%"
+msgstr ""
 
-#: win32\MainWindow.cpp:958
+#: win32\MainWindow.cpp:970
 msgid "Quick Connect"
 msgstr "Бързо свързване"
 
@@ -3275,7 +3314,7 @@ msgstr "Бързо свързване"
 msgid "Rating"
 msgstr "Рейтинг"
 
-#: win32\AboutDlg.cpp:157
+#: win32\AboutDlg.cpp:158
 #, c-format, boost-format
 msgid "Ratio (up/down): %1$0.2f"
 msgstr "Съотношение (горе/долу):%1$0.2f"
@@ -3315,17 +3354,17 @@ msgstr "Наистина ли да затворя %1% прозорец(а)?"
 msgid "Really close?"
 msgstr "Наистина ли искате да го затворите?"
 
-#: win32\MainWindow.cpp:1086
+#: win32\MainWindow.cpp:1098
 msgid "Really exit?"
 msgstr "Наистина ли излизате от програмата?"
 
 #: win32\ADLSearchFrame.cpp:249 win32\FavHubsFrame.cpp:302
 #: win32\PluginPage.cpp:337 win32\QueueFrame.cpp:666 win32\QueueFrame.cpp:671
-#: win32\UsersFrame.cpp:437
+#: win32\UsersFrame.cpp:482
 msgid "Really remove?"
 msgstr "Наистина ли да се изтрие?"
 
-#: win32\WinUtil.cpp:581
+#: win32\WinUtil.cpp:556
 msgid ""
 "Rebuilds the HashIndex.xml and HashData.dat files, removing entries to files "
 "that are no longer shared, or old hashes for files that have since changed. "
@@ -3343,27 +3382,27 @@ msgid "Received a redirect request to %1%, click here to follow it"
 msgstr ""
 "Получено е искане за пренасочване към %1%, щракнете тук за да го последвате"
 
-#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:862
+#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:870
 msgid "Recent PMs"
 msgstr "Последни лични съобщения"
 
-#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:863
+#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:871
 msgid "Recent file lists"
 msgstr "Последни списъци с файлове"
 
-#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:861
+#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:869
 msgid "Recent hubs"
 msgstr "Последни хъбове"
 
-#: win32\MainWindow.cpp:472
+#: win32\MainWindow.cpp:480
 msgid "Recent windows"
 msgstr "Последни прозорци"
 
-#: win32\MainWindow.cpp:447
+#: win32\MainWindow.cpp:455
 msgid "Reconnect"
 msgstr "Свързване отново"
 
-#: win32\MainWindow.cpp:377
+#: win32\MainWindow.cpp:385
 msgid "Reconnect disconnected hubs"
 msgstr "Свържи отново изключените хъбове"
 
@@ -3375,11 +3414,11 @@ msgstr "Получена заявка за пренасочване към хъ�
 msgid "Redirect request to an empty hub address"
 msgstr ""
 
-#: win32\MainWindow.cpp:478
+#: win32\MainWindow.cpp:486
 msgid "Refresh file list"
 msgstr "Обнови списъка с файлове"
 
-#: win32\MainWindow.cpp:314
+#: win32\MainWindow.cpp:322
 msgid "Refresh file list\tF5"
 msgstr "Обнови списъкa с файлове\tF5"
 
@@ -3407,7 +3446,7 @@ msgid "Register with Windows to handle magnet: URI links"
 msgstr "Регистрирай се в Windows за поддръжка на magnet: URL връзки"
 
 #: win32\ADLSearchFrame.cpp:44 win32\ADLSProperties.cpp:67
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1194
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
 msgid "Regular Expression"
 msgstr "Регулярен израз"
 
@@ -3444,7 +3483,7 @@ msgstr "Премахни бавните списъци с файлове"
 msgid "Remove source"
 msgstr "Премахни източника"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1685 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1657 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "Премахни потребителя от опашката"
 
@@ -3456,11 +3495,11 @@ msgstr "Премахва текущия хъб от списъка с Любим
 msgid "Rename a search type"
 msgstr "Преименувай вида на търсене"
 
-#: win32\MainWindow.cpp:413
+#: win32\MainWindow.cpp:421
 msgid "Report a bug"
 msgstr "Докладвай бъг"
 
-#: win32\MainWindow.cpp:412
+#: win32\MainWindow.cpp:420
 msgid "Request a feature"
 msgstr "Пожелай си нова функция на програмата"
 
@@ -3499,7 +3538,7 @@ msgstr "SOCKS5"
 msgid "Save settings now"
 msgstr "Настройки на звука"
 
-#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:460
+#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:468
 #: win32\NotepadFrame.cpp:108 win32\RichTextBox.cpp:111
 #: win32\SearchFrame.cpp:124 win32\SearchFrame.cpp:176 win32\TabsPage.cpp:39
 msgid "Search"
@@ -3532,7 +3571,7 @@ msgstr "&Търси в хъба"
 msgid "Search for"
 msgstr "Търси за"
 
-#: win32\WinUtil.cpp:832
+#: win32\WinUtil.cpp:804
 msgid "Search for alternates"
 msgstr "Търси подобни"
 
@@ -3544,11 +3583,11 @@ msgstr "История на търсенията"
 msgid "Search options"
 msgstr "Опции при търсене"
 
-#: win32\UsersFrame.cpp:92
+#: win32\UsersFrame.cpp:95
 msgid "Search port (v4)"
 msgstr "Търсене на порт (V4)"
 
-#: win32\UsersFrame.cpp:93
+#: win32\UsersFrame.cpp:96
 msgid "Search port (v6)"
 msgstr "Търсене на порт (V6)"
 
@@ -3608,7 +3647,7 @@ msgstr "Сертификати за сигурност"
 msgid "Select &All\tCtrl+A"
 msgstr "&Избери всичко\tCtrl+A"
 
-#: win32\MainWindow.cpp:1033
+#: win32\MainWindow.cpp:1045
 msgid "Select a favorite hub group"
 msgstr "Посочи група с любими хъбове"
 
@@ -3632,7 +3671,7 @@ msgstr "Изпращай по веднъж на име"
 msgid "Send unknown /commands to the hub"
 msgstr "Изпращай непознати /commands на хъба"
 
-#: win32\WinUtil.cpp:575
+#: win32\WinUtil.cpp:550
 msgid ""
 "Sends a random DC++ advertising message to the chat, including a link to the "
 "DC++ homepage and the version number."
@@ -3662,25 +3701,25 @@ msgstr ""
 msgid "Set priority"
 msgstr "Сложи приоритет"
 
-#: win32\WinUtil.cpp:586
+#: win32\WinUtil.cpp:561
 msgid ""
 "Set the download speed limit in KiBs. Zero or omitted value disables the "
 "limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:587
+#: win32\WinUtil.cpp:562
 msgid ""
 "Set the upload speed limit in KiBs. Zero or omitted value disables the limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:576
+#: win32\WinUtil.cpp:551
 msgid ""
 "Sets Away status. New private message windows will be responded to, once, "
 "with the message you specified, or the default away message configured in "
 "the Personal information settings page."
 msgstr ""
 
-#: win32\WinUtil.cpp:572
+#: win32\WinUtil.cpp:547
 msgid ""
 "Sets the current number of download slots to the number you specify. If this "
 "is less than the current number of slots, no downloads are cancelled."
@@ -3688,7 +3727,7 @@ msgstr ""
 "Настройва броя на текущите даунлоуд слотове до специфичен брой. Ако те са по-"
 "малко от текущите, няма да бъдат затворени текущо отворените."
 
-#: win32\WinUtil.cpp:571
+#: win32\WinUtil.cpp:546
 msgid ""
 "Sets the current number of upload slots to the number you specify. If this "
 "is less than the current number of slots, no uploads are cancelled."
@@ -3701,12 +3740,12 @@ msgstr ""
 msgid "Setting name"
 msgstr "Настройки"
 
-#: win32\MainWindow.cpp:474 win32\MainWindow.cpp:1949
+#: win32\MainWindow.cpp:482 win32\MainWindow.cpp:1963
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "Настройки"
 
-#: win32\MainWindow.cpp:321
+#: win32\MainWindow.cpp:329
 msgid "Settings\tCtrl+F3"
 msgstr "Настройки\tCtrl+F3"
 
@@ -3732,7 +3771,7 @@ msgstr "Споделяй скрити файлове"
 msgid "Shared"
 msgstr "Споделени"
 
-#: win32\UsersFrame.cpp:81
+#: win32\UsersFrame.cpp:84
 msgid "Shared bytes"
 msgstr "Споделени байтове"
 
@@ -3740,7 +3779,7 @@ msgstr "Споделени байтове"
 msgid "Shared directories"
 msgstr "Споделени директории"
 
-#: win32\UsersFrame.cpp:82
+#: win32\UsersFrame.cpp:85
 msgid "Shared files"
 msgstr "Споделени файлове"
 
@@ -3756,7 +3795,7 @@ msgstr "Shell menu"
 msgid "Shell menus"
 msgstr "Конзолни менюта"
 
-#: win32\MainWindow.cpp:1946
+#: win32\MainWindow.cpp:1960
 msgid "Show"
 msgstr "Покажи"
 
@@ -3777,7 +3816,7 @@ msgstr "Покажи генерираните от DC++"
 msgid "Show timestamps in chat by default"
 msgstr "По подразбиране показвай час на съобщ. в чата"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1810
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1824
 #: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:53 win32\SearchFrame.cpp:181
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
@@ -3802,7 +3841,7 @@ msgstr "Размер: %1%"
 msgid "Skip zero-byte files"
 msgstr "Пропускай файлове с големина 0 байта"
 
-#: win32\PrivateFrame.cpp:370
+#: win32\PrivateFrame.cpp:374
 msgid "Slot granted"
 msgstr "Даден е допълнителен слот"
 
@@ -3810,7 +3849,7 @@ msgstr "Даден е допълнителен слот"
 msgid "Slots"
 msgstr "Слотове"
 
-#: win32\WinUtil.cpp:643
+#: win32\WinUtil.cpp:615
 msgid "Slots set"
 msgstr "Слотовете са зададени"
 
@@ -3847,11 +3886,11 @@ msgstr "Тип на източника"
 msgid "Source too slow"
 msgstr "Източникът е прекалено бавен"
 
-#: win32\WinUtil.cpp:570
+#: win32\WinUtil.cpp:545
 msgid "Speak as a third person."
 msgstr ""
 
-#: win32\WinUtil.cpp:696
+#: win32\WinUtil.cpp:668
 msgid "Specify a URL"
 msgstr "Въведи URL"
 
@@ -3859,8 +3898,8 @@ msgstr "Въведи URL"
 msgid "Specify a name for this user matching definition"
 msgstr "Задайте име на  дефиницията"
 
-#: win32\WinUtil.cpp:659 win32\WinUtil.cpp:678 win32\WinUtil.cpp:684
-#: win32\WinUtil.cpp:690
+#: win32\WinUtil.cpp:631 win32\WinUtil.cpp:650 win32\WinUtil.cpp:656
+#: win32\WinUtil.cpp:662
 msgid "Specify a search string"
 msgstr "Въведи ключова фраза?"
 
@@ -3891,7 +3930,7 @@ msgstr "Стартирано"
 msgid "Start DC++ when Windows starts"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:512
+#: win32\PrivateFrame.cpp:516
 msgid "Start a direct encrypted channel"
 msgstr ""
 
@@ -3903,7 +3942,7 @@ msgstr "Започни търсене за този файл."
 msgid "Started..."
 msgstr "Стартирано"
 
-#: win32\PrivateFrame.cpp:404
+#: win32\PrivateFrame.cpp:408
 msgid ""
 "Starts a direct encrypted communication channel to avoid spying on your "
 "private messages."
@@ -3918,20 +3957,20 @@ msgstr "Статистика"
 msgid "Status"
 msgstr "Статус"
 
-#: win32\UsersFrame.cpp:56
+#: win32\UsersFrame.cpp:59
 msgid "Status / Time last seen"
 msgstr "Статус / Последно видян на"
 
-#: win32\MainWindow.cpp:371
+#: win32\MainWindow.cpp:379
 msgid "Status bar\tCtrl+3"
 msgstr "Лента на състоянието\tCtrl+3"
 
-#: win32\MainWindow.cpp:1224
+#: win32\MainWindow.cpp:1236
 msgid "Status: Available - Double-click to switch to Away"
 msgstr ""
 "Състояние: На разположение - Кликнете два пъти за да превключите на Отсъстващ"
 
-#: win32\MainWindow.cpp:1223
+#: win32\MainWindow.cpp:1235
 msgid "Status: Away - Double-click to switch to Available"
 msgstr ""
 "Състояние: Отсъстващ - Кликнете два пъти за да превключите На разположение"
@@ -3952,7 +3991,7 @@ msgstr "Извади (-) списък"
 msgid "Support direct encrypted private message channels"
 msgstr "Поддържане на криптирани съобщения в частните канали"
 
-#: win32\MainWindow.cpp:357 win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
+#: win32\MainWindow.cpp:365 win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
 msgid "System Log"
 msgstr "Системен Дневник"
 
@@ -3960,11 +3999,11 @@ msgstr "Системен Дневник"
 msgid "TB"
 msgstr "TB"
 
-#: win32\UsersFrame.cpp:98
+#: win32\UsersFrame.cpp:101
 msgid "TLS Keyprint"
 msgstr "Генерира се нов TLS сертификат"
 
-#: win32\AboutDlg.cpp:113 win32\DirectoryListingFrame.cpp:67
+#: win32\AboutDlg.cpp:114 win32\DirectoryListingFrame.cpp:67
 #: win32\QueueFrame.cpp:61 win32\SearchFrame.cpp:60 win32\TransferView.cpp:1003
 msgid "TTH"
 msgstr "TTH"
@@ -3985,34 +4024,34 @@ msgstr "Ширина на секцията"
 msgid "Tabs"
 msgstr "Секции"
 
-#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:129 win32\UsersFrame.cpp:101
+#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:129 win32\UsersFrame.cpp:104
 msgid "Tag"
 msgstr "Таг"
 
-#: win32\MainWindow.cpp:1524
+#: win32\MainWindow.cpp:1538
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 
-#: win32\MainWindow.cpp:1520
+#: win32\MainWindow.cpp:1534
 msgid "Testing version of DC++"
 msgstr ""
 
-#: win32\MainWindow.cpp:1521 win32\MainWindow.cpp:1532
+#: win32\MainWindow.cpp:1535 win32\MainWindow.cpp:1546
 msgid "Thank you for using a testing version of DC++!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1668 win32\MainWindow.cpp:1738
+#: win32\MainWindow.cpp:1682 win32\MainWindow.cpp:1752
 #, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "%1% GeoIP базата с данни не може да бъде актуализирана"
 
-#: win32\MainWindow.cpp:1697 win32\MainWindow.cpp:1699
-#: win32\MainWindow.cpp:1727
+#: win32\MainWindow.cpp:1711 win32\MainWindow.cpp:1713
+#: win32\MainWindow.cpp:1741
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr "%1% GeoIP базата с данни е актуализирана успешно"
 
-#: win32\PrivateFrame.cpp:568
+#: win32\PrivateFrame.cpp:572
 msgid "The direct encrypted channel has been disconnected"
 msgstr ""
 
@@ -4033,7 +4072,7 @@ msgstr ""
 "Ако посочиш 'Не', тези хъбове просто ще бъдат преместени в главната група по "
 "подразбиране."
 
-#: win32\MainWindow.cpp:1841
+#: win32\MainWindow.cpp:1855
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4045,19 +4084,19 @@ msgstr ""
 msgid "The message cannot be delivered because the hub is offline."
 msgstr "Съобщението не може да бъде доставено, защото хъбът е офлайн"
 
-#: win32\PrivateFrame.cpp:435
+#: win32\PrivateFrame.cpp:439
 msgid "The message cannot be delivered because the user is offline."
 msgstr "Съобщението не може да бъде доставено, защото потребителят е офлайн"
 
-#: win32\WinUtil.cpp:1596
+#: win32\WinUtil.cpp:1568
 msgid "The requested link is "
 msgstr ""
 
-#: win32\PrivateFrame.cpp:316
+#: win32\PrivateFrame.cpp:320
 msgid "The user does not support secure encrypted connections"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:317
+#: win32\PrivateFrame.cpp:321
 msgid "The user does not support the CCPM ADC extension"
 msgstr ""
 
@@ -4069,7 +4108,7 @@ msgstr "Този хъб не е от любимите Ви хъбове"
 msgid "This is an example of a balloon popup notification!"
 msgstr "Това е пример за изскачащия балон с информация!"
 
-#: win32\MainWindow.cpp:1523
+#: win32\MainWindow.cpp:1537
 msgid "This message will show up in the status bar in the future."
 msgstr ""
 
@@ -4134,11 +4173,11 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr "Превключва видимостта на списъка с потребители за текущия хъб."
 
-#: win32\MainWindow.cpp:1804
+#: win32\MainWindow.cpp:1818
 msgid "Toolbar"
 msgstr "Лента с инструменти"
 
-#: win32\MainWindow.cpp:369
+#: win32\MainWindow.cpp:377
 msgid "Toolbar\tCtrl+1"
 msgstr "Лента с инструменти\tCtrl+1"
 
@@ -4146,11 +4185,11 @@ msgstr "Лента с инструменти\tCtrl+1"
 msgid "Total size:"
 msgstr "Обща големина:"
 
-#: win32\UsersFrame.cpp:85
+#: win32\UsersFrame.cpp:88
 msgid "Total slots"
 msgstr "Всички слотове"
 
-#: win32\AboutDlg.cpp:149
+#: win32\AboutDlg.cpp:150
 msgid "Totals"
 msgstr "Общо"
 
@@ -4162,7 +4201,7 @@ msgstr "Трансфер"
 msgid "Transfer Rate Limiting"
 msgstr "Ограничаване на скоростта на прехвърляне"
 
-#: win32\MainWindow.cpp:370
+#: win32\MainWindow.cpp:378
 msgid "Transfer view\tCtrl+2"
 msgstr "Преглед на трансфера\tCtrl+2"
 
@@ -4187,12 +4226,12 @@ msgstr "Надеждни сертификати"
 msgid "Type"
 msgstr "Тип"
 
-#: win32\MainWindow.cpp:1202
+#: win32\MainWindow.cpp:1214
 #, boost-format
 msgid "U: %1%"
 msgstr "Общ размер на изходящия трафик: %1%"
 
-#: win32\MainWindow.cpp:1210
+#: win32\MainWindow.cpp:1222
 #, boost-format
 msgid "U: %1%/s (%2%)"
 msgstr "Скорост на качване: %1%/s (%2%)"
@@ -4201,11 +4240,11 @@ msgstr "Скорост на качване: %1%/s (%2%)"
 msgid "Un-ignore chat"
 msgstr "Не игнорирай чата"
 
-#: win32\WinUtil.cpp:577
+#: win32\WinUtil.cpp:552
 msgid "Un-sets Away status."
 msgstr "Отмяна на режим \"Отсъстващ\"."
 
-#: win32\MainWindow.cpp:1381
+#: win32\MainWindow.cpp:1395
 #, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4232,11 +4271,11 @@ msgstr "Не са открити незавършени файлове"
 msgid "Unfinished file too small"
 msgstr "Недовършенит файл е твърде малък"
 
-#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393
+#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393 win32\UsersFrame.cpp:266
 msgid "Unknown"
 msgstr "Неизвестен"
 
-#: win32\HubFrame.cpp:585 win32\PrivateFrame.cpp:424
+#: win32\HubFrame.cpp:585 win32\PrivateFrame.cpp:428
 #, boost-format
 msgid "Unknown command: %1%"
 msgstr "Несъществуваща команда: %1%"
@@ -4254,7 +4293,7 @@ msgstr "Премахни приставката"
 msgid "Updating a plugin"
 msgstr ""
 
-#: win32\MainWindow.cpp:1672
+#: win32\MainWindow.cpp:1686
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr "Актуализиране на %1% GeoIP базата с данни..."
@@ -4263,33 +4302,33 @@ msgstr "Актуализиране на %1% GeoIP базата с данни..."
 msgid "Upload Slots"
 msgstr "Слотове за качване"
 
-#: win32\MainWindow.cpp:895 win32\MainWindow.cpp:1951
+#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1965
 msgid "Upload limit"
 msgstr "Ограничение за upload"
 
-#: win32\WinUtil.cpp:706
+#: win32\WinUtil.cpp:678
 msgid "Upload limit disabled"
 msgstr "Лимитът на качване е деактивиран"
 
-#: win32\WinUtil.cpp:706
+#: win32\WinUtil.cpp:678
 #, boost-format
 msgid "Upload limit set to %1% KiB/s"
 msgstr "Лимитът за upload е ограничен до %1% KiB/s"
 
-#: win32\MainWindow.cpp:1218
+#: win32\MainWindow.cpp:1230
 #, boost-format
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr "Ограничение за Upload: %1%/s - Щракни за настройка"
 
-#: win32\MainWindow.cpp:1910 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1924 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "Слотове за качване"
 
-#: win32\UsersFrame.cpp:83
+#: win32\UsersFrame.cpp:86
 msgid "Upload speed"
 msgstr "Скорост на Upload"
 
-#: win32\AboutDlg.cpp:153
+#: win32\AboutDlg.cpp:154
 #, boost-format
 msgid "Upload: %1%, Download: %2%"
 msgstr "Качени: %1%, Свалени: %2%"
@@ -4365,6 +4404,10 @@ msgstr "Използваният сертификат не е надежден"
 msgid "User commands"
 msgstr "Потребителски команди"
 
+#: win32\UsersFrame.cpp:161
+msgid "User information"
+msgstr ""
+
 #: win32\SettingsDialog.cpp:196
 msgid "User matching"
 msgstr "Съвпадащ потребител"
@@ -4377,8 +4420,8 @@ msgstr "Дефиниране на \"Съвпадащ потребител\""
 msgid "User matching definitions"
 msgstr "Дефиниции на \"Съвпадащ потребител\""
 
-#: win32\DirectoryListingFrame.cpp:1266 win32\PrivateFrame.cpp:311
-#: win32\PrivateFrame.cpp:435 win32\QueueFrame.cpp:380
+#: win32\DirectoryListingFrame.cpp:1266 win32\PrivateFrame.cpp:315
+#: win32\PrivateFrame.cpp:439 win32\QueueFrame.cpp:380
 msgid "User offline"
 msgstr "Потребителят е офлайн"
 
@@ -4387,16 +4430,16 @@ msgstr "Потребителят е офлайн"
 msgid "User set"
 msgstr "Потребители"
 
-#: win32\PrivateFrame.cpp:272
+#: win32\PrivateFrame.cpp:276
 msgid "User went offline"
 msgstr "Потребителят излезе"
 
-#: win32\PrivateFrame.cpp:272
+#: win32\PrivateFrame.cpp:276
 msgid "User went online"
 msgstr "Потребителят е онлайн"
 
-#: win32\MainWindow.cpp:452 win32\PublicHubsFrame.cpp:46
-#: win32\QueueFrame.cpp:56 win32\StylesPage.cpp:149 win32\UsersFrame.cpp:107
+#: win32\MainWindow.cpp:460 win32\PublicHubsFrame.cpp:46
+#: win32\QueueFrame.cpp:56 win32\StylesPage.cpp:149 win32\UsersFrame.cpp:111
 msgid "Users"
 msgstr "Потребители"
 
@@ -4408,6 +4451,10 @@ msgstr "Потребители: %1%"
 #: win32\ACFrame.cpp:40 win32\StringListDlg.cpp:84
 msgid "Value"
 msgstr "Стойност"
+
+#: win32\UsersFrame.cpp:56
+msgid "Version"
+msgstr ""
 
 #: win32\PluginInfoDlg.cpp:89 win32\PluginPage.cpp:234
 msgid "Version: "
@@ -4454,7 +4501,7 @@ msgid ""
 "Click here to proceed."
 msgstr ""
 
-#: win32\WinUtil.cpp:1593
+#: win32\WinUtil.cpp:1565
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4490,7 +4537,7 @@ msgstr ""
 msgid "Website: "
 msgstr ""
 
-#: win32\MainWindow.cpp:483
+#: win32\MainWindow.cpp:491
 msgid "What's This?"
 msgstr "Какво е това?"
 
@@ -4511,7 +4558,7 @@ msgid "Write buffer size"
 msgstr "Големина на буфера за запис"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:287
-#: win32\WinUtil.cpp:1200 win32\FinishedFrameBase.h:262
+#: win32\WinUtil.cpp:1172 win32\FinishedFrameBase.h:262
 msgid "Yes"
 msgstr "Да"
 
@@ -4543,11 +4590,11 @@ msgstr "и"
 msgid "beginning"
 msgstr "начало"
 
-#: win32\MainWindow.cpp:1656
+#: win32\MainWindow.cpp:1670
 msgid "city"
 msgstr "град"
 
-#: win32\MainWindow.cpp:1656
+#: win32\MainWindow.cpp:1670
 msgid "country"
 msgstr "страна"
 
@@ -4590,10 +4637,3 @@ msgstr "до"
 #: win32\ConnectivityManualPage.cpp:144
 msgid "transfer"
 msgstr "трансфер"
-
-#~ msgid ""
-#~ "The connection to the ADC hub used to initiate the channel must be "
-#~ "encrypted"
-#~ msgstr ""
-#~ "Връзката с ADC хъба използван за създаване на канала трябва да бъде "
-#~ "криптирана"

@@ -7,21 +7,21 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2022-09-18 17:19+0200\n"
-"PO-Revision-Date: 2012-10-19 07:10+0000\n"
-"Last-Translator: comet <Unknown>\n"
+"POT-Creation-Date: 2023-10-16 14:01+0200\n"
+"PO-Revision-Date: 2021-09-05 07:55+0000\n"
+"Last-Translator: Eric Xu <Unknown>\n"
 "Language-Team: Simplified Chinese <zh_CN@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2018-11-11 22:49+0000\n"
-"X-Generator: Launchpad (build 18816)\n"
+"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
+"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
 
 #: dcpp\DownloadManager.cpp:359
 #, boost-format
 msgid " - Queued: %1%"
-msgstr ""
+msgstr " - 已加入队列：%1%"
 
 #: dcpp\Util.cpp:564
 #, c-format, boost-format
@@ -94,7 +94,7 @@ msgstr "%1% 不是有效的插件"
 #: dcpp\PluginManager.cpp:545
 #, boost-format
 msgid "%1% is not compatible with %2%"
-msgstr ""
+msgstr "%1% 不兼容 %2%"
 
 #: dcpp\HashManager.cpp:670
 #, boost-format
@@ -125,7 +125,7 @@ msgstr "%1%/秒"
 #: dcpp\ConnectivityManager.cpp:322
 #, boost-format
 msgid "%1%: %2%"
-msgstr ""
+msgstr "%1%: %2%"
 
 #: dcpp\DownloadManager.cpp:460
 #, boost-format
@@ -176,7 +176,7 @@ msgstr "不能实现主动模式；推荐使用手动配置以便实现更好的
 
 #: dcpp\ConnectivityManager.cpp:186
 msgid "All IPv6 addresses found are local; disabling connectivity"
-msgstr ""
+msgstr "所有发现的IPv6地址都是本地的：禁用连接中"
 
 #: dcpp\ConnectionManager.cpp:213
 msgid "All download slots taken"
@@ -197,12 +197,12 @@ msgstr "音频"
 #: dcpp\ConnectionManager.cpp:858
 #, boost-format
 msgid "Blocked a C-C connection to a hub ('%1%:%2%'; request from '%3%')"
-msgstr ""
+msgstr "拦截了一个到枢纽的 C-C 连接 (('%1%:%2%'；请求来自 '%3%')"
 
 #: dcpp\ConnectionManager.cpp:877
 #, boost-format
 msgid "Blocking '%1%', potential DDoS detected (originating hub '%2%')"
-msgstr ""
+msgstr "正拦截  '%1%'，检测潜在的 DDos (起始枢纽 '%2%' )"
 
 #: dcpp\QueueManager.cpp:1674
 msgid "CRC32 inconsistency (SFV-Check)"
@@ -216,7 +216,7 @@ msgstr "CRC32 不一致 (SFV-Check): %1%"
 #: dcpp\CryptoManager.cpp:566
 #, boost-format
 msgid "Certificate verification for %1% failed with error: %2%"
-msgstr ""
+msgstr "%1% 的证书验证失败了，错误：%2%"
 
 #: dcpp\SearchManager.cpp:37
 msgid "Compressed"
@@ -227,14 +227,14 @@ msgid "Connection closed"
 msgstr "连接已关闭"
 
 #: dcpp\BufferedSocket.cpp:169 dcpp\BufferedSocket.cpp:187
-#: dcpp\ConnectionManager.cpp:220 dcpp\Socket.cpp:388
+#: dcpp\ConnectionManager.cpp:220 dcpp\Socket.cpp:390
 msgid "Connection timeout"
 msgstr "连接超时"
 
 #: dcpp\ConnectivityManager.cpp:321
-#, fuzzy, boost-format
+#, boost-format
 msgid "Connectivity (%1%): %2%"
-msgstr "连接信息： "
+msgstr "连接性 (%1%): %2%"
 
 #: dcpp\ConnectionManager.cpp:314
 #, boost-format
@@ -242,7 +242,7 @@ msgid "Connectivity error: %1%"
 msgstr "连接错误：%1%"
 
 #: dcpp\ConnectivityManager.cpp:270
-#, fuzzy, boost-format
+#, boost-format
 msgid ""
 "Connectivity information:\n"
 "\n"
@@ -260,16 +260,17 @@ msgid ""
 msgstr ""
 "连接信息：\n"
 "\n"
-"自动连接配置：%1%\n"
+"自动连接设置为：%1%\n"
 "\n"
-"\t%2%\n"
-"\t外部IP (v4): %3%\n"
-"\t外部IP (v6): %4%\n"
-"\t接口边界(v4): %5%\n"
-"\t接口边界(v6): %6%\n"
-"\t传输端口: %7%\n"
-"\t加密传输端口: %8%\n"
-"\t搜索端口: %9%"
+"\tIPv4: %2%\n"
+"\tIPv6: %3%\n"
+"\t外部 IP (v4): %4%\n"
+"\t外部 IP (v6): %5%\n"
+"\tBound 接口 (v4): %6%\n"
+"\tBound 接口 (v6): %7%\n"
+"\t传输端口: %8%\n"
+"\t加密传输端口: %9%\n"
+"\t搜索端口: %10%"
 
 #: dcpp\ConnectionManager.cpp:306
 msgid "Connectivity restored"
@@ -279,7 +280,7 @@ msgstr "连接恢复"
 msgid "Connectivity settings are being configured; try again later"
 msgstr "连接设置正在配置；稍后再试"
 
-#: dcpp\Socket.cpp:339
+#: dcpp\Socket.cpp:341
 msgid "Could not open port for listening"
 msgstr "无法打开监听端口"
 
@@ -313,7 +314,6 @@ msgid "Directory missing name attribute"
 msgstr "路径无名称属性"
 
 #: dcpp\ConnectivityManager.cpp:263
-#, fuzzy
 msgid "Disabled"
 msgstr "已禁用"
 
@@ -347,7 +347,7 @@ msgstr "重复文件将不会被共享：%1% (大小： %2% B) 重复匹配： %
 
 #: dcpp\DirectoryListing.cpp:195 dcpp\DirectoryListing.cpp:220
 msgid "Duplicate item in the file list"
-msgstr ""
+msgstr "列表中的重复项"
 
 #: dcpp\QueueManager.cpp:678 dcpp\QueueManager.cpp:682
 #, boost-format
@@ -369,14 +369,14 @@ msgid "Error creating hash data file: %1%"
 msgstr "生成哈希数据文件出错：%1%"
 
 #: dcpp\BZUtils.cpp:34 dcpp\BZUtils.cpp:55 dcpp\BZUtils.cpp:63
-#: dcpp\ZUtils.cpp:36 dcpp\ZUtils.cpp:72 dcpp\ZUtils.cpp:99 dcpp\ZUtils.cpp:109
+#: dcpp\ZUtils.cpp:36 dcpp\ZUtils.cpp:69 dcpp\ZUtils.cpp:93 dcpp\ZUtils.cpp:103
 msgid "Error during compression"
 msgstr "压缩过程发生错误"
 
 #: dcpp\BZUtils.cpp:75 dcpp\BZUtils.cpp:97 dcpp\BZUtils.cpp:100
 #: dcpp\CryptoManager.cpp:717 dcpp\CryptoManager.cpp:736
-#: dcpp\CryptoManager.cpp:750 dcpp\ZUtils.cpp:123 dcpp\ZUtils.cpp:148
-#: dcpp\ZUtils.cpp:162
+#: dcpp\CryptoManager.cpp:750 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
+#: dcpp\ZUtils.cpp:156
 msgid "Error during decompression"
 msgstr "解压缩出错"
 
@@ -390,9 +390,9 @@ msgid "Error hashing %1%: %2%"
 msgstr "对 %1% 进行哈希出错：%2%"
 
 #: dcpp\PluginManager.cpp:600
-#, fuzzy, boost-format
+#, boost-format
 msgid "Error loading %1%"
-msgstr "载入错误%1%： %2%"
+msgstr "加载 %1% 出错"
 
 #: dcpp\PluginManager.cpp:532
 #, boost-format
@@ -417,9 +417,9 @@ msgid "Failed to get external IP"
 msgstr "获取外部IP失败"
 
 #: dcpp\MappingManager.cpp:182
-#, fuzzy, boost-format
+#, boost-format
 msgid "Failed to initialize the %1% interface"
-msgstr "初始化%1%接口失败"
+msgstr "初始化  %1% 接口失败"
 
 #: dcpp\CryptoManager.cpp:433
 msgid "Failed to load certificate file"
@@ -449,7 +449,7 @@ msgid ""
 "Failed to remove port mappings from the %1% device with the %2% interface"
 msgstr "从%1% 设备的 %2% 接口删除端口映射失败"
 
-#: dcpp\Socket.cpp:620
+#: dcpp\Socket.cpp:622
 msgid ""
 "Failed to set up the socks server for UDP relay (check socks address and "
 "port)"
@@ -513,7 +513,7 @@ msgstr "常规"
 #: dcpp\HttpManager.cpp:99
 #, boost-format
 msgid "HTTP file download failed to create file %1%, error: %2%"
-msgstr ""
+msgstr "HTTP 文件下载未能创建文件  %1%，错误：%2%"
 
 #: dcpp\DCPlusPlus.cpp:120
 msgid "Hash database"
@@ -538,15 +538,14 @@ msgstr "站点大部分用户使用旧版本的ADC，请鼓励用户升级"
 msgid "Ignore"
 msgstr "忽略"
 
-#: dcpp\FavoriteManager.cpp:724
+#: dcpp\FavoriteManager.cpp:734
 #, boost-format
 msgid "Invalid URL: %1%"
 msgstr "无效的URL： %1%"
 
 #: dcpp\Archive.cpp:41 dcpp\Archive.cpp:93
-#, fuzzy
 msgid "Invalid archive"
-msgstr "无效的尺寸"
+msgstr "无效归档"
 
 #: dcpp\UserConnection.cpp:51 dcpp\UserConnection.cpp:69
 #: dcpp\UserConnection.cpp:137
@@ -581,7 +580,7 @@ msgid ""
 "setting)"
 msgstr "目标文件无法访问(目录已被删除, 请检查缺省的下载地址设置)"
 
-#: dcpp\FavoriteManager.cpp:466
+#: dcpp\FavoriteManager.cpp:476
 msgid "Kick user(s)"
 msgstr "踢出该用户"
 
@@ -660,7 +659,7 @@ msgid ""
 "Public IP address detected, selecting active mode with direct connection"
 msgstr "检测到外部IP，选择直接连接的主动模式"
 
-#: dcpp\FavoriteManager.cpp:470
+#: dcpp\FavoriteManager.cpp:480
 msgid "Redirect user(s)"
 msgstr "重定向用户"
 
@@ -702,7 +701,7 @@ msgstr "已经发送 %1%"
 msgid "Shared Files"
 msgstr "共享文件"
 
-#: dcpp\Socket.cpp:496 dcpp\Socket.cpp:500
+#: dcpp\Socket.cpp:498 dcpp\Socket.cpp:502
 msgid "Socks server authentication failed (bad login / password?)"
 msgstr "Socks代理鉴权失败 (用户名/密码错误?)"
 
@@ -729,11 +728,11 @@ msgstr "在%1%设备的%2% 接口上删除端口映射成功"
 #: dcpp\CryptoManager.cpp:665
 #, boost-format
 msgid "Supplied KeyPrint %1% did not match %2%."
-msgstr ""
+msgstr "提供的 KeyPrint %1% 和 %2% 不匹配"
 
 #: dcpp\CryptoManager.cpp:663
 msgid "Supplied KeyPrint did not match any certificate."
-msgstr ""
+msgstr "提供的 KeyPrint 不匹配任何证书"
 
 #: dcpp\CryptoManager.cpp:424
 #, boost-format
@@ -746,7 +745,7 @@ msgstr "禁用 TLS，未设置证书文件"
 
 #: dcpp\SSLSocket.cpp:197
 msgid "TLS error"
-msgstr ""
+msgstr "TLS 错误"
 
 #: dcpp\SearchManager.cpp:43
 msgid "TTH"
@@ -768,24 +767,24 @@ msgstr "目标文件名太长"
 msgid ""
 "The encrypted transfer port cannot be the same as the transfer port, "
 "encrypted transfers will be disabled"
-msgstr ""
+msgstr "加密传输端口不能与传输端口相同，加密传输将被禁用"
 
 #: dcpp\QueueManager.cpp:1508
 #, boost-format
 msgid ""
 "The queued file %1% already exists in your share, removing from the queue"
-msgstr ""
+msgstr "已排队的文件 %1% 已经存在于您的共享中，正从队列中删除"
 
-#: dcpp\Socket.cpp:482
+#: dcpp\Socket.cpp:484
 msgid "The socks server doesn't support login / password authentication"
 msgstr "Socks代理不支持「用户/密码」验证"
 
-#: dcpp\Socket.cpp:395 dcpp\Socket.cpp:403 dcpp\Socket.cpp:436
-#: dcpp\Socket.cpp:440 dcpp\Socket.cpp:464 dcpp\Socket.cpp:479
+#: dcpp\Socket.cpp:397 dcpp\Socket.cpp:405 dcpp\Socket.cpp:438
+#: dcpp\Socket.cpp:442 dcpp\Socket.cpp:466 dcpp\Socket.cpp:481
 msgid "The socks server failed establish a connection"
 msgstr "Socks代理连接失败"
 
-#: dcpp\Socket.cpp:468
+#: dcpp\Socket.cpp:470
 msgid "The socks server requires authentication"
 msgstr "Socks代理需要「用户/密码」验证"
 
@@ -816,7 +815,7 @@ msgstr "此搜索类型已存在"
 #: dcpp\HttpConnection.cpp:287
 #, boost-format
 msgid "Too much data in response body (%1%)"
-msgstr ""
+msgstr "响应体中数据过多 (%1%)"
 
 #: dcpp\MappingManager.cpp:141 dcpp\MappingManager.cpp:198
 msgid "Transfer"
@@ -829,7 +828,7 @@ msgstr "传输(TCP)"
 #: dcpp\HttpConnection.cpp:203
 #, boost-format
 msgid "Transfer-encoding error (%1%)"
-msgstr ""
+msgstr "传输编码错误 (%1%)"
 
 #: dcpp\UserMatchManager.cpp:131
 msgid "Un-ignore"
@@ -869,12 +868,12 @@ msgstr "无法读取哈希数据文件"
 msgid "Unable to send file %1%: %2%"
 msgstr "无法发送文件 %1%：%2%"
 
-#: dcpp\Socket.cpp:199
+#: dcpp\Socket.cpp:201
 #, c-format, boost-format
 msgid "Unknown error: 0x%1$x"
 msgstr "未知错误：0x%1$x"
 
-#: dcpp\Socket.cpp:218
+#: dcpp\Socket.cpp:220
 #, c-format, boost-format
 msgid "Unknown protocol %d"
 msgstr "未知的协议 %d"
@@ -882,7 +881,7 @@ msgstr "未知的协议 %d"
 #: dcpp\PluginManager.cpp:565
 #, boost-format
 msgid "Updating the %1% plugin from version %2% to version %3%"
-msgstr ""
+msgstr "正将 %1% 插件从版本 %2% 更新到版本 %3%"
 
 #: dcpp\DCPlusPlus.cpp:111
 msgid "Users"
@@ -911,6 +910,9 @@ msgid ""
 "\tIPv4 detection: %1%\n"
 "\tIPv6 detection: %2%"
 msgstr ""
+"已启用\n"
+"\tIPv4 检测: %1%\n"
+"\tIPv6 检测: %2%"
 
 #: dcpp\ConnectivityManager.cpp:267
 msgid "undefined"

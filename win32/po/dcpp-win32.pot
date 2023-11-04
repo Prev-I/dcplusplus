@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: build\debug-mingw\win32\DCPlusPlus.o:2818
-msgid "<b*{6w/w/{7a)W#:"
+msgid "<b*{6w/w/{7a)W#:"
 msgstr ""
 
 #: win32\ACFrame.cpp:226
