@@ -102,6 +102,7 @@ IDI_PLAY                ICON                    "res/Play.ico"
 IDI_INCREMENT           ICON                    "res/Increment.ico"
 IDI_DECREMENT           ICON                    "res/Decrement.ico"
 IDI_REMOVEQUEUE         ICON                    "res/RemoveQueue.ico"
+IDI_DCPP_WARNING        ICON                    "res/Warning.ico"
 /////////////////////////////////////////////////////////////////////////////
 //
 // Version

@@ -82,7 +82,9 @@ private:
 		GRANT_ON_ICON,
 		NORMAL_USER_ICON,
 		UNKNOWN_USER_ICON,
-		BOT_USER_ICON
+		BOT_USER_ICON,
+		ADC_USER_ICON,
+		NMDC_USER_ICON
 	};
 
 	class UserInfo : public UserInfoBase {
@@ -98,7 +100,7 @@ private:
 			case COLUMN_FAVORITE: return isFavorite ? FAVORITE_ON_ICON : FAVORITE_OFF_ICON;
 			case COLUMN_SLOT: return grantSlot ? GRANT_ON_ICON : GRANT_OFF_ICON;
 			case COLUMN_CLIENT: return isOnline || (!isFavorite && !isOnline) ? (isUnknown ? UNKNOWN_USER_ICON : (isBot ? BOT_USER_ICON : NORMAL_USER_ICON)) : -1;
-			case COLUMN_PROTOCOL: return isOnline || (!isFavorite && !isOnline) ? (isNMDC ? GRANT_OFF_ICON : GRANT_ON_ICON) : -1;
+			case COLUMN_PROTOCOL: return isOnline || (!isFavorite && !isOnline) ? (isNMDC ? NMDC_USER_ICON : ADC_USER_ICON) : -1;
 			default: return -1;
 			}
 		}

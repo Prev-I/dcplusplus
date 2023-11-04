@@ -135,6 +135,8 @@ selected(-1)
 			userIcons->add(dwt::Icon(IDI_DCPP, size));
 			userIcons->add(dwt::Icon(IDI_WHATS_THIS, size));
 			userIcons->add(dwt::Icon(IDI_USER_BOT, size));
+			userIcons->add(dwt::Icon(IDI_TRUSTED, size));
+			userIcons->add(dwt::Icon(IDI_DCPP_WARNING, size));
 		}
 
 		WidgetUsers::Seed cs(WinUtil::Seeds::table);
