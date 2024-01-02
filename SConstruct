@@ -141,13 +141,6 @@ opts.AddVariables(
         'Save intermediate compilation files (assembly output)',
         'no',
     ),
-    BoolVariable('unicode', 'Build a Unicode version on Windows', 'yes'),
-    BoolVariable(
-        'stdatomic',
-        'Use a standard implementation of <atomic> (turn off to switch to '
-        'Boost.Atomic)',
-        'no',
-    ),
     BoolVariable('i18n', 'Rebuild i18n files', 'no'),
     BoolVariable('help', 'Build help files (requires i18n=1)', 'yes'),
     BoolVariable(
@@ -166,7 +159,7 @@ opts.AddVariables(
     BoolVariable(
         'distro',
         'Produce the official distro (forces tools=mingw, mode=release, '
-        'unicode=1, i18n=1, help=1, webhelp=1, arch=x86)',
+        'i18n=1, help=1, webhelp=1, arch=x86)',
         'no',
     )
 )
@@ -177,7 +170,6 @@ Help(opts.GenerateHelpText(defEnv))
 if defEnv['distro']:
     defEnv['tools'] = 'mingw'
     defEnv['mode'] = 'release'
-    defEnv['unicode'] = 1
     defEnv['i18n'] = 1
     defEnv['help'] = 1
     defEnv['webhelp'] = 1
@@ -197,7 +189,6 @@ env = Environment(
 if env['distro']:
     env['tools'] = 'mingw'
     env['mode'] = 'release'
-    env['unicode'] = 1
     env['i18n'] = 1
     env['help'] = 1
     env['webhelp'] = 1
@@ -234,8 +225,7 @@ if dev.is_win32():
         # other defs that influence Windows headers
         'NOMINMAX', 'STRICT', 'WIN32_LEAN_AND_MEAN'])
 
-    if env['unicode']:
-        env.Append(CPPDEFINES=['UNICODE', '_UNICODE'])
+    env.Append(CPPDEFINES=['UNICODE', '_UNICODE'])
 
     # boost defines
     env.Append(CPPDEFINES=['BOOST_ALL_NO_LIB', 'BOOST_USE_WINDOWS_H'])
