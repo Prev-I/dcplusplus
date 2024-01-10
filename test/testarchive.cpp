@@ -7,14 +7,6 @@
 
 using namespace dcpp;
 
-auto tiger(auto path) {
-	File f(path, File::READ, File::OPEN);
-	TigerHash h;
-	auto buf = f.read();
-	h.update(buf.c_str(), buf.size());
-	return TTHValue(h.finalize());
-}
-
 TEST(testarchive, test_archive)
 {
 	File::deleteFile("test/data/out/gtest.h");
