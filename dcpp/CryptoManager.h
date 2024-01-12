@@ -39,12 +39,6 @@ class CryptoManager : public Singleton<CryptoManager>
 public:
 	typedef pair<bool, string> SSLVerifyData;
 
-	enum TLSTmpKeys {
-		KEY_FIRST = 0,
-		KEY_RSA_2048 = KEY_FIRST,
-		KEY_LAST
-	};
-
 	enum SSLContext {
 		SSL_CLIENT,
 		SSL_SERVER
@@ -67,7 +61,6 @@ public:
 	bool TLSOk() const noexcept;
 
 	static void locking_function(int mode, int n, const char* /*file*/, int /*line*/);
-	static RSA* tmp_rsa_cb(SSL* /*ssl*/, int /*is_export*/, int keylength);
 	static int verify_callback(int preverify_ok, X509_STORE_CTX *ctx);
 
 	static string keyprintToString(const ByteVector& kp) noexcept;
@@ -86,12 +79,8 @@ private:
 
 	void sslRandCheck();
 
-	int getKeyLength(TLSTmpKeys key);
-	RSA* getTmpRSA(int keyLen);
-
 	bool certsLoaded;
 
-	static void* tmpKeysMap[KEY_LAST];
 	static CriticalSection* cs;
 	static char idxVerifyDataName[];
 	static SSLVerifyData trustedKeyprint;

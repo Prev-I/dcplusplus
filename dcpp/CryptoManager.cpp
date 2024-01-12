@@ -33,7 +33,6 @@
 
 namespace dcpp {
 
-void* CryptoManager::tmpKeysMap[KEY_LAST] = { NULL };
 CriticalSection* CryptoManager::cs = NULL;
 int CryptoManager::idxVerifyData = 0;
 char CryptoManager::idxVerifyDataName[] = APPNAME ".VerifyData";
@@ -93,10 +92,6 @@ CryptoManager::CryptoManager()
 		// Check that OpenSSL RNG has been seeded with enough data
 		sslRandCheck();
 
-		// Init temp data for RSA keys
-		for(int i = KEY_RSA_2048; i != KEY_LAST; ++i)
-			tmpKeysMap[i] = getTmpRSA(getKeyLength(static_cast<TLSTmpKeys>(i)));
-
 		const char ciphersuites12[] = "ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-SHA256";
 
 		// Arranged in order of performance, depending on presence of AES-NI and CLMUL
@@ -123,8 +118,6 @@ CryptoManager::CryptoManager()
 			EC_KEY_free(tmp_ecdh);
 		}
 
-		SSL_CTX_set_tmp_rsa_callback(serverContext, CryptoManager::tmp_rsa_cb);
-
 		SSL_CTX_set_verify(clientContext, SSL_VERIFY_PEER | SSL_VERIFY_FAIL_IF_NO_PEER_CERT, verify_callback);
 		SSL_CTX_set_verify(serverContext, SSL_VERIFY_PEER | SSL_VERIFY_FAIL_IF_NO_PEER_CERT, verify_callback);
 	}
@@ -136,14 +129,6 @@ CryptoManager::~CryptoManager() {
 
 	clientContext.reset();
 	serverContext.reset();
-
-	for(int i = KEY_FIRST; i != KEY_RSA_2048; ++i) {
-		if(tmpKeysMap[i]) DH_free((DH*)tmpKeysMap[i]);
-	}
-
-	for(int i = KEY_RSA_2048; i != KEY_LAST; ++i) {
-		if(tmpKeysMap[i]) RSA_free((RSA*)tmpKeysMap[i]);
-	}
 
 	/* global application exit cleanup (after all SSL activity is shutdown) */ 
 	ERR_free_strings(); 
@@ -202,7 +187,7 @@ void CryptoManager::generateCertificate() {
 	CHECK((X509_NAME_add_entry_by_NID(nm, NID_organizationName, MBSTRING_ASC, &fieldBytes[0], fieldBytes.size(), -1, 0)))
 
 	// Generate unique serial
-	CHECK((BN_pseudo_rand(bn, 64, 0, 0)))
+	CHECK((BN_rand(bn, 64, 0, 0)))
 	CHECK((BN_to_ASN1_INTEGER(bn, serial)))
 
 	// Prepare self-signed cert
@@ -247,32 +232,6 @@ void CryptoManager::sslRandCheck() {
 		RAND_poll();
 #endif
 	}
-}
-
-int CryptoManager::getKeyLength(TLSTmpKeys key) {
-	switch (key) {
-		case KEY_RSA_2048:
-			return 2048;
-		default:
-			dcassert(0); return 0;
-	}
-}
-
-RSA* CryptoManager::getTmpRSA(int keyLen) {
-	if (keyLen < 2048)
-		return nullptr;
-
-	RSA* tmpRSA = RSA_new();
-	BIGNUM* bn = BN_new();
-
-	if(!bn || !BN_set_word(bn, RSA_F4) || !RSA_generate_key_ex(tmpRSA, keyLen, bn, nullptr)) {
-		if (bn) BN_free(bn);
-		RSA_free(tmpRSA);
-		return nullptr;
-	}
-
-	BN_free(bn);
-	return tmpRSA;
 }
 
 void CryptoManager::loadCertificates() noexcept {
@@ -390,19 +349,6 @@ void CryptoManager::locking_function(int mode, int n, const char* /*file*/, int 
 	} else {
 		cs[n].unlock();
 	}
-}
-
-RSA* CryptoManager::tmp_rsa_cb(SSL* /*ssl*/, int /*is_export*/, int keylength) {
-	if (keylength < 2048)
-		return (RSA*)tmpKeysMap[KEY_RSA_2048];
-
-	void* tmpRSA = NULL;
-	switch(keylength) {
-		case 2048:
-			tmpRSA = tmpKeysMap[KEY_RSA_2048]; break;
-	}
-
-	return (RSA*)(tmpRSA ? tmpRSA : tmpKeysMap[KEY_RSA_2048]);
 }
 
 string CryptoManager::formatError(X509_STORE_CTX *ctx, const string& message) {
