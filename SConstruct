@@ -25,7 +25,6 @@ gcc_flags = {
         "-Wno-missing-field-initializers",
         "-Wno-unknown-pragmas",
         "-Wno-unused-parameter",
-        "-Wno-unused-value",
         "-fexceptions",
     ],
     "debug": [],
