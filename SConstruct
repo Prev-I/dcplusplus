@@ -17,14 +17,12 @@ from build_util import Dev, gen_po_name
 #   -Wno-missing-field-initializers: Overzealous; makes sense to disable.
 #   -Wno-unknown-pragmas: htmlhelp.h emits these.
 #   -Wno-unused-[parameter / value]: We have a ton of these; maybe one day...
-#   -Wno-unused-but-set-variable: dwarf/dwarf_arange.c:113:13
 gcc_flags = {
     'common': [
         '-gdwarf-4', '-Wall', '-Wextra',
         '-Wno-missing-field-initializers',
         '-Wno-unknown-pragmas',
         '-Wno-unused-parameter', '-Wno-unused-value',
-        '-Wno-unused-but-set-variable',
         '-fexceptions'
     ],
     'debug': [],

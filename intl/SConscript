@@ -7,6 +7,9 @@ env, target, sources = dev.prepare_build(
     in_bin=False
 )
 
+if 'gcc' in env['TOOLS']:
+    env.Append(CCFLAGS=['-Wno-sign-compare'])
+
 empty_str = '"\\"\\""'
 env.Append(CPPDEFINES=[
     'LOCALEDIR=' + empty_str,
