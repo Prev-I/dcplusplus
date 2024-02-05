@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2001-2023 Jacek Sieka, arnetheduck on gmail point com
+ * Copyright (C) 2001-2024 Jacek Sieka, arnetheduck on gmail point com
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -379,13 +379,13 @@ void WinUtil::initFont() {
 tstring WinUtil::encodeFont(LOGFONT const& font) {
 	tstring res(font.lfFaceName);
 	res += _T(',');
-	res += Text::toT(Util::toString(static_cast<int>(std::floor(static_cast<float>(font.lfHeight) / dwt::util::dpiFactor()))));
+	res += Text::toT(std::to_string(static_cast<int>(std::floor(static_cast<float>(font.lfHeight) / dwt::util::dpiFactor()))));
 	res += _T(',');
-	res += Text::toT(Util::toString(font.lfWeight));
+	res += Text::toT(std::to_string(font.lfWeight));
 	res += _T(',');
-	res += Text::toT(Util::toString(font.lfItalic));
+	res += Text::toT(std::to_string(font.lfItalic));
 	res += _T(',');
-	res += Text::toT(Util::toString(font.lfCharSet));
+	res += Text::toT(std::to_string(font.lfCharSet));
 	return res;
 }
 
@@ -395,7 +395,7 @@ std::string WinUtil::toString(const std::vector<int>& tokens) {
 	for(auto i = start, iend = tokens.cend(); i != iend; ++i) {
 		if(i != start)
 			ret += ',';
-		ret += Util::toString(*i);
+		ret += std::to_string(*i);
 	}
 	return ret;
 }
@@ -814,7 +814,7 @@ void WinUtil::copyMagnet(const TTHValue& aHash, const tstring& aFile, int64_t si
 string WinUtil::makeMagnet(const TTHValue& aHash, const string& aFile, int64_t size) {
 	string ret = "magnet:?xt=urn:tree:tiger:" + aHash.toBase32();
 	if(size > 0)
-		ret += "&xl=" + Util::toString(size);
+		ret += "&xl=" + std::to_string(size);
 	return ret + "&dn=" + Util::encodeURI(aFile);
 }
 

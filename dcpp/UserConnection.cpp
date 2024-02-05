@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2001-2023 Jacek Sieka, arnetheduck on gmail point com
+ * Copyright (C) 2001-2024 Jacek Sieka, arnetheduck on gmail point com
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -163,7 +163,7 @@ void UserConnection::accept(const Socket& aServer) {
 
 	// Technically only one side needs to verify KeyPrint, also since we most likely requested to be connected to (and we have insufficent info otherwise) deal with TLS options check post handshake
 	// -> SSLSocket::verifyKeyprint does full certificate verification after INF
-	setPort(Util::toString(socket->accept(aServer, secure, true)));
+	setPort(std::to_string(socket->accept(aServer, secure, true)));
 }
 
 void UserConnection::inf(bool withToken) {
