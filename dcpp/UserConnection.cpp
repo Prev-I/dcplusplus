@@ -295,12 +295,11 @@ void UserConnection::on(Failed, const string& aLine) noexcept {
 
 // # ms we should aim for per segment
 static const int64_t SEGMENT_TIME = 120*1000;
-static const int64_t MIN_CHUNK_SIZE = 64*1024;
+static const int64_t MIN_CHUNK_SIZE = 512*1024;
 
 void UserConnection::updateChunkSize(int64_t leafSize, int64_t lastChunk, uint64_t ticks) {
-
 	if(chunkSize == 0) {
-		chunkSize = std::max(MIN_CHUNK_SIZE, std::min(lastChunk, (int64_t)1024*1024));
+		chunkSize = std::max(MIN_CHUNK_SIZE, std::min(lastChunk, static_cast<int64_t>(1024*1024)));
 		return;
 	}
 
@@ -312,7 +311,7 @@ void UserConnection::updateChunkSize(int64_t leafSize, int64_t lastChunk, uint64
 
 	double lastSpeed = (1000. * lastChunk) / ticks;
 
-	int64_t targetSize = chunkSize;
+	auto targetSize = chunkSize;
 
 	// How long current chunk size would take with the last speed...
 	double msecs = 1000 * targetSize / lastSpeed;

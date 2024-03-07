@@ -318,6 +318,9 @@ public:
 	static string toString(unsigned int val) {
 		return std::to_string(val);
 	}
+	static string toString(long val) {
+		return std::to_string(val);
+	}
 	static string toString(long long val) {
 		return std::to_string(val);
 	}
@@ -326,7 +329,6 @@ public:
 	// doesn't occur. If/when toString is removed, these can too
 	static string toString(short val) = delete;
 	static string toString(unsigned short val) = delete;
-	static string toString(long val) = delete;
 	static string toString(unsigned long val) = delete;
 	static string toString(unsigned long long val) = delete;
 
