@@ -181,11 +181,14 @@ fullSlots(false)
 	onRaw([this](WPARAM, LPARAM) { return handleEndSession(); }, dwt::Message(WM_ENDSESSION));
 	onRaw([this](WPARAM, LPARAM l) { return handleCopyData(l); }, dwt::Message(WM_COPYDATA));
 	onRaw([this](WPARAM, LPARAM) { return handleWhereAreYou(); }, dwt::Message(SingleInstance::WMU_WHERE_ARE_YOU));
-	//In the event that explorer.exe crashes lets make sure the overlay icon is reset
-	UINT tbcMsg = ::RegisterWindowMessage(L"TaskbarButtonCreated");
-	if(tbcMsg != WM_NULL) {
-		::ChangeWindowMessageFilterEx(this->handle(), tbcMsg, 1, 0);
-		onRaw([this, tbcMsg](WPARAM, LPARAM) { handleTaskbarOverlay(); return 0; }, dwt::Message(tbcMsg));
+
+	if(SETTING(ENABLE_TASKBAR_PREVIEW)) {
+		//In the event that explorer.exe crashes lets make sure the overlay icon is reset
+		UINT tbcMsg = ::RegisterWindowMessage(L"TaskbarButtonCreated");
+		if(tbcMsg != WM_NULL) {
+			::ChangeWindowMessageFilterEx(this->handle(), tbcMsg, 1, 0);
+			onRaw([this, tbcMsg](WPARAM, LPARAM) { handleTaskbarOverlay(); return 0; }, dwt::Message(tbcMsg));
+		}
 	}
 
 	filterIter = dwt::Application::instance().addFilter([this](MSG &msg) { return filter(msg); });
@@ -623,7 +626,8 @@ void MainWindow::initTabs() {
 	seed.toggleActive = SETTING(TOGGLE_ACTIVE_WINDOW);
 	seed.ctrlTab = true;
 	tabs = paned->addChild(seed);
-	tabs->initTaskbar(this);
+	if(SETTING(ENABLE_TASKBAR_PREVIEW))
+		tabs->initTaskbar(this);
 	tabs->onTitleChanged([this](const tstring &title) { handleTabsTitleChanged(title); });
 	tabs->onHelp(&WinUtil::help);
 }
@@ -960,6 +964,7 @@ void MainWindow::forwardHub(void (HubFrame::*f)()) {
 }
 
 void MainWindow::handleTaskbarOverlay() {
+	if(!SETTING(ENABLE_TASKBAR_PREVIEW)) { return; }
 	tabs->setOverlayIcon(tabs->getActive(), WinUtil::createIcon(away ? IDI_RED_BALL : IDI_GREEN_BALL, 16), away ? _T("Away") : _T("Available"));
 }
 
