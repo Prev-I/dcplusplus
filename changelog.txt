@@ -1,4 +1,5 @@
-* Add option to disable window previews in the taskbar (this will disable taskbar overlay icons)
+* Improve randomization (iceman50)
+* Add option to disable window previews in the taskbar (this will disable taskbar overlay icons) (iceman50)
 * Remove TLSv1.2 DHE-RSA-AES128-SHA256 ciphersuite support (cologic)
 * Increase minimum transfer segment size to 512KiB (cologic)
 * Update zlib to version 1.3.1
