@@ -45,7 +45,7 @@ namespace dcpp {
 using std::make_pair;
 
 const string AdcHub::CLIENT_PROTOCOL("ADC/1.0");
-const string AdcHub::SECURE_CLIENT_PROTOCOL_TEST("ADCS/0.10");
+const string AdcHub::SECURE_CLIENT_PROTOCOL("ADCS/0.10");
 const string AdcHub::ADCS_FEATURE("ADC0");
 const string AdcHub::TCP4_FEATURE("TCP4");
 const string AdcHub::TCP6_FEATURE("TCP6");
@@ -341,7 +341,7 @@ void AdcHub::handle(AdcCommand::CTM, AdcCommand& c) noexcept {
 	bool secure = false;
 	if(protocol == CLIENT_PROTOCOL && !SETTING(REQUIRE_TLS)) {
 		// Nothing special
-	} else if(protocol == SECURE_CLIENT_PROTOCOL_TEST && CryptoManager::getInstance()->TLSOk()) {
+	} else if(protocol == SECURE_CLIENT_PROTOCOL && CryptoManager::getInstance()->TLSOk()) {
 		secure = true;
 	} else {
 		unknownProtocol(c.getFrom(), protocol, token);
@@ -371,7 +371,7 @@ void AdcHub::handle(AdcCommand::RCM, AdcCommand& c) noexcept {
 	bool secure;
 	if(protocol == CLIENT_PROTOCOL && !SETTING(REQUIRE_TLS)) {
 		secure = false;
-	} else if(protocol == SECURE_CLIENT_PROTOCOL_TEST && CryptoManager::getInstance()->TLSOk()) {
+	} else if(protocol == SECURE_CLIENT_PROTOCOL && CryptoManager::getInstance()->TLSOk()) {
 		secure = true;
 	} else {
 		unknownProtocol(c.getFrom(), protocol, token);
@@ -486,7 +486,7 @@ void AdcHub::handle(AdcCommand::STA, AdcCommand& c) noexcept {
 			if(c.getParam("PR", 1, tmp)) {
 				if(tmp == CLIENT_PROTOCOL) {
 					u->getUser()->setFlag(User::NO_ADC_1_0_PROTOCOL);
-				} else if(tmp == SECURE_CLIENT_PROTOCOL_TEST) {
+				} else if(tmp == SECURE_CLIENT_PROTOCOL) {
 					u->getUser()->setFlag(User::NO_ADCS_0_10_PROTOCOL);
 					u->getUser()->unsetFlag(User::TLS);
 				}
@@ -597,7 +597,7 @@ void AdcHub::handle(AdcCommand::NAT, AdcCommand& c) noexcept {
 	bool secure = false;
 	if(protocol == CLIENT_PROTOCOL) {
 		// Nothing special
-	} else if(protocol == SECURE_CLIENT_PROTOCOL_TEST && CryptoManager::getInstance()->TLSOk()) {
+	} else if(protocol == SECURE_CLIENT_PROTOCOL && CryptoManager::getInstance()->TLSOk()) {
 		secure = true;
 	} else {
 		unknownProtocol(c.getFrom(), protocol, token);
@@ -632,7 +632,7 @@ void AdcHub::handle(AdcCommand::RNT, AdcCommand& c) noexcept {
 	bool secure = false;
 	if(protocol == CLIENT_PROTOCOL) {
 		// Nothing special
-	} else if(protocol == SECURE_CLIENT_PROTOCOL_TEST && CryptoManager::getInstance()->TLSOk()) {
+	} else if(protocol == SECURE_CLIENT_PROTOCOL && CryptoManager::getInstance()->TLSOk()) {
 		secure = true;
 	} else {
 		unknownProtocol(c.getFrom(), protocol, token);
@@ -678,7 +678,7 @@ void AdcHub::connect(const OnlineUser& user, const string& token, ConnectionType
 			/// @todo log
 			return;
 		}
-		proto = &SECURE_CLIENT_PROTOCOL_TEST;
+		proto = &SECURE_CLIENT_PROTOCOL;
 	} else {
 		if(user.getUser()->isSet(User::NO_ADC_1_0_PROTOCOL) || SETTING(REQUIRE_TLS)) {
 			/// @todo log, consider removing from queue
