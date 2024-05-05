@@ -177,6 +177,14 @@ tstring RichTextBox::getSelection() const {
 	// and external buffer representations, but Windows does
 	// not - so it cannot even assume getText() consistently
 	// is broken.
+	
+	// Update : this way the result also contains rtf "hidden texts" present e.g. for links
+
+	// @todo
+	// https://learn.microsoft.com/en-us/windows/win32/api/richedit/ns-richedit-gettextex
+	// suggests that there's a way to get the selected text directly and with consistent 
+	// line endings & without hidden texts
+	
 	int realS = fixupLineEndings(tmp.begin(), tmp.end(), range.first),
 	    realE = fixupLineEndings(tmp.begin() + realS, tmp.end(), range.second - range.first);
 	return tmp.substr(realS, realE);

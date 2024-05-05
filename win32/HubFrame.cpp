@@ -1264,8 +1264,13 @@ bool HubFrame::handleChatContextMenu(dwt::ScreenCoordinate pt) {
 	if(userClick(pt) && handleUsersContextMenu(pt))
 		return true;
 
-	auto menu = chat->getMenu();
+	tstring searchText;
+	WinUtil::getChatSelText(chat, searchText, pt);
 
+	auto menu = chat->getMenu(searchText);
+	
+	WinUtil::addSearchMenu(menu.get(), searchText);
+	
 	menu->setTitle(escapeMenu(getText()), getParent()->getIcon(this));
 
 	prepareMenu(menu.get(), UserCommand::CONTEXT_HUB, url);

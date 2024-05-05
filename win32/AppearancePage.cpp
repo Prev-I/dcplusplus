@@ -46,7 +46,7 @@ PropPage::ListItem AppearancePage::listItems[] = {
 	{ SettingsManager::GET_USER_COUNTRY, N_("Guess user country from IP"), IDH_SETTINGS_APPEARANCE_GET_USER_COUNTRY },
 	{ SettingsManager::GEO_CITY, N_("City-level geolocation database (allows parameters such as %[city])"), IDH_SETTINGS_APPEARANCE_GEO_CITY },
 	{ SettingsManager::GEO_REGION, N_("Region name geolocation database (allows %[region])"), IDH_SETTINGS_APPEARANCE_GEO_REGION },
-	{ SettingsManager::ENABLE_TASKBAR_PREVIEW, N_("Enable window previews in the taskbar (requires restart)"), 0/*IDH_SETTINGS_APPEARANCE_TASKBAR_PREVIEW*/ },
+	{ SettingsManager::ENABLE_TASKBAR_PREVIEW, N_("Enable window previews in the taskbar (requires restart)"), IDH_SETTINGS_APPEARANCE_TASKBAR_PREVIEW },
 	{ 0, 0 }
 };
 
