@@ -1737,8 +1737,6 @@ void WinUtil::addSearchMenu(Menu* menu, const tstring& searchText, const string&
 
 void WinUtil::getChatSelText(dwt::TextBoxBase* box, tstring& text, const dwt::ScreenCoordinate& pt) {
 	text = box->getSelection();
-	/// @todo in case of chats this may include hidden rtf texts (e.g. ugly cruft when selections overlap links)
-	/// see comments in dwt::RichTextBox::getSelection()
 
 	if (text.empty() && box->hasFocus()) {
 		text = box->textUnderCursor(pt);
