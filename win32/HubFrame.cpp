@@ -1227,8 +1227,8 @@ void HubFrame::updateUserList(UserInfo* ui) {
 	statusDirty = true;
 }
 
-bool HubFrame::userClick(const dwt::ScreenCoordinate& pt) {
-	tstring txt = chat->textUnderCursor(pt);
+bool HubFrame::userClick(tstring& txt, const dwt::ScreenCoordinate& pt) {
+	txt = chat->textUnderCursor(pt);
 	if(txt.empty())
 		return false;
 
@@ -1261,11 +1261,14 @@ bool HubFrame::handleChatContextMenu(dwt::ScreenCoordinate pt) {
 		pt = chat->getContextMenuPos();
 	}
 
-	if(userClick(pt) && handleUsersContextMenu(pt))
+	tstring searchText;
+	if(userClick(searchText, pt) && handleUsersContextMenu(pt))
 		return true;
 
-	tstring searchText;
-	WinUtil::getChatSelText(chat, searchText, pt);
+	auto sel = chat->getSelection();
+	if (!sel.empty()) {
+		searchText = sel;
+	}
 
 	auto menu = chat->getMenu(searchText);
 	

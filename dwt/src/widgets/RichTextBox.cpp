@@ -170,8 +170,12 @@ inline int RichTextBox::lineFromChar(int c) {
 tstring RichTextBox::getSelection() const {
 	std::pair<int, int> range = getCaretPosRange();
 
-	DWORD size = (range.second - range.first + 1) * sizeof(TCHAR) * 2; // Double buf size due to possible CRLFs
-	boost::scoped_array<TCHAR> buf(new TCHAR[size]);
+	DWORD size = ((range.second - range.first) * sizeof(TCHAR) * 2) + 1; // Double buf size due to possible CRLFs
+
+	if (size < 2)
+		return tstring();
+
+	boost::scoped_array< TCHAR > buf(new TCHAR[size]);
 
 	// This gets text with consistent line endigs and without rtf hidden control fields content across
 	// all modern Windows versions. 
