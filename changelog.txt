@@ -1,3 +1,4 @@
+* [L#2066921] [ADC] Add encrypted active search results feature (SUDP) (emtee, iceman50, based on code from AirDC++)
 * Improve find text in chats, add search context menu commands to various windows with text boxes (emtee)
 * Improve randomization (iceman50)
 * Add option to disable window previews in the taskbar (this will disable taskbar overlay icons) (iceman50)
