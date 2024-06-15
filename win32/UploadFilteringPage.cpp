@@ -43,7 +43,7 @@ using dwt::Label;
 using dwt::Spinner;
 
 UploadFilteringPage::UploadFilteringPage(dwt::Widget* parent) :
-PropPage(parent, 6, 1),
+PropPage(parent, 7, 1),
 minSizeControl(0),
 maxSizeControl(0),
 modifyRegExButton(0),
@@ -53,6 +53,8 @@ modifyPathsButton(0)
 	setHelpId(IDH_UPLOADFILTERINGPAGE);
 
 	grid->column(0).mode = GridInfo::FILL;
+	grid->row(5).mode = GridInfo::FILL;
+	grid->row(5).align = GridInfo::STRETCH;
 
 	{
 		auto optionsGroup = grid->addChild(GroupBox::Seed(T_("Options")));
@@ -130,9 +132,13 @@ modifyPathsButton(0)
 		pathsGrid->addChild(Label::Seed(T_("Use semicolons to separate multiple paths.")));
 	}
 
-	// @todo Add some clever spacing here to fill up the empty space so the following information text aligns to the bottom of the pane as usual
+	{
+		grid->addChild(Grid::Seed(1, 1));
+	}
 
-	grid->addChild(Label::Seed(T_("Changes in the share will be applied when you close the Settings dialog.")));
+	{
+		grid->addChild(Label::Seed(T_("Changes to your shared files will be applied when you close the Settings dialog.")));
+	}
 
 	PropPage::read(items);
 }
