@@ -95,7 +95,7 @@ modifyPathsButton(0)
 		modifyRegExButton = regexGrid->addChild(Button::Seed(T_("M&odify")));
 		modifyRegExButton->onClicked([this] { handleModButtonClicked(T_("Regular expressions"), regexTextBox); });
 
-		regexGrid->addChild(Label::Seed(T_("Use semicolon to separate multiple regular expressions.")));
+		regexGrid->addChild(Label::Seed(T_("Use semicolons to separate multiple regular expressions.")));
 	}
 
 	{
@@ -111,7 +111,7 @@ modifyPathsButton(0)
 		modifyExtensionsButton = extensionsGrid->addChild(Button::Seed(T_("M&odify")));
 		modifyExtensionsButton->onClicked([this] { handleModButtonClicked(T_("File extensions"), extensionsTextBox); });
 
-		extensionsGrid->addChild(Label::Seed(T_("Use semicolon to separate multiple extensions.")));
+		extensionsGrid->addChild(Label::Seed(T_("Use semicolons to separate multiple extensions.")));
 	}
 
 	{
@@ -127,8 +127,12 @@ modifyPathsButton(0)
 		modifyPathsButton = pathsGrid->addChild(Button::Seed(T_("M&odify")));
 		modifyPathsButton->onClicked([this] { handleModButtonClicked(T_("Paths"), pathsTextBox); });
 
-		pathsGrid->addChild(Label::Seed(T_("Use semicolon to separate multiple paths.")));
+		pathsGrid->addChild(Label::Seed(T_("Use semicolons to separate multiple paths.")));
 	}
+
+	// @todo Add some clever spacing here to fill up the empty space so the following information text aligns to the bottom of the pane as usual
+
+	grid->addChild(Label::Seed(T_("Changes in the share will be applied when you close the Settings dialog.")));
 
 	PropPage::read(items);
 }
@@ -149,7 +153,7 @@ void UploadFilteringPage::write()
 		ShareManager::getInstance()->updateFilterCache();
 
 		ShareManager::getInstance()->setDirty();
-		ShareManager::getInstance()->refresh(true, false, true);
+		ShareManager::getInstance()->refresh(true);
 	}
 }
 
