@@ -452,7 +452,7 @@ void ClientManager::sendUDP(AdcCommand& cmd, const OnlineUser& user, const strin
 		cmd.setTo(user.getIdentity().getSID());
 		const_cast<Client&>(user.getClient()).send(cmd);
 	} else {
-		auto v6Status = ConnectivityManager::getInstance()->getConnectivityStatus(true);
+		auto v6Status = CONNSTATUS(INCOMING_CONNECTIONS6);
 		sendUDP(v6Status ? user.getIdentity().getIp() : user.getIdentity().getIp4(), v6Status ? user.getIdentity().getUdpPort() : user.getIdentity().getUdp4Port(), cmd.toString(getMe()->getCID()), aKey);
 	}
 }

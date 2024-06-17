@@ -436,7 +436,7 @@ void AdcHub::sendUDP(const AdcCommand& cmd) noexcept {
 		if(!ou.getIdentity().isUdpActive()) {
 			return;
 		}
-		ip = ou.getIdentity().getIp();
+		ip = CONNSTATUS(INCOMING_CONNECTIONS6) ? ou.getIdentity().getIp() : ou.getIdentity().getIp4();
 		port = ou.getIdentity().getUdpPort();
 		command = cmd.toString(ou.getUser()->getCID());
 	}
