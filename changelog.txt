@@ -1,3 +1,4 @@
+* [L#226441] Display virtual share sizes correctly (emtee)
 * [L#1649066] Validate UTF-8 data when parsing XML (maksis)
 * [L#919424] More efficient hash data rebuilding (emtee)
 * Fix share refresh after share filter options have changed (emtee)
