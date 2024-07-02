@@ -100,7 +100,7 @@ private:
 };
 
 #define CONNSETTING(k) ConnectivityManager::getInstance()->get(SettingsManager::k)
-#define CONNSTATUS(k) ConnectivityManager::getInstance()->get(SettingsManager::k) != SettingsManager::INCOMING_DISABLED
+#define CONNSTATE(k) CONNSETTING(k) != SettingsManager::INCOMING_DISABLED
 
 } // namespace dcpp
 

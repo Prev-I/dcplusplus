@@ -813,8 +813,7 @@ bool HubFrame::UserInfo::update(const Identity& identity, int sortCol) {
 	columns[COLUMN_TAG] = Text::toT(identity.getTag());
 	columns[COLUMN_CONNECTION] = Text::toT(identity.getConnection());
 	// Show the addy where we actually connect to
-	// @todo this is a rather costly call, maybe have the status value cached and updated by the manager's events?
-	columns[COLUMN_IP] = Text::toT(CONNSTATUS(INCOMING_CONNECTIONS6) ? identity.getIp() :identity.getIp4());
+	columns[COLUMN_IP] = Text::toT(CONNSTATE(INCOMING_CONNECTIONS6) ? identity.getIp() : identity.getIp4());
 	columns[COLUMN_COUNTRY] = Text::toT(identity.getCountry());
 	columns[COLUMN_EMAIL] = Text::toT(identity.getEmail());
 	columns[COLUMN_CID] = Text::toT(identity.getUser()->getCID().toBase32());
