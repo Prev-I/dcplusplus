@@ -110,6 +110,7 @@ stopperThread(NULL),
 lastUp(0),
 lastDown(0),
 lastTick(GET_TICK()),
+lastGetShare(0),
 away(false),
 awayIdle(false),
 fullSlots(false)
@@ -554,6 +555,13 @@ void MainWindow::initStatusBar() {
 	status->setIcon(STATUS_COUNTS, WinUtil::statusIcon(IDI_HUB));
 	status->setIcon(STATUS_SLOTS, WinUtil::statusIcon(IDI_SLOTS));
 	{
+		dwt::IconPtr icon_Files(WinUtil::statusIcon(IDI_FILE));
+		dwt::IconPtr icon_Shared(WinUtil::statusIcon(IDI_UP));
+		status->setIcon(STATUS_SHARE_SIZE, icon_Shared);
+		status->setIcon(STATUS_FILES_SHARED, icon_Files);
+	}
+
+	{
 		dwt::IconPtr icon_DL(WinUtil::statusIcon(IDI_DOWNLOAD));
 		dwt::IconPtr icon_UL(WinUtil::statusIcon(IDI_UPLOAD));
 		status->setIcon(STATUS_DOWN_TOTAL, icon_DL);
@@ -599,6 +607,8 @@ void MainWindow::initStatusBar() {
 	status->setHelpId(STATUS_AWAY, IDH_MAIN_AWAY);
 	status->setHelpId(STATUS_COUNTS, IDH_MAIN_HUBS);
 	status->setHelpId(STATUS_SLOTS, IDH_MAIN_SLOTS);
+	status->setHelpId(STATUS_SHARE_SIZE, IDH_MAIN_SHARE_SIZE);
+	status->setHelpId(STATUS_FILES_SHARED, IDH_MAIN_FILES_SHARED);
 	status->setHelpId(STATUS_DOWN_TOTAL, IDH_MAIN_DOWN_TOTAL);
 	status->setHelpId(STATUS_UP_TOTAL, IDH_MAIN_UP_TOTAL);
 	status->setHelpId(STATUS_DOWN_DIFF, IDH_MAIN_DOWN_DIFF);
@@ -1209,6 +1219,17 @@ void MainWindow::updateStatus() {
 		fullSlots = !freeSlots;
 		status->setIcon(STATUS_SLOTS, WinUtil::statusIcon(fullSlots ? IDI_SLOTS_FULL : IDI_SLOTS));
 	}
+
+	if (!lastGetShare || now > lastGetShare + (60 * 1000)) {
+		lastGetShare = now;
+		s = Text::toT(Util::formatBytes(ShareManager::getInstance()->getShareSize()));
+		status->setText(STATUS_SHARE_SIZE, s);
+		status->setToolTip(STATUS_SHARE_SIZE, str(TF_("Share size: %1%") % s));
+	}
+
+	s = Text::toT(std::to_string(ShareManager::getInstance()->getSharedFiles()));
+	status->setText(STATUS_FILES_SHARED, s);
+	status->setToolTip(STATUS_FILES_SHARED, str(TF_("Files shared: %1%") % s));
 
 	s = Text::toT(Util::formatBytes(down));
 	status->setText(STATUS_DOWN_TOTAL, s);
