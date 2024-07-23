@@ -152,6 +152,7 @@ fullSlots(false)
 	addAccel(FCONTROL, 'H', [this] { FavHubsFrame::openWindow(getTabView()); });
 	addAccel(FCONTROL, 'L', [this] { handleOpenFileList(); });
 	addAccel(FCONTROL, 'N', [this] { NotepadFrame::openWindow(getTabView()); });
+	addAccel(FCONTROL, 'O', [this] { SystemFrame::openWindow(getTabView()); });
 	addAccel(FCONTROL, 'P', [this] { PublicHubsFrame::openWindow(getTabView()); });
 	addAccel(FCONTROL, 'Q', [this] { handleQuickConnect(); });
 	addAccel(FCONTROL, 'S', [this] { SearchFrame::openWindow(getTabView()); });
@@ -366,7 +367,7 @@ void MainWindow::initMenu() {
 		viewMenu->appendSeparator();
 		viewIndexes[NotepadFrame::id] = viewMenu->appendItem(T_("&Notepad\tCtrl+N"),
 			[this] { NotepadFrame::openWindow(getTabView()); }, WinUtil::menuIcon(IDI_NOTEPAD));
-		viewIndexes[SystemFrame::id] = viewMenu->appendItem(T_("System Log"),
+		viewIndexes[SystemFrame::id] = viewMenu->appendItem(T_("System Log\tCtrl+O"),
 			[this] { SystemFrame::openWindow(getTabView()); }, WinUtil::menuIcon(IDI_LOGS));
 		viewIndexes[StatsFrame::id] = viewMenu->appendItem(T_("Network Statistics"),
 			[this] { StatsFrame::openWindow(getTabView()); }, WinUtil::menuIcon(IDI_NET_STATS));

@@ -202,6 +202,15 @@ StringList ShareManager::getRealPaths(const string& virtualPath) {
 	return ret;
 }
 
+optional<TTHValue> ShareManager::getTTHFromReal(const string& realPath) noexcept {
+	Lock l(cs);
+	auto f = getFile(realPath);
+	if (f) {
+		return f->tth;
+	}
+	return none;
+}
+
 optional<TTHValue> ShareManager::getTTH(const string& virtualFile) const {
 	Lock l(cs);
 	if(virtualFile == Transfer::USER_LIST_NAME_BZ) {

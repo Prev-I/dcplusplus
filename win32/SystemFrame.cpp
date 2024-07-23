@@ -122,6 +122,12 @@ bool SystemFrame::handleContextMenu(const dwt::ScreenCoordinate& pt) {
 	if(File::getSize(path_a) != -1) {
 		auto menu = addChild(ShellMenu::Seed(WinUtil::Seeds::menu));
 		menu->setTitle(escapeMenu(text), WinUtil::fileImages->getIcon(WinUtil::getFileIcon(path_a)));
+
+		auto tth = ShareManager::getInstance()->getTTHFromReal(path_a);
+		if (tth) {
+			WinUtil::addHashItems(menu.get(), tth.value(), Util::getFileName(text), File::getSize(path_a));
+		} 
+
 		menu->appendItem(T_("&Open"), [this, path_a] { openFile(path_a); }, dwt::IconPtr(), true, true);
 		menu->appendItem(T_("Open &folder"), [text] { WinUtil::openFolder(text); });
 		
