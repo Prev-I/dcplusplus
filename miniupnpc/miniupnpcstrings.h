@@ -1,4 +1,4 @@
-/* $Id: miniupnpcstrings.h.in,v 1.6 2014/11/04 22:31:55 nanard Exp $ */
+/* $Id: miniupnpcstrings.h.in,v 1.7 2023/07/05 22:43:50 nanard Exp $ */
 /* Project: miniupnp
  * http://miniupnp.free.fr/ or http://miniupnp.tuxfamily.org/
  * Author: Thomas Bernard
@@ -13,13 +13,17 @@
 #else
 #define OS_STRING "Generic/1"
 #endif
-#define MINIUPNPC_VERSION_STRING "2.2.5"
+#define MINIUPNPC_VERSION_STRING "2.2.8"
 
 #if 0
 /* according to "UPnP Device Architecture 1.0" */
+#define UPNP_VERSION_MAJOR 1
+#define UPNP_VERSION_MINOR 0 
 #define UPNP_VERSION_STRING "UPnP/1.0"
 #else
 /* according to "UPnP Device Architecture 1.1" */
+#define UPNP_VERSION_MAJOR 1
+#define UPNP_VERSION_MINOR 1 
 #define UPNP_VERSION_STRING "UPnP/1.1"
 #endif
 
