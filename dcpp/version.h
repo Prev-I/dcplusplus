@@ -20,8 +20,8 @@
 #define APPNAME "DC++"
 
 // don't forget to update the .rc file as well!
-#define VERSIONSTRING "0.881"
-#define VERSIONFLOAT 0.881
+#define VERSIONSTRING "0.882"
+#define VERSIONFLOAT 0.882
 
 namespace dcpp {
 extern const std::string fullVersionString;
