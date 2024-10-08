@@ -1,7 +1,7 @@
 /*
  DC++ Widget Toolkit
 
- Copyright (c) 2007-2023, Jacek Sieka
+ Copyright (c) 2007-2024, Jacek Sieka
 
  SmartWin++
 
