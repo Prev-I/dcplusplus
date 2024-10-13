@@ -1717,7 +1717,8 @@ void WinUtil::addCopyMenu(Menu* menu, dwt::TablePtr table) {
 	});
 }
 
-void WinUtil::addSearchMenu(Menu* menu, const tstring& searchText, const string& hash) {
+void WinUtil::addSearchMenu(Menu* menu, tstring& searchText, const string& hash) {
+	Util::trim(searchText);
 	if (searchText.empty() && hash.empty()) { return; }
 
 	menu->appendSeparator();
