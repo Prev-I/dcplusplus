@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: win32\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2023-10-16 14:01+0200\n"
+"POT-Creation-Date: 2024-10-14 13:33+0200\n"
 "PO-Revision-Date: 2012-05-16 01:15+0000\n"
 "Last-Translator: Launchpad Translations Administrators <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,12 +16,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
-"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
-
-#: build\debug-mingw\win32\DCPlusPlus.o:2818
-msgid "<b*{6w/w/{7a)W#:"
-msgstr ""
+"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
+"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -37,7 +33,7 @@ msgstr "ការកំណត់"
 msgid "% transferred"
 msgstr "ការបកប្រែ"
 
-#: win32\MainWindow.cpp:1521
+#: win32\MainWindow.cpp:1548
 #, fuzzy, boost-format
 msgid ""
 "%1%\n"
@@ -54,19 +50,19 @@ msgstr "Hubs"
 msgid "%1% (%2$0.2f)"
 msgstr ""
 
-#: win32\SearchFrame.cpp:546
+#: win32\SearchFrame.cpp:545
 #, boost-format
 msgid "%1% (%2%)"
 msgstr ""
 
-#: win32\SearchFrame.cpp:1127
+#: win32\SearchFrame.cpp:1124
 #, boost-format
 msgid "%1% / %2% item"
 msgid_plural "%1% / %2% items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: win32\SearchFrame.cpp:1158
+#: win32\SearchFrame.cpp:1155
 #, boost-format
 msgid "%1% / %2% sources ignored: %3%"
 msgstr ""
@@ -76,13 +72,13 @@ msgstr ""
 msgid "%1% doesn't need any additional configuration"
 msgstr ""
 
-#: win32\SearchFrame.cpp:1133
+#: win32\SearchFrame.cpp:1130
 #, boost-format
 msgid "%1% dropped"
 msgstr ""
 
 #: win32\PluginApiWin.cpp:70 win32\PluginApiWin.cpp:71 win32\QueueFrame.cpp:948
-#: win32\WinUtil.cpp:852 win32\FinishedFrameBase.h:460
+#: win32\WinUtil.cpp:853 win32\FinishedFrameBase.h:460
 #, boost-format
 msgid "%1% files"
 msgstr ""
@@ -92,7 +88,7 @@ msgstr ""
 msgid "%1% files/h, %2% files left"
 msgstr ""
 
-#: win32\MainWindow.cpp:1202
+#: win32\MainWindow.cpp:1218
 #, boost-format
 msgid "%1% free slots of %2% total upload slots - Click to adjust"
 msgstr ""
@@ -102,7 +98,7 @@ msgstr ""
 msgid "%1% hubs"
 msgstr "Hubs អតិបរមា"
 
-#: win32\SearchFrame.cpp:1125 win32\FinishedFrameBase.h:571
+#: win32\SearchFrame.cpp:1122 win32\FinishedFrameBase.h:571
 #, boost-format
 msgid "%1% item"
 msgid_plural "%1% items"
@@ -130,17 +126,17 @@ msgstr ""
 msgid "%1% port cannot be the same as the %2% port"
 msgstr ""
 
-#: win32\MainWindow.cpp:882
+#: win32\MainWindow.cpp:897
 #, boost-format
 msgid "%1% recent items will be saved from now on."
 msgstr ""
 
-#: win32\SearchFrame.cpp:868
+#: win32\SearchFrame.cpp:867
 #, boost-format
 msgid "%1% results"
 msgstr ""
 
-#: win32\SearchFrame.cpp:1159
+#: win32\SearchFrame.cpp:1156
 #, boost-format
 msgid "%1% sources added"
 msgstr ""
@@ -152,24 +148,24 @@ msgid_plural "%1% users"
 msgstr[0] ""
 msgstr[1] ""
 
-#: win32\HubFrame.cpp:1287 win32\TransferView.cpp:354 win32\UsersFrame.cpp:506
+#: win32\HubFrame.cpp:1296 win32\TransferView.cpp:354 win32\UsersFrame.cpp:508
 #: win32\FinishedFrameBase.h:489
 #, fuzzy, boost-format
 msgid "%1% users"
 msgstr "គ្មានអ្នកប្រើ"
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 #, fuzzy, boost-format
 msgid "%1%-level %2%"
 msgstr "Hubs"
 
-#: win32\MainWindow.cpp:1201 win32\UserInfoBase.cpp:139
+#: win32\MainWindow.cpp:1217 win32\UserInfoBase.cpp:140
 #, fuzzy, boost-format
 msgid "%1%/%2%"
 msgstr "Hubs"
 
-#: win32\MainWindow.cpp:927 win32\MainWindow.cpp:1217 win32\MainWindow.cpp:1221
-#: win32\MainWindow.cpp:1225 win32\MainWindow.cpp:1229
+#: win32\MainWindow.cpp:942 win32\MainWindow.cpp:1244 win32\MainWindow.cpp:1248
+#: win32\MainWindow.cpp:1252 win32\MainWindow.cpp:1256
 #: win32\TransferView.cpp:226 win32\TransferView.cpp:366
 #: win32\TransferView.cpp:451 win32\UsersFrame.cpp:75
 #: win32\FinishedFrameBase.h:573
@@ -182,8 +178,8 @@ msgstr ""
 msgid "%1%/s, %2% left"
 msgstr ""
 
-#: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:115
-#: win32\UserInfoBase.cpp:140 win32\WinUtil.cpp:1710
+#: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
 #, fuzzy, boost-format
 msgid "%1%: %2%"
 msgstr "Hubs"
@@ -199,13 +195,13 @@ msgstr "បានបន្ថែម"
 msgid "&Add folder"
 msgstr ""
 
-#: win32\WinUtil.cpp:1642 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr ""
 
 #: win32\DirectoryListingFrame.cpp:931 win32\LogPage.cpp:79
-#: win32\NotificationsPage.cpp:111 win32\SearchFrame.cpp:907
-#: win32\SearchFrame.cpp:935
+#: win32\NotificationsPage.cpp:111 win32\SearchFrame.cpp:906
+#: win32\SearchFrame.cpp:934
 #, fuzzy
 msgid "&Browse..."
 msgstr "រកមើល..."
@@ -225,7 +221,7 @@ msgstr "ពណ៌"
 msgid "&Configure"
 msgstr ""
 
-#: win32\MainWindow.cpp:836
+#: win32\MainWindow.cpp:851
 msgid "&Configure..."
 msgstr ""
 
@@ -244,7 +240,7 @@ msgstr ""
 msgid "&Copy\tCtrl+C"
 msgstr "Notepad"
 
-#: win32\MainWindow.cpp:1820
+#: win32\MainWindow.cpp:1860
 msgid "&Customize\tDouble-click"
 msgstr ""
 
@@ -256,23 +252,23 @@ msgstr ""
 msgid "&Delete\tDel"
 msgstr ""
 
-#: win32\UsersFrame.cpp:509
+#: win32\UsersFrame.cpp:511
 #, fuzzy
 msgid "&Description"
 msgstr "ពិពណ៌នា"
 
-#: win32\HubFrame.cpp:1313 win32\TransferView.cpp:563
+#: win32\HubFrame.cpp:1322 win32\TransferView.cpp:563
 #, fuzzy
 msgid "&Disconnect"
 msgstr "តភ្ជាប់រហ័ស"
 
 #: win32\DirectoryListingFrame.cpp:851 win32\DirectoryListingFrame.cpp:878
-#: win32\DirectoryListingFrame.cpp:891 win32\SearchFrame.cpp:871
+#: win32\DirectoryListingFrame.cpp:891 win32\SearchFrame.cpp:870
 #, fuzzy
 msgid "&Download"
 msgstr "ទីទាញយក"
 
-#: win32\MainWindow.cpp:352
+#: win32\MainWindow.cpp:357
 #, fuzzy
 msgid "&Download Queue\tCtrl+D"
 msgstr "ទាញយកដាក់ជាជួរ"
@@ -281,12 +277,12 @@ msgstr "ទាញយកដាក់ជាជួរ"
 msgid "&Edit"
 msgstr ""
 
-#: win32\MainWindow.cpp:347
+#: win32\MainWindow.cpp:352
 #, fuzzy
 msgid "&Favorite Hubs\tCtrl+H"
 msgstr "Hubs សំណព្វ"
 
-#: win32\MainWindow.cpp:310
+#: win32\MainWindow.cpp:315
 #, fuzzy
 msgid "&File"
 msgstr "ឯកសារ"
@@ -300,7 +296,7 @@ msgstr "ស្វែងរក"
 msgid "&Force attempt"
 msgstr ""
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1639 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr ""
 
@@ -309,16 +305,16 @@ msgstr ""
 msgid "&Go to directory"
 msgstr "ទាញយកថតក្រូណូទាំងមូល"
 
-#: win32\MainWindow.cpp:405
+#: win32\MainWindow.cpp:410
 msgid "&Help"
 msgstr ""
 
-#: win32\MainWindow.cpp:1836
+#: win32\MainWindow.cpp:1876
 #, fuzzy
 msgid "&Hide\tCtrl+1"
 msgstr "ស្វែងរក"
 
-#: win32\WinUtil.cpp:1645 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
 #, fuzzy
 msgid "&Match queue"
 msgstr "ផ្គូរផ្គងជួរ"
@@ -342,12 +338,12 @@ msgstr "ប្តូរឈ្មោះ"
 msgid "&New..."
 msgstr ""
 
-#: win32\MainWindow.cpp:363
+#: win32\MainWindow.cpp:368
 #, fuzzy
 msgid "&Notepad\tCtrl+N"
 msgstr "Notepad"
 
-#: win32\RichTextBox.cpp:103 win32\SystemFrame.cpp:125
+#: win32\RichTextBox.cpp:103 win32\SystemFrame.cpp:131
 #: win32\FinishedFrameBase.h:463
 msgid "&Open"
 msgstr ""
@@ -363,17 +359,17 @@ msgstr "Notepad"
 msgid "&Properties"
 msgstr "ADL ស្វែងរកលក្ខណៈសម្បត្តិ"
 
-#: win32\MainWindow.cpp:345
+#: win32\MainWindow.cpp:350
 #, fuzzy
 msgid "&Public Hubs\tCtrl+P"
 msgstr "Hubsសាធារណៈ"
 
-#: win32\MainWindow.cpp:312
+#: win32\MainWindow.cpp:317
 #, fuzzy
 msgid "&Quick connect...\tCtrl+Q"
 msgstr "តភ្ជាប់រហ័ស"
 
-#: win32\HubFrame.cpp:1308 win32\MainWindow.cpp:316
+#: win32\HubFrame.cpp:1317 win32\MainWindow.cpp:321
 msgid "&Reconnect\tCtrl+R"
 msgstr ""
 
@@ -385,9 +381,9 @@ msgstr ""
 #: win32\FavHubGroupsDlg.cpp:107 win32\FavHubsFrame.cpp:139
 #: win32\FavHubsFrame.cpp:370 win32\FavoriteDirsPage.cpp:77
 #: win32\PluginPage.cpp:119 win32\PluginPage.cpp:262 win32\QueueFrame.cpp:940
-#: win32\QueueFrame.cpp:954 win32\QueueFrame.cpp:968 win32\SearchFrame.cpp:887
+#: win32\QueueFrame.cpp:954 win32\QueueFrame.cpp:968 win32\SearchFrame.cpp:886
 #: win32\SearchTypesPage.cpp:93 win32\StringListDlg.cpp:159 win32\UCPage.cpp:75
-#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:510
+#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:512
 #: win32\FinishedFrameBase.h:466 win32\FinishedFrameBase.h:491
 #, fuzzy
 msgid "&Remove"
@@ -398,17 +394,17 @@ msgstr "ប្តូរឈ្មោះ"
 msgid "&Remove file from queue"
 msgstr "យកអ្នកប្រើចេញពីជួរ"
 
-#: win32\MainWindow.cpp:359
+#: win32\MainWindow.cpp:364
 #, fuzzy
 msgid "&Search\tCtrl+S"
 msgstr "ស្វែងរក"
 
-#: win32\HubFrame.cpp:1312
+#: win32\HubFrame.cpp:1321
 #, fuzzy
 msgid "&Search hub"
 msgstr "ម៉ឺនុយស្វែងរក"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1648 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
 #, fuzzy
 msgid "&Send private message"
 msgstr "សារឯកជន"
@@ -430,22 +426,22 @@ msgstr "Notepad"
 msgid "&Update"
 msgstr ""
 
-#: win32\MainWindow.cpp:349
+#: win32\MainWindow.cpp:354
 #, fuzzy
 msgid "&Users\tCtrl+U"
 msgstr "អ្នកប្រើ សំណព្វ"
 
-#: win32\MainWindow.cpp:343
+#: win32\MainWindow.cpp:348
 #, fuzzy
 msgid "&View"
 msgstr "វីដេអូ"
 
-#: win32\DirectoryListingFrame.cpp:855 win32\SearchFrame.cpp:875
+#: win32\DirectoryListingFrame.cpp:855 win32\SearchFrame.cpp:874
 #: win32\FinishedFrameBase.h:462
 msgid "&View as text"
 msgstr ""
 
-#: win32\MainWindow.cpp:383
+#: win32\MainWindow.cpp:388
 msgid "&Window"
 msgstr ""
 
@@ -454,11 +450,11 @@ msgstr ""
 msgid "(%1%)"
 msgstr ""
 
-#: win32\MainWindow.cpp:843
+#: win32\MainWindow.cpp:858
 msgid "(No recent item found)"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:495
+#: win32\PrivateFrame.cpp:500
 #, fuzzy
 msgid "(User offline)"
 msgstr "អ្នកប្រើ ក្រៅបណ្តាញ"
@@ -488,7 +484,7 @@ msgstr ""
 msgid "<Information unavailable>"
 msgstr "ឯកសារពុំអាចរកបាន"
 
-#: win32\WinUtil.cpp:1543
+#: win32\WinUtil.cpp:1544
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -496,7 +492,7 @@ msgstr ""
 "បណ្តាញ MAGNET ត្រូវបានផ្តល់ទៅ DC++, ប៉ុន្តែវាគ្មានយកជាការបាននូវឯកសារច្របូកច្របល់ "
 "សម្រាប់ប្រើលើបណ្តាញ Direct Connect.  គ្មានសកម្មភាពណាមួយត្រូវបានយក"
 
-#: win32\PrivateFrame.cpp:559
+#: win32\PrivateFrame.cpp:564
 msgid "A direct encrypted channel has been established"
 msgstr ""
 
@@ -509,18 +505,18 @@ msgid ""
 "A secure ADC hub is required; this feature is not supported on NMDC hubs"
 msgstr ""
 
-#: win32\UploadPage.cpp:301
+#: win32\UploadPage.cpp:283
 #, boost-format
 msgid ""
 "A virtual directory named %1% already exists, do you wish to merge the "
 "contents?"
 msgstr ""
 
-#: win32\UsersFrame.cpp:329
+#: win32\UsersFrame.cpp:331
 msgid "ADC"
 msgstr ""
 
-#: win32\MainWindow.cpp:360 win32\MainWindow.cpp:470
+#: win32\MainWindow.cpp:365 win32\MainWindow.cpp:475
 msgid "ADL Search"
 msgstr "ADL ស្វែងរក"
 
@@ -528,15 +524,15 @@ msgstr "ADL ស្វែងរក"
 msgid "ADLSearch Properties"
 msgstr "ADL ស្វែងរកលក្ខណៈសម្បត្តិ"
 
-#: win32\AboutDlg.cpp:173 win32\MainWindow.cpp:411
+#: win32\AboutDlg.cpp:173 win32\MainWindow.cpp:416
 msgid "About DC++"
 msgstr ""
 
-#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:370
+#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:375
 msgid "About:config"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:75
+#: win32\UploadFilteringPage.cpp:77
 msgid "Above (minimum size)"
 msgstr ""
 
@@ -552,12 +548,12 @@ msgstr ""
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr ""
 
-#: win32\MainWindow.cpp:724
+#: win32\MainWindow.cpp:739
 #, fuzzy
 msgid "Add"
 msgstr "បានបន្ថែម"
 
-#: win32\HubFrame.cpp:1305 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1651
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
 #: win32\UserInfoBase.h:160
 #, fuzzy
 msgid "Add To &Favorites"
@@ -634,7 +630,7 @@ msgstr ""
 msgid "Advanced"
 msgstr "កម្រិតខ្ពស់"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1606
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
 msgid "All"
 msgstr "ទាំងអស់"
 
@@ -643,11 +639,11 @@ msgstr "ទាំងអស់"
 msgid "All %1% users offline"
 msgstr "អ្នកប្រើ ក្រៅបណ្តាញ"
 
-#: win32\WinUtil.cpp:1704
+#: win32\WinUtil.cpp:1705
 msgid "All columns"
 msgstr ""
 
-#: win32\WinUtil.cpp:855 win32\WinUtil.cpp:862
+#: win32\WinUtil.cpp:856 win32\WinUtil.cpp:863
 msgid "All files"
 msgstr ""
 
@@ -684,7 +680,7 @@ msgstr "ថតក្រូណូ ឫ ឈ្មោះថតក្រូណូ ម
 msgid "Any"
 msgstr "យ៉ាងម៉េចក៏បាន"
 
-#: win32\WinUtil.cpp:1567
+#: win32\WinUtil.cpp:1568
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr ""
 
@@ -701,11 +697,11 @@ msgstr ""
 msgid "Application version"
 msgstr "បញ្ជាក់នៅពេលចាកចេញពីកម្មវិធី"
 
-#: win32\SearchFrame.cpp:192
+#: win32\SearchFrame.cpp:191
 msgid "At least"
 msgstr "យ៉ាងហោច"
 
-#: win32\SearchFrame.cpp:193
+#: win32\SearchFrame.cpp:192
 msgid "At most"
 msgstr "យ៉ាងច្រើន"
 
@@ -790,7 +786,7 @@ msgstr "បើកប្រលោះបន្ថែមមួយដោយស្វ
 msgid "Automatically search for alternative download locations"
 msgstr "ស្វែងរកដោយស្វ័យប្រវត្តិ សម្រាប់រាល់ទីតាំងទាញយកឆ្លាស់គ្នា"
 
-#: win32\HubFrame.cpp:1136
+#: win32\HubFrame.cpp:1137
 #, fuzzy, boost-format
 msgid "Average: %1%"
 msgstr "អ្នកប្រើ"
@@ -807,18 +803,18 @@ msgstr ""
 msgid "Away mode"
 msgstr ""
 
-#: win32\WinUtil.cpp:638 win32\WinUtil.cpp:647
+#: win32\WinUtil.cpp:639 win32\WinUtil.cpp:648
 msgid "Away mode off"
 msgstr "មិននៅ បិទ"
 
-#: win32\WinUtil.cpp:643
+#: win32\WinUtil.cpp:644
 #, fuzzy, boost-format
 msgid "Away mode on: %1%"
 msgstr "មិននៅ បិទ"
 
 #: win32\ADLSProperties.cpp:99 win32\ExpertsPage.cpp:53
-#: win32\ExpertsPage.cpp:54 win32\ExpertsPage.cpp:56 win32\SearchFrame.cpp:203
-#: win32\UploadFilteringPage.cpp:75 win32\UploadFilteringPage.cpp:80
+#: win32\ExpertsPage.cpp:54 win32\ExpertsPage.cpp:56 win32\SearchFrame.cpp:202
+#: win32\UploadFilteringPage.cpp:77 win32\UploadFilteringPage.cpp:82
 msgid "B"
 msgstr "B"
 
@@ -851,7 +847,7 @@ msgstr ""
 msgid "Beep"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:80
+#: win32\UploadFilteringPage.cpp:82
 msgid "Below (maximum size)"
 msgstr ""
 
@@ -860,11 +856,11 @@ msgstr ""
 msgid "Bind Address"
 msgstr "ចងភ្ជាប់អាសយដ្ឋាន"
 
-#: win32\MainWindow.cpp:424
+#: win32\MainWindow.cpp:429
 msgid "Blog"
 msgstr ""
 
-#: win32\UserInfoBase.cpp:121 win32\UsersFrame.cpp:327 win32\UsersFrame.cpp:328
+#: win32\UserInfoBase.cpp:122 win32\UsersFrame.cpp:329 win32\UsersFrame.cpp:330
 msgid "Bot"
 msgstr ""
 
@@ -884,7 +880,7 @@ msgstr ""
 msgid "Button style"
 msgstr ""
 
-#: win32\HubFrame.cpp:66 win32\SearchFrame.cpp:61 win32\UserInfoBase.cpp:143
+#: win32\HubFrame.cpp:66 win32\SearchFrame.cpp:60 win32\UserInfoBase.cpp:144
 #: win32\UserMatchDlg.cpp:222 win32\UserMatchPage.cpp:215
 #: win32\UsersFrame.cpp:61 win32\UsersFrame.cpp:100
 msgid "CID"
@@ -902,7 +898,7 @@ msgstr "CRC32 មិនខ្ជាប់ខ្ជួន (SFV-ត្រួតព
 msgid "Cached hub list is corrupted or unsupported"
 msgstr ""
 
-#: win32\WinUtil.cpp:1127
+#: win32\WinUtil.cpp:1128
 #, fuzzy
 msgid "Cancel"
 msgstr "ប្តូរកំណត់ហេតុ"
@@ -920,16 +916,22 @@ msgstr ""
 msgid "Cannot start the direct encrypted channel: %1%"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:123
+#: win32\CertificatesPage.cpp:124
 msgid "Certificate generation"
 msgstr ""
 
-#: win32\MainWindow.cpp:410
+#: win32\MainWindow.cpp:415
 msgid "Change Log"
 msgstr "ប្តូរកំណត់ហេតុ"
 
-#: win32\TextFrame.cpp:90
+#: win32\TextFrame.cpp:92
 msgid "Change the text viewer font"
+msgstr ""
+
+#: win32\UploadFilteringPage.cpp:140
+msgid ""
+"Changes to your shared files will be applied when you close the Settings "
+"dialog."
 msgstr ""
 
 #: win32\CommandDlg.cpp:90 win32\StylesPage.cpp:148
@@ -956,7 +958,7 @@ msgstr ""
 msgid "Clear search box after each search"
 msgstr "ជម្រះប្រអប់ស្វែងរក បន្ទាប់ពីបានស្វែងរកនិមួយៗ"
 
-#: win32\WinUtil.cpp:549
+#: win32\WinUtil.cpp:550
 msgid ""
 "Clears the current window of all text. Optionally, you can specify how many "
 "of the latest (most recent) lines should be kept."
@@ -984,43 +986,43 @@ msgstr "ប្រភេទឯកសារ"
 msgid "Close"
 msgstr "ពណ៌"
 
-#: win32\MainWindow.cpp:394
+#: win32\MainWindow.cpp:399
 msgid "Close all PM windows"
 msgstr "បិទបង្អួច PM ទាំងអស់"
 
-#: win32\MainWindow.cpp:398
+#: win32\MainWindow.cpp:403
 msgid "Close all file list windows"
 msgstr "បិទរាល់បង្អួចបញ្ជីឯកសារទាំងអស់"
 
-#: win32\MainWindow.cpp:388
+#: win32\MainWindow.cpp:393
 #, fuzzy
 msgid "Close all hubs"
 msgstr "បិទបង្អួច PM ទាំងអស់"
 
-#: win32\MainWindow.cpp:390 win32\MainWindow.cpp:1786
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
 #, fuzzy
 msgid "Close all hubs of a favorite group"
 msgstr "Hubនេះ គឺមិនមែនជាhubសំណព្វទេ"
 
-#: win32\MainWindow.cpp:395
+#: win32\MainWindow.cpp:400
 msgid "Close all offline PM windows"
 msgstr "បិទរាល់បង្អួច PM ក្រៅបណ្តាញទាំងអស់"
 
-#: win32\MainWindow.cpp:401
+#: win32\MainWindow.cpp:406
 msgid "Close all search windows"
 msgstr "បិទរាល់បង្អួចស្វែងរកទាំងអស់"
 
-#: win32\MainWindow.cpp:389
+#: win32\MainWindow.cpp:394
 #, fuzzy
 msgid "Close disconnected hubs"
 msgstr "បិទបណ្តាញដែលផ្តាច់"
 
-#: win32\MainWindow.cpp:391 win32\MainWindow.cpp:1786
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
 #, fuzzy
 msgid "Close hubs not in a favorite group"
 msgstr "Hubនេះ គឺមិនមែនជាhubសំណព្វទេ"
 
-#: win32\WinUtil.cpp:563
+#: win32\WinUtil.cpp:564
 #, fuzzy
 msgid "Closes the current window."
 msgstr "បិទបង្អួច PM ទាំងអស់"
@@ -1033,7 +1035,7 @@ msgstr "បញ្ជា"
 msgid "Command Type"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:490
+#: win32\PrivateFrame.cpp:495
 msgid "Communication channel"
 msgstr ""
 
@@ -1041,7 +1043,7 @@ msgstr ""
 msgid "Compiler"
 msgstr ""
 
-#: win32\MainWindow.cpp:725 win32\MainWindow.cpp:743
+#: win32\MainWindow.cpp:740 win32\MainWindow.cpp:758
 #, fuzzy
 msgid "Configure"
 msgstr "កំណត់រចនាសម្ព័ន្ធបញ្ជី Hub សាធារណៈ"
@@ -1092,16 +1094,16 @@ msgstr ""
 msgid "Confirm item removal in download queue"
 msgstr "បញ្ជាក់នៅពេលយកធាតុដែលនៅក្នុងកន្លែងទាញយកជាជួរចេញ"
 
-#: win32\MainWindow.cpp:313
+#: win32\MainWindow.cpp:318
 msgid "Connect to a favorite hub &group...\tCtrl+G"
 msgstr ""
 
-#: win32\MainWindow.cpp:981
+#: win32\MainWindow.cpp:997
 #, fuzzy
 msgid "Connect to a favorite hub group"
 msgstr "បញ្ជាក់នៅពេលយក hub សំណព្វចេញ"
 
-#: win32\MainWindow.cpp:815
+#: win32\MainWindow.cpp:830
 msgid "Connect to all hubs in this group"
 msgstr ""
 
@@ -1109,7 +1111,7 @@ msgstr ""
 msgid "Connect to hub"
 msgstr ""
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1772
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
 msgid "Connected"
 msgstr "បានតភ្ជាប់"
 
@@ -1118,12 +1120,12 @@ msgstr "បានតភ្ជាប់"
 msgid "Connecting"
 msgstr "ការតភ្ជាប់"
 
-#: win32\HubFrame.cpp:952
+#: win32\HubFrame.cpp:953
 #, fuzzy, boost-format
 msgid "Connecting to %1%..."
 msgstr "ការតភ្ជាប់"
 
-#: win32\HubFrame.cpp:62 win32\SearchFrame.cpp:56 win32\UserInfoBase.cpp:130
+#: win32\HubFrame.cpp:62 win32\SearchFrame.cpp:55 win32\UserInfoBase.cpp:131
 #: win32\UsersFrame.cpp:102
 msgid "Connection"
 msgstr "ការតភ្ជាប់"
@@ -1137,11 +1139,11 @@ msgstr "បានតភ្ជាប់"
 msgid "Context"
 msgstr ""
 
-#: win32\MainWindow.cpp:423
+#: win32\MainWindow.cpp:428
 msgid "Contribute"
 msgstr ""
 
-#: win32\WinUtil.cpp:1686
+#: win32\WinUtil.cpp:1687
 msgid "Copy"
 msgstr ""
 
@@ -1153,17 +1155,17 @@ msgstr ""
 msgid "Copy &Value"
 msgstr ""
 
-#: win32\HubFrame.cpp:1309
+#: win32\HubFrame.cpp:1318
 #, fuzzy
 msgid "Copy &address to clipboard"
 msgstr "ចម្លងតំណទាក់ចិត្ត ទៅក្តារតម្បៀតខ្ទាស់"
 
-#: win32\HubFrame.cpp:1311
+#: win32\HubFrame.cpp:1320
 #, fuzzy
 msgid "Copy address with &keyprint to clipboard"
 msgstr "ចម្លងតំណទាក់ចិត្ត ទៅក្តារតម្បៀតខ្ទាស់"
 
-#: win32\WinUtil.cpp:805
+#: win32\WinUtil.cpp:806
 msgid "Copy magnet link to clipboard"
 msgstr "ចម្លងតំណទាក់ចិត្ត ទៅក្តារតម្បៀតខ្ទាស់"
 
@@ -1173,11 +1175,11 @@ msgid "Copy user information"
 msgstr "ពត៌មានផ្ទាល់ខ្លួន"
 
 #: win32\HubFrame.cpp:64 win32\PublicHubsFrame.cpp:48 win32\TransferView.cpp:58
-#: win32\UserInfoBase.cpp:132
+#: win32\UserInfoBase.cpp:133
 msgid "Country"
 msgstr "ប្រទេស"
 
-#: win32\AppearancePage.cpp:74
+#: win32\AppearancePage.cpp:75
 #, fuzzy
 msgid "Country format"
 msgstr "ប្រទេស"
@@ -1222,32 +1224,32 @@ msgstr ""
 msgid "Custom text color"
 msgstr ""
 
-#: win32\MainWindow.cpp:936
+#: win32\MainWindow.cpp:951
 msgid "Custom..."
 msgstr ""
 
-#: win32\MainWindow.cpp:1210
+#: win32\MainWindow.cpp:1237
 #, boost-format
 msgid "D: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:1218
+#: win32\MainWindow.cpp:1245
 #, boost-format
 msgid "D: %1%/s (%2%)"
 msgstr ""
 
-#: win32\MainWindow.cpp:1983
+#: win32\MainWindow.cpp:2023
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
 "U: %3%/s (%4%)"
 msgstr ""
 
-#: win32\MainWindow.cpp:425
+#: win32\MainWindow.cpp:430
 msgid "DC Network Foundation community"
 msgstr ""
 
-#: win32\MainWindow.cpp:762
+#: win32\MainWindow.cpp:777
 #, boost-format
 msgid "DC++ - %1%"
 msgstr ""
@@ -1263,9 +1265,9 @@ msgstr ""
 msgid "Decrease priority"
 msgstr "កំណត់អាទិភាព"
 
-#: win32\AppearancePage.cpp:141 win32\AppearancePage.cpp:174
+#: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
 #: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
-#: win32\WinUtil.cpp:1171 win32\ACFrame.h:140
+#: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr ""
 
@@ -1285,8 +1287,8 @@ msgstr "ដាក់សារតាមលំនាំដើម នៅពេល�
 #: win32\FavHubGroupsDlg.cpp:140 win32\FavHubProperties.cpp:95
 #: win32\FavHubProperties.cpp:131 win32\FavHubsFrame.cpp:50
 #: win32\GeneralPage.cpp:59 win32\HubFrame.cpp:60 win32\HubFrame.cpp:440
-#: win32\PublicHubsFrame.cpp:45 win32\UserInfoBase.cpp:128
-#: win32\UsersFrame.cpp:60 win32\UsersFrame.cpp:82 win32\UsersFrame.cpp:472
+#: win32\PublicHubsFrame.cpp:45 win32\UserInfoBase.cpp:129
+#: win32\UsersFrame.cpp:60 win32\UsersFrame.cpp:82 win32\UsersFrame.cpp:474
 msgid "Description"
 msgstr "ពិពណ៌នា"
 
@@ -1326,7 +1328,7 @@ msgid "Directories"
 msgstr "ថតក្រូណូ"
 
 #: win32\ADLSProperties.cpp:76 win32\DirectoryListingFrame.cpp:1572
-#: win32\FavoriteDirsPage.cpp:40 win32\LogPage.cpp:74 win32\SearchFrame.cpp:510
+#: win32\FavoriteDirsPage.cpp:40 win32\LogPage.cpp:74 win32\SearchFrame.cpp:509
 #: win32\UploadPage.cpp:46
 msgid "Directory"
 msgstr "ថតក្រូណូ"
@@ -1335,7 +1337,7 @@ msgstr "ថតក្រូណូ"
 msgid "Directory or directory name already exists"
 msgstr "ថតក្រូណូ ឫ ឈ្មោះថតក្រូណូ មានរួចហើយ"
 
-#: win32\MainWindow.cpp:740 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
+#: win32\MainWindow.cpp:755 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
 #, fuzzy
 msgid "Disable"
 msgstr "បានអនុញ្ញាត"
@@ -1345,16 +1347,16 @@ msgstr "បានអនុញ្ញាត"
 msgid "Disable connectivity"
 msgstr "បានតភ្ជាប់"
 
-#: win32\MainWindow.cpp:927
+#: win32\MainWindow.cpp:942
 #, fuzzy
 msgid "Disabled"
 msgstr "បានអនុញ្ញាត"
 
-#: win32\PrivateFrame.cpp:514
+#: win32\PrivateFrame.cpp:519
 msgid "Disconnect the direct encrypted channel"
 msgstr ""
 
-#: win32\WinUtil.cpp:1777
+#: win32\WinUtil.cpp:1805
 #, fuzzy
 msgid "Disconnected"
 msgstr "តភ្ជាប់រហ័ស"
@@ -1363,7 +1365,7 @@ msgstr "តភ្ជាប់រហ័ស"
 msgid "Disconnecting the direct encrypted channel..."
 msgstr ""
 
-#: win32\MainWindow.cpp:419
+#: win32\MainWindow.cpp:424
 #, fuzzy
 msgid "Discussion forum"
 msgstr "DC++ មាតិកាពិភាក្សា"
@@ -1376,7 +1378,7 @@ msgstr ""
 msgid "Display the balloon only when DC++ is in the background"
 msgstr ""
 
-#: win32\WinUtil.cpp:558
+#: win32\WinUtil.cpp:559
 msgid ""
 "Displays available commands. (The ones listed on this page.) Optionally, you "
 "can specify \"brief\" to have a brief listing."
@@ -1406,7 +1408,7 @@ msgstr ""
 msgid "Do you really want to delete this search type?"
 msgstr ""
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1570
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 
@@ -1444,7 +1446,7 @@ msgstr "កុំយកអ្នកប្រើចេញ នៅពេលដែ�
 msgid "Don't send the away message to bots"
 msgstr "កុំផ្ញើសារដែលឃ្លាតឆ្ងាយទៅ bots"
 
-#: win32\MainWindow.cpp:422
+#: win32\MainWindow.cpp:427
 msgid "Donate (paypal)"
 msgstr "ធ្វើអំណោយ (paypal)"
 
@@ -1466,7 +1468,7 @@ msgstr "Download to ទាញយកទៅទុកក្នុង..."
 msgid "Download Matches"
 msgstr "ការទាញយក ដំណូច"
 
-#: win32\MainWindow.cpp:462 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
+#: win32\MainWindow.cpp:467 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
 msgid "Download Queue"
 msgstr "ទាញយកដាក់ជាជួរ"
 
@@ -1479,7 +1481,7 @@ msgstr ""
 msgid "Download failed: %1%"
 msgstr "បានទាញយក"
 
-#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:92
+#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:93
 #, fuzzy
 msgid "Download finished"
 msgstr "បានទាញយក"
@@ -1488,27 +1490,27 @@ msgstr "បានទាញយក"
 msgid "Download full list"
 msgstr ""
 
-#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1964
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
 #, fuzzy
 msgid "Download limit"
 msgstr "ទីទាញយក"
 
-#: win32\WinUtil.cpp:686
+#: win32\WinUtil.cpp:687
 #, fuzzy
 msgid "Download limit disabled"
 msgstr "ទីទាញយក"
 
-#: win32\WinUtil.cpp:686
+#: win32\WinUtil.cpp:687
 #, fuzzy, boost-format
 msgid "Download limit set to %1% KiB/s"
 msgstr "ទីទាញយក"
 
-#: win32\MainWindow.cpp:1226
+#: win32\MainWindow.cpp:1253
 #, fuzzy, boost-format
 msgid "Download limit: %1%/s - Click to adjust"
 msgstr "ទីទាញយក"
 
-#: win32\WinUtil.cpp:623
+#: win32\WinUtil.cpp:624
 #, fuzzy
 msgid "Download slots set"
 msgstr "ទីទាញយក"
@@ -1518,15 +1520,15 @@ msgstr "ទីទាញយក"
 msgid "Download speed"
 msgstr "បានទាញយក"
 
-#: win32\SearchFrame.cpp:897
+#: win32\SearchFrame.cpp:896
 msgid "Download to..."
 msgstr "Download to ទាញយកទៅទុកក្នុង..."
 
-#: win32\SearchFrame.cpp:873
+#: win32\SearchFrame.cpp:872
 msgid "Download whole directory"
 msgstr "ទាញយកថតក្រូណូទាំងមូល"
 
-#: win32\SearchFrame.cpp:925
+#: win32\SearchFrame.cpp:924
 msgid "Download whole directory to..."
 msgstr "ទាញយកថតក្រូណូទាំងមូលទៅទុកក្នុង..."
 
@@ -1571,7 +1573,7 @@ msgstr "កំពុងទាញយកបញ្ជី hub សាធារណៈ.
 msgid "Downloading..."
 msgstr "កំពុងទាញយក..."
 
-#: win32\MainWindow.cpp:416 win32\SettingsDialog.cpp:166
+#: win32\MainWindow.cpp:421 win32\SettingsDialog.cpp:166
 #: win32\StylesPage.cpp:164
 msgid "Downloads"
 msgstr "ទីទាញយក"
@@ -1584,7 +1586,7 @@ msgstr ""
 msgid "Drop sources below"
 msgstr "ជម្រុះរាល់ប្រភពខាងក្រោម"
 
-#: win32\MainWindow.cpp:339
+#: win32\MainWindow.cpp:344
 msgid "E&xit\tAlt+F4"
 msgstr ""
 
@@ -1592,7 +1594,7 @@ msgstr ""
 msgid "E-Mail"
 msgstr "អ៊ីមែល"
 
-#: win32\UserInfoBase.cpp:133
+#: win32\UserInfoBase.cpp:134
 #, fuzzy
 msgid "E-mail"
 msgstr "អ៊ីមែល"
@@ -1616,7 +1618,7 @@ msgstr "អ៊ីមែល"
 msgid "Empty hub address specified"
 msgstr ""
 
-#: win32\MainWindow.cpp:739 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
+#: win32\MainWindow.cpp:754 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
 #, fuzzy
 msgid "Enable"
 msgstr "បានអនុញ្ញាត"
@@ -1637,12 +1639,20 @@ msgstr ""
 msgid "Enable away mode when the Windows session is locked"
 msgstr ""
 
+#: win32\CertificatesPage.cpp:41
+msgid "Enable encrypted active search results in ADCS hubs"
+msgstr ""
+
 #: win32\AdvancedPage.cpp:42
 msgid "Enable safe and compressed transfers"
 msgstr "អនុញ្ញាតការផ្ទេរដែលសុវត្តិភាព និង បង្ហាប់"
 
 #: win32\AdvancedPage.cpp:51
 msgid "Enable segmented downloads"
+msgstr ""
+
+#: win32\AppearancePage.cpp:49
+msgid "Enable window previews in the taskbar (requires restart)"
 msgstr ""
 
 #: win32\ADLSProperties.cpp:113
@@ -1666,7 +1676,7 @@ msgstr ""
 msgid "Enter a new value"
 msgstr ""
 
-#: win32\SearchFrame.cpp:161
+#: win32\SearchFrame.cpp:160
 #, fuzzy
 msgid "Enter search here"
 msgstr "បញ្ចូលការស្វែងរកខ្សែអក្សរ"
@@ -1675,12 +1685,12 @@ msgstr "បញ្ចូលការស្វែងរកខ្សែអក្ស
 msgid "Enter your external address here"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:125
+#: win32\CertificatesPage.cpp:126
 #, fuzzy
 msgid "Error generating certificate"
 msgstr "កំហុសក្នុងការបង្កើតសោរបញ្ជីឈ្មោះadc"
 
-#: win32\NotepadFrame.cpp:51
+#: win32\NotepadFrame.cpp:52
 #, boost-format
 msgid "Error loading the notepad file: %1%"
 msgstr ""
@@ -1690,21 +1700,21 @@ msgstr ""
 msgid "Error processing version information"
 msgstr "ពត៌មានផ្ទាល់ខ្លួន"
 
-#: win32\WinUtil.cpp:1450
+#: win32\WinUtil.cpp:1451
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1460
+#: win32\WinUtil.cpp:1461
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1392
+#: win32\WinUtil.cpp:1393
 #, fuzzy, boost-format
 msgid "Error registering the %1% handler"
 msgstr "កំហុសក្នុងការបង្កើតសោរបញ្ជីឈ្មោះទាក់ចិត្ត"
 
-#: win32\WinUtil.cpp:1495
+#: win32\WinUtil.cpp:1496
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1731,12 +1741,12 @@ msgid ""
 "DC++ is licenced under GPL."
 msgstr ""
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Exact match"
 msgstr ""
 
 #: win32\DirectoryListingFrame.cpp:66 win32\QueueFrame.cpp:58
-#: win32\SearchFrame.cpp:58
+#: win32\SearchFrame.cpp:57
 msgid "Exact size"
 msgstr "ទំហំត្រូវល្អ"
 
@@ -1744,7 +1754,7 @@ msgstr "ទំហំត្រូវល្អ"
 msgid "Example hub tab"
 msgstr ""
 
-#: win32\MainWindow.cpp:1967
+#: win32\MainWindow.cpp:2007
 msgid "Exit"
 msgstr ""
 
@@ -1783,7 +1793,7 @@ msgstr "ក្រៅ / WAN IP"
 msgid "External / WAN IP address"
 msgstr "ក្រៅ / WAN IP"
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1571
 msgid "External protocol request"
 msgstr ""
 
@@ -1798,7 +1808,7 @@ msgid ""
 "Settings > Experts only"
 msgstr ""
 
-#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:202
+#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:204
 #, fuzzy
 msgid "Favorite"
 msgstr "Hubs សំណព្វ"
@@ -1807,7 +1817,7 @@ msgstr "Hubs សំណព្វ"
 msgid "Favorite Hub Properties"
 msgstr "លក្ខណៈសម្បត្តិ Hub សំណព្វ"
 
-#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:457
+#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:462
 msgid "Favorite Hubs"
 msgstr "Hubs សំណព្វ"
 
@@ -1815,7 +1825,7 @@ msgstr "Hubs សំណព្វ"
 msgid "Favorite download directories"
 msgstr "ថតក្រូណូដែលអ្កកពេញចិត្ត"
 
-#: win32\HubFrame.cpp:1164
+#: win32\HubFrame.cpp:1165
 msgid "Favorite hub added"
 msgstr "Hubសំណព្វបានបន្ថែម"
 
@@ -1824,7 +1834,7 @@ msgstr "Hubសំណព្វបានបន្ថែម"
 msgid "Favorite hub groups"
 msgstr "Hubសំណព្វ បានយកចេញ"
 
-#: win32\HubFrame.cpp:1174
+#: win32\HubFrame.cpp:1175
 msgid "Favorite hub removed"
 msgstr "Hubសំណព្វ បានយកចេញ"
 
@@ -1837,7 +1847,7 @@ msgstr "ឈ្មោះសំណព្វ"
 msgid "Favorite user added"
 msgstr "អ្នកប្រើសំណព្វ បានបន្ថែម"
 
-#: win32\WinUtil.cpp:450
+#: win32\WinUtil.cpp:451
 #, boost-format
 msgid "Favorite users (added by %1%)"
 msgstr ""
@@ -1851,12 +1861,12 @@ msgstr "Hubs សំណព្វ"
 msgid "Features"
 msgstr ""
 
-#: win32\MainWindow.cpp:1536 win32\MainWindow.cpp:1547
+#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 
 #: win32\DirectoryListingFrame.cpp:63 win32\DirectoryListingFrame.cpp:1565
-#: win32\SearchFrame.cpp:49 win32\TransferView.cpp:47
+#: win32\SearchFrame.cpp:48 win32\TransferView.cpp:47
 msgid "File"
 msgstr "ឯកសារ"
 
@@ -1869,16 +1879,16 @@ msgstr ""
 msgid "File List"
 msgstr "ម៉ឺនុយបញ្ជីឯកសារ"
 
-#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:862
+#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:863
 #, fuzzy
 msgid "File Lists"
 msgstr "ម៉ឺនុយបញ្ជីឯកសារ"
 
-#: win32\UploadFilteringPage.cpp:102
+#: win32\UploadFilteringPage.cpp:104
 msgid "File extension filtering"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:112
+#: win32\UploadFilteringPage.cpp:114
 msgid "File extensions"
 msgstr ""
 
@@ -1887,12 +1897,12 @@ msgstr ""
 msgid "File is already finished"
 msgstr "កុំទាញយកឯកសារណាដែលមានរួចហើយនៅក្នុងទីចែករំលែក"
 
-#: win32\WinUtil.cpp:93
+#: win32\WinUtil.cpp:94
 #, fuzzy
 msgid "File list downloaded"
 msgstr "ទាញយកបានបញ្ចប់"
 
-#: win32\UploadFilteringPage.cpp:86
+#: win32\UploadFilteringPage.cpp:88
 msgid "File name filtering with regular expressions"
 msgstr ""
 
@@ -1910,7 +1920,7 @@ msgstr "ឯកសារពុំអាចរកបាន"
 msgid "File size"
 msgstr "ឯកសារ"
 
-#: win32\SearchFrame.cpp:209
+#: win32\SearchFrame.cpp:208
 msgid "File type"
 msgstr "ប្រភេទឯកសារ"
 
@@ -1923,7 +1933,7 @@ msgstr "ម៉ឺនុយបញ្ជីឯកសារ"
 msgid "Filename"
 msgstr "ឈ្មោះឯកសារ"
 
-#: win32\MagnetDlg.cpp:91 win32\UsersFrame.cpp:461
+#: win32\MagnetDlg.cpp:91 win32\UsersFrame.cpp:463
 #, fuzzy
 msgid "Filename:"
 msgstr "ឈ្មោះឯកសារ"
@@ -1938,6 +1948,11 @@ msgstr "ឯកសារ"
 msgid "Files (total): %1%"
 msgstr ""
 
+#: win32\MainWindow.cpp:1233
+#, fuzzy, boost-format
+msgid "Files shared: %1%"
+msgstr "ឈ្មោះឯកសារ"
+
 #: win32\DirectoryListingFrame.cpp:1233 win32\QueueFrame.cpp:270
 #, boost-format
 msgid "Files: %1%"
@@ -1948,12 +1963,12 @@ msgstr ""
 msgid "Filter hubs"
 msgstr "ឯកសារ"
 
-#: win32\SearchFrame.cpp:285
+#: win32\SearchFrame.cpp:284
 #, fuzzy
 msgid "Filter search results"
 msgstr "បញ្ចូលការស្វែងរកខ្សែអក្សរ"
 
-#: win32\SearchFrame.cpp:281
+#: win32\SearchFrame.cpp:280
 #, fuzzy
 msgid "Filter search results:"
 msgstr "បញ្ចូលការស្វែងរកខ្សែអក្សរ"
@@ -1968,12 +1983,12 @@ msgstr "ឯកសារ"
 msgid "Filter spam messages"
 msgstr "ត្រងយកសារណាដែលទាត់ចោល និង បំបាត់កំហុស NMDC"
 
-#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:178
+#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:180
 #, fuzzy
 msgid "Filter users"
 msgstr "អ្នកប្រើ សំណព្វ"
 
-#: win32\UsersFrame.cpp:173
+#: win32\UsersFrame.cpp:175
 #, fuzzy
 msgid "Filter:"
 msgstr "ឯកសារ"
@@ -2010,13 +2025,13 @@ msgstr ""
 msgid "Finished"
 msgstr "រក"
 
-#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:354
-#: win32\MainWindow.cpp:464 win32\TabsPage.cpp:42
+#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:359
+#: win32\MainWindow.cpp:469 win32\TabsPage.cpp:42
 msgid "Finished Downloads"
 msgstr "ទាញយកបានបញ្ចប់"
 
-#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:356
-#: win32\MainWindow.cpp:466 win32\TabsPage.cpp:43
+#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:361
+#: win32\MainWindow.cpp:471 win32\TabsPage.cpp:43
 msgid "Finished Uploads"
 msgstr "ផ្ទុកឡើងបានបញ្ចប់"
 
@@ -2038,7 +2053,7 @@ msgstr "ទ្រង់ទ្រាយ"
 msgid "Free slots"
 msgstr "អប្បបរមាប្រលោះ"
 
-#: win32\MainWindow.cpp:417
+#: win32\MainWindow.cpp:422
 msgid "Frequently asked questions"
 msgstr "សំណួរដែលសួររឿយៗ"
 
@@ -2059,7 +2074,7 @@ msgstr "GiB"
 msgid "General"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:97
+#: win32\CertificatesPage.cpp:98
 msgid "Generate certificates"
 msgstr ""
 
@@ -2068,16 +2083,16 @@ msgstr ""
 msgid "Generated by %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:332
+#: win32\MainWindow.cpp:337
 msgid "GeoIP database update"
 msgstr "GeoIP ធ្វើអោយទាន់សម័យមូលដ្ឋានទិន្នន័យ"
 
-#: win32\MainWindow.cpp:408
+#: win32\MainWindow.cpp:413
 msgid "Get started"
 msgstr ""
 
 #: win32\ADLSProperties.cpp:102 win32\ListFilter.cpp:154
-#: win32\SearchFrame.cpp:206
+#: win32\SearchFrame.cpp:205
 msgid "GiB"
 msgstr "GiB"
 
@@ -2086,7 +2101,7 @@ msgstr "GiB"
 msgid "Global application style"
 msgstr "បញ្ជាក់នៅពេលចាកចេញពីកម្មវិធី"
 
-#: win32\WinUtil.cpp:1654 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr ""
 
@@ -2130,28 +2145,28 @@ msgstr "ទាយប្រទេសរបស់អ្នកប្រើ តា�
 msgid "HTTP Proxy (for hublist only)"
 msgstr "HTTP Proxy (សម្រាប់តែបញ្ជី hub ប៉ុណ្ណោះ)"
 
-#: win32\AppearancePage.cpp:81
+#: win32\AppearancePage.cpp:82
 msgid "Height of the message editing box"
 msgstr ""
 
-#: win32\WinUtil.cpp:1139
+#: win32\WinUtil.cpp:1140
 msgid "Help"
 msgstr ""
 
-#: win32\MainWindow.cpp:407
+#: win32\MainWindow.cpp:412
 msgid "Help &Contents\tF1"
 msgstr ""
 
-#: win32\MainWindow.cpp:418
+#: win32\MainWindow.cpp:423
 msgid "Help center"
 msgstr ""
 
-#: win32\UserInfoBase.cpp:119
+#: win32\UserInfoBase.cpp:120
 #, fuzzy
 msgid "Hidden user"
 msgstr "អ្នកប្រើអកម្ម"
 
-#: win32\SearchFrame.cpp:232
+#: win32\SearchFrame.cpp:231
 #, fuzzy
 msgid "Hide files already in share"
 msgstr "កុំទាញយកឯកសារណាដែលមានរួចហើយនៅក្នុងទីចែករំលែក"
@@ -2176,7 +2191,7 @@ msgstr "អាទិភាពខ្ពស់បំផុត ទំហំអត�
 msgid "Highlighted tab"
 msgstr ""
 
-#: win32\WinUtil.cpp:560
+#: win32\WinUtil.cpp:561
 msgid ""
 "Highlights the last occourrence of the specified search string in the chat "
 "window."
@@ -2187,16 +2202,16 @@ msgstr ""
 msgid "History"
 msgstr "ប្រវត្តិ PM"
 
-#: win32\SearchFrame.cpp:50
+#: win32\SearchFrame.cpp:49
 msgid "Hits"
 msgstr ""
 
-#: win32\MainWindow.cpp:415
+#: win32\MainWindow.cpp:420
 #, fuzzy
 msgid "Homepage"
 msgstr "DC++ ទំព័រដើម"
 
-#: win32\FavHubProperties.cpp:73 win32\SearchFrame.cpp:57 win32\TabsPage.cpp:36
+#: win32\FavHubProperties.cpp:73 win32\SearchFrame.cpp:56 win32\TabsPage.cpp:36
 #: win32\TransferView.cpp:51 win32\UCPage.cpp:38 win32\FinishedFrameBase.h:742
 msgid "Hub"
 msgstr "Hub"
@@ -2223,11 +2238,11 @@ msgstr ""
 msgid "Hub address cannot be empty"
 msgstr ""
 
-#: win32\MainWindow.cpp:970
+#: win32\MainWindow.cpp:986
 msgid "Hub address or Magnet link"
 msgstr ""
 
-#: win32\FavHubsFrame.cpp:232 win32\HubFrame.cpp:1166
+#: win32\FavHubsFrame.cpp:232 win32\HubFrame.cpp:1167
 msgid "Hub already exists as a favorite"
 msgstr "Hubមានរួចហើយជាសំណព្វ"
 
@@ -2241,7 +2256,7 @@ msgstr "ទាញយកបានបញ្ចប់"
 msgid "Hub offline"
 msgstr "អ្នកប្រើ ក្រៅបណ្តាញ"
 
-#: win32\UserInfoBase.cpp:123
+#: win32\UserInfoBase.cpp:124
 msgid "Hub operator"
 msgstr ""
 
@@ -2253,7 +2268,7 @@ msgstr ""
 msgid "Hublist"
 msgstr "បញ្ជី Hub"
 
-#: win32\HistoryPage.cpp:80 win32\SearchFrame.cpp:238
+#: win32\HistoryPage.cpp:80 win32\SearchFrame.cpp:237
 msgid "Hubs"
 msgstr "Hubs"
 
@@ -2270,17 +2285,17 @@ msgstr "Hubs"
 msgid "Hubs (registered)"
 msgstr ""
 
-#: win32\SearchFrame.cpp:252
+#: win32\SearchFrame.cpp:251
 #, fuzzy
 msgid "Hubs where I'm op"
 msgstr "សម្រាប់តែកន្លែងដែលខ្ញុំជា op"
 
-#: win32\SearchFrame.cpp:254
+#: win32\SearchFrame.cpp:253
 msgid "Hubs with secure transfers"
 msgstr ""
 
-#: win32\MainWindow.cpp:1197 win32\PublicHubsFrame.cpp:260
-#: win32\UserInfoBase.cpp:105
+#: win32\MainWindow.cpp:1213 win32\PublicHubsFrame.cpp:260
+#: win32\UserInfoBase.cpp:106
 #, fuzzy, boost-format
 msgid "Hubs: %1%"
 msgstr "Hubs"
@@ -2290,8 +2305,8 @@ msgstr "Hubs"
 msgid "Hubs: %1% / %2%"
 msgstr "Hubs"
 
-#: win32\HubFrame.cpp:63 win32\ProxyPage.cpp:79 win32\SearchFrame.cpp:59
-#: win32\TransferView.cpp:57 win32\UserInfoBase.cpp:131
+#: win32\HubFrame.cpp:63 win32\ProxyPage.cpp:79 win32\SearchFrame.cpp:58
+#: win32\TransferView.cpp:57 win32\UserInfoBase.cpp:132
 #: win32\UserMatchDlg.cpp:222 win32\UserMatchPage.cpp:215
 msgid "IP"
 msgstr "IP"
@@ -2304,7 +2319,7 @@ msgstr ""
 msgid "IP (v6)"
 msgstr ""
 
-#: win32\MainWindow.cpp:1664
+#: win32\MainWindow.cpp:1691
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2339,7 +2354,7 @@ msgstr ""
 msgid "Idle"
 msgstr ""
 
-#: win32\WinUtil.cpp:557
+#: win32\WinUtil.cpp:558
 msgid ""
 "If no parameter is specified, it launches the log for the hub or private "
 "chat with the associated application in Windows. If one of the parameters is "
@@ -2372,7 +2387,7 @@ msgstr "បើកសារឯកជននៅក្នុងបង្អួចផ
 msgid "Ignored message: %1%"
 msgstr ""
 
-#: win32\UserInfoBase.cpp:125
+#: win32\UserInfoBase.cpp:126
 #, fuzzy
 msgid "In away mode"
 msgstr "មិននៅ បិទ"
@@ -2382,7 +2397,7 @@ msgstr "មិននៅ បិទ"
 msgid "Increase priority"
 msgstr "កំណត់អាទិភាព"
 
-#: win32\MainWindow.cpp:374
+#: win32\MainWindow.cpp:379
 msgid "Indexing progress"
 msgstr "វឌ្ឍនភាពលិបិក្រម"
 
@@ -2408,19 +2423,19 @@ msgstr ""
 msgid "Invalid extension: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:1408
+#: win32\MainWindow.cpp:1435
 msgid "Invalid file list name"
 msgstr "បញ្ជីឈ្មោះឯកសារមិនត្រឹមត្រូវ"
 
-#: win32\SearchFrame.cpp:1020
+#: win32\SearchFrame.cpp:1018
 msgid "Invalid input value for TTH search"
 msgstr ""
 
-#: win32\WinUtil.cpp:617 win32\WinUtil.cpp:625
+#: win32\WinUtil.cpp:618 win32\WinUtil.cpp:626
 msgid "Invalid number of slots"
 msgstr "ចំនួនប្រលោះមិនត្រឹមត្រូវ"
 
-#: win32\WinUtil.cpp:680 win32\WinUtil.cpp:688
+#: win32\WinUtil.cpp:681 win32\WinUtil.cpp:689
 msgid "Invalid speed value"
 msgstr ""
 
@@ -2458,7 +2473,7 @@ msgstr "បង្ហាញការចូលរួម/ចាកចេញរប�
 msgid "Joins <hub-ip>. See also Open new window when using /join."
 msgstr "បើកបង្អួចថ្មី នៅពេលប្រើ /ចូលរួម"
 
-#: win32\HubFrame.cpp:978
+#: win32\HubFrame.cpp:979
 #, boost-format
 msgid "Joins: %1%"
 msgstr ""
@@ -2477,7 +2492,7 @@ msgstr "រក្សារាល់ឯកសារចម្លងនៅក្ន
 msgid "Keep finished files in the queue"
 msgstr "កុំទាញយកឯកសារណាដែលមានរួចហើយនៅក្នុងទីចែករំលែក"
 
-#: win32\AppearancePage.cpp:90
+#: win32\AppearancePage.cpp:91
 msgid "Keep it between"
 msgstr ""
 
@@ -2489,7 +2504,7 @@ msgstr "ស្វែងរក"
 #: win32\ADLSProperties.cpp:100 win32\ExpertsPage.cpp:45
 #: win32\ExpertsPage.cpp:48 win32\ListFilter.cpp:158 win32\QueuePage.cpp:72
 #: win32\QueuePage.cpp:78 win32\QueuePage.cpp:84 win32\QueuePage.cpp:90
-#: win32\QueuePage.cpp:138 win32\SearchFrame.cpp:204
+#: win32\QueuePage.cpp:138 win32\SearchFrame.cpp:203
 msgid "KiB"
 msgstr "KiB"
 
@@ -2497,7 +2512,7 @@ msgstr "KiB"
 msgid "KiB/s"
 msgstr "KiB/s"
 
-#: win32\AppearancePage.cpp:108
+#: win32\AppearancePage.cpp:109
 #, fuzzy
 msgid "Language"
 msgstr "ឯកសារភាសា"
@@ -2511,25 +2526,25 @@ msgstr "សារឯកជន"
 msgid "Latest stable version"
 msgstr ""
 
-#: win32\WinUtil.cpp:553
+#: win32\WinUtil.cpp:554
 msgid ""
 "Launches your default web browser to the DuckDuckGo search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:554
+#: win32\WinUtil.cpp:555
 msgid ""
 "Launches your default web browser to the Google search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:555
+#: win32\WinUtil.cpp:556
 msgid ""
 "Launches your default web browser to the Internet Movie Database (imdb) with "
 "the specified query."
 msgstr ""
 
-#: win32\WinUtil.cpp:559
+#: win32\WinUtil.cpp:560
 msgid "Launches your default web browser with the given URL."
 msgstr ""
 
@@ -2550,7 +2565,7 @@ msgstr "ព្រំដែន"
 msgid "Line speed (upload)"
 msgstr "ជួរល្បឿន (ផ្ទុកឡើង)"
 
-#: win32\MainWindow.cpp:414 win32\StylesPage.cpp:167
+#: win32\MainWindow.cpp:419 win32\StylesPage.cpp:167
 #, fuzzy
 msgid "Links"
 msgstr "ចូល"
@@ -2644,12 +2659,12 @@ msgid "Lowest"
 msgstr "ទាបបំផុត"
 
 #: win32\ExpertsPage.cpp:110 win32\SearchTypesPage.cpp:85
-#: win32\UploadFilteringPage.cpp:95 win32\UploadFilteringPage.cpp:111
-#: win32\UploadFilteringPage.cpp:127
+#: win32\UploadFilteringPage.cpp:97 win32\UploadFilteringPage.cpp:113
+#: win32\UploadFilteringPage.cpp:129
 msgid "M&odify"
 msgstr ""
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1544
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
 msgid "MAGNET Link detected"
 msgstr "បណ្តាញ MAGNET បានរកឃើញ"
 
@@ -2658,7 +2673,7 @@ msgstr "បណ្តាញ MAGNET បានរកឃើញ"
 msgid "MB"
 msgstr "MiB"
 
-#: win32\WinUtil.cpp:94
+#: win32\WinUtil.cpp:95
 #, fuzzy
 msgid "Main chat message received"
 msgstr "ដាក់សម្លេងរោឡើង រាល់ពេលដែលសារឯកជនត្រូវបានទទួល"
@@ -2673,7 +2688,7 @@ msgstr ""
 msgid "Manual configuration"
 msgstr "ពត៌មានផ្ទាល់ខ្លួន"
 
-#: win32\WinUtil.cpp:544
+#: win32\WinUtil.cpp:545
 msgid ""
 "Manually refreshes DC++'s share list by going through the shared directories "
 "and adding new folders and files. DC++ automatically refreshes once an hour "
@@ -2685,7 +2700,7 @@ msgstr ""
 msgid "Match bots"
 msgstr ""
 
-#: win32\MainWindow.cpp:321
+#: win32\MainWindow.cpp:326
 #, fuzzy
 msgid "Match downloaded lists"
 msgstr "តម្រៀបរាល់ការទាញយកទាំងអស់ជាដំបូង"
@@ -2768,7 +2783,7 @@ msgstr "អតិបរមានៃការទាញយកដែលកើតឡ
 msgid "Maximum Upload Rate (KiB/s) (0 = infinite)"
 msgstr "អតិបរមានៃការទាញយកដែលកើតឡើងក្នុងពេលជាមួយគ្នា (0 = infinite)"
 
-#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:878
+#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:893
 msgid "Maximum number of recent items to save"
 msgstr ""
 
@@ -2776,7 +2791,7 @@ msgstr ""
 msgid "Maximum simultaneous downloads (0 = infinite)"
 msgstr "អតិបរមានៃការទាញយកដែលកើតឡើងក្នុងពេលជាមួយគ្នា (0 = infinite)"
 
-#: win32\MainWindow.cpp:376
+#: win32\MainWindow.cpp:381
 #, fuzzy
 msgid "Menu bar\tCtrl+0"
 msgstr "ស្វែងរក"
@@ -2787,7 +2802,7 @@ msgid "Message through hub: %1%"
 msgstr ""
 
 #: win32\ADLSProperties.cpp:101 win32\ExpertsPage.cpp:49
-#: win32\ListFilter.cpp:156 win32\SearchFrame.cpp:205
+#: win32\ListFilter.cpp:156 win32\SearchFrame.cpp:204
 msgid "MiB"
 msgstr "MiB"
 
@@ -2845,7 +2860,7 @@ msgstr "បង្រួមអប្បបរមាទៅជាថាសតូច
 msgid "Modify value"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:105
+#: win32\CertificatesPage.cpp:106
 #, fuzzy
 msgid "Most of these options require that you restart DC++."
 msgstr "ចំណាំ; ភាគច្រើននៃជម្រើសទាំងនេះ តម្រូវអោយអ្នកចាប់ផ្តើមកម្មវិធី DC++ ឡើងវិញ"
@@ -2862,7 +2877,7 @@ msgstr ""
 msgid "Move &Up"
 msgstr ""
 
-#: win32\UsersFrame.cpp:329
+#: win32\UsersFrame.cpp:331
 msgid "NMDC"
 msgstr ""
 
@@ -2884,7 +2899,7 @@ msgstr ""
 msgid "Name of the new search type"
 msgstr ""
 
-#: win32\UploadPage.cpp:239 win32\UploadPage.cpp:296
+#: win32\UploadPage.cpp:221 win32\UploadPage.cpp:278
 msgid "Name under which the others see the directory"
 msgstr "ឈ្មោះនៅខាងក្រោមផ្សេងៗទៀត នឹងឃើញថតក្រូណូ"
 
@@ -2898,15 +2913,15 @@ msgstr "អ្នកប្រើ"
 msgid "Name: %1%"
 msgstr "អ្នកប្រើ"
 
-#: win32\MainWindow.cpp:367 win32\MainWindow.cpp:472 win32\StatsFrame.cpp:31
+#: win32\MainWindow.cpp:372 win32\MainWindow.cpp:477 win32\StatsFrame.cpp:31
 msgid "Network Statistics"
 msgstr "ស្ថិតិបណ្តាញ"
 
-#: win32\CertificatesPage.cpp:123
+#: win32\CertificatesPage.cpp:124
 msgid "New certificates are successfully generated."
 msgstr ""
 
-#: win32\MainWindow.cpp:938
+#: win32\MainWindow.cpp:953
 #, fuzzy
 msgid "New limit (KiB/s) (0 = infinite)"
 msgstr "អតិបរមានៃការទាញយកដែលកើតឡើងក្នុងពេលជាមួយគ្នា (0 = infinite)"
@@ -2920,7 +2935,7 @@ msgstr "ឈ្មោះ"
 msgid "New search type"
 msgstr ""
 
-#: win32\UploadPage.cpp:248
+#: win32\UploadPage.cpp:230
 msgid "New virtual name matches old name, skipping..."
 msgstr "ឈ្មោះនិម្មិតថ្មី ផ្គូផ្គងនឹងឈ្មោះចាស់, កំពុងរំលង..."
 
@@ -2938,12 +2953,12 @@ msgid "Nicks"
 msgstr "សម្មតិនាម"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:280
-#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1173
+#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1174
 #: win32\FinishedFrameBase.h:262
 msgid "No"
 msgstr ""
 
-#: win32\WinUtil.cpp:643
+#: win32\WinUtil.cpp:644
 msgid "No away message"
 msgstr ""
 
@@ -2955,7 +2970,7 @@ msgstr ""
 msgid "No errors"
 msgstr "គ្មានកំហុស"
 
-#: win32\MainWindow.cpp:1037
+#: win32\MainWindow.cpp:1053
 #, fuzzy
 msgid "No favorite hub group found"
 msgstr "Hubសំណព្វ បានយកចេញ"
@@ -2969,12 +2984,12 @@ msgstr ""
 msgid "No full tree available"
 msgstr "ឯកសារពុំអាចរកបាន"
 
-#: win32\WinUtil.cpp:1104
+#: win32\WinUtil.cpp:1105
 #, fuzzy
 msgid "No help information available"
 msgstr "ឯកសារពុំអាចរកបាន"
 
-#: win32\UsersFrame.cpp:414
+#: win32\UsersFrame.cpp:416
 msgid "No information available"
 msgstr ""
 
@@ -3007,7 +3022,7 @@ msgstr "គ្មានអ្នកប្រើដើម្បីទាញយក
 msgid "Noon"
 msgstr ""
 
-#: win32\QueueFrame.cpp:406 win32\QueueFrame.cpp:995 win32\SearchFrame.cpp:191
+#: win32\QueueFrame.cpp:406 win32\QueueFrame.cpp:995 win32\SearchFrame.cpp:190
 #: win32\TransferView.cpp:551
 msgid "Normal"
 msgstr "ធម្មតា"
@@ -3016,11 +3031,11 @@ msgstr "ធម្មតា"
 msgid "Normal prio max size"
 msgstr "អាទិភាពធម្មតា ទំហំអតិបរមា"
 
-#: win32\CertificatesPage.cpp:106
+#: win32\CertificatesPage.cpp:107
 msgid "Note: TLS might not protect search results and non-keyprinted hubs."
 msgstr ""
 
-#: win32\AppearancePage.cpp:115
+#: win32\AppearancePage.cpp:116
 #, fuzzy
 msgid "Note: some of these options require that you restart DC++"
 msgstr "ចំណាំ; ភាគច្រើននៃជម្រើសទាំងនេះ តម្រូវអោយអ្នកចាប់ផ្តើមកម្មវិធី DC++ ឡើងវិញ"
@@ -3038,7 +3053,7 @@ msgstr "ចំណាំ; ឯកសារលេចឡើងតែនៅក្ន�
 msgid "Note; because of changing download speeds, this is not 100% accurate..."
 msgstr ""
 
-#: win32\MainWindow.cpp:484 win32\NotepadFrame.cpp:32
+#: win32\MainWindow.cpp:489 win32\NotepadFrame.cpp:33
 msgid "Notepad"
 msgstr "Notepad"
 
@@ -3046,15 +3061,15 @@ msgstr "Notepad"
 msgid "Notifications"
 msgstr ""
 
-#: win32\WinUtil.cpp:1119
+#: win32\WinUtil.cpp:1120
 msgid "OK"
 msgstr ""
 
-#: win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:357 win32\WinUtil.cpp:741
+#: win32\UsersFrame.cpp:344 win32\UsersFrame.cpp:359 win32\WinUtil.cpp:742
 msgid "Offline"
 msgstr "ក្រៅបណ្តាញ"
 
-#: win32\UsersFrame.cpp:201 win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:354
+#: win32\UsersFrame.cpp:203 win32\UsersFrame.cpp:344 win32\UsersFrame.cpp:356
 msgid "Online"
 msgstr "លើបណ្តាញ"
 
@@ -3063,7 +3078,7 @@ msgstr "លើបណ្តាញ"
 msgid "Online users"
 msgstr "អ្នកប្រើ សំណព្វ"
 
-#: win32\UploadFilteringPage.cpp:67
+#: win32\UploadFilteringPage.cpp:69
 msgid "Only share files whose file size is above/below"
 msgstr ""
 
@@ -3077,28 +3092,28 @@ msgstr "តម្រៀបរាល់ការទាញយកទាំងអស
 msgid "Only show joins / parts for favorite users"
 msgstr "បង្ហាញនៅក្នុងទំព័រជជែកលេងមេ តែអ្នកចូលរួម / ចាកចេញ សម្រាប់អ្នកប្រើសំណព្វ"
 
-#: win32\SearchFrame.cpp:226
+#: win32\SearchFrame.cpp:225
 msgid "Only users with free slots"
 msgstr "សម្រាប់តែអ្នកប្រើមានប្រលោះទំនេរ"
 
-#: win32\SystemFrame.cpp:126 win32\FinishedFrameBase.h:464
+#: win32\SystemFrame.cpp:132 win32\FinishedFrameBase.h:464
 msgid "Open &folder"
 msgstr ""
 
-#: win32\MainWindow.cpp:326
+#: win32\MainWindow.cpp:331
 msgid "Open crash log"
 msgstr ""
 
-#: win32\MainWindow.cpp:325 win32\MainWindow.cpp:474 win32\MainWindow.cpp:1961
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
 msgid "Open downloads directory"
 msgstr "បើកថតក្រូណូទាញយក"
 
-#: win32\MainWindow.cpp:476
+#: win32\MainWindow.cpp:481
 #, fuzzy
 msgid "Open file list..."
 msgstr "បើកបញ្ជីម្ចាស់"
 
-#: win32\MainWindow.cpp:319
+#: win32\MainWindow.cpp:324
 msgid "Open file list...\tCtrl+L"
 msgstr ""
 
@@ -3114,7 +3129,7 @@ msgstr "បើកបង្អួចសារឯកជនថ្មីនៅផ្
 msgid "Open new window when using /join"
 msgstr "បើកបង្អួចថ្មី នៅពេលប្រើ /ចូលរួម"
 
-#: win32\MainWindow.cpp:320 win32\MainWindow.cpp:478
+#: win32\MainWindow.cpp:325 win32\MainWindow.cpp:483
 msgid "Open own list"
 msgstr "បើកបញ្ជីម្ចាស់"
 
@@ -3136,7 +3151,7 @@ msgstr "បើកសារឯកជននៅក្នុងបង្អួចផ
 msgid "OpenSSL version"
 msgstr ""
 
-#: win32\WinUtil.cpp:548
+#: win32\WinUtil.cpp:549
 msgid ""
 "Opens a new search window with the specified search string. It does not "
 "automatically send the search."
@@ -3148,17 +3163,17 @@ msgid ""
 "message, if one was specified."
 msgstr ""
 
-#: win32\WinUtil.cpp:564
+#: win32\WinUtil.cpp:565
 msgid "Opens the internal settings list debugging tool window."
 msgstr ""
 
-#: win32\WinUtil.cpp:461
+#: win32\WinUtil.cpp:462
 #, boost-format
 msgid "Operators (added by %1%)"
 msgstr ""
 
-#: win32\ACFrame.cpp:142 win32\AppearancePage.cpp:63
-#: win32\UploadFilteringPage.cpp:58
+#: win32\ACFrame.cpp:142 win32\AppearancePage.cpp:64
+#: win32\UploadFilteringPage.cpp:60
 msgid "Options"
 msgstr "ជម្រើស"
 
@@ -3166,7 +3181,7 @@ msgstr "ជម្រើស"
 msgid "Other queue options"
 msgstr "ជម្រើសជួរដ៏ទៃ"
 
-#: win32\CertificatesPage.cpp:77
+#: win32\CertificatesPage.cpp:78
 msgid "Own certificate file"
 msgstr ""
 
@@ -3187,11 +3202,11 @@ msgstr ""
 msgid "Partial file list loaded"
 msgstr ""
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Partial match"
 msgstr ""
 
-#: win32\HubFrame.cpp:1007
+#: win32\HubFrame.cpp:1008
 #, boost-format
 msgid "Parts: %1%"
 msgstr ""
@@ -3209,16 +3224,16 @@ msgstr "អ្នកប្រើអកម្ម"
 msgid "Password"
 msgstr "ពាក្យសម្ងាត់"
 
-#: win32\QueueFrame.cpp:57 win32\SearchFrame.cpp:54 win32\TransferView.cpp:48
+#: win32\QueueFrame.cpp:57 win32\SearchFrame.cpp:53 win32\TransferView.cpp:48
 #: win32\FinishedFrameBase.h:728
 msgid "Path"
 msgstr "ផ្លូវ"
 
-#: win32\UploadFilteringPage.cpp:118
+#: win32\UploadFilteringPage.cpp:120
 msgid "Path filtering"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:128
+#: win32\UploadFilteringPage.cpp:130
 #, fuzzy
 msgid "Paths"
 msgstr "ផ្លូវ"
@@ -3237,21 +3252,21 @@ msgstr ""
 msgid "Paused"
 msgstr "បានផ្អាក"
 
-#: win32\UsersFrame.cpp:203
+#: win32\UsersFrame.cpp:205
 #, fuzzy
 msgid "Pending download"
 msgstr "ចុះកំណត់ហេតុរាល់ការទាញយក"
 
-#: win32\UsersFrame.cpp:452
+#: win32\UsersFrame.cpp:454
 msgid "Pending downloads"
 msgstr ""
 
-#: win32\UsersFrame.cpp:204
+#: win32\UsersFrame.cpp:206
 #, fuzzy
 msgid "Pending upload"
 msgstr "ចុះកំណត់ហេតុរាល់ការផ្ទុកឡើង"
 
-#: win32\UsersFrame.cpp:459
+#: win32\UsersFrame.cpp:461
 msgid "Pending uploads"
 msgstr ""
 
@@ -3267,7 +3282,7 @@ msgstr ""
 msgid "Play a sound"
 msgstr ""
 
-#: win32\WinUtil.cpp:505
+#: win32\WinUtil.cpp:506
 msgid "Please enter a nickname in the settings dialog!"
 msgstr "សូមបញ្ចូលសម្មតិនាមក្នុងការកំណត់ការសន្ទនា!"
 
@@ -3286,11 +3301,11 @@ msgstr ""
 msgid "Plugin information"
 msgstr "ពត៌មានផ្ទាល់ខ្លួន"
 
-#: win32\MainWindow.cpp:426
+#: win32\MainWindow.cpp:431
 msgid "Plugin repository"
 msgstr ""
 
-#: win32\MainWindow.cpp:335 win32\MainWindow.cpp:488 win32\MainWindow.cpp:891
+#: win32\MainWindow.cpp:340 win32\MainWindow.cpp:493 win32\MainWindow.cpp:906
 #: win32\PluginPage.cpp:252 win32\PluginPage.cpp:337
 #: win32\SettingsDialog.cpp:199
 msgid "Plugins"
@@ -3327,7 +3342,7 @@ msgstr ""
 msgid "Priority"
 msgstr "អាទិភាព"
 
-#: win32\CertificatesPage.cpp:69
+#: win32\CertificatesPage.cpp:70
 #, fuzzy
 msgid "Private key file"
 msgstr "សារឯកជន"
@@ -3341,12 +3356,12 @@ msgstr "សារឯកជន"
 msgid "Private message from %1%: %2%"
 msgstr "សារឯកជន"
 
-#: win32\WinUtil.cpp:95
+#: win32\WinUtil.cpp:96
 #, fuzzy
 msgid "Private message received"
 msgstr "សារឯកជន"
 
-#: win32\WinUtil.cpp:96
+#: win32\WinUtil.cpp:97
 #, fuzzy
 msgid "Private message window opened"
 msgstr "ដាក់សម្លេងរោឡើង នៅពេលដែលបង្អួចសារឯកជនត្រូវបានបើក"
@@ -3368,7 +3383,7 @@ msgstr ""
 msgid "Proxy settings for outgoing connections"
 msgstr ""
 
-#: win32\MainWindow.cpp:453 win32\PublicHubsFrame.cpp:88
+#: win32\MainWindow.cpp:458 win32\PublicHubsFrame.cpp:88
 msgid "Public Hubs"
 msgstr "Hubsសាធារណៈ"
 
@@ -3380,7 +3395,7 @@ msgstr "បញ្ជី Hubs សាធារណៈ"
 msgid "Public Hubs list URL"
 msgstr "អាសយដ្ឋានបញ្ជី Hubs សាធារណៈ"
 
-#: win32\SearchFrame.cpp:170
+#: win32\SearchFrame.cpp:169
 msgid "Purge"
 msgstr "លុបបំបាត់"
 
@@ -3388,17 +3403,17 @@ msgstr "លុបបំបាត់"
 msgid "Queue"
 msgstr ""
 
-#: win32\UsersFrame.cpp:454
+#: win32\UsersFrame.cpp:456
 #, boost-format
 msgid "Queued bytes: %1%"
 msgstr ""
 
-#: win32\UsersFrame.cpp:453
+#: win32\UsersFrame.cpp:455
 #, boost-format
 msgid "Queued files: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:970
+#: win32\MainWindow.cpp:986
 msgid "Quick Connect"
 msgstr "តភ្ជាប់រហ័ស"
 
@@ -3434,7 +3449,7 @@ msgstr "បន្ថែមប្រភពម្តងទៀត"
 msgid "Reached the %1% of the file list, continuing from the %2%"
 msgstr ""
 
-#: win32\SearchFrame.cpp:1149
+#: win32\SearchFrame.cpp:1146
 msgid "Ready to search..."
 msgstr "រួចរាល់ដើម្បីស្វែងរក..."
 
@@ -3448,17 +3463,17 @@ msgstr "ពិតជាចង់យកចេញមែនឬ?"
 msgid "Really close?"
 msgstr "ពិតជាចង់យកចេញមែនឬ?"
 
-#: win32\MainWindow.cpp:1098
+#: win32\MainWindow.cpp:1114
 msgid "Really exit?"
 msgstr "ពិតជាចង់ចាកចេញមែនឬ?"
 
 #: win32\ADLSearchFrame.cpp:249 win32\FavHubsFrame.cpp:302
 #: win32\PluginPage.cpp:337 win32\QueueFrame.cpp:666 win32\QueueFrame.cpp:671
-#: win32\UsersFrame.cpp:482
+#: win32\UsersFrame.cpp:484
 msgid "Really remove?"
 msgstr "ពិតជាចង់យកចេញមែនឬ?"
 
-#: win32\WinUtil.cpp:556
+#: win32\WinUtil.cpp:557
 msgid ""
 "Rebuilds the HashIndex.xml and HashData.dat files, removing entries to files "
 "that are no longer shared, or old hashes for files that have since changed. "
@@ -3466,52 +3481,52 @@ msgid ""
 "rebuild is finished."
 msgstr ""
 
-#: win32\HubFrame.cpp:1024
+#: win32\HubFrame.cpp:1025
 #, boost-format
 msgid "Received a redirect request to %1%, click here to follow it"
 msgstr ""
 
-#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:870
+#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:885
 msgid "Recent PMs"
 msgstr ""
 
-#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:871
+#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:886
 #, fuzzy
 msgid "Recent file lists"
 msgstr "បើកបញ្ជីម្ចាស់"
 
-#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:869
+#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:884
 msgid "Recent hubs"
 msgstr ""
 
-#: win32\MainWindow.cpp:480
+#: win32\MainWindow.cpp:485
 msgid "Recent windows"
 msgstr ""
 
-#: win32\MainWindow.cpp:455
+#: win32\MainWindow.cpp:460
 #, fuzzy
 msgid "Reconnect"
 msgstr "បានតភ្ជាប់"
 
-#: win32\MainWindow.cpp:385
+#: win32\MainWindow.cpp:390
 #, fuzzy
 msgid "Reconnect disconnected hubs"
 msgstr "បិទបណ្តាញដែលផ្តាច់"
 
-#: win32\HubFrame.cpp:1016 win32\HubFrame.cpp:1514
+#: win32\HubFrame.cpp:1017 win32\HubFrame.cpp:1523
 msgid "Redirect request received to a hub that's already connected"
 msgstr "ប្តូរទិសសំណើរដែលបានទទួល ទៅhubដែលត្រូវបានតភ្ជាប់រួច"
 
-#: win32\HubFrame.cpp:1509
+#: win32\HubFrame.cpp:1518
 msgid "Redirect request to an empty hub address"
 msgstr ""
 
-#: win32\MainWindow.cpp:486
+#: win32\MainWindow.cpp:491
 #, fuzzy
 msgid "Refresh file list"
 msgstr "យករាល់បញ្ជីឯកសារណាដែលទាញយកយឺតចេញ"
 
-#: win32\MainWindow.cpp:322
+#: win32\MainWindow.cpp:327
 #, fuzzy
 msgid "Refresh file list\tF5"
 msgstr "យករាល់បញ្ជីឯកសារណាដែលទាញយកយឺតចេញ"
@@ -3540,11 +3555,11 @@ msgid "Register with Windows to handle magnet: URI links"
 msgstr "ចុះឈ្មោះជាមួយនឹង Windows ដើម្បីដោះស្រាយ magnet: បណ្តាញ URI"
 
 #: win32\ADLSearchFrame.cpp:44 win32\ADLSProperties.cpp:67
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Regular Expression"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:96
+#: win32\UploadFilteringPage.cpp:98
 msgid "Regular expressions"
 msgstr ""
 
@@ -3577,7 +3592,7 @@ msgstr "យករាល់បញ្ជីឯកសារណាដែលទាញ
 msgid "Remove source"
 msgstr "យកប្រភពចេញ"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1657 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "យកអ្នកប្រើចេញពីជួរ"
 
@@ -3589,11 +3604,11 @@ msgstr ""
 msgid "Rename a search type"
 msgstr ""
 
-#: win32\MainWindow.cpp:421
+#: win32\MainWindow.cpp:426
 msgid "Report a bug"
 msgstr "របាយការណ៍កំហុសមួយ"
 
-#: win32\MainWindow.cpp:420
+#: win32\MainWindow.cpp:425
 msgid "Request a feature"
 msgstr "សំណើលក្ខណៈពិសេសមួយ"
 
@@ -3632,22 +3647,27 @@ msgstr "SOCKS5"
 msgid "Save settings now"
 msgstr "ការកំណត់"
 
-#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:468
-#: win32\NotepadFrame.cpp:108 win32\RichTextBox.cpp:111
-#: win32\SearchFrame.cpp:124 win32\SearchFrame.cpp:176 win32\TabsPage.cpp:39
+#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:473
+#: win32\RichTextBox.cpp:111 win32\SearchFrame.cpp:123
+#: win32\SearchFrame.cpp:175 win32\TabsPage.cpp:39
 msgid "Search"
 msgstr "ស្វែងរក"
 
-#: win32\SearchFrame.cpp:1022 win32\SearchFrame.cpp:1103
-#: win32\SearchFrame.cpp:1115 win32\SearchFrame.cpp:1145
+#: win32\SearchFrame.cpp:1020 win32\SearchFrame.cpp:1100
+#: win32\SearchFrame.cpp:1112 win32\SearchFrame.cpp:1142
 #, fuzzy, boost-format
 msgid "Search - %1%"
 msgstr "ស្វែងរក"
 
-#: win32\SearchFrame.cpp:1150
+#: win32\SearchFrame.cpp:1147
 #, fuzzy
 msgid "Search - Ready to search..."
 msgstr "រួចរាល់ដើម្បីស្វែងរក..."
+
+#: win32\WinUtil.cpp:1729
+#, fuzzy, boost-format
+msgid "Search Hubs for \"%1%\""
+msgstr "ស្វែងរកសម្រាប់"
 
 #: win32\CommandDlg.cpp:115
 msgid "Search Menu"
@@ -3657,16 +3677,16 @@ msgstr "ម៉ឺនុយស្វែងរក"
 msgid "Search String"
 msgstr "ស្វែងរកខ្សែអក្សរ"
 
-#: win32\NotepadFrame.cpp:109
+#: win32\WinUtil.cpp:1735
 #, fuzzy
 msgid "Search by TTH"
 msgstr "ម៉ឺនុយស្វែងរក"
 
-#: win32\SearchFrame.cpp:151
+#: win32\SearchFrame.cpp:150
 msgid "Search for"
 msgstr "ស្វែងរកសម្រាប់"
 
-#: win32\WinUtil.cpp:804
+#: win32\WinUtil.cpp:805
 msgid "Search for alternates"
 msgstr "ស្វែងរកដើម្បីជំនួស"
 
@@ -3674,7 +3694,7 @@ msgstr "ស្វែងរកដើម្បីជំនួស"
 msgid "Search history"
 msgstr "ស្វែងរកប្រវត្តិ"
 
-#: win32\SearchFrame.cpp:221
+#: win32\SearchFrame.cpp:220
 msgid "Search options"
 msgstr "ស្វែងរកជម្រើស"
 
@@ -3688,7 +3708,7 @@ msgstr "ស្វែងរកសម្រាប់"
 msgid "Search port (v6)"
 msgstr "ស្វែងរកសម្រាប់"
 
-#: win32\HubFrame.cpp:1082
+#: win32\HubFrame.cpp:1083
 #, boost-format
 msgid "Search spam detected from %1%"
 msgstr ""
@@ -3703,7 +3723,7 @@ msgstr "ស្វែងរកអ្នកស៊ើបការណ៍"
 msgid "Search types"
 msgstr "ស្វែងរកអ្នកស៊ើបការណ៍"
 
-#: win32\SearchFrame.cpp:1097
+#: win32\SearchFrame.cpp:1094
 #, fuzzy, boost-format
 msgid "Searching for %1%..."
 msgstr "ស្វែងរកសម្រាប់"
@@ -3713,7 +3733,7 @@ msgstr "ស្វែងរកសម្រាប់"
 msgid "Searching for: %1%"
 msgstr "ស្វែងរកសម្រាប់"
 
-#: win32\SearchFrame.cpp:1113 win32\SearchFrame.cpp:1143
+#: win32\SearchFrame.cpp:1110 win32\SearchFrame.cpp:1140
 #, boost-format
 msgid "Searching too soon, next search in %1% second"
 msgid_plural "Searching too soon, next search in %1% seconds"
@@ -3728,7 +3748,7 @@ msgstr ""
 msgid "Secondary Transfer Rate Limiting Settings"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:103
+#: win32\CertificatesPage.cpp:104
 #, fuzzy
 msgid "Secure connection settings"
 msgstr "ការបន្តភ្ជាប់ដោយផ្ទាល់"
@@ -3738,7 +3758,7 @@ msgstr "ការបន្តភ្ជាប់ដោយផ្ទាល់"
 msgid "Security & certificates"
 msgstr "កំហុសក្នុងការបង្កើតសោរបញ្ជីឈ្មោះadc"
 
-#: win32\CertificatesPage.cpp:55
+#: win32\CertificatesPage.cpp:56
 #, fuzzy
 msgid "Security certificates"
 msgstr "កំហុសក្នុងការបង្កើតសោរបញ្ជីឈ្មោះadc"
@@ -3747,7 +3767,7 @@ msgstr "កំហុសក្នុងការបង្កើតសោរបញ
 msgid "Select &All\tCtrl+A"
 msgstr ""
 
-#: win32\MainWindow.cpp:1045
+#: win32\MainWindow.cpp:1061
 msgid "Select a favorite hub group"
 msgstr ""
 
@@ -3771,7 +3791,7 @@ msgstr "ផ្ញើម្តងក្នុងសម្មតិនាមមួ
 msgid "Send unknown /commands to the hub"
 msgstr "ផ្ញើមិនស្គាល់ /បញ្ជាទៅ hub"
 
-#: win32\WinUtil.cpp:550
+#: win32\WinUtil.cpp:551
 msgid ""
 "Sends a random DC++ advertising message to the chat, including a link to the "
 "DC++ homepage and the version number."
@@ -3797,31 +3817,31 @@ msgstr "កំណត់អទិភាពទាបបំផុត សម្រ�
 msgid "Set priority"
 msgstr "កំណត់អាទិភាព"
 
-#: win32\WinUtil.cpp:561
+#: win32\WinUtil.cpp:562
 msgid ""
 "Set the download speed limit in KiBs. Zero or omitted value disables the "
 "limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:562
+#: win32\WinUtil.cpp:563
 msgid ""
 "Set the upload speed limit in KiBs. Zero or omitted value disables the limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:551
+#: win32\WinUtil.cpp:552
 msgid ""
 "Sets Away status. New private message windows will be responded to, once, "
 "with the message you specified, or the default away message configured in "
 "the Personal information settings page."
 msgstr ""
 
-#: win32\WinUtil.cpp:547
+#: win32\WinUtil.cpp:548
 msgid ""
 "Sets the current number of download slots to the number you specify. If this "
 "is less than the current number of slots, no downloads are cancelled."
 msgstr ""
 
-#: win32\WinUtil.cpp:546
+#: win32\WinUtil.cpp:547
 msgid ""
 "Sets the current number of upload slots to the number you specify. If this "
 "is less than the current number of slots, no uploads are cancelled."
@@ -3832,12 +3852,12 @@ msgstr ""
 msgid "Setting name"
 msgstr "ការកំណត់"
 
-#: win32\MainWindow.cpp:482 win32\MainWindow.cpp:1963
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "ការកំណត់"
 
-#: win32\MainWindow.cpp:329
+#: win32\MainWindow.cpp:334
 #, fuzzy
 msgid "Settings\tCtrl+F3"
 msgstr "ការកំណត់"
@@ -3855,12 +3875,17 @@ msgstr "ការកំណត់"
 msgid "Settings were exported to: "
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:61
+#: win32\UploadFilteringPage.cpp:63
 msgid "Share hidden files"
 msgstr "ចែករំលែកឯកសារដែលលាក់ខ្លួន"
 
+#: win32\MainWindow.cpp:1228
+#, fuzzy, boost-format
+msgid "Share size: %1%"
+msgstr "ទំហំ"
+
 #: win32\HubFrame.cpp:59 win32\HubFrame.cpp:438 win32\PublicHubsFrame.cpp:49
-#: win32\UserInfoBase.cpp:127
+#: win32\UserInfoBase.cpp:128
 msgid "Shared"
 msgstr "បានចែករំលែក"
 
@@ -3890,7 +3915,7 @@ msgstr ""
 msgid "Shell menus"
 msgstr ""
 
-#: win32\MainWindow.cpp:1960
+#: win32\MainWindow.cpp:2000
 msgid "Show"
 msgstr "បង្ហាញ"
 
@@ -3911,8 +3936,8 @@ msgstr ""
 msgid "Show timestamps in chat by default"
 msgstr "បង្ហាញពេលវេលាបង្ហាប់នៅក្នុងទំព័រជជែកកំសាន្ត ដោយយកតាមលំនាំដើម"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1824
-#: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:53 win32\SearchFrame.cpp:181
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
 msgstr "ទំហំ"
@@ -3940,11 +3965,11 @@ msgstr "រំលងឯកសារ zero-byte"
 msgid "Slot granted"
 msgstr "ប្រលោះត្រូវបានផ្តល់"
 
-#: win32\SearchFrame.cpp:55 win32\UserInfoBase.cpp:140
+#: win32\SearchFrame.cpp:54 win32\UserInfoBase.cpp:141
 msgid "Slots"
 msgstr "ប្រលោះ"
 
-#: win32\WinUtil.cpp:615
+#: win32\WinUtil.cpp:616
 msgid "Slots set"
 msgstr "សំណុំប្រលោះ"
 
@@ -3984,11 +4009,11 @@ msgstr "ប្រភេទប្រភព"
 msgid "Source too slow"
 msgstr "ប្រភពដែលយឺតណាស់"
 
-#: win32\WinUtil.cpp:545
+#: win32\WinUtil.cpp:546
 msgid "Speak as a third person."
 msgstr ""
 
-#: win32\WinUtil.cpp:668
+#: win32\WinUtil.cpp:669
 msgid "Specify a URL"
 msgstr "បញ្ជាក់លម្អិត URL"
 
@@ -3996,8 +4021,8 @@ msgstr "បញ្ជាក់លម្អិត URL"
 msgid "Specify a name for this user matching definition"
 msgstr ""
 
-#: win32\WinUtil.cpp:631 win32\WinUtil.cpp:650 win32\WinUtil.cpp:656
-#: win32\WinUtil.cpp:662
+#: win32\WinUtil.cpp:632 win32\WinUtil.cpp:651 win32\WinUtil.cpp:657
+#: win32\WinUtil.cpp:663
 msgid "Specify a search string"
 msgstr "បញ្ជាក់លម្អិតការស្វែងរកខ្សែអក្សរ"
 
@@ -4029,7 +4054,7 @@ msgstr "បានចែករំលែក"
 msgid "Start DC++ when Windows starts"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:516
+#: win32\PrivateFrame.cpp:521
 msgid "Start a direct encrypted channel"
 msgstr ""
 
@@ -4062,15 +4087,15 @@ msgstr "ស្ថានភាព"
 msgid "Status / Time last seen"
 msgstr "ពេលវេលា (បានតភ្ជាប់លើកចុងក្រោយនៅពេលណា)"
 
-#: win32\MainWindow.cpp:379
+#: win32\MainWindow.cpp:384
 msgid "Status bar\tCtrl+3"
 msgstr ""
 
-#: win32\MainWindow.cpp:1236
+#: win32\MainWindow.cpp:1263
 msgid "Status: Available - Double-click to switch to Away"
 msgstr ""
 
-#: win32\MainWindow.cpp:1235
+#: win32\MainWindow.cpp:1262
 msgid "Status: Away - Double-click to switch to Available"
 msgstr ""
 
@@ -4090,8 +4115,13 @@ msgstr "ដកបញ្ជី"
 msgid "Support direct encrypted private message channels"
 msgstr ""
 
-#: win32\MainWindow.cpp:365 win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
+#: win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
 msgid "System Log"
+msgstr "ប្រព័ន្ធកំណត់ហេតុ"
+
+#: win32\MainWindow.cpp:370
+#, fuzzy
+msgid "System Log\tCtrl+O"
 msgstr "ប្រព័ន្ធកំណត់ហេតុ"
 
 #: win32\ListFilter.cpp:160
@@ -4104,7 +4134,7 @@ msgid "TLS Keyprint"
 msgstr ""
 
 #: win32\AboutDlg.cpp:114 win32\DirectoryListingFrame.cpp:67
-#: win32\QueueFrame.cpp:61 win32\SearchFrame.cpp:60 win32\TransferView.cpp:1003
+#: win32\QueueFrame.cpp:61 win32\SearchFrame.cpp:59 win32\TransferView.cpp:1003
 msgid "TTH"
 msgstr ""
 
@@ -4124,34 +4154,34 @@ msgstr ""
 msgid "Tabs"
 msgstr ""
 
-#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:129 win32\UsersFrame.cpp:104
+#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:130 win32\UsersFrame.cpp:104
 msgid "Tag"
 msgstr "ស្លាក"
 
-#: win32\MainWindow.cpp:1538
+#: win32\MainWindow.cpp:1565
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 
-#: win32\MainWindow.cpp:1534
+#: win32\MainWindow.cpp:1561
 msgid "Testing version of DC++"
 msgstr ""
 
-#: win32\MainWindow.cpp:1535 win32\MainWindow.cpp:1546
+#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
 msgid "Thank you for using a testing version of DC++!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1682 win32\MainWindow.cpp:1752
+#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
 #, fuzzy, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "GeoIP ធ្វើអោយទាន់សម័យមូលដ្ឋានទិន្នន័យ"
 
-#: win32\MainWindow.cpp:1711 win32\MainWindow.cpp:1713
-#: win32\MainWindow.cpp:1741
+#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
+#: win32\MainWindow.cpp:1768
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:572
+#: win32\PrivateFrame.cpp:577
 msgid "The direct encrypted channel has been disconnected"
 msgstr ""
 
@@ -4166,7 +4196,7 @@ msgid ""
 "group."
 msgstr ""
 
-#: win32\MainWindow.cpp:1855
+#: win32\MainWindow.cpp:1895
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4180,7 +4210,7 @@ msgstr ""
 msgid "The message cannot be delivered because the user is offline."
 msgstr ""
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1569
 msgid "The requested link is "
 msgstr ""
 
@@ -4192,7 +4222,7 @@ msgstr ""
 msgid "The user does not support the CCPM ADC extension"
 msgstr ""
 
-#: win32\HubFrame.cpp:1176
+#: win32\HubFrame.cpp:1177
 msgid "This hub is not a favorite hub"
 msgstr "Hubនេះ គឺមិនមែនជាhubសំណព្វទេ"
 
@@ -4200,7 +4230,7 @@ msgstr "Hubនេះ គឺមិនមែនជាhubសំណព្វទេ"
 msgid "This is an example of a balloon popup notification!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1537
+#: win32\MainWindow.cpp:1564
 msgid "This message will show up in the status bar in the future."
 msgstr ""
 
@@ -4228,7 +4258,7 @@ msgstr "ពេល"
 msgid "Time left"
 msgstr "រយៈពេលនៅសល់"
 
-#: win32\AppearancePage.cpp:69
+#: win32\AppearancePage.cpp:70
 #, fuzzy
 msgid "Timestamp format"
 msgstr "ពេលវេលាបង្ហាប់បានអនុញ្ញាត"
@@ -4257,11 +4287,11 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr ""
 
-#: win32\MainWindow.cpp:1818
+#: win32\MainWindow.cpp:1858
 msgid "Toolbar"
 msgstr ""
 
-#: win32\MainWindow.cpp:377
+#: win32\MainWindow.cpp:382
 msgid "Toolbar\tCtrl+1"
 msgstr ""
 
@@ -4288,7 +4318,7 @@ msgstr "ការបកប្រែ"
 msgid "Transfer Rate Limiting"
 msgstr "ការបកប្រែ"
 
-#: win32\MainWindow.cpp:378
+#: win32\MainWindow.cpp:383
 msgid "Transfer view\tCtrl+2"
 msgstr ""
 
@@ -4307,21 +4337,21 @@ msgstr "ការបកប្រែ"
 msgid "Transfers"
 msgstr "ការបកប្រែ"
 
-#: win32\CertificatesPage.cpp:85
+#: win32\CertificatesPage.cpp:86
 msgid "Trusted certificates path"
 msgstr ""
 
 #: win32\ACFrame.cpp:39 win32\DirectoryListingFrame.cpp:64
-#: win32\QueueFrame.cpp:62 win32\SearchFrame.cpp:52
+#: win32\QueueFrame.cpp:62 win32\SearchFrame.cpp:51
 msgid "Type"
 msgstr "ប្រភេទ"
 
-#: win32\MainWindow.cpp:1214
+#: win32\MainWindow.cpp:1241
 #, boost-format
 msgid "U: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:1222
+#: win32\MainWindow.cpp:1249
 #, boost-format
 msgid "U: %1%/s (%2%)"
 msgstr ""
@@ -4330,11 +4360,11 @@ msgstr ""
 msgid "Un-ignore chat"
 msgstr ""
 
-#: win32\WinUtil.cpp:552
+#: win32\WinUtil.cpp:553
 msgid "Un-sets Away status."
 msgstr ""
 
-#: win32\MainWindow.cpp:1395
+#: win32\MainWindow.cpp:1422
 #, fuzzy, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4360,7 +4390,7 @@ msgstr ""
 msgid "Unfinished file too small"
 msgstr ""
 
-#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393 win32\UsersFrame.cpp:266
+#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393 win32\UsersFrame.cpp:268
 msgid "Unknown"
 msgstr "មិនស្គាល់"
 
@@ -4382,7 +4412,7 @@ msgstr "យកប្រភពចេញ"
 msgid "Updating a plugin"
 msgstr ""
 
-#: win32\MainWindow.cpp:1686
+#: win32\MainWindow.cpp:1713
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr ""
@@ -4392,27 +4422,27 @@ msgstr ""
 msgid "Upload Slots"
 msgstr "ប្រលោះផ្ទុកឡើង"
 
-#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1965
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
 #, fuzzy
 msgid "Upload limit"
 msgstr "ប្រលោះផ្ទុកឡើង"
 
-#: win32\WinUtil.cpp:678
+#: win32\WinUtil.cpp:679
 #, fuzzy
 msgid "Upload limit disabled"
 msgstr "ប្រលោះផ្ទុកឡើង"
 
-#: win32\WinUtil.cpp:678
+#: win32\WinUtil.cpp:679
 #, fuzzy, boost-format
 msgid "Upload limit set to %1% KiB/s"
 msgstr "ទីទាញយក"
 
-#: win32\MainWindow.cpp:1230
+#: win32\MainWindow.cpp:1257
 #, boost-format
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr ""
 
-#: win32\MainWindow.cpp:1924 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "ប្រលោះផ្ទុកឡើង"
 
@@ -4456,16 +4486,16 @@ msgstr ""
 msgid "Use second set of bandwidth limits from"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:114
-msgid "Use semicolon to separate multiple extensions."
+#: win32\UploadFilteringPage.cpp:116
+msgid "Use semicolons to separate multiple extensions."
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:130
-msgid "Use semicolon to separate multiple paths."
+#: win32\UploadFilteringPage.cpp:132
+msgid "Use semicolons to separate multiple paths."
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:98
-msgid "Use semicolon to separate multiple regular expressions."
+#: win32\UploadFilteringPage.cpp:100
+msgid "Use semicolons to separate multiple regular expressions."
 msgstr ""
 
 #: win32\TabsPage.cpp:73
@@ -4476,7 +4506,7 @@ msgstr ""
 msgid "Use system icons when browsing files (slows browsing down a bit)"
 msgstr "ប្រើប្រព័ន្ធរូបតំណាង ពេលកំពុងរកមើលឯកសារ (បង្អង់ល្បឿនរកមើលបន្តិច)"
 
-#: win32\DirectoryListingFrame.cpp:916 win32\SearchFrame.cpp:51
+#: win32\DirectoryListingFrame.cpp:916 win32\SearchFrame.cpp:50
 #: win32\TransferView.cpp:50
 msgid "User"
 msgstr "អ្នកប្រើ"
@@ -4498,7 +4528,7 @@ msgstr ""
 msgid "User commands"
 msgstr "បញ្ជា"
 
-#: win32\UsersFrame.cpp:161
+#: win32\UsersFrame.cpp:163
 msgid "User information"
 msgstr ""
 
@@ -4534,7 +4564,7 @@ msgstr "អ្នកប្រើបានទៅក្រៅបណ្តាញ"
 msgid "User went online"
 msgstr "អ្នកប្រើបានទៅក្រៅបណ្តាញ"
 
-#: win32\MainWindow.cpp:460 win32\PublicHubsFrame.cpp:46
+#: win32\MainWindow.cpp:465 win32\PublicHubsFrame.cpp:46
 #: win32\QueueFrame.cpp:56 win32\StylesPage.cpp:149 win32\UsersFrame.cpp:111
 msgid "Users"
 msgstr "អ្នកប្រើ"
@@ -4561,12 +4591,12 @@ msgstr ""
 msgid "View status messages in chat"
 msgstr "មើលស្ថានភាពសារនៅក្នុងទំព័រជជែកកំសាន្តមេ"
 
-#: win32\TextFrame.cpp:98
+#: win32\TextFrame.cpp:100
 #, boost-format
 msgid "Viewing text file: %1%"
 msgstr ""
 
-#: win32\UploadPage.cpp:45 win32\UploadPage.cpp:239 win32\UploadPage.cpp:296
+#: win32\UploadPage.cpp:45 win32\UploadPage.cpp:221 win32\UploadPage.cpp:278
 msgid "Virtual name"
 msgstr "ឈ្មោះនិម្មិត"
 
@@ -4597,7 +4627,7 @@ msgid ""
 "Click here to proceed."
 msgstr ""
 
-#: win32\WinUtil.cpp:1565
+#: win32\WinUtil.cpp:1566
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4624,7 +4654,7 @@ msgstr ""
 msgid "Website: "
 msgstr ""
 
-#: win32\MainWindow.cpp:491
+#: win32\MainWindow.cpp:496
 msgid "What's This?"
 msgstr ""
 
@@ -4646,7 +4676,7 @@ msgid "Write buffer size"
 msgstr "សរសេរទំហំសតិបណ្តោះអាសន្ន"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:287
-#: win32\WinUtil.cpp:1172 win32\FinishedFrameBase.h:262
+#: win32\WinUtil.cpp:1173 win32\FinishedFrameBase.h:262
 msgid "Yes"
 msgstr ""
 
@@ -4662,7 +4692,7 @@ msgstr ""
 msgid "You must enter a name"
 msgstr ""
 
-#: win32\HubFrame.cpp:1078
+#: win32\HubFrame.cpp:1079
 msgid "Your nick was already taken, please change to something else!"
 msgstr "សម្មតិនាមរបស់អ្នកមានគេប្រើរួចហើយ សូមប្តូរទៅឈ្មោះផ្សេង!"
 
@@ -4670,7 +4700,7 @@ msgstr "សម្មតិនាមរបស់អ្នកមានគេប្
 msgid "[Ignored some incomplete directories]"
 msgstr ""
 
-#: win32\AppearancePage.cpp:97
+#: win32\AppearancePage.cpp:98
 #, fuzzy
 msgid "and"
 msgstr "បញ្ជា"
@@ -4679,11 +4709,11 @@ msgstr "បញ្ជា"
 msgid "beginning"
 msgstr ""
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 msgid "city"
 msgstr ""
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 #, fuzzy
 msgid "country"
 msgstr "ប្រទេស"
@@ -4702,7 +4732,7 @@ msgstr "បញ្ជា"
 msgid "file list"
 msgstr "ម៉ឺនុយបញ្ជីឯកសារ"
 
-#: win32\AppearancePage.cpp:104
+#: win32\AppearancePage.cpp:105
 #, fuzzy
 msgid "lines"
 msgstr "លើបណ្តាញ"

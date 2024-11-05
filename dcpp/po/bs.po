@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcpp\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2023-10-16 14:01+0200\n"
+"POT-Creation-Date: 2024-11-05 14:26+0100\n"
 "PO-Revision-Date: 2010-04-15 15:22+0000\n"
 "Last-Translator: main(void) <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,40 +15,40 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
-"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
+"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
+"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
 
 #: dcpp\DownloadManager.cpp:359
 #, boost-format
 msgid " - Queued: %1%"
 msgstr ""
 
-#: dcpp\Util.cpp:564
+#: dcpp\Util.cpp:563
 #, c-format, boost-format
 msgid "%'lld B"
 msgstr "%'lld B"
 
-#: dcpp\Util.cpp:526
+#: dcpp\Util.cpp:525
 #, c-format, boost-format
 msgid "%.02f GiB"
 msgstr "%.02f GiB"
 
-#: dcpp\Util.cpp:522
+#: dcpp\Util.cpp:521
 #, c-format, boost-format
 msgid "%.02f KiB"
 msgstr "%.02f KiB"
 
-#: dcpp\Util.cpp:524
+#: dcpp\Util.cpp:523
 #, c-format, boost-format
 msgid "%.02f MiB"
 msgstr "%.02f MiB"
 
-#: dcpp\Util.cpp:530
+#: dcpp\Util.cpp:529
 #, c-format, boost-format
 msgid "%.02f PiB"
 msgstr "%.02f PiB"
 
-#: dcpp\Util.cpp:528
+#: dcpp\Util.cpp:527
 #, c-format, boost-format
 msgid "%.02f TiB"
 msgstr "%.02f TiB"
@@ -69,7 +69,7 @@ msgstr ""
 msgid "%1% (%2%)"
 msgstr ""
 
-#: dcpp\AdcHub.cpp:158
+#: dcpp\AdcHub.cpp:159
 #, boost-format
 msgid "%1% (%2%) has same CID {%3%} as %4% (%5%), ignoring"
 msgstr "%1% (%2%) ima isti CID {%3%} kao %4% (%5%), ignoriram"
@@ -109,12 +109,12 @@ msgstr ""
 msgid "%1% not shared; hashing did not complete."
 msgstr ""
 
-#: dcpp\AdcHub.cpp:297
+#: dcpp\AdcHub.cpp:298
 #, boost-format
 msgid "%1% was kicked by %2%: %3%"
 msgstr "%1% je odstranjen od %2%: %3%"
 
-#: dcpp\AdcHub.cpp:300
+#: dcpp\AdcHub.cpp:301
 #, boost-format
 msgid "%1% was kicked: %2%"
 msgstr "%1% je odstranjen: %2%"
@@ -134,12 +134,12 @@ msgstr ""
 msgid "%1%: File not available"
 msgstr "%1%: Datoteka nije dostupna"
 
-#: dcpp\Util.cpp:520
+#: dcpp\Util.cpp:519
 #, c-format, boost-format
 msgid "%d B"
 msgstr "%d B"
 
-#: dcpp\Util.cpp:560
+#: dcpp\Util.cpp:559
 #, c-format, boost-format
 msgid "%s B"
 msgstr "%s B"
@@ -188,11 +188,11 @@ msgstr "Svi Slotovi za Download su zauzeti"
 msgid "Another port mapping attempt is in progress..."
 msgstr ""
 
-#: dcpp\SearchManager.cpp:35
+#: dcpp\SearchManager.cpp:39
 msgid "Any"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:36
+#: dcpp\SearchManager.cpp:40
 msgid "Audio"
 msgstr ""
 
@@ -206,21 +206,21 @@ msgstr ""
 msgid "Blocking '%1%', potential DDoS detected (originating hub '%2%')"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:1674
+#: dcpp\QueueManager.cpp:1668
 msgid "CRC32 inconsistency (SFV-Check)"
 msgstr "CRC32 Neskladnost (SFV-Provjera)"
 
-#: dcpp\QueueManager.cpp:1665
+#: dcpp\QueueManager.cpp:1659
 #, fuzzy, boost-format
 msgid "CRC32 inconsistency (SFV-Check): %1%"
 msgstr "CRC32 Neskladnost (SFV-Provjera)"
 
-#: dcpp\CryptoManager.cpp:566
+#: dcpp\CryptoManager.cpp:372
 #, boost-format
 msgid "Certificate verification for %1% failed with error: %2%"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:37
+#: dcpp\SearchManager.cpp:41
 msgid "Compressed"
 msgstr ""
 
@@ -287,16 +287,16 @@ msgstr ""
 msgid "Determining the best connectivity settings..."
 msgstr ""
 
-#: dcpp\SearchManager.cpp:42
+#: dcpp\SearchManager.cpp:46
 #, fuzzy
 msgid "Directory"
 msgstr "Direktorij je sakriven"
 
-#: dcpp\ShareManager.cpp:399
+#: dcpp\ShareManager.cpp:408
 msgid "Directory already shared"
 msgstr "Sadržaj se već dijeli"
 
-#: dcpp\ShareManager.cpp:386
+#: dcpp\ShareManager.cpp:395
 msgid "Directory is hidden"
 msgstr "Direktorij je sakriven"
 
@@ -321,7 +321,7 @@ msgstr "Isključeno"
 msgid "Disconnected user leaving the hub: %1%"
 msgstr "Diskonektovani korisnik napušta hub: %1%"
 
-#: dcpp\SearchManager.cpp:38
+#: dcpp\SearchManager.cpp:42
 msgid "Document"
 msgstr ""
 
@@ -329,7 +329,7 @@ msgstr ""
 msgid "Download Queue"
 msgstr "Lista za Download"
 
-#: dcpp\ShareManager.cpp:792
+#: dcpp\ShareManager.cpp:830
 #, boost-format
 msgid ""
 "Duplicate file will not be shared: %1% (Size: %2% B) Dupe matched against: "
@@ -342,7 +342,7 @@ msgstr ""
 msgid "Duplicate item in the file list"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:678 dcpp\QueueManager.cpp:682
+#: dcpp\QueueManager.cpp:672 dcpp\QueueManager.cpp:676
 #, boost-format
 msgid "Duplicate source: %1%"
 msgstr "Dupli izvor: %1%"
@@ -367,13 +367,13 @@ msgid "Error during compression"
 msgstr "Greška pri kompresiji"
 
 #: dcpp\BZUtils.cpp:75 dcpp\BZUtils.cpp:97 dcpp\BZUtils.cpp:100
-#: dcpp\CryptoManager.cpp:717 dcpp\CryptoManager.cpp:736
-#: dcpp\CryptoManager.cpp:750 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
+#: dcpp\CryptoManager.cpp:523 dcpp\CryptoManager.cpp:542
+#: dcpp\CryptoManager.cpp:556 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
 #: dcpp\ZUtils.cpp:156
 msgid "Error during decompression"
 msgstr "Greška pri dekompresiji"
 
-#: dcpp\CryptoManager.cpp:184
+#: dcpp\CryptoManager.cpp:164
 msgid "Error generating certificate"
 msgstr "Greška u kreiranju certifikata"
 
@@ -397,7 +397,7 @@ msgstr "Greška u hash procesu %1%: %2%"
 msgid "Error saving hash data: %1%"
 msgstr "Greška u spašavanju hash datoteke: %1%"
 
-#: dcpp\SearchManager.cpp:39
+#: dcpp\SearchManager.cpp:43
 msgid "Executable"
 msgstr ""
 
@@ -415,15 +415,15 @@ msgstr ""
 msgid "Failed to initialize the %1% interface"
 msgstr "Fajl lista %1% generirana"
 
-#: dcpp\CryptoManager.cpp:433
+#: dcpp\CryptoManager.cpp:267
 msgid "Failed to load certificate file"
 msgstr "Pokušaj učitavanja certifikata nije uspio"
 
-#: dcpp\CryptoManager.cpp:441
+#: dcpp\CryptoManager.cpp:275
 msgid "Failed to load private key"
 msgstr "Učitavanje privatnog ključa nije uspjelo"
 
-#: dcpp\CryptoManager.cpp:454
+#: dcpp\CryptoManager.cpp:288
 #, boost-format
 msgid "Failed to load trusted certificate from %1%"
 msgstr ""
@@ -433,7 +433,7 @@ msgstr ""
 msgid "Failed to map the %1% port (%2% %3%) with the %4% interface"
 msgstr "Nije moguće napraviti thread"
 
-#: dcpp\AdcHub.cpp:220
+#: dcpp\AdcHub.cpp:221
 msgid "Failed to negotiate base protocol"
 msgstr "Uspostava baznog protokola nije uspjela"
 
@@ -450,25 +450,25 @@ msgid ""
 msgstr ""
 "Socks Server ne može UDP Relay namjestiti (provjerite Adresu i Port Servera)"
 
-#: dcpp\QueueManager.cpp:665
+#: dcpp\QueueManager.cpp:659
 msgid "File already exists at the target location"
 msgstr "Datoteka već postoji na toj lokaciji"
 
-#: dcpp\ShareManager.cpp:958
+#: dcpp\ShareManager.cpp:996
 #, boost-format
 msgid "File list %1% generated"
 msgstr "Fajl lista %1% generirana"
 
-#: dcpp\ShareManager.cpp:824
+#: dcpp\ShareManager.cpp:862
 #, boost-format
 msgid "File list refresh failed: %1%"
 msgstr "Osvježavanje liste nije uspjelo: %1%"
 
-#: dcpp\ShareManager.cpp:887
+#: dcpp\ShareManager.cpp:925
 msgid "File list refresh finished"
 msgstr "Završeno obnavljanje liste datoteka"
 
-#: dcpp\ShareManager.cpp:807
+#: dcpp\ShareManager.cpp:845
 msgid ""
 "File list refresh in progress, please wait for it to finish before trying to "
 "refresh again"
@@ -476,7 +476,7 @@ msgstr ""
 "Osvježavanje liste datoteka u toku, molimo da sačekate završetak operacije "
 "prije ponovnog pokušaja osježavanja"
 
-#: dcpp\ShareManager.cpp:852
+#: dcpp\ShareManager.cpp:890
 msgid "File list refresh initiated"
 msgstr "Započeto osvježavanje liste datoteka"
 
@@ -499,7 +499,7 @@ msgstr "Hashing je završen: %1% (%2%)"
 msgid "Full tree does not match TTH root"
 msgstr "Učitano se ne slaže s TTH kodom"
 
-#: dcpp\CryptoManager.cpp:422
+#: dcpp\CryptoManager.cpp:256
 msgid "Generated new TLS certificate"
 msgstr "Napravi novi TLS certifikat"
 
@@ -512,6 +512,11 @@ msgstr ""
 msgid "HTTP file download failed to create file %1%, error: %2%"
 msgstr ""
 
+#: dcpp\HashManager.cpp:257
+#, fuzzy, boost-format
+msgid "Hash data rebuilding failed: %1%"
+msgstr "Hashing nije uspio: %1%"
+
 #: dcpp\DCPlusPlus.cpp:120
 msgid "Hash database"
 msgstr "Indeks fajova"
@@ -520,12 +525,12 @@ msgstr "Indeks fajova"
 msgid "Hash database rebuilt"
 msgstr "Obnovi indeks fajlova"
 
-#: dcpp\HashManager.cpp:69 dcpp\HashManager.cpp:257
+#: dcpp\HashManager.cpp:69
 #, boost-format
 msgid "Hashing failed: %1%"
 msgstr "Hashing nije uspio: %1%"
 
-#: dcpp\AdcHub.cpp:226
+#: dcpp\AdcHub.cpp:227
 msgid ""
 "Hub probably uses an old version of ADC, please encourage the owner to "
 "upgrade"
@@ -557,7 +562,7 @@ msgstr "Neispravna veličina"
 msgid "Invalid file list extension (must be .xml or .bz2)"
 msgstr ""
 
-#: dcpp\ShareManager.cpp:577
+#: dcpp\ShareManager.cpp:615
 #, boost-format
 msgid "Invalid file name found while hashing folder %1%"
 msgstr ""
@@ -567,7 +572,7 @@ msgstr ""
 msgid "Invalid regular expression: %1%"
 msgstr ""
 
-#: dcpp\SettingsManager.cpp:708
+#: dcpp\SettingsManager.cpp:712
 msgid "Invalid search type name"
 msgstr ""
 
@@ -575,7 +580,7 @@ msgstr ""
 msgid "Invalid size"
 msgstr "Neispravna veličina"
 
-#: dcpp\QueueManager.cpp:652 dcpp\QueueManager.cpp:657
+#: dcpp\QueueManager.cpp:646 dcpp\QueueManager.cpp:651
 msgid ""
 "Invalid target file (missing directory, check default download directory "
 "setting)"
@@ -604,15 +609,15 @@ msgstr ""
 msgid "More bytes written than requested"
 msgstr "Zapisano je više bajtova nego što je zahtjevano"
 
-#: dcpp\CryptoManager.cpp:173
+#: dcpp\CryptoManager.cpp:153
 msgid "No certificate file chosen"
 msgstr "Nije odabran certifikat"
 
-#: dcpp\ShareManager.cpp:382
+#: dcpp\ShareManager.cpp:391
 msgid "No directory specified"
 msgstr "Nije naveden direktorijum"
 
-#: dcpp\CryptoManager.cpp:170
+#: dcpp\CryptoManager.cpp:150
 msgid "No private key file chosen"
 msgstr "Nije odabran privatni ključ"
 
@@ -620,7 +625,7 @@ msgstr "Nije odabran privatni ključ"
 msgid "No slots available"
 msgstr "Nema slobodnih slotova"
 
-#: dcpp\SettingsManager.cpp:766
+#: dcpp\SettingsManager.cpp:770
 msgid "No such search type"
 msgstr ""
 
@@ -628,15 +633,15 @@ msgstr ""
 msgid "Non-UTF-8 data in an ADC connection"
 msgstr ""
 
-#: dcpp\AdcHub.cpp:696
+#: dcpp\AdcHub.cpp:697
 #, boost-format
 msgid "Not listening for connections - please restart %1%"
 msgstr "Ne tražim konekcije - molim pokrenite ponovo  %1%"
 
 #: dcpp\ClientManager.cpp:148 dcpp\ClientManager.cpp:179
 #: dcpp\FinishedManager.cpp:130 dcpp\FinishedManager.cpp:136
-#: dcpp\FinishedManager.cpp:142 dcpp\SearchManager.cpp:322
-#: dcpp\SearchManager.cpp:383 dcpp\Transfer.cpp:80 dcpp\Transfer.cpp:84
+#: dcpp\FinishedManager.cpp:142 dcpp\SearchManager.cpp:337
+#: dcpp\SearchManager.cpp:398 dcpp\Transfer.cpp:80 dcpp\Transfer.cpp:84
 msgid "Offline"
 msgstr "Isključen"
 
@@ -648,7 +653,7 @@ msgstr ""
 msgid "Passive mode"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:40
+#: dcpp\SearchManager.cpp:44
 msgid "Picture"
 msgstr ""
 
@@ -666,7 +671,7 @@ msgstr ""
 msgid "Redirect user(s)"
 msgstr "Preusmeravanje korisnika"
 
-#: dcpp\ShareManager.cpp:402
+#: dcpp\ShareManager.cpp:411
 msgid "Remove all subdirectories before adding this one"
 msgstr "Skloniti sve poddirektorijume prije dodavanja ovog"
 
@@ -678,16 +683,16 @@ msgstr "Povratna informacija ne odgovara onome što ste zahtjevali"
 msgid "Search"
 msgstr ""
 
-#: dcpp\ConnectivityManager.cpp:364
+#: dcpp\ConnectivityManager.cpp:360
 msgid "Search (UDP)"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:159
+#: dcpp\SearchManager.cpp:174
 #, boost-format
 msgid "Search disabled: %1%"
 msgstr "Pretraga onemogućena: %1%"
 
-#: dcpp\SearchManager.cpp:151
+#: dcpp\SearchManager.cpp:166
 msgid "Search enabled again"
 msgstr "Pretraga ponovo omogućena"
 
@@ -729,21 +734,21 @@ msgid ""
 "Successfully removed port mappings from the %1% device with the %2% interface"
 msgstr "Nije moguće napraviti thread"
 
-#: dcpp\CryptoManager.cpp:665
+#: dcpp\CryptoManager.cpp:471
 #, boost-format
 msgid "Supplied KeyPrint %1% did not match %2%."
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:663
+#: dcpp\CryptoManager.cpp:469
 msgid "Supplied KeyPrint did not match any certificate."
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:424
+#: dcpp\CryptoManager.cpp:258
 #, boost-format
 msgid "TLS disabled, failed to generate certificate: %1%"
 msgstr "TLS onemogućen, kreiranje certifikata nije uspjelo: %1%"
 
-#: dcpp\CryptoManager.cpp:414
+#: dcpp\CryptoManager.cpp:248
 msgid "TLS disabled, no certificate file set"
 msgstr "TLS onemogućen, nije postavljen certifikat"
 
@@ -751,7 +756,7 @@ msgstr "TLS onemogućen, nije postavljen certifikat"
 msgid "TLS error"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:43
+#: dcpp\SearchManager.cpp:47
 msgid "TTH"
 msgstr ""
 
@@ -763,7 +768,7 @@ msgstr "TTH nedosljednost"
 msgid "Target file is missing or wrong size"
 msgstr "Odabrana datoteka nedostaje ili je pogrešne veličine"
 
-#: dcpp\QueueManager.cpp:645
+#: dcpp\QueueManager.cpp:639
 msgid "Target filename too long"
 msgstr "Traženo ime je predugo"
 
@@ -773,7 +778,7 @@ msgid ""
 "encrypted transfers will be disabled"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:1508
+#: dcpp\QueueManager.cpp:1502
 #, boost-format
 msgid ""
 "The queued file %1% already exists in your share, removing from the queue"
@@ -792,7 +797,7 @@ msgstr "Socks Server ne može uspostaviti vezu"
 msgid "The socks server requires authentication"
 msgstr "Socks Server traži autorizaciju"
 
-#: dcpp\ShareManager.cpp:390
+#: dcpp\ShareManager.cpp:399
 msgid "The temporary download directory cannot be shared"
 msgstr "Privremeni direktorij za skidanje ne može se otvoriti"
 
@@ -813,7 +818,7 @@ msgstr ""
 "Ovaj hub pokušava da koristiti vaš klijent za spam %1%, zamolite vlasnika da "
 "to popravi"
 
-#: dcpp\SettingsManager.cpp:712 dcpp\SettingsManager.cpp:734
+#: dcpp\SettingsManager.cpp:716 dcpp\SettingsManager.cpp:738
 msgid "This search type already exists"
 msgstr ""
 
@@ -826,7 +831,7 @@ msgstr ""
 msgid "Transfer"
 msgstr ""
 
-#: dcpp\ConnectivityManager.cpp:358
+#: dcpp\ConnectivityManager.cpp:354
 msgid "Transfer (TCP)"
 msgstr ""
 
@@ -843,12 +848,12 @@ msgstr ""
 msgid "Unable to create thread"
 msgstr "Nije moguće napraviti thread"
 
-#: dcpp\QueueManager.cpp:942
+#: dcpp\QueueManager.cpp:936
 #, boost-format
 msgid "Unable to move %1% to %2% (%3%) nor to rename to %4% (%5%)"
 msgstr "Nisam uspeo prebaciti %1% to %2% (%3%) niti preimenovati u %4% (%5%)"
 
-#: dcpp\QueueManager.cpp:939
+#: dcpp\QueueManager.cpp:933
 #, boost-format
 msgid "Unable to move %1% to %2% (%3%); renamed to %4%"
 msgstr "Nisam uspeo prebaciti %1% to %2% (%3%); preimenovan u %4%"
@@ -859,7 +864,7 @@ msgid ""
 "Unable to open %1% port(s); connectivity settings must be configured manually"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:1118
+#: dcpp\QueueManager.cpp:1112
 #, boost-format
 msgid "Unable to open filelist: %1%"
 msgstr "Nije moguće otvoriti listu datoteka: %1%"
@@ -892,7 +897,7 @@ msgstr ""
 msgid "Users"
 msgstr "Korisnici"
 
-#: dcpp\SearchManager.cpp:41
+#: dcpp\SearchManager.cpp:45
 msgid "Video"
 msgstr ""
 
@@ -904,7 +909,7 @@ msgstr "Pokušavaš da skineš od sebe!"
 msgid "disabled"
 msgstr ""
 
-#: dcpp\SettingsManager.cpp:212 dcpp\SettingsManager.cpp:213
+#: dcpp\SettingsManager.cpp:213 dcpp\SettingsManager.cpp:214
 msgid "downloaded from"
 msgstr "skinuto sa"
 
@@ -920,6 +925,6 @@ msgstr ""
 msgid "undefined"
 msgstr ""
 
-#: dcpp\SettingsManager.cpp:214
+#: dcpp\SettingsManager.cpp:215
 msgid "uploaded to"
 msgstr "poslano sa"

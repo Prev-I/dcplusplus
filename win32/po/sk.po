@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2023-10-16 14:01+0200\n"
+"POT-Creation-Date: 2024-10-14 13:33+0200\n"
 "PO-Revision-Date: 2013-09-15 10:47+0000\n"
 "Last-Translator: Gabriel O <Unknown>\n"
 "Language-Team: Slovak <sk@li.org>\n"
@@ -16,12 +16,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
-"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
-"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
-
-#: build\debug-mingw\win32\DCPlusPlus.o:2818
-msgid "<b*{6w/w/{7a)W#:"
-msgstr ""
+"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
+"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -36,7 +32,7 @@ msgstr "Nastavenie zvuku"
 msgid "% transferred"
 msgstr "% prenesených"
 
-#: win32\MainWindow.cpp:1521
+#: win32\MainWindow.cpp:1548
 #, boost-format
 msgid ""
 "%1%\n"
@@ -55,12 +51,12 @@ msgstr "%1% %2%: %3%"
 msgid "%1% (%2$0.2f)"
 msgstr "%1% (%2$0.2f)"
 
-#: win32\SearchFrame.cpp:546
+#: win32\SearchFrame.cpp:545
 #, boost-format
 msgid "%1% (%2%)"
 msgstr "%1% (%2%)"
 
-#: win32\SearchFrame.cpp:1127
+#: win32\SearchFrame.cpp:1124
 #, boost-format
 msgid "%1% / %2% item"
 msgid_plural "%1% / %2% items"
@@ -68,7 +64,7 @@ msgstr[0] "%1% / %2% položka"
 msgstr[1] "%1% / %2% položky"
 msgstr[2] "%1% / %2% položek"
 
-#: win32\SearchFrame.cpp:1158
+#: win32\SearchFrame.cpp:1155
 #, boost-format
 msgid "%1% / %2% sources ignored: %3%"
 msgstr "%1% / %2% zdrojov ignorovaných: %3%"
@@ -78,13 +74,13 @@ msgstr "%1% / %2% zdrojov ignorovaných: %3%"
 msgid "%1% doesn't need any additional configuration"
 msgstr "%1% nepotrebuje žiadne dodatočné nastavenia"
 
-#: win32\SearchFrame.cpp:1133
+#: win32\SearchFrame.cpp:1130
 #, boost-format
 msgid "%1% dropped"
 msgstr "%1% zahodených"
 
 #: win32\PluginApiWin.cpp:70 win32\PluginApiWin.cpp:71 win32\QueueFrame.cpp:948
-#: win32\WinUtil.cpp:852 win32\FinishedFrameBase.h:460
+#: win32\WinUtil.cpp:853 win32\FinishedFrameBase.h:460
 #, boost-format
 msgid "%1% files"
 msgstr "%1% súborov"
@@ -94,7 +90,7 @@ msgstr "%1% súborov"
 msgid "%1% files/h, %2% files left"
 msgstr "%1% súborov/h, %2% súborov zostáva"
 
-#: win32\MainWindow.cpp:1202
+#: win32\MainWindow.cpp:1218
 #, boost-format
 msgid "%1% free slots of %2% total upload slots - Click to adjust"
 msgstr "%1% voľných slotov z celkovo %2% voľných upload slotov"
@@ -104,7 +100,7 @@ msgstr "%1% voľných slotov z celkovo %2% voľných upload slotov"
 msgid "%1% hubs"
 msgstr "%1% hub-ov"
 
-#: win32\SearchFrame.cpp:1125 win32\FinishedFrameBase.h:571
+#: win32\SearchFrame.cpp:1122 win32\FinishedFrameBase.h:571
 #, boost-format
 msgid "%1% item"
 msgid_plural "%1% items"
@@ -133,17 +129,17 @@ msgstr "%1% port"
 msgid "%1% port cannot be the same as the %2% port"
 msgstr ""
 
-#: win32\MainWindow.cpp:882
+#: win32\MainWindow.cpp:897
 #, boost-format
 msgid "%1% recent items will be saved from now on."
 msgstr "%1% posledných položiek bude odteraz ukladaných"
 
-#: win32\SearchFrame.cpp:868
+#: win32\SearchFrame.cpp:867
 #, boost-format
 msgid "%1% results"
 msgstr "%1% výsledkov"
 
-#: win32\SearchFrame.cpp:1159
+#: win32\SearchFrame.cpp:1156
 #, boost-format
 msgid "%1% sources added"
 msgstr "%1% zdrojov pridaných"
@@ -156,24 +152,24 @@ msgstr[0] "%1% používateľ"
 msgstr[1] "%1% používatelia"
 msgstr[2] "%1% používateľov"
 
-#: win32\HubFrame.cpp:1287 win32\TransferView.cpp:354 win32\UsersFrame.cpp:506
+#: win32\HubFrame.cpp:1296 win32\TransferView.cpp:354 win32\UsersFrame.cpp:508
 #: win32\FinishedFrameBase.h:489
 #, boost-format
 msgid "%1% users"
 msgstr "%1% užívateľov"
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 #, boost-format
 msgid "%1%-level %2%"
 msgstr "%1%-úroveň %2%"
 
-#: win32\MainWindow.cpp:1201 win32\UserInfoBase.cpp:139
+#: win32\MainWindow.cpp:1217 win32\UserInfoBase.cpp:140
 #, boost-format
 msgid "%1%/%2%"
 msgstr "%1%/%2%"
 
-#: win32\MainWindow.cpp:927 win32\MainWindow.cpp:1217 win32\MainWindow.cpp:1221
-#: win32\MainWindow.cpp:1225 win32\MainWindow.cpp:1229
+#: win32\MainWindow.cpp:942 win32\MainWindow.cpp:1244 win32\MainWindow.cpp:1248
+#: win32\MainWindow.cpp:1252 win32\MainWindow.cpp:1256
 #: win32\TransferView.cpp:226 win32\TransferView.cpp:366
 #: win32\TransferView.cpp:451 win32\UsersFrame.cpp:75
 #: win32\FinishedFrameBase.h:573
@@ -186,8 +182,8 @@ msgstr "%1%/s"
 msgid "%1%/s, %2% left"
 msgstr "%1%/s, %2% zostáva"
 
-#: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:115
-#: win32\UserInfoBase.cpp:140 win32\WinUtil.cpp:1710
+#: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
 #, boost-format
 msgid "%1%: %2%"
 msgstr "%1%: %2%"
@@ -202,13 +198,13 @@ msgstr "Prid&ať"
 msgid "&Add folder"
 msgstr "Prid&ať priečinok"
 
-#: win32\WinUtil.cpp:1642 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "&Prechádzať zoznam súborov"
 
 #: win32\DirectoryListingFrame.cpp:931 win32\LogPage.cpp:79
-#: win32\NotificationsPage.cpp:111 win32\SearchFrame.cpp:907
-#: win32\SearchFrame.cpp:935
+#: win32\NotificationsPage.cpp:111 win32\SearchFrame.cpp:906
+#: win32\SearchFrame.cpp:934
 msgid "&Browse..."
 msgstr "&Prechádzať..."
 
@@ -225,7 +221,7 @@ msgstr "&Zavrieť"
 msgid "&Configure"
 msgstr "&Nastaviť"
 
-#: win32\MainWindow.cpp:836
+#: win32\MainWindow.cpp:851
 msgid "&Configure..."
 msgstr "&Nastaviť"
 
@@ -242,7 +238,7 @@ msgstr "&Kopírovať"
 msgid "&Copy\tCtrl+C"
 msgstr "&Kopírovať\tCtrl+C"
 
-#: win32\MainWindow.cpp:1820
+#: win32\MainWindow.cpp:1860
 msgid "&Customize\tDouble-click"
 msgstr "&Upraviť\tDvojklik"
 
@@ -254,20 +250,20 @@ msgstr "Predvolené"
 msgid "&Delete\tDel"
 msgstr "&Odstrániť\tDel"
 
-#: win32\UsersFrame.cpp:509
+#: win32\UsersFrame.cpp:511
 msgid "&Description"
 msgstr "&Popis"
 
-#: win32\HubFrame.cpp:1313 win32\TransferView.cpp:563
+#: win32\HubFrame.cpp:1322 win32\TransferView.cpp:563
 msgid "&Disconnect"
 msgstr "&Odpojiť"
 
 #: win32\DirectoryListingFrame.cpp:851 win32\DirectoryListingFrame.cpp:878
-#: win32\DirectoryListingFrame.cpp:891 win32\SearchFrame.cpp:871
+#: win32\DirectoryListingFrame.cpp:891 win32\SearchFrame.cpp:870
 msgid "&Download"
 msgstr "&Stiahnuť"
 
-#: win32\MainWindow.cpp:352
+#: win32\MainWindow.cpp:357
 msgid "&Download Queue\tCtrl+D"
 msgstr "&Front sťahovaní\tCtrl+D"
 
@@ -275,11 +271,11 @@ msgstr "&Front sťahovaní\tCtrl+D"
 msgid "&Edit"
 msgstr "&Upraviť"
 
-#: win32\MainWindow.cpp:347
+#: win32\MainWindow.cpp:352
 msgid "&Favorite Hubs\tCtrl+H"
 msgstr "&Obľúbené Hub-y\tCtrl+H"
 
-#: win32\MainWindow.cpp:310
+#: win32\MainWindow.cpp:315
 msgid "&File"
 msgstr "&Súbor"
 
@@ -291,7 +287,7 @@ msgstr "&Hľadať...\tCtrl+F"
 msgid "&Force attempt"
 msgstr "&Vynútiť pokus"
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1639 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "&Získať zoznam súborov"
 
@@ -299,15 +295,15 @@ msgstr "&Získať zoznam súborov"
 msgid "&Go to directory"
 msgstr "&Prejsť do adresára"
 
-#: win32\MainWindow.cpp:405
+#: win32\MainWindow.cpp:410
 msgid "&Help"
 msgstr "&Pomocník"
 
-#: win32\MainWindow.cpp:1836
+#: win32\MainWindow.cpp:1876
 msgid "&Hide\tCtrl+1"
 msgstr "&Skryť\tCtrl+1"
 
-#: win32\WinUtil.cpp:1645 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr "&Porovnať front"
 
@@ -330,11 +326,11 @@ msgstr "&Presunúť/premenovať"
 msgid "&New..."
 msgstr "&Nový..."
 
-#: win32\MainWindow.cpp:363
+#: win32\MainWindow.cpp:368
 msgid "&Notepad\tCtrl+N"
 msgstr "&Poznámkový blok\tCtrl+N"
 
-#: win32\RichTextBox.cpp:103 win32\SystemFrame.cpp:125
+#: win32\RichTextBox.cpp:103 win32\SystemFrame.cpp:131
 #: win32\FinishedFrameBase.h:463
 msgid "&Open"
 msgstr "&Otvoriť"
@@ -348,15 +344,15 @@ msgstr "&Paste\tCtrl+V"
 msgid "&Properties"
 msgstr "&Vlastnosti"
 
-#: win32\MainWindow.cpp:345
+#: win32\MainWindow.cpp:350
 msgid "&Public Hubs\tCtrl+P"
 msgstr "&Verejné hub-y\tCtrl+P"
 
-#: win32\MainWindow.cpp:312
+#: win32\MainWindow.cpp:317
 msgid "&Quick connect...\tCtrl+Q"
 msgstr "&Rýchle pripojenie...\tCtrl+Q"
 
-#: win32\HubFrame.cpp:1308 win32\MainWindow.cpp:316
+#: win32\HubFrame.cpp:1317 win32\MainWindow.cpp:321
 msgid "&Reconnect\tCtrl+R"
 msgstr "&Znovu pripojiť\tCtrl+R"
 
@@ -368,9 +364,9 @@ msgstr "&Obnoviť"
 #: win32\FavHubGroupsDlg.cpp:107 win32\FavHubsFrame.cpp:139
 #: win32\FavHubsFrame.cpp:370 win32\FavoriteDirsPage.cpp:77
 #: win32\PluginPage.cpp:119 win32\PluginPage.cpp:262 win32\QueueFrame.cpp:940
-#: win32\QueueFrame.cpp:954 win32\QueueFrame.cpp:968 win32\SearchFrame.cpp:887
+#: win32\QueueFrame.cpp:954 win32\QueueFrame.cpp:968 win32\SearchFrame.cpp:886
 #: win32\SearchTypesPage.cpp:93 win32\StringListDlg.cpp:159 win32\UCPage.cpp:75
-#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:510
+#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:512
 #: win32\FinishedFrameBase.h:466 win32\FinishedFrameBase.h:491
 msgid "&Remove"
 msgstr "&Odstrániť"
@@ -380,16 +376,16 @@ msgstr "&Odstrániť"
 msgid "&Remove file from queue"
 msgstr "Odstrániť používateľa z frontu"
 
-#: win32\MainWindow.cpp:359
+#: win32\MainWindow.cpp:364
 msgid "&Search\tCtrl+S"
 msgstr "&Hľadať\tCtrl+S"
 
-#: win32\HubFrame.cpp:1312
+#: win32\HubFrame.cpp:1321
 #, fuzzy
 msgid "&Search hub"
 msgstr "Menu hľadania"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1648 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "&Poslať súkromu správu"
 
@@ -409,20 +405,20 @@ msgstr "&Vrátiť späť\tCtrl+Z"
 msgid "&Update"
 msgstr "Akt&ualizovať"
 
-#: win32\MainWindow.cpp:349
+#: win32\MainWindow.cpp:354
 msgid "&Users\tCtrl+U"
 msgstr "&Užívatelia\tCtrl+U"
 
-#: win32\MainWindow.cpp:343
+#: win32\MainWindow.cpp:348
 msgid "&View"
 msgstr "&Zobraziť"
 
-#: win32\DirectoryListingFrame.cpp:855 win32\SearchFrame.cpp:875
+#: win32\DirectoryListingFrame.cpp:855 win32\SearchFrame.cpp:874
 #: win32\FinishedFrameBase.h:462
 msgid "&View as text"
 msgstr "&Zobraziť ako text"
 
-#: win32\MainWindow.cpp:383
+#: win32\MainWindow.cpp:388
 msgid "&Window"
 msgstr "&Okno"
 
@@ -431,11 +427,11 @@ msgstr "&Okno"
 msgid "(%1%)"
 msgstr "%1%)"
 
-#: win32\MainWindow.cpp:843
+#: win32\MainWindow.cpp:858
 msgid "(No recent item found)"
 msgstr "(Žiadna nedávna položka nenájdená)"
 
-#: win32\PrivateFrame.cpp:495
+#: win32\PrivateFrame.cpp:500
 #, fuzzy
 msgid "(User offline)"
 msgstr "Používateľ je odpojený"
@@ -464,7 +460,7 @@ msgstr "-:--:--"
 msgid "<Information unavailable>"
 msgstr "<Informácia nedostupná>"
 
-#: win32\WinUtil.cpp:1543
+#: win32\WinUtil.cpp:1544
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -472,7 +468,7 @@ msgstr ""
 "MAGNET link bol odovzdaný DC++, ale neobsahuje platný haš súboru pre "
 "použitie v sieti Direct Connect. Nevykoná sa žiadna operácia."
 
-#: win32\PrivateFrame.cpp:559
+#: win32\PrivateFrame.cpp:564
 msgid "A direct encrypted channel has been established"
 msgstr ""
 
@@ -485,18 +481,18 @@ msgid ""
 "A secure ADC hub is required; this feature is not supported on NMDC hubs"
 msgstr ""
 
-#: win32\UploadPage.cpp:301
+#: win32\UploadPage.cpp:283
 #, boost-format
 msgid ""
 "A virtual directory named %1% already exists, do you wish to merge the "
 "contents?"
 msgstr "Virtuálny adresár %1% už existuje, chcete zlúčiť jeho obsah?"
 
-#: win32\UsersFrame.cpp:329
+#: win32\UsersFrame.cpp:331
 msgid "ADC"
 msgstr ""
 
-#: win32\MainWindow.cpp:360 win32\MainWindow.cpp:470
+#: win32\MainWindow.cpp:365 win32\MainWindow.cpp:475
 msgid "ADL Search"
 msgstr "Automatické hľadanie v zoznamoch súboru"
 
@@ -504,15 +500,15 @@ msgstr "Automatické hľadanie v zoznamoch súboru"
 msgid "ADLSearch Properties"
 msgstr "Vlastnosti ADL hľadania"
 
-#: win32\AboutDlg.cpp:173 win32\MainWindow.cpp:411
+#: win32\AboutDlg.cpp:173 win32\MainWindow.cpp:416
 msgid "About DC++"
 msgstr "O DC++"
 
-#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:370
+#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:375
 msgid "About:config"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:75
+#: win32\UploadFilteringPage.cpp:77
 msgid "Above (minimum size)"
 msgstr ""
 
@@ -530,11 +526,11 @@ msgstr ""
 "Aktívny režim (povoliť DC++ aby nastavil môj smerovač prostredníctvom NAT-"
 "PMP / UPnP)"
 
-#: win32\MainWindow.cpp:724
+#: win32\MainWindow.cpp:739
 msgid "Add"
 msgstr "Pridať"
 
-#: win32\HubFrame.cpp:1305 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1651
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr "Pridať medzi &Obľúbené"
@@ -610,7 +606,7 @@ msgstr ""
 msgid "Advanced"
 msgstr "Pokročilé"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1606
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
 msgid "All"
 msgstr "Všetko"
 
@@ -619,11 +615,11 @@ msgstr "Všetko"
 msgid "All %1% users offline"
 msgstr "Všetkýc %1% používateľov je odpojených"
 
-#: win32\WinUtil.cpp:1704
+#: win32\WinUtil.cpp:1705
 msgid "All columns"
 msgstr "Všetky stĺpce"
 
-#: win32\WinUtil.cpp:855 win32\WinUtil.cpp:862
+#: win32\WinUtil.cpp:856 win32\WinUtil.cpp:863
 msgid "All files"
 msgstr "Všetky súbory"
 
@@ -660,7 +656,7 @@ msgstr "Skupina z názvom \"%1%\" už existuje"
 msgid "Any"
 msgstr "Akýkoľvek"
 
-#: win32\WinUtil.cpp:1567
+#: win32\WinUtil.cpp:1568
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr ""
 
@@ -676,11 +672,11 @@ msgstr "Aplikácia"
 msgid "Application version"
 msgstr "Verzia aplikácie"
 
-#: win32\SearchFrame.cpp:192
+#: win32\SearchFrame.cpp:191
 msgid "At least"
 msgstr "Najmenej"
 
-#: win32\SearchFrame.cpp:193
+#: win32\SearchFrame.cpp:192
 msgid "At most"
 msgstr "Najviac"
 
@@ -762,7 +758,7 @@ msgstr "Automaticky otvoriť ďalší slot ak je rýchlosť nižšia ako (0 = vy
 msgid "Automatically search for alternative download locations"
 msgstr "Automaticky hľadať alternatívne ciele sťahovania"
 
-#: win32\HubFrame.cpp:1136
+#: win32\HubFrame.cpp:1137
 #, boost-format
 msgid "Average: %1%"
 msgstr "Priemerne: %1%"
@@ -779,18 +775,18 @@ msgstr "Správa o neprítomnosti (prázdna = žiadna správa o neprítomnosti)"
 msgid "Away mode"
 msgstr "Režim neprítomnosti"
 
-#: win32\WinUtil.cpp:638 win32\WinUtil.cpp:647
+#: win32\WinUtil.cpp:639 win32\WinUtil.cpp:648
 msgid "Away mode off"
 msgstr "Režim Preč vypnutý"
 
-#: win32\WinUtil.cpp:643
+#: win32\WinUtil.cpp:644
 #, boost-format
 msgid "Away mode on: %1%"
 msgstr "Režim Preč zapnutý: %1%"
 
 #: win32\ADLSProperties.cpp:99 win32\ExpertsPage.cpp:53
-#: win32\ExpertsPage.cpp:54 win32\ExpertsPage.cpp:56 win32\SearchFrame.cpp:203
-#: win32\UploadFilteringPage.cpp:75 win32\UploadFilteringPage.cpp:80
+#: win32\ExpertsPage.cpp:54 win32\ExpertsPage.cpp:56 win32\SearchFrame.cpp:202
+#: win32\UploadFilteringPage.cpp:77 win32\UploadFilteringPage.cpp:82
 msgid "B"
 msgstr "B"
 
@@ -822,7 +818,7 @@ msgstr "Obmedzenie šírky pásma"
 msgid "Beep"
 msgstr "Pípnutie"
 
-#: win32\UploadFilteringPage.cpp:80
+#: win32\UploadFilteringPage.cpp:82
 msgid "Below (maximum size)"
 msgstr ""
 
@@ -831,11 +827,11 @@ msgstr ""
 msgid "Bind Address"
 msgstr "Používať adresu"
 
-#: win32\MainWindow.cpp:424
+#: win32\MainWindow.cpp:429
 msgid "Blog"
 msgstr "Blog"
 
-#: win32\UserInfoBase.cpp:121 win32\UsersFrame.cpp:327 win32\UsersFrame.cpp:328
+#: win32\UserInfoBase.cpp:122 win32\UsersFrame.cpp:329 win32\UsersFrame.cpp:330
 msgid "Bot"
 msgstr "Bot"
 
@@ -855,7 +851,7 @@ msgstr "Téma prehliadača"
 msgid "Button style"
 msgstr "Štýl tlačidla"
 
-#: win32\HubFrame.cpp:66 win32\SearchFrame.cpp:61 win32\UserInfoBase.cpp:143
+#: win32\HubFrame.cpp:66 win32\SearchFrame.cpp:60 win32\UserInfoBase.cpp:144
 #: win32\UserMatchDlg.cpp:222 win32\UserMatchPage.cpp:215
 #: win32\UsersFrame.cpp:61 win32\UsersFrame.cpp:100
 msgid "CID"
@@ -873,7 +869,7 @@ msgstr "nekonzistentný CRC32 (SFV-Check)"
 msgid "Cached hub list is corrupted or unsupported"
 msgstr "Zoznam hub-ov v dočasnej pamäti je poškodený alebo nepodporovaný"
 
-#: win32\WinUtil.cpp:1127
+#: win32\WinUtil.cpp:1128
 msgid "Cancel"
 msgstr "Zrušiť"
 
@@ -890,17 +886,23 @@ msgstr "Nemôžem nainštalovať zásuvný modul"
 msgid "Cannot start the direct encrypted channel: %1%"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:123
+#: win32\CertificatesPage.cpp:124
 msgid "Certificate generation"
 msgstr ""
 
-#: win32\MainWindow.cpp:410
+#: win32\MainWindow.cpp:415
 msgid "Change Log"
 msgstr "Záznam zmien"
 
-#: win32\TextFrame.cpp:90
+#: win32\TextFrame.cpp:92
 msgid "Change the text viewer font"
 msgstr "Zmeniť typ písma prehliadača textu"
+
+#: win32\UploadFilteringPage.cpp:140
+msgid ""
+"Changes to your shared files will be applied when you close the Settings "
+"dialog."
+msgstr ""
 
 #: win32\CommandDlg.cpp:90 win32\StylesPage.cpp:148
 msgid "Chat"
@@ -926,7 +928,7 @@ msgstr "Geolokačná databáza na úrovni mesta (povoľuje parametre ako %[city]
 msgid "Clear search box after each search"
 msgstr "Vyčistiť vyhľadávacie pole po každom hľadaní"
 
-#: win32\WinUtil.cpp:549
+#: win32\WinUtil.cpp:550
 msgid ""
 "Clears the current window of all text. Optionally, you can specify how many "
 "of the latest (most recent) lines should be kept."
@@ -952,39 +954,39 @@ msgstr "Typ klientu"
 msgid "Close"
 msgstr "Zavrieť"
 
-#: win32\MainWindow.cpp:394
+#: win32\MainWindow.cpp:399
 msgid "Close all PM windows"
 msgstr "Zatvoriť všetky okná súkromných správ"
 
-#: win32\MainWindow.cpp:398
+#: win32\MainWindow.cpp:403
 msgid "Close all file list windows"
 msgstr "Zatvoriť všetky okná so zoznamami súborov"
 
-#: win32\MainWindow.cpp:388
+#: win32\MainWindow.cpp:393
 msgid "Close all hubs"
 msgstr "Zatvoriť všetky hub-y"
 
-#: win32\MainWindow.cpp:390 win32\MainWindow.cpp:1786
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
 msgid "Close all hubs of a favorite group"
 msgstr "Zatvoriť všetky hub-y obľúbenej skupiny"
 
-#: win32\MainWindow.cpp:395
+#: win32\MainWindow.cpp:400
 msgid "Close all offline PM windows"
 msgstr "Zatvoriť všetky offline okná súkromných správ"
 
-#: win32\MainWindow.cpp:401
+#: win32\MainWindow.cpp:406
 msgid "Close all search windows"
 msgstr "Zatvoriť všetky okná hľadania"
 
-#: win32\MainWindow.cpp:389
+#: win32\MainWindow.cpp:394
 msgid "Close disconnected hubs"
 msgstr "Zatvoriť odpojené hub-y"
 
-#: win32\MainWindow.cpp:391 win32\MainWindow.cpp:1786
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
 msgid "Close hubs not in a favorite group"
 msgstr "Zatvoriť hub-y ktoré nie sú z obľúbenej skupiny"
 
-#: win32\WinUtil.cpp:563
+#: win32\WinUtil.cpp:564
 #, fuzzy
 msgid "Closes the current window."
 msgstr "Zatvoriť všetky okná súkromných správ"
@@ -997,7 +999,7 @@ msgstr "Príkaz"
 msgid "Command Type"
 msgstr "Typ príkazu"
 
-#: win32\PrivateFrame.cpp:490
+#: win32\PrivateFrame.cpp:495
 msgid "Communication channel"
 msgstr ""
 
@@ -1005,7 +1007,7 @@ msgstr ""
 msgid "Compiler"
 msgstr "Kompilátor"
 
-#: win32\MainWindow.cpp:725 win32\MainWindow.cpp:743
+#: win32\MainWindow.cpp:740 win32\MainWindow.cpp:758
 msgid "Configure"
 msgstr "Nastaviť"
 
@@ -1054,15 +1056,15 @@ msgstr "Potvrdenie zatvorenia hub-u"
 msgid "Confirm item removal in download queue"
 msgstr "Potvrdiť odstránenie položky vo fronte sťahovaní"
 
-#: win32\MainWindow.cpp:313
+#: win32\MainWindow.cpp:318
 msgid "Connect to a favorite hub &group...\tCtrl+G"
 msgstr "Pripojiť k obľúbenému hub-u &skupine...\tCtrl+G"
 
-#: win32\MainWindow.cpp:981
+#: win32\MainWindow.cpp:997
 msgid "Connect to a favorite hub group"
 msgstr "Pripojiť k obľúbenej skupine hub-ov"
 
-#: win32\MainWindow.cpp:815
+#: win32\MainWindow.cpp:830
 msgid "Connect to all hubs in this group"
 msgstr "Pripojiť k všetkým hub-om v tejto skupine"
 
@@ -1070,7 +1072,7 @@ msgstr "Pripojiť k všetkým hub-om v tejto skupine"
 msgid "Connect to hub"
 msgstr "Pripojiť k hub-u"
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1772
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
 msgid "Connected"
 msgstr "Pripojený"
 
@@ -1078,12 +1080,12 @@ msgstr "Pripojený"
 msgid "Connecting"
 msgstr "Prebieha pripájanie"
 
-#: win32\HubFrame.cpp:952
+#: win32\HubFrame.cpp:953
 #, boost-format
 msgid "Connecting to %1%..."
 msgstr "Prebieha pripájanie k %1%..."
 
-#: win32\HubFrame.cpp:62 win32\SearchFrame.cpp:56 win32\UserInfoBase.cpp:130
+#: win32\HubFrame.cpp:62 win32\SearchFrame.cpp:55 win32\UserInfoBase.cpp:131
 #: win32\UsersFrame.cpp:102
 msgid "Connection"
 msgstr "Pripojenie"
@@ -1096,11 +1098,11 @@ msgstr "Pripojiteľnosť"
 msgid "Context"
 msgstr "Kontext"
 
-#: win32\MainWindow.cpp:423
+#: win32\MainWindow.cpp:428
 msgid "Contribute"
 msgstr ""
 
-#: win32\WinUtil.cpp:1686
+#: win32\WinUtil.cpp:1687
 msgid "Copy"
 msgstr "Kopírovať"
 
@@ -1113,16 +1115,16 @@ msgstr ""
 msgid "Copy &Value"
 msgstr "Hodnota"
 
-#: win32\HubFrame.cpp:1309
+#: win32\HubFrame.cpp:1318
 msgid "Copy &address to clipboard"
 msgstr "Skopírovať &adresu do schránky"
 
-#: win32\HubFrame.cpp:1311
+#: win32\HubFrame.cpp:1320
 #, fuzzy
 msgid "Copy address with &keyprint to clipboard"
 msgstr "Skopírovať &adresu do schránky"
 
-#: win32\WinUtil.cpp:805
+#: win32\WinUtil.cpp:806
 msgid "Copy magnet link to clipboard"
 msgstr "Skopírovať magnet link do schránky"
 
@@ -1131,11 +1133,11 @@ msgid "Copy user information"
 msgstr "Kopírovať informácie o užívateľovi"
 
 #: win32\HubFrame.cpp:64 win32\PublicHubsFrame.cpp:48 win32\TransferView.cpp:58
-#: win32\UserInfoBase.cpp:132
+#: win32\UserInfoBase.cpp:133
 msgid "Country"
 msgstr "Krajina"
 
-#: win32\AppearancePage.cpp:74
+#: win32\AppearancePage.cpp:75
 msgid "Country format"
 msgstr "Formát krajiny"
 
@@ -1176,21 +1178,21 @@ msgstr "Iný typ písma"
 msgid "Custom text color"
 msgstr "Iná farba písma"
 
-#: win32\MainWindow.cpp:936
+#: win32\MainWindow.cpp:951
 msgid "Custom..."
 msgstr "Vlastné..."
 
-#: win32\MainWindow.cpp:1210
+#: win32\MainWindow.cpp:1237
 #, boost-format
 msgid "D: %1%"
 msgstr "S: %1%"
 
-#: win32\MainWindow.cpp:1218
+#: win32\MainWindow.cpp:1245
 #, boost-format
 msgid "D: %1%/s (%2%)"
 msgstr "S: %1%/s (%2%)"
 
-#: win32\MainWindow.cpp:1983
+#: win32\MainWindow.cpp:2023
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
@@ -1199,11 +1201,11 @@ msgstr ""
 "S: %1%/s (%2%)\r\n"
 "N: %3%/s (%4%)"
 
-#: win32\MainWindow.cpp:425
+#: win32\MainWindow.cpp:430
 msgid "DC Network Foundation community"
 msgstr ""
 
-#: win32\MainWindow.cpp:762
+#: win32\MainWindow.cpp:777
 #, boost-format
 msgid "DC++ - %1%"
 msgstr "DC++ - %1%"
@@ -1221,9 +1223,9 @@ msgstr ""
 msgid "Decrease priority"
 msgstr "Nastaviť prioritu"
 
-#: win32\AppearancePage.cpp:141 win32\AppearancePage.cpp:174
+#: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
 #: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
-#: win32\WinUtil.cpp:1171 win32\ACFrame.h:140
+#: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr "Štandardné"
 
@@ -1242,8 +1244,8 @@ msgstr "Štandardná téma"
 #: win32\FavHubGroupsDlg.cpp:140 win32\FavHubProperties.cpp:95
 #: win32\FavHubProperties.cpp:131 win32\FavHubsFrame.cpp:50
 #: win32\GeneralPage.cpp:59 win32\HubFrame.cpp:60 win32\HubFrame.cpp:440
-#: win32\PublicHubsFrame.cpp:45 win32\UserInfoBase.cpp:128
-#: win32\UsersFrame.cpp:60 win32\UsersFrame.cpp:82 win32\UsersFrame.cpp:472
+#: win32\PublicHubsFrame.cpp:45 win32\UserInfoBase.cpp:129
+#: win32\UsersFrame.cpp:60 win32\UsersFrame.cpp:82 win32\UsersFrame.cpp:474
 msgid "Description"
 msgstr "Popis"
 
@@ -1281,7 +1283,7 @@ msgid "Directories"
 msgstr "Adresáre"
 
 #: win32\ADLSProperties.cpp:76 win32\DirectoryListingFrame.cpp:1572
-#: win32\FavoriteDirsPage.cpp:40 win32\LogPage.cpp:74 win32\SearchFrame.cpp:510
+#: win32\FavoriteDirsPage.cpp:40 win32\LogPage.cpp:74 win32\SearchFrame.cpp:509
 #: win32\UploadPage.cpp:46
 msgid "Directory"
 msgstr "Adresár"
@@ -1290,7 +1292,7 @@ msgstr "Adresár"
 msgid "Directory or directory name already exists"
 msgstr "Adresár alebo názov adresára už existuje"
 
-#: win32\MainWindow.cpp:740 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
+#: win32\MainWindow.cpp:755 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
 msgid "Disable"
 msgstr "Vypnúť"
 
@@ -1299,15 +1301,15 @@ msgstr "Vypnúť"
 msgid "Disable connectivity"
 msgstr "Pripojiteľnosť"
 
-#: win32\MainWindow.cpp:927
+#: win32\MainWindow.cpp:942
 msgid "Disabled"
 msgstr "Vypnuté"
 
-#: win32\PrivateFrame.cpp:514
+#: win32\PrivateFrame.cpp:519
 msgid "Disconnect the direct encrypted channel"
 msgstr ""
 
-#: win32\WinUtil.cpp:1777
+#: win32\WinUtil.cpp:1805
 #, fuzzy
 msgid "Disconnected"
 msgstr "&Odpojiť"
@@ -1316,7 +1318,7 @@ msgstr "&Odpojiť"
 msgid "Disconnecting the direct encrypted channel..."
 msgstr ""
 
-#: win32\MainWindow.cpp:419
+#: win32\MainWindow.cpp:424
 msgid "Discussion forum"
 msgstr "Diskusné fórum"
 
@@ -1328,7 +1330,7 @@ msgstr "Zobrazovať balónové okná"
 msgid "Display the balloon only when DC++ is in the background"
 msgstr "Zobraziť balón len keď je DC++ v pozadí"
 
-#: win32\WinUtil.cpp:558
+#: win32\WinUtil.cpp:559
 msgid ""
 "Displays available commands. (The ones listed on this page.) Optionally, you "
 "can specify \"brief\" to have a brief listing."
@@ -1358,7 +1360,7 @@ msgstr "Ste si istý že chcete zmazať užívateľom definované pravidlá?"
 msgid "Do you really want to delete this search type?"
 msgstr "Ste si istý že chcete zmazať tento typ vyhľadávania?"
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1570
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 
@@ -1394,7 +1396,7 @@ msgstr "Neodstraňovať zdroj pri automatickom opúšťaní, iba odpojiť"
 msgid "Don't send the away message to bots"
 msgstr "Neposielať správu o neprítomnosti robotom"
 
-#: win32\MainWindow.cpp:422
+#: win32\MainWindow.cpp:427
 msgid "Donate (paypal)"
 msgstr "Prispieť (PayPal)"
 
@@ -1414,7 +1416,7 @@ msgstr "Stiahnuť &kam..."
 msgid "Download Matches"
 msgstr "Zhody pri sťahovaní"
 
-#: win32\MainWindow.cpp:462 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
+#: win32\MainWindow.cpp:467 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
 msgid "Download Queue"
 msgstr "Front sťahovaní"
 
@@ -1427,7 +1429,7 @@ msgstr ""
 msgid "Download failed: %1%"
 msgstr "Sťahovanie zlyhalo: %1%"
 
-#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:92
+#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:93
 msgid "Download finished"
 msgstr "Sťahovanie dokončené"
 
@@ -1435,25 +1437,25 @@ msgstr "Sťahovanie dokončené"
 msgid "Download full list"
 msgstr "Stiahnuť kompletný zoznam"
 
-#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1964
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
 msgid "Download limit"
 msgstr "Limit sťahovania"
 
-#: win32\WinUtil.cpp:686
+#: win32\WinUtil.cpp:687
 msgid "Download limit disabled"
 msgstr "Limit sťahovania vypnutý"
 
-#: win32\WinUtil.cpp:686
+#: win32\WinUtil.cpp:687
 #, boost-format
 msgid "Download limit set to %1% KiB/s"
 msgstr "Limit sťahovania nastavený na %1% KiB/s"
 
-#: win32\MainWindow.cpp:1226
+#: win32\MainWindow.cpp:1253
 #, boost-format
 msgid "Download limit: %1%/s - Click to adjust"
 msgstr "Limit sťahovania: %1%/s - Klikni pre úpravu"
 
-#: win32\WinUtil.cpp:623
+#: win32\WinUtil.cpp:624
 msgid "Download slots set"
 msgstr "Pozície pre sťahovanie nastavené"
 
@@ -1461,15 +1463,15 @@ msgstr "Pozície pre sťahovanie nastavené"
 msgid "Download speed"
 msgstr "Rýchlosť sťahovania"
 
-#: win32\SearchFrame.cpp:897
+#: win32\SearchFrame.cpp:896
 msgid "Download to..."
 msgstr "Stiahnuť kam..."
 
-#: win32\SearchFrame.cpp:873
+#: win32\SearchFrame.cpp:872
 msgid "Download whole directory"
 msgstr "Stiahnuť celý adresár"
 
-#: win32\SearchFrame.cpp:925
+#: win32\SearchFrame.cpp:924
 msgid "Download whole directory to..."
 msgstr "Stiahnuť celý adresár kam..."
 
@@ -1513,7 +1515,7 @@ msgstr "Sťahuje sa zoznam verejných hub-ov... (%1%)"
 msgid "Downloading..."
 msgstr "Sťahuje sa..."
 
-#: win32\MainWindow.cpp:416 win32\SettingsDialog.cpp:166
+#: win32\MainWindow.cpp:421 win32\SettingsDialog.cpp:166
 #: win32\StylesPage.cpp:164
 msgid "Downloads"
 msgstr "Sťahovania"
@@ -1526,7 +1528,7 @@ msgstr "Prebieha sťahovanie, odpojte ho prosím"
 msgid "Drop sources below"
 msgstr "Odpojiť zdroje pod"
 
-#: win32\MainWindow.cpp:339
+#: win32\MainWindow.cpp:344
 msgid "E&xit\tAlt+F4"
 msgstr "Ukon&čiť\tAlt+F4"
 
@@ -1534,7 +1536,7 @@ msgstr "Ukon&čiť\tAlt+F4"
 msgid "E-Mail"
 msgstr "Email"
 
-#: win32\UserInfoBase.cpp:133
+#: win32\UserInfoBase.cpp:134
 msgid "E-mail"
 msgstr "E-mail"
 
@@ -1555,7 +1557,7 @@ msgstr "E-mail"
 msgid "Empty hub address specified"
 msgstr "Špecifikovaná prázdna adresa hub-u"
 
-#: win32\MainWindow.cpp:739 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
+#: win32\MainWindow.cpp:754 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
 msgid "Enable"
 msgstr "Zapnúť"
 
@@ -1575,6 +1577,10 @@ msgstr "Zapnúť režim neprítomnosti keď je DC++ minimalizované"
 msgid "Enable away mode when the Windows session is locked"
 msgstr "Zapnúť režim neprítomnosti keď je Windows zamknutý"
 
+#: win32\CertificatesPage.cpp:41
+msgid "Enable encrypted active search results in ADCS hubs"
+msgstr ""
+
 #: win32\AdvancedPage.cpp:42
 msgid "Enable safe and compressed transfers"
 msgstr "Zapnúť zabezpečené a komprimované priečinky"
@@ -1582,6 +1588,10 @@ msgstr "Zapnúť zabezpečené a komprimované priečinky"
 #: win32\AdvancedPage.cpp:51
 msgid "Enable segmented downloads"
 msgstr "Zapnúť sťahovania po častiach"
+
+#: win32\AppearancePage.cpp:49
+msgid "Enable window previews in the taskbar (requires restart)"
+msgstr ""
 
 #: win32\ADLSProperties.cpp:113
 msgid "Enabled"
@@ -1604,7 +1614,7 @@ msgstr "Šifrovaný prenos"
 msgid "Enter a new value"
 msgstr ""
 
-#: win32\SearchFrame.cpp:161
+#: win32\SearchFrame.cpp:160
 msgid "Enter search here"
 msgstr "Vlož kľúčové slová sem"
 
@@ -1612,11 +1622,11 @@ msgstr "Vlož kľúčové slová sem"
 msgid "Enter your external address here"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:125
+#: win32\CertificatesPage.cpp:126
 msgid "Error generating certificate"
 msgstr "Chyba pri vytváraní certifikátu"
 
-#: win32\NotepadFrame.cpp:51
+#: win32\NotepadFrame.cpp:52
 #, boost-format
 msgid "Error loading the notepad file: %1%"
 msgstr "Chyba pri načítaní súboru notepad: %1%"
@@ -1625,21 +1635,21 @@ msgstr "Chyba pri načítaní súboru notepad: %1%"
 msgid "Error processing version information"
 msgstr "Chyba pri spracovaní informácií o verzii"
 
-#: win32\WinUtil.cpp:1450
+#: win32\WinUtil.cpp:1451
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1460
+#: win32\WinUtil.cpp:1461
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1392
+#: win32\WinUtil.cpp:1393
 #, boost-format
 msgid "Error registering the %1% handler"
 msgstr "Chyba registráce %1% obslužnej jednotky"
 
-#: win32\WinUtil.cpp:1495
+#: win32\WinUtil.cpp:1496
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1674,12 +1684,12 @@ msgstr ""
 "\n"
 "DC++ je licencované pod GPL."
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Exact match"
 msgstr "Presná zhoda"
 
 #: win32\DirectoryListingFrame.cpp:66 win32\QueueFrame.cpp:58
-#: win32\SearchFrame.cpp:58
+#: win32\SearchFrame.cpp:57
 msgid "Exact size"
 msgstr "Presná veľkosť"
 
@@ -1687,7 +1697,7 @@ msgstr "Presná veľkosť"
 msgid "Example hub tab"
 msgstr "Príklad hub tab-u"
 
-#: win32\MainWindow.cpp:1967
+#: win32\MainWindow.cpp:2007
 msgid "Exit"
 msgstr "Ukončiť"
 
@@ -1726,7 +1736,7 @@ msgstr "Externá (WAN) IP"
 msgid "External / WAN IP address"
 msgstr "Externá (WAN) IP"
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1571
 msgid "External protocol request"
 msgstr ""
 
@@ -1742,7 +1752,7 @@ msgstr ""
 "Zlyhanie vytvorenia nového okna pre SS správy; skontrolujte hodnotu \"Max. "
 "počet SS okien\" v Pokročilé > Iba pre expertov"
 
-#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:202
+#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:204
 msgid "Favorite"
 msgstr "Obľúbený"
 
@@ -1750,7 +1760,7 @@ msgstr "Obľúbený"
 msgid "Favorite Hub Properties"
 msgstr "Vlastnosti obľúbeného hub-u"
 
-#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:457
+#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:462
 msgid "Favorite Hubs"
 msgstr "Obľúbené hub-y"
 
@@ -1758,7 +1768,7 @@ msgstr "Obľúbené hub-y"
 msgid "Favorite download directories"
 msgstr "Obľúbené adresáre na sťahovanie"
 
-#: win32\HubFrame.cpp:1164
+#: win32\HubFrame.cpp:1165
 msgid "Favorite hub added"
 msgstr "Bol pridaný obľúbený hub"
 
@@ -1766,7 +1776,7 @@ msgstr "Bol pridaný obľúbený hub"
 msgid "Favorite hub groups"
 msgstr "Obľúbené skupiny hub-ov"
 
-#: win32\HubFrame.cpp:1174
+#: win32\HubFrame.cpp:1175
 msgid "Favorite hub removed"
 msgstr "Bol odstránený obľúbený hub"
 
@@ -1779,7 +1789,7 @@ msgstr "Názov obľúbeného"
 msgid "Favorite user added"
 msgstr "Bol pridaný obľúbený používateľ"
 
-#: win32\WinUtil.cpp:450
+#: win32\WinUtil.cpp:451
 #, boost-format
 msgid "Favorite users (added by %1%)"
 msgstr "Obľúbení užívatelia (pridané o %1%)"
@@ -1792,12 +1802,12 @@ msgstr "Obľúbené"
 msgid "Features"
 msgstr "Funkcie"
 
-#: win32\MainWindow.cpp:1536 win32\MainWindow.cpp:1547
+#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 
 #: win32\DirectoryListingFrame.cpp:63 win32\DirectoryListingFrame.cpp:1565
-#: win32\SearchFrame.cpp:49 win32\TransferView.cpp:47
+#: win32\SearchFrame.cpp:48 win32\TransferView.cpp:47
 msgid "File"
 msgstr "Súbor"
 
@@ -1809,16 +1819,16 @@ msgstr "Haš súboru"
 msgid "File List"
 msgstr "Zoznam súborov"
 
-#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:862
+#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:863
 msgid "File Lists"
 msgstr "Zoznamy súborov"
 
-#: win32\UploadFilteringPage.cpp:102
+#: win32\UploadFilteringPage.cpp:104
 #, fuzzy
 msgid "File extension filtering"
 msgstr "Úprava prípony"
 
-#: win32\UploadFilteringPage.cpp:112
+#: win32\UploadFilteringPage.cpp:114
 #, fuzzy
 msgid "File extensions"
 msgstr "Rozšírenia"
@@ -1827,11 +1837,11 @@ msgstr "Rozšírenia"
 msgid "File is already finished"
 msgstr "Súbor je už dokončený"
 
-#: win32\WinUtil.cpp:93
+#: win32\WinUtil.cpp:94
 msgid "File list downloaded"
 msgstr "Zoznam súborov stiahnutý"
 
-#: win32\UploadFilteringPage.cpp:86
+#: win32\UploadFilteringPage.cpp:88
 msgid "File name filtering with regular expressions"
 msgstr ""
 
@@ -1848,7 +1858,7 @@ msgstr "Súbor nie je dostupný"
 msgid "File size"
 msgstr "Veľkosť súboru"
 
-#: win32\SearchFrame.cpp:209
+#: win32\SearchFrame.cpp:208
 msgid "File type"
 msgstr "Typ súboru"
 
@@ -1861,7 +1871,7 @@ msgstr "Menu so zonamom súborov"
 msgid "Filename"
 msgstr "Názov súboru"
 
-#: win32\MagnetDlg.cpp:91 win32\UsersFrame.cpp:461
+#: win32\MagnetDlg.cpp:91 win32\UsersFrame.cpp:463
 msgid "Filename:"
 msgstr "Názov súboru"
 
@@ -1874,6 +1884,11 @@ msgstr "Súbory"
 msgid "Files (total): %1%"
 msgstr "Súborov (celkovo): %1%"
 
+#: win32\MainWindow.cpp:1233
+#, fuzzy, boost-format
+msgid "Files shared: %1%"
+msgstr "Súbory: %1%"
+
 #: win32\DirectoryListingFrame.cpp:1233 win32\QueueFrame.cpp:270
 #, boost-format
 msgid "Files: %1%"
@@ -1883,11 +1898,11 @@ msgstr "Súbory: %1%"
 msgid "Filter hubs"
 msgstr "Filtrovať hub-y"
 
-#: win32\SearchFrame.cpp:285
+#: win32\SearchFrame.cpp:284
 msgid "Filter search results"
 msgstr "Filtrovať výsledky vyhľadávania"
 
-#: win32\SearchFrame.cpp:281
+#: win32\SearchFrame.cpp:280
 msgid "Filter search results:"
 msgstr "Filtrovať výsledky vyhľadávania:"
 
@@ -1900,11 +1915,11 @@ msgstr "Filter:"
 msgid "Filter spam messages"
 msgstr "Filter nezyžiadaných správ"
 
-#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:178
+#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:180
 msgid "Filter users"
 msgstr "Filtrovať užívateľov"
 
-#: win32\UsersFrame.cpp:173
+#: win32\UsersFrame.cpp:175
 msgid "Filter:"
 msgstr "Filter:"
 
@@ -1937,13 +1952,13 @@ msgstr "Hľadať predchádzajúce"
 msgid "Finished"
 msgstr "Dokončené"
 
-#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:354
-#: win32\MainWindow.cpp:464 win32\TabsPage.cpp:42
+#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:359
+#: win32\MainWindow.cpp:469 win32\TabsPage.cpp:42
 msgid "Finished Downloads"
 msgstr "Dokončené sťahovania"
 
-#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:356
-#: win32\MainWindow.cpp:466 win32\TabsPage.cpp:43
+#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:361
+#: win32\MainWindow.cpp:471 win32\TabsPage.cpp:43
 msgid "Finished Uploads"
 msgstr "Dokončené nahrávania"
 
@@ -1963,7 +1978,7 @@ msgstr "Dopredu"
 msgid "Free slots"
 msgstr "Voľné sloty"
 
-#: win32\MainWindow.cpp:417
+#: win32\MainWindow.cpp:422
 msgid "Frequently asked questions"
 msgstr "Často kladené otázky"
 
@@ -1983,7 +1998,7 @@ msgstr "GB"
 msgid "General"
 msgstr "Všeobecné"
 
-#: win32\CertificatesPage.cpp:97
+#: win32\CertificatesPage.cpp:98
 msgid "Generate certificates"
 msgstr "Vytvoriť certifikáty"
 
@@ -1992,16 +2007,16 @@ msgstr "Vytvoriť certifikáty"
 msgid "Generated by %1%"
 msgstr "Vygenerované prostredníctvom %1%"
 
-#: win32\MainWindow.cpp:332
+#: win32\MainWindow.cpp:337
 msgid "GeoIP database update"
 msgstr "Aktualizácia databázy GeoIP"
 
-#: win32\MainWindow.cpp:408
+#: win32\MainWindow.cpp:413
 msgid "Get started"
 msgstr "Začať"
 
 #: win32\ADLSProperties.cpp:102 win32\ListFilter.cpp:154
-#: win32\SearchFrame.cpp:206
+#: win32\SearchFrame.cpp:205
 msgid "GiB"
 msgstr "GiB"
 
@@ -2009,7 +2024,7 @@ msgstr "GiB"
 msgid "Global application style"
 msgstr "Globálny štýl aplikácie"
 
-#: win32\WinUtil.cpp:1654 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr "Udeliť &extra slot"
 
@@ -2051,27 +2066,27 @@ msgstr "Hádať krajinu používateľa podľa IP"
 msgid "HTTP Proxy (for hublist only)"
 msgstr "HTTP proxy (iba pre zoznamy hub-ov)"
 
-#: win32\AppearancePage.cpp:81
+#: win32\AppearancePage.cpp:82
 msgid "Height of the message editing box"
 msgstr "Výška boxu pre editáciu správ"
 
-#: win32\WinUtil.cpp:1139
+#: win32\WinUtil.cpp:1140
 msgid "Help"
 msgstr "Pomocník"
 
-#: win32\MainWindow.cpp:407
+#: win32\MainWindow.cpp:412
 msgid "Help &Contents\tF1"
 msgstr "&Obsah Pomocníka\tF1"
 
-#: win32\MainWindow.cpp:418
+#: win32\MainWindow.cpp:423
 msgid "Help center"
 msgstr "Centrum pomoci"
 
-#: win32\UserInfoBase.cpp:119
+#: win32\UserInfoBase.cpp:120
 msgid "Hidden user"
 msgstr "Skrytý užívateľ"
 
-#: win32\SearchFrame.cpp:232
+#: win32\SearchFrame.cpp:231
 msgid "Hide files already in share"
 msgstr "Skryť už zdieľané súbory"
 
@@ -2095,7 +2110,7 @@ msgstr "Najvyššia prio. max. veľkosť"
 msgid "Highlighted tab"
 msgstr "Zvýraznený tab"
 
-#: win32\WinUtil.cpp:560
+#: win32\WinUtil.cpp:561
 msgid ""
 "Highlights the last occourrence of the specified search string in the chat "
 "window."
@@ -2105,15 +2120,15 @@ msgstr ""
 msgid "History"
 msgstr "Historia"
 
-#: win32\SearchFrame.cpp:50
+#: win32\SearchFrame.cpp:49
 msgid "Hits"
 msgstr "Výsledky"
 
-#: win32\MainWindow.cpp:415
+#: win32\MainWindow.cpp:420
 msgid "Homepage"
 msgstr "Domovská stránka"
 
-#: win32\FavHubProperties.cpp:73 win32\SearchFrame.cpp:57 win32\TabsPage.cpp:36
+#: win32\FavHubProperties.cpp:73 win32\SearchFrame.cpp:56 win32\TabsPage.cpp:36
 #: win32\TransferView.cpp:51 win32\UCPage.cpp:38 win32\FinishedFrameBase.h:742
 msgid "Hub"
 msgstr "Hub"
@@ -2139,11 +2154,11 @@ msgstr "Adresa hub-u (pozri pomoc pre používanie)"
 msgid "Hub address cannot be empty"
 msgstr "Adresu hub-u nemožno nevyplniť"
 
-#: win32\MainWindow.cpp:970
+#: win32\MainWindow.cpp:986
 msgid "Hub address or Magnet link"
 msgstr "Adresa hub-u alebo Magnet link"
 
-#: win32\FavHubsFrame.cpp:232 win32\HubFrame.cpp:1166
+#: win32\FavHubsFrame.cpp:232 win32\HubFrame.cpp:1167
 msgid "Hub already exists as a favorite"
 msgstr "Hub je už medzi obľúbenými"
 
@@ -2156,7 +2171,7 @@ msgstr "Zoznam hub-ov stiahnutý%1% (%2%)"
 msgid "Hub offline"
 msgstr "Hub offline"
 
-#: win32\UserInfoBase.cpp:123
+#: win32\UserInfoBase.cpp:124
 msgid "Hub operator"
 msgstr "Operátor hub-u"
 
@@ -2168,7 +2183,7 @@ msgstr "Hub(y)"
 msgid "Hublist"
 msgstr "Zoznam hub-ov"
 
-#: win32\HistoryPage.cpp:80 win32\SearchFrame.cpp:238
+#: win32\HistoryPage.cpp:80 win32\SearchFrame.cpp:237
 msgid "Hubs"
 msgstr "Hub-y"
 
@@ -2184,17 +2199,17 @@ msgstr "Hub-y (op)"
 msgid "Hubs (registered)"
 msgstr "Hub-y (registrované)"
 
-#: win32\SearchFrame.cpp:252
+#: win32\SearchFrame.cpp:251
 #, fuzzy
 msgid "Hubs where I'm op"
 msgstr "Iba kde som operátor"
 
-#: win32\SearchFrame.cpp:254
+#: win32\SearchFrame.cpp:253
 msgid "Hubs with secure transfers"
 msgstr ""
 
-#: win32\MainWindow.cpp:1197 win32\PublicHubsFrame.cpp:260
-#: win32\UserInfoBase.cpp:105
+#: win32\MainWindow.cpp:1213 win32\PublicHubsFrame.cpp:260
+#: win32\UserInfoBase.cpp:106
 #, boost-format
 msgid "Hubs: %1%"
 msgstr "Hub-y: %1%"
@@ -2204,8 +2219,8 @@ msgstr "Hub-y: %1%"
 msgid "Hubs: %1% / %2%"
 msgstr "Hub-y: %1% / %2%"
 
-#: win32\HubFrame.cpp:63 win32\ProxyPage.cpp:79 win32\SearchFrame.cpp:59
-#: win32\TransferView.cpp:57 win32\UserInfoBase.cpp:131
+#: win32\HubFrame.cpp:63 win32\ProxyPage.cpp:79 win32\SearchFrame.cpp:58
+#: win32\TransferView.cpp:57 win32\UserInfoBase.cpp:132
 #: win32\UserMatchDlg.cpp:222 win32\UserMatchPage.cpp:215
 msgid "IP"
 msgstr "IP"
@@ -2218,7 +2233,7 @@ msgstr "IP (v4)"
 msgid "IP (v6)"
 msgstr "IP (v6)"
 
-#: win32\MainWindow.cpp:1664
+#: win32\MainWindow.cpp:1691
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2254,7 +2269,7 @@ msgstr "Identifikácia (ak necháte prázdne, použije sa štandardná)"
 msgid "Idle"
 msgstr "Nečinný"
 
-#: win32\WinUtil.cpp:557
+#: win32\WinUtil.cpp:558
 msgid ""
 "If no parameter is specified, it launches the log for the hub or private "
 "chat with the associated application in Windows. If one of the parameters is "
@@ -2283,7 +2298,7 @@ msgstr "Ignorovať súkromné správy od hub-u"
 msgid "Ignored message: %1%"
 msgstr "Ignorovaná správa: %1%"
 
-#: win32\UserInfoBase.cpp:125
+#: win32\UserInfoBase.cpp:126
 msgid "In away mode"
 msgstr "V režime neprítomnosti"
 
@@ -2292,7 +2307,7 @@ msgstr "V režime neprítomnosti"
 msgid "Increase priority"
 msgstr "Nastaviť prioritu"
 
-#: win32\MainWindow.cpp:374
+#: win32\MainWindow.cpp:379
 msgid "Indexing progress"
 msgstr "Priebeh indexácie"
 
@@ -2318,19 +2333,19 @@ msgstr "Kontrola integrity: %1% (%2%)"
 msgid "Invalid extension: %1%"
 msgstr "Neplatné rozšírenie: %1%"
 
-#: win32\MainWindow.cpp:1408
+#: win32\MainWindow.cpp:1435
 msgid "Invalid file list name"
 msgstr "Neplatný názov zoznamu súborov"
 
-#: win32\SearchFrame.cpp:1020
+#: win32\SearchFrame.cpp:1018
 msgid "Invalid input value for TTH search"
 msgstr "Neplatná vstupná hodnota pre TTH vyhľadávanie"
 
-#: win32\WinUtil.cpp:617 win32\WinUtil.cpp:625
+#: win32\WinUtil.cpp:618 win32\WinUtil.cpp:626
 msgid "Invalid number of slots"
 msgstr "Neplatný počet slotov"
 
-#: win32\WinUtil.cpp:680 win32\WinUtil.cpp:688
+#: win32\WinUtil.cpp:681 win32\WinUtil.cpp:689
 msgid "Invalid speed value"
 msgstr ""
 
@@ -2368,7 +2383,7 @@ msgstr "Pripojiť/odpojiť online"
 msgid "Joins <hub-ip>. See also Open new window when using /join."
 msgstr "Otvárať nové okná pri použítí /join"
 
-#: win32\HubFrame.cpp:978
+#: win32\HubFrame.cpp:979
 #, boost-format
 msgid "Joins: %1%"
 msgstr "Vstupov: %1%"
@@ -2385,7 +2400,7 @@ msgstr "Ponechať duplicity vo vašom zozname súborov"
 msgid "Keep finished files in the queue"
 msgstr "Nechať dokončené súbory v queue"
 
-#: win32\AppearancePage.cpp:90
+#: win32\AppearancePage.cpp:91
 msgid "Keep it between"
 msgstr "Udržať to medzi"
 
@@ -2396,7 +2411,7 @@ msgstr "Kľúčové hľadanie"
 #: win32\ADLSProperties.cpp:100 win32\ExpertsPage.cpp:45
 #: win32\ExpertsPage.cpp:48 win32\ListFilter.cpp:158 win32\QueuePage.cpp:72
 #: win32\QueuePage.cpp:78 win32\QueuePage.cpp:84 win32\QueuePage.cpp:90
-#: win32\QueuePage.cpp:138 win32\SearchFrame.cpp:204
+#: win32\QueuePage.cpp:138 win32\SearchFrame.cpp:203
 msgid "KiB"
 msgstr "KiB"
 
@@ -2404,7 +2419,7 @@ msgstr "KiB"
 msgid "KiB/s"
 msgstr "KiB/s"
 
-#: win32\AppearancePage.cpp:108
+#: win32\AppearancePage.cpp:109
 msgid "Language"
 msgstr "Jazyk"
 
@@ -2417,25 +2432,25 @@ msgstr "Súkromná správa od %1%: %2%"
 msgid "Latest stable version"
 msgstr "Posledná stabilná verzia"
 
-#: win32\WinUtil.cpp:553
+#: win32\WinUtil.cpp:554
 msgid ""
 "Launches your default web browser to the DuckDuckGo search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:554
+#: win32\WinUtil.cpp:555
 msgid ""
 "Launches your default web browser to the Google search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:555
+#: win32\WinUtil.cpp:556
 msgid ""
 "Launches your default web browser to the Internet Movie Database (imdb) with "
 "the specified query."
 msgstr ""
 
-#: win32\WinUtil.cpp:559
+#: win32\WinUtil.cpp:560
 msgid "Launches your default web browser with the given URL."
 msgstr ""
 
@@ -2456,7 +2471,7 @@ msgstr "Obmedzenia"
 msgid "Line speed (upload)"
 msgstr "Rýchlosť linky (nahrávanie)"
 
-#: win32\MainWindow.cpp:414 win32\StylesPage.cpp:167
+#: win32\MainWindow.cpp:419 win32\StylesPage.cpp:167
 msgid "Links"
 msgstr "Odkazy"
 
@@ -2545,12 +2560,12 @@ msgid "Lowest"
 msgstr "Najnižšia"
 
 #: win32\ExpertsPage.cpp:110 win32\SearchTypesPage.cpp:85
-#: win32\UploadFilteringPage.cpp:95 win32\UploadFilteringPage.cpp:111
-#: win32\UploadFilteringPage.cpp:127
+#: win32\UploadFilteringPage.cpp:97 win32\UploadFilteringPage.cpp:113
+#: win32\UploadFilteringPage.cpp:129
 msgid "M&odify"
 msgstr "Z&meniť"
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1544
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
 msgid "MAGNET Link detected"
 msgstr "Zistený MAGNET odkaz"
 
@@ -2558,7 +2573,7 @@ msgstr "Zistený MAGNET odkaz"
 msgid "MB"
 msgstr "MB"
 
-#: win32\WinUtil.cpp:94
+#: win32\WinUtil.cpp:95
 msgid "Main chat message received"
 msgstr "Hlavná chat-ová správa prijatá"
 
@@ -2571,7 +2586,7 @@ msgstr "Spravovať &skupiny"
 msgid "Manual configuration"
 msgstr "Manuálna konfigurácia"
 
-#: win32\WinUtil.cpp:544
+#: win32\WinUtil.cpp:545
 msgid ""
 "Manually refreshes DC++'s share list by going through the shared directories "
 "and adding new folders and files. DC++ automatically refreshes once an hour "
@@ -2583,7 +2598,7 @@ msgstr ""
 msgid "Match bots"
 msgstr "Hľadať botov"
 
-#: win32\MainWindow.cpp:321
+#: win32\MainWindow.cpp:326
 msgid "Match downloaded lists"
 msgstr "Porovnať stiahnuté zoznamy"
 
@@ -2660,7 +2675,7 @@ msgstr "Maximálna rýchlosť sťahovania (KiB/s) (0 = nekonečná)"
 msgid "Maximum Upload Rate (KiB/s) (0 = infinite)"
 msgstr "Maximálna rýchlosť nahrávania (KiB/s) (0 = nekonečná)"
 
-#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:878
+#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:893
 msgid "Maximum number of recent items to save"
 msgstr "Maximálny počet nedávnych položiek na uloženie"
 
@@ -2668,7 +2683,7 @@ msgstr "Maximálny počet nedávnych položiek na uloženie"
 msgid "Maximum simultaneous downloads (0 = infinite)"
 msgstr "Max. počet súčasných sťahovaní (0 = nekonečno)"
 
-#: win32\MainWindow.cpp:376
+#: win32\MainWindow.cpp:381
 msgid "Menu bar\tCtrl+0"
 msgstr "Menu panel\tCtrl+0"
 
@@ -2678,7 +2693,7 @@ msgid "Message through hub: %1%"
 msgstr ""
 
 #: win32\ADLSProperties.cpp:101 win32\ExpertsPage.cpp:49
-#: win32\ListFilter.cpp:156 win32\SearchFrame.cpp:205
+#: win32\ListFilter.cpp:156 win32\SearchFrame.cpp:204
 msgid "MiB"
 msgstr "MiB"
 
@@ -2735,7 +2750,7 @@ msgstr "Minimalizovať do oznamovacej oblasti"
 msgid "Modify value"
 msgstr "Z&meniť"
 
-#: win32\CertificatesPage.cpp:105
+#: win32\CertificatesPage.cpp:106
 #, fuzzy
 msgid "Most of these options require that you restart DC++."
 msgstr "Poznámka: niektoré z týchto ponúk vyžadujú reštart DC++"
@@ -2752,7 +2767,7 @@ msgstr "Posunúť &dole"
 msgid "Move &Up"
 msgstr "Pos&unúť hore"
 
-#: win32\UsersFrame.cpp:329
+#: win32\UsersFrame.cpp:331
 msgid "NMDC"
 msgstr ""
 
@@ -2774,7 +2789,7 @@ msgstr "Názov a príkaz nesmú zostať nevyplnené"
 msgid "Name of the new search type"
 msgstr "Meno nového typu hľadania"
 
-#: win32\UploadPage.cpp:239 win32\UploadPage.cpp:296
+#: win32\UploadPage.cpp:221 win32\UploadPage.cpp:278
 msgid "Name under which the others see the directory"
 msgstr "Názov, pod ktorým ostatní uvidia adresár"
 
@@ -2787,15 +2802,15 @@ msgstr "Názov: "
 msgid "Name: %1%"
 msgstr "Názov: %1%"
 
-#: win32\MainWindow.cpp:367 win32\MainWindow.cpp:472 win32\StatsFrame.cpp:31
+#: win32\MainWindow.cpp:372 win32\MainWindow.cpp:477 win32\StatsFrame.cpp:31
 msgid "Network Statistics"
 msgstr "Sieťové štatistiky"
 
-#: win32\CertificatesPage.cpp:123
+#: win32\CertificatesPage.cpp:124
 msgid "New certificates are successfully generated."
 msgstr ""
 
-#: win32\MainWindow.cpp:938
+#: win32\MainWindow.cpp:953
 msgid "New limit (KiB/s) (0 = infinite)"
 msgstr "Nové obmedzenie (KiB/s) (0 = neobmedzené)"
 
@@ -2807,7 +2822,7 @@ msgstr "Nový názov"
 msgid "New search type"
 msgstr "Nový typ hľadania"
 
-#: win32\UploadPage.cpp:248
+#: win32\UploadPage.cpp:230
 msgid "New virtual name matches old name, skipping..."
 msgstr "Nový virtuálny názov je rovnaký ako starý, preskakuje sa..."
 
@@ -2824,12 +2839,12 @@ msgid "Nicks"
 msgstr "Prezývky"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:280
-#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1173
+#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1174
 #: win32\FinishedFrameBase.h:262
 msgid "No"
 msgstr "Nie"
 
-#: win32\WinUtil.cpp:643
+#: win32\WinUtil.cpp:644
 msgid "No away message"
 msgstr "Žiadna správa o neprítomnosti"
 
@@ -2841,7 +2856,7 @@ msgstr ""
 msgid "No errors"
 msgstr "Žiadne chyby"
 
-#: win32\MainWindow.cpp:1037
+#: win32\MainWindow.cpp:1053
 msgid "No favorite hub group found"
 msgstr "Žiadna skupina obľúbených hub-ov nenájdená"
 
@@ -2853,11 +2868,11 @@ msgstr ""
 msgid "No full tree available"
 msgstr "Úplný strom nie je dostupný"
 
-#: win32\WinUtil.cpp:1104
+#: win32\WinUtil.cpp:1105
 msgid "No help information available"
 msgstr "Nedostupná informácia o pomoci"
 
-#: win32\UsersFrame.cpp:414
+#: win32\UsersFrame.cpp:416
 msgid "No information available"
 msgstr ""
 
@@ -2890,7 +2905,7 @@ msgstr "Žiadni používatelia, od ktorých sa dá sťahovať"
 msgid "Noon"
 msgstr "Poludnie"
 
-#: win32\QueueFrame.cpp:406 win32\QueueFrame.cpp:995 win32\SearchFrame.cpp:191
+#: win32\QueueFrame.cpp:406 win32\QueueFrame.cpp:995 win32\SearchFrame.cpp:190
 #: win32\TransferView.cpp:551
 msgid "Normal"
 msgstr "Normálna"
@@ -2899,11 +2914,11 @@ msgstr "Normálna"
 msgid "Normal prio max size"
 msgstr "Normálna prio. max. veľkosť"
 
-#: win32\CertificatesPage.cpp:106
+#: win32\CertificatesPage.cpp:107
 msgid "Note: TLS might not protect search results and non-keyprinted hubs."
 msgstr "Poznámka: TLS nemusí ochrániť výsledky vyhľadávania a hub-y bez kľúčov"
 
-#: win32\AppearancePage.cpp:115
+#: win32\AppearancePage.cpp:116
 msgid "Note: some of these options require that you restart DC++"
 msgstr "Poznámka: niektoré z týchto ponúk vyžadujú reštart DC++"
 
@@ -2922,7 +2937,7 @@ msgid "Note; because of changing download speeds, this is not 100% accurate..."
 msgstr ""
 "Pozn.: kvôli meniacej sa rýchlosti sťahovania toto nie je 100% presné..."
 
-#: win32\MainWindow.cpp:484 win32\NotepadFrame.cpp:32
+#: win32\MainWindow.cpp:489 win32\NotepadFrame.cpp:33
 msgid "Notepad"
 msgstr "Poznámkový blok"
 
@@ -2930,15 +2945,15 @@ msgstr "Poznámkový blok"
 msgid "Notifications"
 msgstr "Oznamovanie"
 
-#: win32\WinUtil.cpp:1119
+#: win32\WinUtil.cpp:1120
 msgid "OK"
 msgstr "OK"
 
-#: win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:357 win32\WinUtil.cpp:741
+#: win32\UsersFrame.cpp:344 win32\UsersFrame.cpp:359 win32\WinUtil.cpp:742
 msgid "Offline"
 msgstr "Odpojený"
 
-#: win32\UsersFrame.cpp:201 win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:354
+#: win32\UsersFrame.cpp:203 win32\UsersFrame.cpp:344 win32\UsersFrame.cpp:356
 msgid "Online"
 msgstr "Pripojený"
 
@@ -2946,7 +2961,7 @@ msgstr "Pripojený"
 msgid "Online users"
 msgstr "Online užívatelia"
 
-#: win32\UploadFilteringPage.cpp:67
+#: win32\UploadFilteringPage.cpp:69
 msgid "Only share files whose file size is above/below"
 msgstr ""
 
@@ -2959,27 +2974,27 @@ msgstr "Zobrazovať iba celkom stiahnuté súbory"
 msgid "Only show joins / parts for favorite users"
 msgstr "Zobrazovať iba odchody/príchody obľúbených používateľov"
 
-#: win32\SearchFrame.cpp:226
+#: win32\SearchFrame.cpp:225
 msgid "Only users with free slots"
 msgstr "Iba používateľov s voľnými slotmi"
 
-#: win32\SystemFrame.cpp:126 win32\FinishedFrameBase.h:464
+#: win32\SystemFrame.cpp:132 win32\FinishedFrameBase.h:464
 msgid "Open &folder"
 msgstr "Otvoriť &priečinok"
 
-#: win32\MainWindow.cpp:326
+#: win32\MainWindow.cpp:331
 msgid "Open crash log"
 msgstr "Otvoriť crash log"
 
-#: win32\MainWindow.cpp:325 win32\MainWindow.cpp:474 win32\MainWindow.cpp:1961
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
 msgid "Open downloads directory"
 msgstr "Otvoriť adresár sťahovaní"
 
-#: win32\MainWindow.cpp:476
+#: win32\MainWindow.cpp:481
 msgid "Open file list..."
 msgstr "Otvoriť zoznam súborov..."
 
-#: win32\MainWindow.cpp:319
+#: win32\MainWindow.cpp:324
 msgid "Open file list...\tCtrl+L"
 msgstr "Otvoriť zoznam súborov...\tCtrl+L"
 
@@ -2995,7 +3010,7 @@ msgstr "Otvárať nové okná súkromných správ na pozadí"
 msgid "Open new window when using /join"
 msgstr "Otvárať nové okná pri použítí /join"
 
-#: win32\MainWindow.cpp:320 win32\MainWindow.cpp:478
+#: win32\MainWindow.cpp:325 win32\MainWindow.cpp:483
 msgid "Open own list"
 msgstr "Otvoriť vlastný zoznam"
 
@@ -3015,7 +3030,7 @@ msgstr "Otvoriť súkromné správy vo vlastnom okne"
 msgid "OpenSSL version"
 msgstr ""
 
-#: win32\WinUtil.cpp:548
+#: win32\WinUtil.cpp:549
 msgid ""
 "Opens a new search window with the specified search string. It does not "
 "automatically send the search."
@@ -3027,17 +3042,17 @@ msgid ""
 "message, if one was specified."
 msgstr ""
 
-#: win32\WinUtil.cpp:564
+#: win32\WinUtil.cpp:565
 msgid "Opens the internal settings list debugging tool window."
 msgstr ""
 
-#: win32\WinUtil.cpp:461
+#: win32\WinUtil.cpp:462
 #, boost-format
 msgid "Operators (added by %1%)"
 msgstr "Operátori (pridal %1%)"
 
-#: win32\ACFrame.cpp:142 win32\AppearancePage.cpp:63
-#: win32\UploadFilteringPage.cpp:58
+#: win32\ACFrame.cpp:142 win32\AppearancePage.cpp:64
+#: win32\UploadFilteringPage.cpp:60
 msgid "Options"
 msgstr "Možnosti"
 
@@ -3045,7 +3060,7 @@ msgstr "Možnosti"
 msgid "Other queue options"
 msgstr "Iné možnosti frontu"
 
-#: win32\CertificatesPage.cpp:77
+#: win32\CertificatesPage.cpp:78
 msgid "Own certificate file"
 msgstr "Vlastný súbor certifikátu"
 
@@ -3065,11 +3080,11 @@ msgstr "Parametre"
 msgid "Partial file list loaded"
 msgstr "Čiastočný zoznam súborov načítaný"
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Partial match"
 msgstr "Čiastočná zhoda"
 
-#: win32\HubFrame.cpp:1007
+#: win32\HubFrame.cpp:1008
 #, boost-format
 msgid "Parts: %1%"
 msgstr "Častí: %1%"
@@ -3087,16 +3102,16 @@ msgstr "Pasívny používateľ"
 msgid "Password"
 msgstr "Heslo"
 
-#: win32\QueueFrame.cpp:57 win32\SearchFrame.cpp:54 win32\TransferView.cpp:48
+#: win32\QueueFrame.cpp:57 win32\SearchFrame.cpp:53 win32\TransferView.cpp:48
 #: win32\FinishedFrameBase.h:728
 msgid "Path"
 msgstr "Cesta"
 
-#: win32\UploadFilteringPage.cpp:118
+#: win32\UploadFilteringPage.cpp:120
 msgid "Path filtering"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:128
+#: win32\UploadFilteringPage.cpp:130
 #, fuzzy
 msgid "Paths"
 msgstr "Cesta"
@@ -3115,19 +3130,19 @@ msgstr "Pozastaviť hashovanie"
 msgid "Paused"
 msgstr "Pozastavené"
 
-#: win32\UsersFrame.cpp:203
+#: win32\UsersFrame.cpp:205
 msgid "Pending download"
 msgstr "Nevybavené stiahnutie"
 
-#: win32\UsersFrame.cpp:452
+#: win32\UsersFrame.cpp:454
 msgid "Pending downloads"
 msgstr ""
 
-#: win32\UsersFrame.cpp:204
+#: win32\UsersFrame.cpp:206
 msgid "Pending upload"
 msgstr "Nevybavené nahrávanie"
 
-#: win32\UsersFrame.cpp:459
+#: win32\UsersFrame.cpp:461
 msgid "Pending uploads"
 msgstr ""
 
@@ -3143,7 +3158,7 @@ msgstr "Prehrať"
 msgid "Play a sound"
 msgstr "Prehrať zvuk"
 
-#: win32\WinUtil.cpp:505
+#: win32\WinUtil.cpp:506
 msgid "Please enter a nickname in the settings dialog!"
 msgstr "Prosím, zadajte prezývku v dialógu nastavení!"
 
@@ -3163,11 +3178,11 @@ msgstr ""
 msgid "Plugin information"
 msgstr "Informácie o zásuvných moduloch"
 
-#: win32\MainWindow.cpp:426
+#: win32\MainWindow.cpp:431
 msgid "Plugin repository"
 msgstr ""
 
-#: win32\MainWindow.cpp:335 win32\MainWindow.cpp:488 win32\MainWindow.cpp:891
+#: win32\MainWindow.cpp:340 win32\MainWindow.cpp:493 win32\MainWindow.cpp:906
 #: win32\PluginPage.cpp:252 win32\PluginPage.cpp:337
 #: win32\SettingsDialog.cpp:199
 msgid "Plugins"
@@ -3205,7 +3220,7 @@ msgstr ""
 msgid "Priority"
 msgstr "Priorita"
 
-#: win32\CertificatesPage.cpp:69
+#: win32\CertificatesPage.cpp:70
 msgid "Private key file"
 msgstr "Súbor súkromného kľúča"
 
@@ -3218,11 +3233,11 @@ msgstr "Súkromná správa"
 msgid "Private message from %1%: %2%"
 msgstr "Súkromná správa od %1%: %2%"
 
-#: win32\WinUtil.cpp:95
+#: win32\WinUtil.cpp:96
 msgid "Private message received"
 msgstr "Prijatá súkromná správa"
 
-#: win32\WinUtil.cpp:96
+#: win32\WinUtil.cpp:97
 msgid "Private message window opened"
 msgstr "Otvorené okno so súkromnou správou"
 
@@ -3242,7 +3257,7 @@ msgstr "Proxy"
 msgid "Proxy settings for outgoing connections"
 msgstr "Nastavenie proxy pre odchádzajúce spojenia"
 
-#: win32\MainWindow.cpp:453 win32\PublicHubsFrame.cpp:88
+#: win32\MainWindow.cpp:458 win32\PublicHubsFrame.cpp:88
 msgid "Public Hubs"
 msgstr "Verejné hub-y"
 
@@ -3254,7 +3269,7 @@ msgstr "Zoznam verejných hub-ov"
 msgid "Public Hubs list URL"
 msgstr "URL zoznamu verejných hubov"
 
-#: win32\SearchFrame.cpp:170
+#: win32\SearchFrame.cpp:169
 msgid "Purge"
 msgstr "Vyčistiť"
 
@@ -3262,17 +3277,17 @@ msgstr "Vyčistiť"
 msgid "Queue"
 msgstr "Front"
 
-#: win32\UsersFrame.cpp:454
+#: win32\UsersFrame.cpp:456
 #, boost-format
 msgid "Queued bytes: %1%"
 msgstr ""
 
-#: win32\UsersFrame.cpp:453
+#: win32\UsersFrame.cpp:455
 #, boost-format
 msgid "Queued files: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:970
+#: win32\MainWindow.cpp:986
 msgid "Quick Connect"
 msgstr "Rýchle pripojenie"
 
@@ -3307,7 +3322,7 @@ msgstr "Znova pridať zdroj"
 msgid "Reached the %1% of the file list, continuing from the %2%"
 msgstr "Dosiahnutý %1%zo zoznamu súborov, pokračovanie od %2%"
 
-#: win32\SearchFrame.cpp:1149
+#: win32\SearchFrame.cpp:1146
 msgid "Ready to search..."
 msgstr "Pripravený hľadať..."
 
@@ -3320,17 +3335,17 @@ msgstr "Ste si istý že chcete zravrieť %1% hub okien?"
 msgid "Really close?"
 msgstr "Skutočne zatvoriť?"
 
-#: win32\MainWindow.cpp:1098
+#: win32\MainWindow.cpp:1114
 msgid "Really exit?"
 msgstr "Skutočne ukončiť?"
 
 #: win32\ADLSearchFrame.cpp:249 win32\FavHubsFrame.cpp:302
 #: win32\PluginPage.cpp:337 win32\QueueFrame.cpp:666 win32\QueueFrame.cpp:671
-#: win32\UsersFrame.cpp:482
+#: win32\UsersFrame.cpp:484
 msgid "Really remove?"
 msgstr "Skutčne odstrániť?"
 
-#: win32\WinUtil.cpp:556
+#: win32\WinUtil.cpp:557
 msgid ""
 "Rebuilds the HashIndex.xml and HashData.dat files, removing entries to files "
 "that are no longer shared, or old hashes for files that have since changed. "
@@ -3338,49 +3353,49 @@ msgid ""
 "rebuild is finished."
 msgstr ""
 
-#: win32\HubFrame.cpp:1024
+#: win32\HubFrame.cpp:1025
 #, boost-format
 msgid "Received a redirect request to %1%, click here to follow it"
 msgstr ""
 "Prijatá požiadavka pre presmerovanie na %1%, klikni sem pre nasledovanie"
 
-#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:870
+#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:885
 msgid "Recent PMs"
 msgstr "Posledné PM"
 
-#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:871
+#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:886
 msgid "Recent file lists"
 msgstr "Posledné zoznamy súborov"
 
-#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:869
+#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:884
 msgid "Recent hubs"
 msgstr "Posledné hub-y"
 
-#: win32\MainWindow.cpp:480
+#: win32\MainWindow.cpp:485
 msgid "Recent windows"
 msgstr "Posledné okná"
 
-#: win32\MainWindow.cpp:455
+#: win32\MainWindow.cpp:460
 msgid "Reconnect"
 msgstr "Znovu pripojiť"
 
-#: win32\MainWindow.cpp:385
+#: win32\MainWindow.cpp:390
 msgid "Reconnect disconnected hubs"
 msgstr "Opätovne sa pripojiť k odpojeným hub-om"
 
-#: win32\HubFrame.cpp:1016 win32\HubFrame.cpp:1514
+#: win32\HubFrame.cpp:1017 win32\HubFrame.cpp:1523
 msgid "Redirect request received to a hub that's already connected"
 msgstr "Presmerovať požiadavku prijatú hub-om, ktorý je už pripojený"
 
-#: win32\HubFrame.cpp:1509
+#: win32\HubFrame.cpp:1518
 msgid "Redirect request to an empty hub address"
 msgstr "Presmerovať požiadavku k prázdnej adrese hub-u"
 
-#: win32\MainWindow.cpp:486
+#: win32\MainWindow.cpp:491
 msgid "Refresh file list"
 msgstr "Obnoviť zoznam súborov"
 
-#: win32\MainWindow.cpp:322
+#: win32\MainWindow.cpp:327
 msgid "Refresh file list\tF5"
 msgstr "Obnoviť zoznam súborov\tF5"
 
@@ -3406,11 +3421,11 @@ msgid "Register with Windows to handle magnet: URI links"
 msgstr "Zaregistrovať vo Windows obsluhu  magnet: URI: odkazov"
 
 #: win32\ADLSearchFrame.cpp:44 win32\ADLSProperties.cpp:67
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Regular Expression"
 msgstr "Regulárny výraz"
 
-#: win32\UploadFilteringPage.cpp:96
+#: win32\UploadFilteringPage.cpp:98
 #, fuzzy
 msgid "Regular expressions"
 msgstr "Regulárny výraz"
@@ -3444,7 +3459,7 @@ msgstr "Odstrániť pomalé zoznamy súborov"
 msgid "Remove source"
 msgstr "Odstrániť zdroj"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1657 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "Odstrániť používateľa z frontu"
 
@@ -3456,11 +3471,11 @@ msgstr ""
 msgid "Rename a search type"
 msgstr "Premenovať typ hľadania"
 
-#: win32\MainWindow.cpp:421
+#: win32\MainWindow.cpp:426
 msgid "Report a bug"
 msgstr "Ohlásiť chybu"
 
-#: win32\MainWindow.cpp:420
+#: win32\MainWindow.cpp:425
 msgid "Request a feature"
 msgstr "Žiadosť o pridanie vlastnosti"
 
@@ -3499,21 +3514,26 @@ msgstr "SOCKS5"
 msgid "Save settings now"
 msgstr "Nastavenie zvuku"
 
-#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:468
-#: win32\NotepadFrame.cpp:108 win32\RichTextBox.cpp:111
-#: win32\SearchFrame.cpp:124 win32\SearchFrame.cpp:176 win32\TabsPage.cpp:39
+#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:473
+#: win32\RichTextBox.cpp:111 win32\SearchFrame.cpp:123
+#: win32\SearchFrame.cpp:175 win32\TabsPage.cpp:39
 msgid "Search"
 msgstr "Hľadanie"
 
-#: win32\SearchFrame.cpp:1022 win32\SearchFrame.cpp:1103
-#: win32\SearchFrame.cpp:1115 win32\SearchFrame.cpp:1145
+#: win32\SearchFrame.cpp:1020 win32\SearchFrame.cpp:1100
+#: win32\SearchFrame.cpp:1112 win32\SearchFrame.cpp:1142
 #, boost-format
 msgid "Search - %1%"
 msgstr "Hľadanie - %1%"
 
-#: win32\SearchFrame.cpp:1150
+#: win32\SearchFrame.cpp:1147
 msgid "Search - Ready to search..."
 msgstr "Hľadanie - Pripravený na hľadanie..."
+
+#: win32\WinUtil.cpp:1729
+#, fuzzy, boost-format
+msgid "Search Hubs for \"%1%\""
+msgstr "Hľadanie: %1%"
 
 #: win32\CommandDlg.cpp:115
 msgid "Search Menu"
@@ -3523,16 +3543,16 @@ msgstr "Menu hľadania"
 msgid "Search String"
 msgstr "Vyhľadávaný reťazec"
 
-#: win32\NotepadFrame.cpp:109
+#: win32\WinUtil.cpp:1735
 #, fuzzy
 msgid "Search by TTH"
 msgstr "Menu hľadania"
 
-#: win32\SearchFrame.cpp:151
+#: win32\SearchFrame.cpp:150
 msgid "Search for"
 msgstr "Hľadať"
 
-#: win32\WinUtil.cpp:804
+#: win32\WinUtil.cpp:805
 msgid "Search for alternates"
 msgstr "Hľadať alternatívy"
 
@@ -3540,7 +3560,7 @@ msgstr "Hľadať alternatívy"
 msgid "Search history"
 msgstr "Hľadať v histórii"
 
-#: win32\SearchFrame.cpp:221
+#: win32\SearchFrame.cpp:220
 msgid "Search options"
 msgstr "Voľby hľadania"
 
@@ -3552,7 +3572,7 @@ msgstr "Port pre vyhľadávanie (v4)"
 msgid "Search port (v6)"
 msgstr "Port pre vyhľadávanie (v6)"
 
-#: win32\HubFrame.cpp:1082
+#: win32\HubFrame.cpp:1083
 #, boost-format
 msgid "Search spam detected from %1%"
 msgstr "Spam v hľadaní zistený u %1%"
@@ -3565,7 +3585,7 @@ msgstr "Typ vyhľadávania"
 msgid "Search types"
 msgstr "Typy vyhľadávania"
 
-#: win32\SearchFrame.cpp:1097
+#: win32\SearchFrame.cpp:1094
 #, boost-format
 msgid "Searching for %1%..."
 msgstr "Hľadá sa %1%..."
@@ -3575,7 +3595,7 @@ msgstr "Hľadá sa %1%..."
 msgid "Searching for: %1%"
 msgstr "Hľadanie: %1%"
 
-#: win32\SearchFrame.cpp:1113 win32\SearchFrame.cpp:1143
+#: win32\SearchFrame.cpp:1110 win32\SearchFrame.cpp:1140
 #, boost-format
 msgid "Searching too soon, next search in %1% second"
 msgid_plural "Searching too soon, next search in %1% seconds"
@@ -3591,7 +3611,7 @@ msgstr "Sekundárne obmedzenie prenosovej rýchlosti"
 msgid "Secondary Transfer Rate Limiting Settings"
 msgstr "Nastavenie pre sekundárne obmedzenie rýchlosti"
 
-#: win32\CertificatesPage.cpp:103
+#: win32\CertificatesPage.cpp:104
 #, fuzzy
 msgid "Secure connection settings"
 msgstr "Priame spojenie"
@@ -3601,7 +3621,7 @@ msgstr "Priame spojenie"
 msgid "Security & certificates"
 msgstr "Bezpečnostné certifikáty"
 
-#: win32\CertificatesPage.cpp:55
+#: win32\CertificatesPage.cpp:56
 msgid "Security certificates"
 msgstr "Bezpečnostné certifikáty"
 
@@ -3609,7 +3629,7 @@ msgstr "Bezpečnostné certifikáty"
 msgid "Select &All\tCtrl+A"
 msgstr "Ozn&ačiť všetko\tCtrl+A"
 
-#: win32\MainWindow.cpp:1045
+#: win32\MainWindow.cpp:1061
 msgid "Select a favorite hub group"
 msgstr "Vybrať obľúbenú skupinu hub-ov"
 
@@ -3633,7 +3653,7 @@ msgstr "Poslať raz / prezývku"
 msgid "Send unknown /commands to the hub"
 msgstr "Posielať neznáme /command príkazy hub-u"
 
-#: win32\WinUtil.cpp:550
+#: win32\WinUtil.cpp:551
 msgid ""
 "Sends a random DC++ advertising message to the chat, including a link to the "
 "DC++ homepage and the version number."
@@ -3660,31 +3680,31 @@ msgstr ""
 msgid "Set priority"
 msgstr "Nastaviť prioritu"
 
-#: win32\WinUtil.cpp:561
+#: win32\WinUtil.cpp:562
 msgid ""
 "Set the download speed limit in KiBs. Zero or omitted value disables the "
 "limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:562
+#: win32\WinUtil.cpp:563
 msgid ""
 "Set the upload speed limit in KiBs. Zero or omitted value disables the limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:551
+#: win32\WinUtil.cpp:552
 msgid ""
 "Sets Away status. New private message windows will be responded to, once, "
 "with the message you specified, or the default away message configured in "
 "the Personal information settings page."
 msgstr ""
 
-#: win32\WinUtil.cpp:547
+#: win32\WinUtil.cpp:548
 msgid ""
 "Sets the current number of download slots to the number you specify. If this "
 "is less than the current number of slots, no downloads are cancelled."
 msgstr ""
 
-#: win32\WinUtil.cpp:546
+#: win32\WinUtil.cpp:547
 msgid ""
 "Sets the current number of upload slots to the number you specify. If this "
 "is less than the current number of slots, no uploads are cancelled."
@@ -3695,12 +3715,12 @@ msgstr ""
 msgid "Setting name"
 msgstr "Nastavenia"
 
-#: win32\MainWindow.cpp:482 win32\MainWindow.cpp:1963
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "Nastavenia"
 
-#: win32\MainWindow.cpp:329
+#: win32\MainWindow.cpp:334
 msgid "Settings\tCtrl+F3"
 msgstr "Nastavenia\tCtrl+F3"
 
@@ -3717,12 +3737,17 @@ msgstr "Nastavenia"
 msgid "Settings were exported to: "
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:61
+#: win32\UploadFilteringPage.cpp:63
 msgid "Share hidden files"
 msgstr "Zdieľať skryté súbory"
 
+#: win32\MainWindow.cpp:1228
+#, fuzzy, boost-format
+msgid "Share size: %1%"
+msgstr "Veľkosť: %1%"
+
 #: win32\HubFrame.cpp:59 win32\HubFrame.cpp:438 win32\PublicHubsFrame.cpp:49
-#: win32\UserInfoBase.cpp:127
+#: win32\UserInfoBase.cpp:128
 msgid "Shared"
 msgstr "Zdieľané"
 
@@ -3750,7 +3775,7 @@ msgstr "Shell menu"
 msgid "Shell menus"
 msgstr "Menu shellu"
 
-#: win32\MainWindow.cpp:1960
+#: win32\MainWindow.cpp:2000
 msgid "Show"
 msgstr "Zobraziť"
 
@@ -3771,8 +3796,8 @@ msgstr "Zobrazovať tie ktoré vygenerovalo DC++"
 msgid "Show timestamps in chat by default"
 msgstr "Štandardne v chate zobrazovať časové známky"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1824
-#: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:53 win32\SearchFrame.cpp:181
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
 msgstr "Veľkosť"
@@ -3800,11 +3825,11 @@ msgstr "Preskočiť súbory s veľkosťou nula najtov"
 msgid "Slot granted"
 msgstr "Slot udelený"
 
-#: win32\SearchFrame.cpp:55 win32\UserInfoBase.cpp:140
+#: win32\SearchFrame.cpp:54 win32\UserInfoBase.cpp:141
 msgid "Slots"
 msgstr "Sloty"
 
-#: win32\WinUtil.cpp:615
+#: win32\WinUtil.cpp:616
 msgid "Slots set"
 msgstr "Sloty nastavené"
 
@@ -3841,11 +3866,11 @@ msgstr "Typ zdroja"
 msgid "Source too slow"
 msgstr "Zdroj je príliš pomalý"
 
-#: win32\WinUtil.cpp:545
+#: win32\WinUtil.cpp:546
 msgid "Speak as a third person."
 msgstr ""
 
-#: win32\WinUtil.cpp:668
+#: win32\WinUtil.cpp:669
 msgid "Specify a URL"
 msgstr "Zadať URL"
 
@@ -3853,8 +3878,8 @@ msgstr "Zadať URL"
 msgid "Specify a name for this user matching definition"
 msgstr "Zvoľ meno pre toto hľadanie užívateľa"
 
-#: win32\WinUtil.cpp:631 win32\WinUtil.cpp:650 win32\WinUtil.cpp:656
-#: win32\WinUtil.cpp:662
+#: win32\WinUtil.cpp:632 win32\WinUtil.cpp:651 win32\WinUtil.cpp:657
+#: win32\WinUtil.cpp:663
 msgid "Specify a search string"
 msgstr "Zadať vyhľadávací reťazec"
 
@@ -3885,7 +3910,7 @@ msgstr "Spustené..."
 msgid "Start DC++ when Windows starts"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:516
+#: win32\PrivateFrame.cpp:521
 msgid "Start a direct encrypted channel"
 msgstr ""
 
@@ -3916,15 +3941,15 @@ msgstr "Stav"
 msgid "Status / Time last seen"
 msgstr "Stav / čas posledného stretnutia"
 
-#: win32\MainWindow.cpp:379
+#: win32\MainWindow.cpp:384
 msgid "Status bar\tCtrl+3"
 msgstr "Stavová lišta\tCtrl+3"
 
-#: win32\MainWindow.cpp:1236
+#: win32\MainWindow.cpp:1263
 msgid "Status: Available - Double-click to switch to Away"
 msgstr "Stav: \"K dispozícií\" - Dvojklik pre zmenu na \"Nedostupný\""
 
-#: win32\MainWindow.cpp:1235
+#: win32\MainWindow.cpp:1262
 msgid "Status: Away - Double-click to switch to Available"
 msgstr "Stav: \"Nedostupný\" - Dvojklik pre zmenu na \"K dispozícií\""
 
@@ -3944,8 +3969,13 @@ msgstr "Odčítať zo zoznamu"
 msgid "Support direct encrypted private message channels"
 msgstr ""
 
-#: win32\MainWindow.cpp:365 win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
+#: win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
 msgid "System Log"
+msgstr "Systémový záznam"
+
+#: win32\MainWindow.cpp:370
+#, fuzzy
+msgid "System Log\tCtrl+O"
 msgstr "Systémový záznam"
 
 #: win32\ListFilter.cpp:160
@@ -3957,7 +3987,7 @@ msgid "TLS Keyprint"
 msgstr "TLS kľúč"
 
 #: win32\AboutDlg.cpp:114 win32\DirectoryListingFrame.cpp:67
-#: win32\QueueFrame.cpp:61 win32\SearchFrame.cpp:60 win32\TransferView.cpp:1003
+#: win32\QueueFrame.cpp:61 win32\SearchFrame.cpp:59 win32\TransferView.cpp:1003
 msgid "TTH"
 msgstr "TTH"
 
@@ -3977,34 +4007,34 @@ msgstr "Širka tab-u"
 msgid "Tabs"
 msgstr "Záložky"
 
-#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:129 win32\UsersFrame.cpp:104
+#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:130 win32\UsersFrame.cpp:104
 msgid "Tag"
 msgstr "Značka"
 
-#: win32\MainWindow.cpp:1538
+#: win32\MainWindow.cpp:1565
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 
-#: win32\MainWindow.cpp:1534
+#: win32\MainWindow.cpp:1561
 msgid "Testing version of DC++"
 msgstr ""
 
-#: win32\MainWindow.cpp:1535 win32\MainWindow.cpp:1546
+#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
 msgid "Thank you for using a testing version of DC++!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1682 win32\MainWindow.cpp:1752
+#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
 #, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "GeoIP databáza %1% nemohla byť aktualizovaná"
 
-#: win32\MainWindow.cpp:1711 win32\MainWindow.cpp:1713
-#: win32\MainWindow.cpp:1741
+#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
+#: win32\MainWindow.cpp:1768
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr "GeoIP databáza %1% bola úspešne aktualizovaná"
 
-#: win32\PrivateFrame.cpp:572
+#: win32\PrivateFrame.cpp:577
 msgid "The direct encrypted channel has been disconnected"
 msgstr ""
 
@@ -4024,7 +4054,7 @@ msgstr ""
 "\n"
 "Ak zvolíte \"Nie\", tieto hub-y sa jednoducho presunú do hlavnej skupiny."
 
-#: win32\MainWindow.cpp:1855
+#: win32\MainWindow.cpp:1895
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4040,7 +4070,7 @@ msgstr "Správa nemohla byť doručená pretože je hub offline."
 msgid "The message cannot be delivered because the user is offline."
 msgstr "Správa nemohla byť doručená pretože je užívateľ offline"
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1569
 msgid "The requested link is "
 msgstr ""
 
@@ -4052,7 +4082,7 @@ msgstr ""
 msgid "The user does not support the CCPM ADC extension"
 msgstr ""
 
-#: win32\HubFrame.cpp:1176
+#: win32\HubFrame.cpp:1177
 msgid "This hub is not a favorite hub"
 msgstr "Tento hub nepatrí medzi obľúbené"
 
@@ -4060,7 +4090,7 @@ msgstr "Tento hub nepatrí medzi obľúbené"
 msgid "This is an example of a balloon popup notification!"
 msgstr "Toto je príklad notifikácie za pomoci balónového okna!"
 
-#: win32\MainWindow.cpp:1537
+#: win32\MainWindow.cpp:1564
 msgid "This message will show up in the status bar in the future."
 msgstr ""
 
@@ -4093,7 +4123,7 @@ msgstr "Čas"
 msgid "Time left"
 msgstr "Zostávajúci čas"
 
-#: win32\AppearancePage.cpp:69
+#: win32\AppearancePage.cpp:70
 msgid "Timestamp format"
 msgstr "Formát času"
 
@@ -4121,11 +4151,11 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr ""
 
-#: win32\MainWindow.cpp:1818
+#: win32\MainWindow.cpp:1858
 msgid "Toolbar"
 msgstr "Lišta nástrojov"
 
-#: win32\MainWindow.cpp:377
+#: win32\MainWindow.cpp:382
 msgid "Toolbar\tCtrl+1"
 msgstr "Lišta nástrojov\tCtrl+1"
 
@@ -4149,7 +4179,7 @@ msgstr "Prenos"
 msgid "Transfer Rate Limiting"
 msgstr "Obmedzenie prenosovej rýchlosti"
 
-#: win32\MainWindow.cpp:378
+#: win32\MainWindow.cpp:383
 msgid "Transfer view\tCtrl+2"
 msgstr "Pohľad na prenos\tCtrl+2"
 
@@ -4165,21 +4195,21 @@ msgstr "Prenesené (pomer)"
 msgid "Transfers"
 msgstr "Prenosy"
 
-#: win32\CertificatesPage.cpp:85
+#: win32\CertificatesPage.cpp:86
 msgid "Trusted certificates path"
 msgstr "Cesta k dôveryhodným certifikátom"
 
 #: win32\ACFrame.cpp:39 win32\DirectoryListingFrame.cpp:64
-#: win32\QueueFrame.cpp:62 win32\SearchFrame.cpp:52
+#: win32\QueueFrame.cpp:62 win32\SearchFrame.cpp:51
 msgid "Type"
 msgstr "Typ"
 
-#: win32\MainWindow.cpp:1214
+#: win32\MainWindow.cpp:1241
 #, boost-format
 msgid "U: %1%"
 msgstr "N: %1%"
 
-#: win32\MainWindow.cpp:1222
+#: win32\MainWindow.cpp:1249
 #, boost-format
 msgid "U: %1%/s (%2%)"
 msgstr "N: %1%/s (%2%)"
@@ -4188,11 +4218,11 @@ msgstr "N: %1%/s (%2%)"
 msgid "Un-ignore chat"
 msgstr "Zrušiť ignoráciu chat-u"
 
-#: win32\WinUtil.cpp:552
+#: win32\WinUtil.cpp:553
 msgid "Un-sets Away status."
 msgstr ""
 
-#: win32\MainWindow.cpp:1395
+#: win32\MainWindow.cpp:1422
 #, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4219,7 +4249,7 @@ msgstr "nedokončený súbor nenájdený"
 msgid "Unfinished file too small"
 msgstr "Nedokončený súbor je príliš malý"
 
-#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393 win32\UsersFrame.cpp:266
+#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393 win32\UsersFrame.cpp:268
 msgid "Unknown"
 msgstr "Neznámy"
 
@@ -4240,7 +4270,7 @@ msgstr "Aktualizovať zásuvný modul"
 msgid "Updating a plugin"
 msgstr "Aktualizácia zásuvného modulu"
 
-#: win32\MainWindow.cpp:1686
+#: win32\MainWindow.cpp:1713
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr "Aktualizácia GeoIP database %1%..."
@@ -4249,25 +4279,25 @@ msgstr "Aktualizácia GeoIP database %1%..."
 msgid "Upload Slots"
 msgstr "Sloty pre odosielanie"
 
-#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1965
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
 msgid "Upload limit"
 msgstr "Obmedzenie odosielana"
 
-#: win32\WinUtil.cpp:678
+#: win32\WinUtil.cpp:679
 msgid "Upload limit disabled"
 msgstr "Obmedzenie odosielania vypnuté"
 
-#: win32\WinUtil.cpp:678
+#: win32\WinUtil.cpp:679
 #, boost-format
 msgid "Upload limit set to %1% KiB/s"
 msgstr "Obmedzenie odosielania nastavené na %1% KiB/s"
 
-#: win32\MainWindow.cpp:1230
+#: win32\MainWindow.cpp:1257
 #, boost-format
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr "Obmedzenie odosielania: %1%/s - Klikni pre úpravu"
 
-#: win32\MainWindow.cpp:1924 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "Slotov pre nahrávanie"
 
@@ -4310,16 +4340,16 @@ msgstr "Používať rozšírené menu s ikonami a názvami"
 msgid "Use second set of bandwidth limits from"
 msgstr "Použiť druhý súbor obmedzení odosielania z"
 
-#: win32\UploadFilteringPage.cpp:114
-msgid "Use semicolon to separate multiple extensions."
+#: win32\UploadFilteringPage.cpp:116
+msgid "Use semicolons to separate multiple extensions."
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:130
-msgid "Use semicolon to separate multiple paths."
+#: win32\UploadFilteringPage.cpp:132
+msgid "Use semicolons to separate multiple paths."
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:98
-msgid "Use semicolon to separate multiple regular expressions."
+#: win32\UploadFilteringPage.cpp:100
+msgid "Use semicolons to separate multiple regular expressions."
 msgstr ""
 
 #: win32\TabsPage.cpp:73
@@ -4332,7 +4362,7 @@ msgstr ""
 "Použiť pri prehliadaní súborov systémové ikony (trochu spomaľuje "
 "prehliadanie)"
 
-#: win32\DirectoryListingFrame.cpp:916 win32\SearchFrame.cpp:51
+#: win32\DirectoryListingFrame.cpp:916 win32\SearchFrame.cpp:50
 #: win32\TransferView.cpp:50
 msgid "User"
 msgstr "Používateľ"
@@ -4353,7 +4383,7 @@ msgstr "Používateľský certifikát nie je dôveryhodný"
 msgid "User commands"
 msgstr "Užívateľské príkazy"
 
-#: win32\UsersFrame.cpp:161
+#: win32\UsersFrame.cpp:163
 msgid "User information"
 msgstr ""
 
@@ -4387,7 +4417,7 @@ msgstr "Používateľ sa odpojil"
 msgid "User went online"
 msgstr "Užívateľ zmenil stav na online"
 
-#: win32\MainWindow.cpp:460 win32\PublicHubsFrame.cpp:46
+#: win32\MainWindow.cpp:465 win32\PublicHubsFrame.cpp:46
 #: win32\QueueFrame.cpp:56 win32\StylesPage.cpp:149 win32\UsersFrame.cpp:111
 msgid "Users"
 msgstr "Používatelia"
@@ -4413,12 +4443,12 @@ msgstr "Verzia: "
 msgid "View status messages in chat"
 msgstr "Zobraziť stavové správy v chat-e"
 
-#: win32\TextFrame.cpp:98
+#: win32\TextFrame.cpp:100
 #, boost-format
 msgid "Viewing text file: %1%"
 msgstr "Zobrazovanie textového súboru: %1%"
 
-#: win32\UploadPage.cpp:45 win32\UploadPage.cpp:239 win32\UploadPage.cpp:296
+#: win32\UploadPage.cpp:45 win32\UploadPage.cpp:221 win32\UploadPage.cpp:278
 msgid "Virtual name"
 msgstr "Virtuálny názov"
 
@@ -4448,7 +4478,7 @@ msgid ""
 "Click here to proceed."
 msgstr ""
 
-#: win32\WinUtil.cpp:1565
+#: win32\WinUtil.cpp:1566
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4483,7 +4513,7 @@ msgstr ""
 msgid "Website: "
 msgstr "Web stránka: "
 
-#: win32\MainWindow.cpp:491
+#: win32\MainWindow.cpp:496
 msgid "What's This?"
 msgstr "Čo je toto?"
 
@@ -4504,7 +4534,7 @@ msgid "Write buffer size"
 msgstr "Veľkosť buffera pre zápis"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:287
-#: win32\WinUtil.cpp:1172 win32\FinishedFrameBase.h:262
+#: win32\WinUtil.cpp:1173 win32\FinishedFrameBase.h:262
 msgid "Yes"
 msgstr "Áno"
 
@@ -4520,7 +4550,7 @@ msgstr "Ešte iný tab"
 msgid "You must enter a name"
 msgstr "Musíte zadať meno"
 
-#: win32\HubFrame.cpp:1078
+#: win32\HubFrame.cpp:1079
 msgid "Your nick was already taken, please change to something else!"
 msgstr "Vaša prezývka bola už obsadená, prosím, zmeňte si ju na inú!"
 
@@ -4528,7 +4558,7 @@ msgstr "Vaša prezývka bola už obsadená, prosím, zmeňte si ju na inú!"
 msgid "[Ignored some incomplete directories]"
 msgstr "[Ignorované niektoré nekompletné priečinky]"
 
-#: win32\AppearancePage.cpp:97
+#: win32\AppearancePage.cpp:98
 msgid "and"
 msgstr "a"
 
@@ -4536,11 +4566,11 @@ msgstr "a"
 msgid "beginning"
 msgstr "začiatok"
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 msgid "city"
 msgstr "mesto"
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 msgid "country"
 msgstr "krajina"
 
@@ -4557,7 +4587,7 @@ msgstr "koniec"
 msgid "file list"
 msgstr "zoznam súborov"
 
-#: win32\AppearancePage.cpp:104
+#: win32\AppearancePage.cpp:105
 msgid "lines"
 msgstr "riadkov"
 

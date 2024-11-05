@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: win32\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2023-10-16 14:01+0200\n"
+"POT-Creation-Date: 2024-10-14 13:33+0200\n"
 "PO-Revision-Date: 2012-05-16 01:15+0000\n"
 "Last-Translator: Launchpad Translations Administrators <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,12 +16,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
-"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
-
-#: build\debug-mingw\win32\DCPlusPlus.o:2818
-msgid "<b*{6w/w/{7a)W#:"
-msgstr ""
+"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
+"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -36,7 +32,7 @@ msgstr "DC++ 환경설정"
 msgid "% transferred"
 msgstr "전송 비율"
 
-#: win32\MainWindow.cpp:1521
+#: win32\MainWindow.cpp:1548
 #, boost-format
 msgid ""
 "%1%\n"
@@ -55,18 +51,18 @@ msgstr "%1% %2%: %3%"
 msgid "%1% (%2$0.2f)"
 msgstr "%1% (%2$0.2f)"
 
-#: win32\SearchFrame.cpp:546
+#: win32\SearchFrame.cpp:545
 #, boost-format
 msgid "%1% (%2%)"
 msgstr "%1% (%2%)"
 
-#: win32\SearchFrame.cpp:1127
+#: win32\SearchFrame.cpp:1124
 #, boost-format
 msgid "%1% / %2% item"
 msgid_plural "%1% / %2% items"
 msgstr[0] "%1% / %2% 항목"
 
-#: win32\SearchFrame.cpp:1158
+#: win32\SearchFrame.cpp:1155
 #, boost-format
 msgid "%1% / %2% sources ignored: %3%"
 msgstr "%1% / %2% 소유자가 무시됨: %3%"
@@ -76,13 +72,13 @@ msgstr "%1% / %2% 소유자가 무시됨: %3%"
 msgid "%1% doesn't need any additional configuration"
 msgstr ""
 
-#: win32\SearchFrame.cpp:1133
+#: win32\SearchFrame.cpp:1130
 #, fuzzy, boost-format
 msgid "%1% dropped"
 msgstr "%1% 미표시"
 
 #: win32\PluginApiWin.cpp:70 win32\PluginApiWin.cpp:71 win32\QueueFrame.cpp:948
-#: win32\WinUtil.cpp:852 win32\FinishedFrameBase.h:460
+#: win32\WinUtil.cpp:853 win32\FinishedFrameBase.h:460
 #, boost-format
 msgid "%1% files"
 msgstr "%1% 파일"
@@ -92,7 +88,7 @@ msgstr "%1% 파일"
 msgid "%1% files/h, %2% files left"
 msgstr "%1% 파일/h, %2% 파일 남음"
 
-#: win32\MainWindow.cpp:1202
+#: win32\MainWindow.cpp:1218
 #, boost-format
 msgid "%1% free slots of %2% total upload slots - Click to adjust"
 msgstr ""
@@ -102,7 +98,7 @@ msgstr ""
 msgid "%1% hubs"
 msgstr "%1% 사용자"
 
-#: win32\SearchFrame.cpp:1125 win32\FinishedFrameBase.h:571
+#: win32\SearchFrame.cpp:1122 win32\FinishedFrameBase.h:571
 #, boost-format
 msgid "%1% item"
 msgid_plural "%1% items"
@@ -129,17 +125,17 @@ msgstr "%1% 남음"
 msgid "%1% port cannot be the same as the %2% port"
 msgstr ""
 
-#: win32\MainWindow.cpp:882
+#: win32\MainWindow.cpp:897
 #, boost-format
 msgid "%1% recent items will be saved from now on."
 msgstr "지금부터 %1%개의 최근 항목이 보관됩니다."
 
-#: win32\SearchFrame.cpp:868
+#: win32\SearchFrame.cpp:867
 #, fuzzy, boost-format
 msgid "%1% results"
 msgstr "%1% 남음"
 
-#: win32\SearchFrame.cpp:1159
+#: win32\SearchFrame.cpp:1156
 #, boost-format
 msgid "%1% sources added"
 msgstr "%1% 소유자가 추가됨"
@@ -150,24 +146,24 @@ msgid "%1% user"
 msgid_plural "%1% users"
 msgstr[0] "%1% 사용자"
 
-#: win32\HubFrame.cpp:1287 win32\TransferView.cpp:354 win32\UsersFrame.cpp:506
+#: win32\HubFrame.cpp:1296 win32\TransferView.cpp:354 win32\UsersFrame.cpp:508
 #: win32\FinishedFrameBase.h:489
 #, fuzzy, boost-format
 msgid "%1% users"
 msgstr "%1% 사용자"
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 #, fuzzy, boost-format
 msgid "%1%-level %2%"
 msgstr "D: %1%/s (%2%)"
 
-#: win32\MainWindow.cpp:1201 win32\UserInfoBase.cpp:139
+#: win32\MainWindow.cpp:1217 win32\UserInfoBase.cpp:140
 #, fuzzy, boost-format
 msgid "%1%/%2%"
 msgstr "%1%/s"
 
-#: win32\MainWindow.cpp:927 win32\MainWindow.cpp:1217 win32\MainWindow.cpp:1221
-#: win32\MainWindow.cpp:1225 win32\MainWindow.cpp:1229
+#: win32\MainWindow.cpp:942 win32\MainWindow.cpp:1244 win32\MainWindow.cpp:1248
+#: win32\MainWindow.cpp:1252 win32\MainWindow.cpp:1256
 #: win32\TransferView.cpp:226 win32\TransferView.cpp:366
 #: win32\TransferView.cpp:451 win32\UsersFrame.cpp:75
 #: win32\FinishedFrameBase.h:573
@@ -180,8 +176,8 @@ msgstr "%1%/s"
 msgid "%1%/s, %2% left"
 msgstr "%1%/s, %2% 남음"
 
-#: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:115
-#: win32\UserInfoBase.cpp:140 win32\WinUtil.cpp:1710
+#: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
 #, fuzzy, boost-format
 msgid "%1%: %2%"
 msgstr "D: %1%/s (%2%)"
@@ -196,13 +192,13 @@ msgstr "추가"
 msgid "&Add folder"
 msgstr "폴더 추가"
 
-#: win32\WinUtil.cpp:1642 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "파일-목록 탐색하기"
 
 #: win32\DirectoryListingFrame.cpp:931 win32\LogPage.cpp:79
-#: win32\NotificationsPage.cpp:111 win32\SearchFrame.cpp:907
-#: win32\SearchFrame.cpp:935
+#: win32\NotificationsPage.cpp:111 win32\SearchFrame.cpp:906
+#: win32\SearchFrame.cpp:934
 msgid "&Browse..."
 msgstr "찾기..."
 
@@ -219,7 +215,7 @@ msgstr "닫기"
 msgid "&Configure"
 msgstr "설정..."
 
-#: win32\MainWindow.cpp:836
+#: win32\MainWindow.cpp:851
 msgid "&Configure..."
 msgstr "설정..."
 
@@ -236,7 +232,7 @@ msgstr "복사하기"
 msgid "&Copy\tCtrl+C"
 msgstr "복사하기\tCtrl+C"
 
-#: win32\MainWindow.cpp:1820
+#: win32\MainWindow.cpp:1860
 msgid "&Customize\tDouble-click"
 msgstr "사용자 지정...\t더블-클릭"
 
@@ -248,20 +244,20 @@ msgstr "기본값"
 msgid "&Delete\tDel"
 msgstr "지우기\tDel"
 
-#: win32\UsersFrame.cpp:509
+#: win32\UsersFrame.cpp:511
 msgid "&Description"
 msgstr "설명"
 
-#: win32\HubFrame.cpp:1313 win32\TransferView.cpp:563
+#: win32\HubFrame.cpp:1322 win32\TransferView.cpp:563
 msgid "&Disconnect"
 msgstr "연결 끊기"
 
 #: win32\DirectoryListingFrame.cpp:851 win32\DirectoryListingFrame.cpp:878
-#: win32\DirectoryListingFrame.cpp:891 win32\SearchFrame.cpp:871
+#: win32\DirectoryListingFrame.cpp:891 win32\SearchFrame.cpp:870
 msgid "&Download"
 msgstr "다운로드하기"
 
-#: win32\MainWindow.cpp:352
+#: win32\MainWindow.cpp:357
 msgid "&Download Queue\tCtrl+D"
 msgstr "다운로드-큐\tCtrl+D"
 
@@ -269,12 +265,12 @@ msgstr "다운로드-큐\tCtrl+D"
 msgid "&Edit"
 msgstr "편집"
 
-#: win32\MainWindow.cpp:347
+#: win32\MainWindow.cpp:352
 #, fuzzy
 msgid "&Favorite Hubs\tCtrl+H"
 msgstr "즐겨찾기-허브\tCtrl+F"
 
-#: win32\MainWindow.cpp:310
+#: win32\MainWindow.cpp:315
 msgid "&File"
 msgstr "파일(&File)"
 
@@ -287,7 +283,7 @@ msgstr "찾기...\tF3"
 msgid "&Force attempt"
 msgstr "강제로 전송을 시도하기"
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1639 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "파일-목록 받기"
 
@@ -295,15 +291,15 @@ msgstr "파일-목록 받기"
 msgid "&Go to directory"
 msgstr "파일-목록 받기 (디렉터리 위치로 이동)"
 
-#: win32\MainWindow.cpp:405
+#: win32\MainWindow.cpp:410
 msgid "&Help"
 msgstr "도움말(&Help)"
 
-#: win32\MainWindow.cpp:1836
+#: win32\MainWindow.cpp:1876
 msgid "&Hide\tCtrl+1"
 msgstr "숨기기\tCtrl+1"
 
-#: win32\WinUtil.cpp:1645 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr "파일-목록에서 내 다운로드-큐의 파일을 찾아 소유자로 등록하기"
 
@@ -326,11 +322,11 @@ msgstr "이동하기/이름 변경하기..."
 msgid "&New..."
 msgstr "새로 등록..."
 
-#: win32\MainWindow.cpp:363
+#: win32\MainWindow.cpp:368
 msgid "&Notepad\tCtrl+N"
 msgstr "메모장\tCtrl+N"
 
-#: win32\RichTextBox.cpp:103 win32\SystemFrame.cpp:125
+#: win32\RichTextBox.cpp:103 win32\SystemFrame.cpp:131
 #: win32\FinishedFrameBase.h:463
 msgid "&Open"
 msgstr "열기"
@@ -344,15 +340,15 @@ msgstr "붙여넣기\tCtrl+V"
 msgid "&Properties"
 msgstr "등록정보..."
 
-#: win32\MainWindow.cpp:345
+#: win32\MainWindow.cpp:350
 msgid "&Public Hubs\tCtrl+P"
 msgstr "공개 허브\tCtrl+P"
 
-#: win32\MainWindow.cpp:312
+#: win32\MainWindow.cpp:317
 msgid "&Quick connect...\tCtrl+Q"
 msgstr "허브에 바로 접속하기...\tCtrl+Q"
 
-#: win32\HubFrame.cpp:1308 win32\MainWindow.cpp:316
+#: win32\HubFrame.cpp:1317 win32\MainWindow.cpp:321
 msgid "&Reconnect\tCtrl+R"
 msgstr "허브에 재접속하기\tCtrl+R"
 
@@ -364,9 +360,9 @@ msgstr "새로 받기"
 #: win32\FavHubGroupsDlg.cpp:107 win32\FavHubsFrame.cpp:139
 #: win32\FavHubsFrame.cpp:370 win32\FavoriteDirsPage.cpp:77
 #: win32\PluginPage.cpp:119 win32\PluginPage.cpp:262 win32\QueueFrame.cpp:940
-#: win32\QueueFrame.cpp:954 win32\QueueFrame.cpp:968 win32\SearchFrame.cpp:887
+#: win32\QueueFrame.cpp:954 win32\QueueFrame.cpp:968 win32\SearchFrame.cpp:886
 #: win32\SearchTypesPage.cpp:93 win32\StringListDlg.cpp:159 win32\UCPage.cpp:75
-#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:510
+#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:512
 #: win32\FinishedFrameBase.h:466 win32\FinishedFrameBase.h:491
 msgid "&Remove"
 msgstr "삭제하기"
@@ -376,16 +372,16 @@ msgstr "삭제하기"
 msgid "&Remove file from queue"
 msgstr "다운로드-큐의 모든 파일 소유자 목록에서 사용자를 삭제하기"
 
-#: win32\MainWindow.cpp:359
+#: win32\MainWindow.cpp:364
 msgid "&Search\tCtrl+S"
 msgstr "검색\tCtrl+S"
 
-#: win32\HubFrame.cpp:1312
+#: win32\HubFrame.cpp:1321
 #, fuzzy
 msgid "&Search hub"
 msgstr "검색 창"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1648 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "1:1 메시지 보내기..."
 
@@ -405,21 +401,21 @@ msgstr "되돌리기\tCtrl+Z"
 msgid "&Update"
 msgstr "수정하기"
 
-#: win32\MainWindow.cpp:349
+#: win32\MainWindow.cpp:354
 #, fuzzy
 msgid "&Users\tCtrl+U"
 msgstr "즐겨찾기-사용자\tCtrl+U"
 
-#: win32\MainWindow.cpp:343
+#: win32\MainWindow.cpp:348
 msgid "&View"
 msgstr "보기(&View)"
 
-#: win32\DirectoryListingFrame.cpp:855 win32\SearchFrame.cpp:875
+#: win32\DirectoryListingFrame.cpp:855 win32\SearchFrame.cpp:874
 #: win32\FinishedFrameBase.h:462
 msgid "&View as text"
 msgstr "텍스트로 보기"
 
-#: win32\MainWindow.cpp:383
+#: win32\MainWindow.cpp:388
 msgid "&Window"
 msgstr "창(&Window)"
 
@@ -428,11 +424,11 @@ msgstr "창(&Window)"
 msgid "(%1%)"
 msgstr ""
 
-#: win32\MainWindow.cpp:843
+#: win32\MainWindow.cpp:858
 msgid "(No recent item found)"
 msgstr "(최근 항목이 발견되지 않음)"
 
-#: win32\PrivateFrame.cpp:495
+#: win32\PrivateFrame.cpp:500
 #, fuzzy
 msgid "(User offline)"
 msgstr "사용자가 오프라인"
@@ -463,7 +459,7 @@ msgstr "-:--:-- 남음"
 msgid "<Information unavailable>"
 msgstr "파일이 유효하지 않음"
 
-#: win32\WinUtil.cpp:1543
+#: win32\WinUtil.cpp:1544
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -471,7 +467,7 @@ msgstr ""
 "MAGNET 링크를 DC++가 처리했지만, Direct Connect 네트워크상에서 사용 가능한 유"
 "효한 Hash(파일 ID)를 포함하고있지 않음 (아무 작업도 수행하지 않음)"
 
-#: win32\PrivateFrame.cpp:559
+#: win32\PrivateFrame.cpp:564
 msgid "A direct encrypted channel has been established"
 msgstr ""
 
@@ -484,7 +480,7 @@ msgid ""
 "A secure ADC hub is required; this feature is not supported on NMDC hubs"
 msgstr ""
 
-#: win32\UploadPage.cpp:301
+#: win32\UploadPage.cpp:283
 #, boost-format
 msgid ""
 "A virtual directory named %1% already exists, do you wish to merge the "
@@ -493,11 +489,11 @@ msgstr ""
 "공유 디렉터리 이름 \"%1%\"이 이미 존재합니다, 기존 공유 디렉터리에 추가할 폴"
 "더의 내용을 합병하겠습니까?"
 
-#: win32\UsersFrame.cpp:329
+#: win32\UsersFrame.cpp:331
 msgid "ADC"
 msgstr ""
 
-#: win32\MainWindow.cpp:360 win32\MainWindow.cpp:470
+#: win32\MainWindow.cpp:365 win32\MainWindow.cpp:475
 msgid "ADL Search"
 msgstr "ADL 검색"
 
@@ -505,15 +501,15 @@ msgstr "ADL 검색"
 msgid "ADLSearch Properties"
 msgstr "ADL 검색 등록정보"
 
-#: win32\AboutDlg.cpp:173 win32\MainWindow.cpp:411
+#: win32\AboutDlg.cpp:173 win32\MainWindow.cpp:416
 msgid "About DC++"
 msgstr "DC++ 정보"
 
-#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:370
+#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:375
 msgid "About:config"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:75
+#: win32\UploadFilteringPage.cpp:77
 msgid "Above (minimum size)"
 msgstr ""
 
@@ -535,12 +531,12 @@ msgstr ""
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr "방화벽-Active모드: UPnP 포트 매핑 (DC++가 공유기를 자동 설정)"
 
-#: win32\MainWindow.cpp:724
+#: win32\MainWindow.cpp:739
 #, fuzzy
 msgid "Add"
 msgstr "추가"
 
-#: win32\HubFrame.cpp:1305 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1651
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr "즐겨찾기에 추가하기"
@@ -620,7 +616,7 @@ msgstr ""
 msgid "Advanced"
 msgstr "고급"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1606
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
 msgid "All"
 msgstr "모두"
 
@@ -629,12 +625,12 @@ msgstr "모두"
 msgid "All %1% users offline"
 msgstr "%1%명의 사용자가 모두 오프라인"
 
-#: win32\WinUtil.cpp:1704
+#: win32\WinUtil.cpp:1705
 #, fuzzy
 msgid "All columns"
 msgstr "모든 파일"
 
-#: win32\WinUtil.cpp:855 win32\WinUtil.cpp:862
+#: win32\WinUtil.cpp:856 win32\WinUtil.cpp:863
 msgid "All files"
 msgstr "모든 파일"
 
@@ -671,7 +667,7 @@ msgstr "\"%1%\"라는 이름을 갖은 또 다른 그룹이 이미 존재함"
 msgid "Any"
 msgstr "모든 종류"
 
-#: win32\WinUtil.cpp:1567
+#: win32\WinUtil.cpp:1568
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr ""
 
@@ -688,11 +684,11 @@ msgstr ""
 msgid "Application version"
 msgstr "프로그램을 종료할 때 확인함"
 
-#: win32\SearchFrame.cpp:192
+#: win32\SearchFrame.cpp:191
 msgid "At least"
 msgstr "최소"
 
-#: win32\SearchFrame.cpp:193
+#: win32\SearchFrame.cpp:192
 msgid "At most"
 msgstr "최대"
 
@@ -791,7 +787,7 @@ msgstr ""
 "로운 대체 소유자가 없을 때에도 자동-검색을 계속 시도하여 수동 검색이 방해받"
 "을 수가 있음)"
 
-#: win32\HubFrame.cpp:1136
+#: win32\HubFrame.cpp:1137
 #, boost-format
 msgid "Average: %1%"
 msgstr "평균: %1%"
@@ -808,18 +804,18 @@ msgstr ""
 msgid "Away mode"
 msgstr ""
 
-#: win32\WinUtil.cpp:638 win32\WinUtil.cpp:647
+#: win32\WinUtil.cpp:639 win32\WinUtil.cpp:648
 msgid "Away mode off"
 msgstr "자리비움 모드 꺼짐"
 
-#: win32\WinUtil.cpp:643
+#: win32\WinUtil.cpp:644
 #, boost-format
 msgid "Away mode on: %1%"
 msgstr "자리비움 모드 켜짐: %1%"
 
 #: win32\ADLSProperties.cpp:99 win32\ExpertsPage.cpp:53
-#: win32\ExpertsPage.cpp:54 win32\ExpertsPage.cpp:56 win32\SearchFrame.cpp:203
-#: win32\UploadFilteringPage.cpp:75 win32\UploadFilteringPage.cpp:80
+#: win32\ExpertsPage.cpp:54 win32\ExpertsPage.cpp:56 win32\SearchFrame.cpp:202
+#: win32\UploadFilteringPage.cpp:77 win32\UploadFilteringPage.cpp:82
 msgid "B"
 msgstr "B"
 
@@ -853,7 +849,7 @@ msgstr "대역폭 제한"
 msgid "Beep"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:80
+#: win32\UploadFilteringPage.cpp:82
 msgid "Below (maximum size)"
 msgstr ""
 
@@ -862,11 +858,11 @@ msgstr ""
 msgid "Bind Address"
 msgstr "바인딩할 네트워크 주소"
 
-#: win32\MainWindow.cpp:424
+#: win32\MainWindow.cpp:429
 msgid "Blog"
 msgstr ""
 
-#: win32\UserInfoBase.cpp:121 win32\UsersFrame.cpp:327 win32\UsersFrame.cpp:328
+#: win32\UserInfoBase.cpp:122 win32\UsersFrame.cpp:329 win32\UsersFrame.cpp:330
 msgid "Bot"
 msgstr ""
 
@@ -886,7 +882,7 @@ msgstr ""
 msgid "Button style"
 msgstr ""
 
-#: win32\HubFrame.cpp:66 win32\SearchFrame.cpp:61 win32\UserInfoBase.cpp:143
+#: win32\HubFrame.cpp:66 win32\SearchFrame.cpp:60 win32\UserInfoBase.cpp:144
 #: win32\UserMatchDlg.cpp:222 win32\UserMatchPage.cpp:215
 #: win32\UsersFrame.cpp:61 win32\UsersFrame.cpp:100
 msgid "CID"
@@ -904,7 +900,7 @@ msgstr "32-bit CRC 코드 불일치 (SFV-검사)"
 msgid "Cached hub list is corrupted or unsupported"
 msgstr "보관된 허브 목록이 손상되었거나 지원되지 않음"
 
-#: win32\WinUtil.cpp:1127
+#: win32\WinUtil.cpp:1128
 msgid "Cancel"
 msgstr "취소"
 
@@ -921,16 +917,22 @@ msgstr ""
 msgid "Cannot start the direct encrypted channel: %1%"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:123
+#: win32\CertificatesPage.cpp:124
 msgid "Certificate generation"
 msgstr ""
 
-#: win32\MainWindow.cpp:410
+#: win32\MainWindow.cpp:415
 msgid "Change Log"
 msgstr "업데이트 기록 (버전 히스토리)"
 
-#: win32\TextFrame.cpp:90
+#: win32\TextFrame.cpp:92
 msgid "Change the text viewer font"
+msgstr ""
+
+#: win32\UploadFilteringPage.cpp:140
+msgid ""
+"Changes to your shared files will be applied when you close the Settings "
+"dialog."
 msgstr ""
 
 #: win32\CommandDlg.cpp:90 win32\StylesPage.cpp:148
@@ -959,7 +961,7 @@ msgstr ""
 "검색 창에서 버튼을 눌러 검색을 시작하면 키워드 입력 박스를 비움 (비워지더라"
 "도 최근 검색 히스토리 중 10개까지 드랍-다운 메뉴에서 고를 수 있음)"
 
-#: win32\WinUtil.cpp:549
+#: win32\WinUtil.cpp:550
 msgid ""
 "Clears the current window of all text. Optionally, you can specify how many "
 "of the latest (most recent) lines should be kept."
@@ -987,40 +989,40 @@ msgstr "유형"
 msgid "Close"
 msgstr "닫기"
 
-#: win32\MainWindow.cpp:394
+#: win32\MainWindow.cpp:399
 msgid "Close all PM windows"
 msgstr "모든 1:1 창 닫기"
 
-#: win32\MainWindow.cpp:398
+#: win32\MainWindow.cpp:403
 msgid "Close all file list windows"
 msgstr "모든 파일-목록 창 닫기"
 
-#: win32\MainWindow.cpp:388
+#: win32\MainWindow.cpp:393
 #, fuzzy
 msgid "Close all hubs"
 msgstr "모든 1:1 창 닫기"
 
-#: win32\MainWindow.cpp:390 win32\MainWindow.cpp:1786
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
 msgid "Close all hubs of a favorite group"
 msgstr "특정 즐겨찾기-허브 그룹내 모든 허브 창 닫기"
 
-#: win32\MainWindow.cpp:395
+#: win32\MainWindow.cpp:400
 msgid "Close all offline PM windows"
 msgstr "모든 오프라인된 1:1 창 닫기"
 
-#: win32\MainWindow.cpp:401
+#: win32\MainWindow.cpp:406
 msgid "Close all search windows"
 msgstr "모든 검색 창 닫기"
 
-#: win32\MainWindow.cpp:389
+#: win32\MainWindow.cpp:394
 msgid "Close disconnected hubs"
 msgstr "접속이 끊어진 모든 허브 창 닫기"
 
-#: win32\MainWindow.cpp:391 win32\MainWindow.cpp:1786
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
 msgid "Close hubs not in a favorite group"
 msgstr "특정 즐겨찾기-허브 그룹을 제외한 모든 허브 창 닫기"
 
-#: win32\WinUtil.cpp:563
+#: win32\WinUtil.cpp:564
 #, fuzzy
 msgid "Closes the current window."
 msgstr "모든 1:1 창 닫기"
@@ -1033,7 +1035,7 @@ msgstr "명령어"
 msgid "Command Type"
 msgstr "명령어 유형"
 
-#: win32\PrivateFrame.cpp:490
+#: win32\PrivateFrame.cpp:495
 msgid "Communication channel"
 msgstr ""
 
@@ -1041,7 +1043,7 @@ msgstr ""
 msgid "Compiler"
 msgstr ""
 
-#: win32\MainWindow.cpp:725 win32\MainWindow.cpp:743
+#: win32\MainWindow.cpp:740 win32\MainWindow.cpp:758
 #, fuzzy
 msgid "Configure"
 msgstr "설정..."
@@ -1090,15 +1092,15 @@ msgstr "허브 창을 닫을 때 확인함"
 msgid "Confirm item removal in download queue"
 msgstr "다운로드-큐에 등록된 항목을 삭제할 때 확인함"
 
-#: win32\MainWindow.cpp:313
+#: win32\MainWindow.cpp:318
 msgid "Connect to a favorite hub &group...\tCtrl+G"
 msgstr "특정 즐겨찾기-허브 그룹 단위로 접속하기...\tCtrl+G"
 
-#: win32\MainWindow.cpp:981
+#: win32\MainWindow.cpp:997
 msgid "Connect to a favorite hub group"
 msgstr "특정 즐겨찾기-허브 그룹 단위로 접속하기"
 
-#: win32\MainWindow.cpp:815
+#: win32\MainWindow.cpp:830
 msgid "Connect to all hubs in this group"
 msgstr "이 그룹에 있는 모든 허브에 접속하기"
 
@@ -1106,7 +1108,7 @@ msgstr "이 그룹에 있는 모든 허브에 접속하기"
 msgid "Connect to hub"
 msgstr "허브에 접속하기"
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1772
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
 msgid "Connected"
 msgstr "접속되었음"
 
@@ -1114,12 +1116,12 @@ msgstr "접속되었음"
 msgid "Connecting"
 msgstr "연결..."
 
-#: win32\HubFrame.cpp:952
+#: win32\HubFrame.cpp:953
 #, boost-format
 msgid "Connecting to %1%..."
 msgstr "접속 시도 ▶▶▶ %1%"
 
-#: win32\HubFrame.cpp:62 win32\SearchFrame.cpp:56 win32\UserInfoBase.cpp:130
+#: win32\HubFrame.cpp:62 win32\SearchFrame.cpp:55 win32\UserInfoBase.cpp:131
 #: win32\UsersFrame.cpp:102
 msgid "Connection"
 msgstr "연결"
@@ -1133,11 +1135,11 @@ msgstr "연결"
 msgid "Context"
 msgstr "사용 환경 (명령어가 나올 컨텍스트-메뉴 위치)"
 
-#: win32\MainWindow.cpp:423
+#: win32\MainWindow.cpp:428
 msgid "Contribute"
 msgstr ""
 
-#: win32\WinUtil.cpp:1686
+#: win32\WinUtil.cpp:1687
 #, fuzzy
 msgid "Copy"
 msgstr "복사하기"
@@ -1151,16 +1153,16 @@ msgstr ""
 msgid "Copy &Value"
 msgstr "값"
 
-#: win32\HubFrame.cpp:1309
+#: win32\HubFrame.cpp:1318
 msgid "Copy &address to clipboard"
 msgstr "클립보드에 허브 주소 복사하기"
 
-#: win32\HubFrame.cpp:1311
+#: win32\HubFrame.cpp:1320
 #, fuzzy
 msgid "Copy address with &keyprint to clipboard"
 msgstr "클립보드에 허브 주소 복사하기"
 
-#: win32\WinUtil.cpp:805
+#: win32\WinUtil.cpp:806
 msgid "Copy magnet link to clipboard"
 msgstr "클립보드에 MAGNET 링크 복사하기"
 
@@ -1170,11 +1172,11 @@ msgid "Copy user information"
 msgstr "개인 정보"
 
 #: win32\HubFrame.cpp:64 win32\PublicHubsFrame.cpp:48 win32\TransferView.cpp:58
-#: win32\UserInfoBase.cpp:132
+#: win32\UserInfoBase.cpp:133
 msgid "Country"
 msgstr "국가"
 
-#: win32\AppearancePage.cpp:74
+#: win32\AppearancePage.cpp:75
 #, fuzzy
 msgid "Country format"
 msgstr "국가"
@@ -1217,21 +1219,21 @@ msgstr ""
 msgid "Custom text color"
 msgstr ""
 
-#: win32\MainWindow.cpp:936
+#: win32\MainWindow.cpp:951
 msgid "Custom..."
 msgstr ""
 
-#: win32\MainWindow.cpp:1210
+#: win32\MainWindow.cpp:1237
 #, boost-format
 msgid "D: %1%"
 msgstr "D: %1%"
 
-#: win32\MainWindow.cpp:1218
+#: win32\MainWindow.cpp:1245
 #, boost-format
 msgid "D: %1%/s (%2%)"
 msgstr "D: %1%/s (%2%)"
 
-#: win32\MainWindow.cpp:1983
+#: win32\MainWindow.cpp:2023
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
@@ -1240,11 +1242,11 @@ msgstr ""
 "D: %1%/s (%2%)\r\n"
 "U: %3%/s (%4%)"
 
-#: win32\MainWindow.cpp:425
+#: win32\MainWindow.cpp:430
 msgid "DC Network Foundation community"
 msgstr ""
 
-#: win32\MainWindow.cpp:762
+#: win32\MainWindow.cpp:777
 #, fuzzy, boost-format
 msgid "DC++ - %1%"
 msgstr "D: %1%"
@@ -1262,9 +1264,9 @@ msgstr ""
 msgid "Decrease priority"
 msgstr "다운로드 우선순위 지정하기"
 
-#: win32\AppearancePage.cpp:141 win32\AppearancePage.cpp:174
+#: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
 #: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
-#: win32\WinUtil.cpp:1171 win32\ACFrame.h:140
+#: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr "기본값"
 
@@ -1285,8 +1287,8 @@ msgstr "기본값"
 #: win32\FavHubGroupsDlg.cpp:140 win32\FavHubProperties.cpp:95
 #: win32\FavHubProperties.cpp:131 win32\FavHubsFrame.cpp:50
 #: win32\GeneralPage.cpp:59 win32\HubFrame.cpp:60 win32\HubFrame.cpp:440
-#: win32\PublicHubsFrame.cpp:45 win32\UserInfoBase.cpp:128
-#: win32\UsersFrame.cpp:60 win32\UsersFrame.cpp:82 win32\UsersFrame.cpp:472
+#: win32\PublicHubsFrame.cpp:45 win32\UserInfoBase.cpp:129
+#: win32\UsersFrame.cpp:60 win32\UsersFrame.cpp:82 win32\UsersFrame.cpp:474
 msgid "Description"
 msgstr "설명"
 
@@ -1326,7 +1328,7 @@ msgid "Directories"
 msgstr "다운로드 디렉터리"
 
 #: win32\ADLSProperties.cpp:76 win32\DirectoryListingFrame.cpp:1572
-#: win32\FavoriteDirsPage.cpp:40 win32\LogPage.cpp:74 win32\SearchFrame.cpp:510
+#: win32\FavoriteDirsPage.cpp:40 win32\LogPage.cpp:74 win32\SearchFrame.cpp:509
 #: win32\UploadPage.cpp:46
 msgid "Directory"
 msgstr "디렉터리"
@@ -1335,7 +1337,7 @@ msgstr "디렉터리"
 msgid "Directory or directory name already exists"
 msgstr "같은 디렉터리나 디렉터리 대표 이름이 이미 존재함"
 
-#: win32\MainWindow.cpp:740 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
+#: win32\MainWindow.cpp:755 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
 #, fuzzy
 msgid "Disable"
 msgstr "활성화"
@@ -1345,16 +1347,16 @@ msgstr "활성화"
 msgid "Disable connectivity"
 msgstr "연결"
 
-#: win32\MainWindow.cpp:927
+#: win32\MainWindow.cpp:942
 #, fuzzy
 msgid "Disabled"
 msgstr "활성화"
 
-#: win32\PrivateFrame.cpp:514
+#: win32\PrivateFrame.cpp:519
 msgid "Disconnect the direct encrypted channel"
 msgstr ""
 
-#: win32\WinUtil.cpp:1777
+#: win32\WinUtil.cpp:1805
 #, fuzzy
 msgid "Disconnected"
 msgstr "연결 끊기"
@@ -1363,7 +1365,7 @@ msgstr "연결 끊기"
 msgid "Disconnecting the direct encrypted channel..."
 msgstr ""
 
-#: win32\MainWindow.cpp:419
+#: win32\MainWindow.cpp:424
 #, fuzzy
 msgid "Discussion forum"
 msgstr "DC++ 토론 포럼"
@@ -1376,7 +1378,7 @@ msgstr ""
 msgid "Display the balloon only when DC++ is in the background"
 msgstr ""
 
-#: win32\WinUtil.cpp:558
+#: win32\WinUtil.cpp:559
 msgid ""
 "Displays available commands. (The ones listed on this page.) Optionally, you "
 "can specify \"brief\" to have a brief listing."
@@ -1407,7 +1409,7 @@ msgstr "검색 유형을 정말로 삭제하겠습니까?"
 msgid "Do you really want to delete this search type?"
 msgstr "검색 유형을 정말로 삭제하겠습니까?"
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1570
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 
@@ -1446,7 +1448,7 @@ msgstr ""
 msgid "Don't send the away message to bots"
 msgstr "허브 Bot에게는 자리비움 메시지를 보내지 않음"
 
-#: win32\MainWindow.cpp:422
+#: win32\MainWindow.cpp:427
 msgid "Donate (paypal)"
 msgstr "후원금 기부 (paypal)"
 
@@ -1466,7 +1468,7 @@ msgstr "다운로드하기 - 위치 지정"
 msgid "Download Matches"
 msgstr "자동 다운로드"
 
-#: win32\MainWindow.cpp:462 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
+#: win32\MainWindow.cpp:467 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
 msgid "Download Queue"
 msgstr "다운로드-큐"
 
@@ -1479,7 +1481,7 @@ msgstr ""
 msgid "Download failed: %1%"
 msgstr "다운로드 실패: %1%"
 
-#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:92
+#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:93
 #, fuzzy
 msgid "Download finished"
 msgstr "받은 크기"
@@ -1488,26 +1490,26 @@ msgstr "받은 크기"
 msgid "Download full list"
 msgstr ""
 
-#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1964
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
 #, fuzzy
 msgid "Download limit"
 msgstr "다운로드 속도 제한이 중단됨"
 
-#: win32\WinUtil.cpp:686
+#: win32\WinUtil.cpp:687
 msgid "Download limit disabled"
 msgstr "다운로드 속도 제한이 중단됨"
 
-#: win32\WinUtil.cpp:686
+#: win32\WinUtil.cpp:687
 #, fuzzy, boost-format
 msgid "Download limit set to %1% KiB/s"
 msgstr "다운로드 속도가 %d KiB/s로 제한됨"
 
-#: win32\MainWindow.cpp:1226
+#: win32\MainWindow.cpp:1253
 #, fuzzy, boost-format
 msgid "Download limit: %1%/s - Click to adjust"
 msgstr "다운로드 속도가 %d KiB/s로 제한됨"
 
-#: win32\WinUtil.cpp:623
+#: win32\WinUtil.cpp:624
 msgid "Download slots set"
 msgstr "다운로드 슬롯 설정"
 
@@ -1516,15 +1518,15 @@ msgstr "다운로드 슬롯 설정"
 msgid "Download speed"
 msgstr "받은 크기"
 
-#: win32\SearchFrame.cpp:897
+#: win32\SearchFrame.cpp:896
 msgid "Download to..."
 msgstr "다운로드하기 - 위치 지정"
 
-#: win32\SearchFrame.cpp:873
+#: win32\SearchFrame.cpp:872
 msgid "Download whole directory"
 msgstr "다운로드하기 (디렉터리 통째)"
 
-#: win32\SearchFrame.cpp:925
+#: win32\SearchFrame.cpp:924
 msgid "Download whole directory to..."
 msgstr "다운로드하기 (디렉터리 통째) - 위치 지정"
 
@@ -1569,7 +1571,7 @@ msgstr "허브 목록 다운로드... (%1%)"
 msgid "Downloading..."
 msgstr "다운로드..."
 
-#: win32\MainWindow.cpp:416 win32\SettingsDialog.cpp:166
+#: win32\MainWindow.cpp:421 win32\SettingsDialog.cpp:166
 #: win32\StylesPage.cpp:164
 msgid "Downloads"
 msgstr "다운로드"
@@ -1582,7 +1584,7 @@ msgstr "다운로드가 진행되고 있습니다, 연결을 끊으세요"
 msgid "Drop sources below"
 msgstr "자동-버림 속도(↓)"
 
-#: win32\MainWindow.cpp:339
+#: win32\MainWindow.cpp:344
 msgid "E&xit\tAlt+F4"
 msgstr "프로그램 종료하기\tAlt+F4"
 
@@ -1590,7 +1592,7 @@ msgstr "프로그램 종료하기\tAlt+F4"
 msgid "E-Mail"
 msgstr "E-Mail"
 
-#: win32\UserInfoBase.cpp:133
+#: win32\UserInfoBase.cpp:134
 #, fuzzy
 msgid "E-mail"
 msgstr "E-Mail"
@@ -1613,7 +1615,7 @@ msgstr "E-Mail"
 msgid "Empty hub address specified"
 msgstr ""
 
-#: win32\MainWindow.cpp:739 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
+#: win32\MainWindow.cpp:754 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
 #, fuzzy
 msgid "Enable"
 msgstr "활성화"
@@ -1639,6 +1641,10 @@ msgstr ""
 msgid "Enable away mode when the Windows session is locked"
 msgstr ""
 
+#: win32\CertificatesPage.cpp:41
+msgid "Enable encrypted active search results in ADCS hubs"
+msgstr ""
+
 #: win32\AdvancedPage.cpp:42
 msgid "Enable safe and compressed transfers"
 msgstr ""
@@ -1651,6 +1657,10 @@ msgstr ""
 #: win32\AdvancedPage.cpp:51
 msgid "Enable segmented downloads"
 msgstr "분할-다운로드 방식을 사용함"
+
+#: win32\AppearancePage.cpp:49
+msgid "Enable window previews in the taskbar (requires restart)"
+msgstr ""
 
 #: win32\ADLSProperties.cpp:113
 msgid "Enabled"
@@ -1674,7 +1684,7 @@ msgstr " 암호화된 전송 포트 (%1% TCP)"
 msgid "Enter a new value"
 msgstr ""
 
-#: win32\SearchFrame.cpp:161
+#: win32\SearchFrame.cpp:160
 #, fuzzy
 msgid "Enter search here"
 msgstr "검색 키워드 입력하기..."
@@ -1683,11 +1693,11 @@ msgstr "검색 키워드 입력하기..."
 msgid "Enter your external address here"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:125
+#: win32\CertificatesPage.cpp:126
 msgid "Error generating certificate"
 msgstr "인증서 생성 오류"
 
-#: win32\NotepadFrame.cpp:51
+#: win32\NotepadFrame.cpp:52
 #, boost-format
 msgid "Error loading the notepad file: %1%"
 msgstr "메모장 파일 열기 오류: %1%"
@@ -1696,21 +1706,21 @@ msgstr "메모장 파일 열기 오류: %1%"
 msgid "Error processing version information"
 msgstr "버전 정보 처리 오류"
 
-#: win32\WinUtil.cpp:1450
+#: win32\WinUtil.cpp:1451
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1460
+#: win32\WinUtil.cpp:1461
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1392
+#: win32\WinUtil.cpp:1393
 #, fuzzy, boost-format
 msgid "Error registering the %1% handler"
 msgstr "\"%1%://\" 링크 처리자 등록 오류"
 
-#: win32\WinUtil.cpp:1495
+#: win32\WinUtil.cpp:1496
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1737,12 +1747,12 @@ msgid ""
 "DC++ is licenced under GPL."
 msgstr ""
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Exact match"
 msgstr ""
 
 #: win32\DirectoryListingFrame.cpp:66 win32\QueueFrame.cpp:58
-#: win32\SearchFrame.cpp:58
+#: win32\SearchFrame.cpp:57
 msgid "Exact size"
 msgstr "정확한 크기"
 
@@ -1750,7 +1760,7 @@ msgstr "정확한 크기"
 msgid "Example hub tab"
 msgstr ""
 
-#: win32\MainWindow.cpp:1967
+#: win32\MainWindow.cpp:2007
 msgid "Exit"
 msgstr "종료"
 
@@ -1789,7 +1799,7 @@ msgstr "WAN(외부) IP 주소"
 msgid "External / WAN IP address"
 msgstr "WAN(외부) IP 주소"
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1571
 msgid "External protocol request"
 msgstr ""
 
@@ -1803,7 +1813,7 @@ msgid ""
 "Settings > Experts only"
 msgstr ""
 
-#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:202
+#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:204
 #, fuzzy
 msgid "Favorite"
 msgstr "즐겨찾기"
@@ -1812,7 +1822,7 @@ msgstr "즐겨찾기"
 msgid "Favorite Hub Properties"
 msgstr "즐겨찾기-허브 등록정보"
 
-#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:457
+#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:462
 msgid "Favorite Hubs"
 msgstr "즐겨찾기-허브"
 
@@ -1820,7 +1830,7 @@ msgstr "즐겨찾기-허브"
 msgid "Favorite download directories"
 msgstr "다운로드-즐겨찾기 디렉터리"
 
-#: win32\HubFrame.cpp:1164
+#: win32\HubFrame.cpp:1165
 msgid "Favorite hub added"
 msgstr "즐겨찾기-허브에 추가되었음"
 
@@ -1828,7 +1838,7 @@ msgstr "즐겨찾기-허브에 추가되었음"
 msgid "Favorite hub groups"
 msgstr "즐겨찾기-허브 그룹"
 
-#: win32\HubFrame.cpp:1174
+#: win32\HubFrame.cpp:1175
 msgid "Favorite hub removed"
 msgstr "즐겨찾기-허브가 제거되었음"
 
@@ -1841,7 +1851,7 @@ msgstr "대표 이름"
 msgid "Favorite user added"
 msgstr "즐겨찾기-사용자에 추가되었음"
 
-#: win32\WinUtil.cpp:450
+#: win32\WinUtil.cpp:451
 #, boost-format
 msgid "Favorite users (added by %1%)"
 msgstr ""
@@ -1854,12 +1864,12 @@ msgstr "즐겨찾기"
 msgid "Features"
 msgstr ""
 
-#: win32\MainWindow.cpp:1536 win32\MainWindow.cpp:1547
+#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 
 #: win32\DirectoryListingFrame.cpp:63 win32\DirectoryListingFrame.cpp:1565
-#: win32\SearchFrame.cpp:49 win32\TransferView.cpp:47
+#: win32\SearchFrame.cpp:48 win32\TransferView.cpp:47
 msgid "File"
 msgstr "파일"
 
@@ -1871,16 +1881,16 @@ msgstr "Hash(파일 ID):"
 msgid "File List"
 msgstr "파일-목록"
 
-#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:862
+#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:863
 msgid "File Lists"
 msgstr "파일-목록"
 
-#: win32\UploadFilteringPage.cpp:102
+#: win32\UploadFilteringPage.cpp:104
 #, fuzzy
 msgid "File extension filtering"
 msgstr "확장자 편집"
 
-#: win32\UploadFilteringPage.cpp:112
+#: win32\UploadFilteringPage.cpp:114
 #, fuzzy
 msgid "File extensions"
 msgstr "파일 확장자"
@@ -1889,12 +1899,12 @@ msgstr "파일 확장자"
 msgid "File is already finished"
 msgstr "파일이 이미 완료됨"
 
-#: win32\WinUtil.cpp:93
+#: win32\WinUtil.cpp:94
 #, fuzzy
 msgid "File list downloaded"
 msgstr "허브 목록을%1% 다운로드함 (%2%)"
 
-#: win32\UploadFilteringPage.cpp:86
+#: win32\UploadFilteringPage.cpp:88
 msgid "File name filtering with regular expressions"
 msgstr ""
 
@@ -1911,7 +1921,7 @@ msgstr "파일이 유효하지 않음"
 msgid "File size"
 msgstr "크기"
 
-#: win32\SearchFrame.cpp:209
+#: win32\SearchFrame.cpp:208
 msgid "File type"
 msgstr "유형"
 
@@ -1924,7 +1934,7 @@ msgstr "파일-목록 창"
 msgid "Filename"
 msgstr "파일 이름"
 
-#: win32\MagnetDlg.cpp:91 win32\UsersFrame.cpp:461
+#: win32\MagnetDlg.cpp:91 win32\UsersFrame.cpp:463
 msgid "Filename:"
 msgstr "파일 이름:"
 
@@ -1937,6 +1947,11 @@ msgstr "파일"
 msgid "Files (total): %1%"
 msgstr "파일: %1%"
 
+#: win32\MainWindow.cpp:1233
+#, fuzzy, boost-format
+msgid "Files shared: %1%"
+msgstr "파일: %1%"
+
 #: win32\DirectoryListingFrame.cpp:1233 win32\QueueFrame.cpp:270
 #, boost-format
 msgid "Files: %1%"
@@ -1947,12 +1962,12 @@ msgstr "파일: %1%"
 msgid "Filter hubs"
 msgstr "허브 찾기 필터"
 
-#: win32\SearchFrame.cpp:285
+#: win32\SearchFrame.cpp:284
 #, fuzzy
 msgid "Filter search results"
 msgstr "검색 키워드 입력하기..."
 
-#: win32\SearchFrame.cpp:281
+#: win32\SearchFrame.cpp:280
 #, fuzzy
 msgid "Filter search results:"
 msgstr "검색 키워드 입력하기..."
@@ -1966,12 +1981,12 @@ msgstr "허브 찾기 필터"
 msgid "Filter spam messages"
 msgstr "스팸 메시지를 걸러냄"
 
-#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:178
+#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:180
 #, fuzzy
 msgid "Filter users"
 msgstr "즐겨찾기-사용자"
 
-#: win32\UsersFrame.cpp:173
+#: win32\UsersFrame.cpp:175
 #, fuzzy
 msgid "Filter:"
 msgstr "허브 찾기 필터"
@@ -2007,13 +2022,13 @@ msgstr ""
 msgid "Finished"
 msgstr "완료됨"
 
-#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:354
-#: win32\MainWindow.cpp:464 win32\TabsPage.cpp:42
+#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:359
+#: win32\MainWindow.cpp:469 win32\TabsPage.cpp:42
 msgid "Finished Downloads"
 msgstr "완료된 다운로드"
 
-#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:356
-#: win32\MainWindow.cpp:466 win32\TabsPage.cpp:43
+#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:361
+#: win32\MainWindow.cpp:471 win32\TabsPage.cpp:43
 msgid "Finished Uploads"
 msgstr "완료된 업로드"
 
@@ -2035,7 +2050,7 @@ msgstr "형식"
 msgid "Free slots"
 msgstr "최소 슬롯"
 
-#: win32\MainWindow.cpp:417
+#: win32\MainWindow.cpp:422
 msgid "Frequently asked questions"
 msgstr "FAQ(자주 묻는 질문)"
 
@@ -2056,7 +2071,7 @@ msgstr "GiB"
 msgid "General"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:97
+#: win32\CertificatesPage.cpp:98
 msgid "Generate certificates"
 msgstr "인증서 생성하기"
 
@@ -2065,16 +2080,16 @@ msgstr "인증서 생성하기"
 msgid "Generated by %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:332
+#: win32\MainWindow.cpp:337
 msgid "GeoIP database update"
 msgstr "다운로드 - GeoIP 데이터베이스"
 
-#: win32\MainWindow.cpp:408
+#: win32\MainWindow.cpp:413
 msgid "Get started"
 msgstr "입문자를 위한 안내"
 
 #: win32\ADLSProperties.cpp:102 win32\ListFilter.cpp:154
-#: win32\SearchFrame.cpp:206
+#: win32\SearchFrame.cpp:205
 msgid "GiB"
 msgstr "GiB"
 
@@ -2083,7 +2098,7 @@ msgstr "GiB"
 msgid "Global application style"
 msgstr "프로그램을 종료할 때 확인함"
 
-#: win32\WinUtil.cpp:1654 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr "별도의 슬롯 허용하기"
 
@@ -2125,28 +2140,28 @@ msgstr "사용자의 IP 주소로 국가/지역 정보를 유추함"
 msgid "HTTP Proxy (for hublist only)"
 msgstr "HTTP Proxy (허브 목록 다운로드 요청에만 사용)"
 
-#: win32\AppearancePage.cpp:81
+#: win32\AppearancePage.cpp:82
 msgid "Height of the message editing box"
 msgstr "메시지 편집 박스 크기"
 
-#: win32\WinUtil.cpp:1139
+#: win32\WinUtil.cpp:1140
 msgid "Help"
 msgstr "도움말"
 
-#: win32\MainWindow.cpp:407
+#: win32\MainWindow.cpp:412
 msgid "Help &Contents\tF1"
 msgstr "도움말 목차\tF1"
 
-#: win32\MainWindow.cpp:418
+#: win32\MainWindow.cpp:423
 msgid "Help center"
 msgstr ""
 
-#: win32\UserInfoBase.cpp:119
+#: win32\UserInfoBase.cpp:120
 #, fuzzy
 msgid "Hidden user"
 msgstr "Passive(피동) 모드 사용자"
 
-#: win32\SearchFrame.cpp:232
+#: win32\SearchFrame.cpp:231
 msgid "Hide files already in share"
 msgstr "이미 공유하고 있는 파일은 감춤"
 
@@ -2170,7 +2185,7 @@ msgstr "'최고' 상한 크기"
 msgid "Highlighted tab"
 msgstr ""
 
-#: win32\WinUtil.cpp:560
+#: win32\WinUtil.cpp:561
 msgid ""
 "Highlights the last occourrence of the specified search string in the chat "
 "window."
@@ -2180,16 +2195,16 @@ msgstr ""
 msgid "History"
 msgstr "기록 및 히스토리"
 
-#: win32\SearchFrame.cpp:50
+#: win32\SearchFrame.cpp:49
 msgid "Hits"
 msgstr ""
 
-#: win32\MainWindow.cpp:415
+#: win32\MainWindow.cpp:420
 #, fuzzy
 msgid "Homepage"
 msgstr "DC++ 홈페이지"
 
-#: win32\FavHubProperties.cpp:73 win32\SearchFrame.cpp:57 win32\TabsPage.cpp:36
+#: win32\FavHubProperties.cpp:73 win32\SearchFrame.cpp:56 win32\TabsPage.cpp:36
 #: win32\TransferView.cpp:51 win32\UCPage.cpp:38 win32\FinishedFrameBase.h:742
 msgid "Hub"
 msgstr "허브"
@@ -2216,12 +2231,12 @@ msgstr "허브 주소 (사용법은 도움말 참조)"
 msgid "Hub address cannot be empty"
 msgstr "허브 주소는 비울 수 없음"
 
-#: win32\MainWindow.cpp:970
+#: win32\MainWindow.cpp:986
 #, fuzzy
 msgid "Hub address or Magnet link"
 msgstr "허브 주소 (사용법은 도움말 참조)"
 
-#: win32\FavHubsFrame.cpp:232 win32\HubFrame.cpp:1166
+#: win32\FavHubsFrame.cpp:232 win32\HubFrame.cpp:1167
 msgid "Hub already exists as a favorite"
 msgstr "허브가 이미 즐겨찾기에 있음"
 
@@ -2235,7 +2250,7 @@ msgstr "허브 목록을%1% 다운로드함 (%2%)"
 msgid "Hub offline"
 msgstr "사용자가 오프라인"
 
-#: win32\UserInfoBase.cpp:123
+#: win32\UserInfoBase.cpp:124
 msgid "Hub operator"
 msgstr ""
 
@@ -2247,7 +2262,7 @@ msgstr ""
 msgid "Hublist"
 msgstr "허브 목록"
 
-#: win32\HistoryPage.cpp:80 win32\SearchFrame.cpp:238
+#: win32\HistoryPage.cpp:80 win32\SearchFrame.cpp:237
 msgid "Hubs"
 msgstr "허브"
 
@@ -2264,17 +2279,17 @@ msgstr "허브"
 msgid "Hubs (registered)"
 msgstr ""
 
-#: win32\SearchFrame.cpp:252
+#: win32\SearchFrame.cpp:251
 #, fuzzy
 msgid "Hubs where I'm op"
 msgstr "내가 운영자로 있는 곳에서만"
 
-#: win32\SearchFrame.cpp:254
+#: win32\SearchFrame.cpp:253
 msgid "Hubs with secure transfers"
 msgstr ""
 
-#: win32\MainWindow.cpp:1197 win32\PublicHubsFrame.cpp:260
-#: win32\UserInfoBase.cpp:105
+#: win32\MainWindow.cpp:1213 win32\PublicHubsFrame.cpp:260
+#: win32\UserInfoBase.cpp:106
 #, boost-format
 msgid "Hubs: %1%"
 msgstr "허브: %1%"
@@ -2284,8 +2299,8 @@ msgstr "허브: %1%"
 msgid "Hubs: %1% / %2%"
 msgstr "허브: %1% / %2%"
 
-#: win32\HubFrame.cpp:63 win32\ProxyPage.cpp:79 win32\SearchFrame.cpp:59
-#: win32\TransferView.cpp:57 win32\UserInfoBase.cpp:131
+#: win32\HubFrame.cpp:63 win32\ProxyPage.cpp:79 win32\SearchFrame.cpp:58
+#: win32\TransferView.cpp:57 win32\UserInfoBase.cpp:132
 #: win32\UserMatchDlg.cpp:222 win32\UserMatchPage.cpp:215
 msgid "IP"
 msgstr "IP"
@@ -2298,7 +2313,7 @@ msgstr ""
 msgid "IP (v6)"
 msgstr ""
 
-#: win32\MainWindow.cpp:1664
+#: win32\MainWindow.cpp:1691
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2333,7 +2348,7 @@ msgstr "식별 정보 (비워두면 '개인 정보' 기본 설정 사용)"
 msgid "Idle"
 msgstr "대기"
 
-#: win32\WinUtil.cpp:557
+#: win32\WinUtil.cpp:558
 msgid ""
 "If no parameter is specified, it launches the log for the hub or private "
 "chat with the associated application in Windows. If one of the parameters is "
@@ -2366,7 +2381,7 @@ msgstr "허브로부터 온 1:1 메시지를 무시함"
 msgid "Ignored message: %1%"
 msgstr "무시된 메시지: %1%"
 
-#: win32\UserInfoBase.cpp:125
+#: win32\UserInfoBase.cpp:126
 #, fuzzy
 msgid "In away mode"
 msgstr "자리비움 모드 꺼짐"
@@ -2376,7 +2391,7 @@ msgstr "자리비움 모드 꺼짐"
 msgid "Increase priority"
 msgstr "다운로드 우선순위 지정하기"
 
-#: win32\MainWindow.cpp:374
+#: win32\MainWindow.cpp:379
 msgid "Indexing progress"
 msgstr "공유 파일 색인화 진행상태"
 
@@ -2402,19 +2417,19 @@ msgstr "무결성 검사: %1% (%2%)"
 msgid "Invalid extension: %1%"
 msgstr "잘못된 확장자: %1%"
 
-#: win32\MainWindow.cpp:1408
+#: win32\MainWindow.cpp:1435
 msgid "Invalid file list name"
 msgstr "잘못된 파일-목록 이름"
 
-#: win32\SearchFrame.cpp:1020
+#: win32\SearchFrame.cpp:1018
 msgid "Invalid input value for TTH search"
 msgstr ""
 
-#: win32\WinUtil.cpp:617 win32\WinUtil.cpp:625
+#: win32\WinUtil.cpp:618 win32\WinUtil.cpp:626
 msgid "Invalid number of slots"
 msgstr "잘못된 슬롯 개수"
 
-#: win32\WinUtil.cpp:680 win32\WinUtil.cpp:688
+#: win32\WinUtil.cpp:681 win32\WinUtil.cpp:689
 msgid "Invalid speed value"
 msgstr ""
 
@@ -2455,7 +2470,7 @@ msgstr ""
 "을 켜면, 명령어를 입력한 현재 창을 재사용하지 않고 새로운 허브 창을 사용하여 "
 "접속하게 됨)"
 
-#: win32\HubFrame.cpp:978
+#: win32\HubFrame.cpp:979
 #, boost-format
 msgid "Joins: %1%"
 msgstr ""
@@ -2473,7 +2488,7 @@ msgstr "내 파일-목록에 중복된 파일을 포함함"
 msgid "Keep finished files in the queue"
 msgstr "다운로드 완료된 파일을 다운로드-큐에서 제거하지 않고 남겨둠"
 
-#: win32\AppearancePage.cpp:90
+#: win32\AppearancePage.cpp:91
 msgid "Keep it between"
 msgstr "유지할 크기 범위:"
 
@@ -2485,7 +2500,7 @@ msgstr "검색"
 #: win32\ADLSProperties.cpp:100 win32\ExpertsPage.cpp:45
 #: win32\ExpertsPage.cpp:48 win32\ListFilter.cpp:158 win32\QueuePage.cpp:72
 #: win32\QueuePage.cpp:78 win32\QueuePage.cpp:84 win32\QueuePage.cpp:90
-#: win32\QueuePage.cpp:138 win32\SearchFrame.cpp:204
+#: win32\QueuePage.cpp:138 win32\SearchFrame.cpp:203
 msgid "KiB"
 msgstr "kiB"
 
@@ -2493,7 +2508,7 @@ msgstr "kiB"
 msgid "KiB/s"
 msgstr "kiB/s"
 
-#: win32\AppearancePage.cpp:108
+#: win32\AppearancePage.cpp:109
 msgid "Language"
 msgstr "언어"
 
@@ -2506,25 +2521,25 @@ msgstr "%1%: %2%에게서 온 1:1 메시지"
 msgid "Latest stable version"
 msgstr "최신 안정화 버전"
 
-#: win32\WinUtil.cpp:553
+#: win32\WinUtil.cpp:554
 msgid ""
 "Launches your default web browser to the DuckDuckGo search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:554
+#: win32\WinUtil.cpp:555
 msgid ""
 "Launches your default web browser to the Google search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:555
+#: win32\WinUtil.cpp:556
 msgid ""
 "Launches your default web browser to the Internet Movie Database (imdb) with "
 "the specified query."
 msgstr ""
 
-#: win32\WinUtil.cpp:559
+#: win32\WinUtil.cpp:560
 msgid "Launches your default web browser with the given URL."
 msgstr ""
 
@@ -2545,7 +2560,7 @@ msgstr "다운로드 제한"
 msgid "Line speed (upload)"
 msgstr "회선 속도 (업로드)"
 
-#: win32\MainWindow.cpp:414 win32\StylesPage.cpp:167
+#: win32\MainWindow.cpp:419 win32\StylesPage.cpp:167
 #, fuzzy
 msgid "Links"
 msgstr "로그인 이름"
@@ -2638,12 +2653,12 @@ msgid "Lowest"
 msgstr "최저"
 
 #: win32\ExpertsPage.cpp:110 win32\SearchTypesPage.cpp:85
-#: win32\UploadFilteringPage.cpp:95 win32\UploadFilteringPage.cpp:111
-#: win32\UploadFilteringPage.cpp:127
+#: win32\UploadFilteringPage.cpp:97 win32\UploadFilteringPage.cpp:113
+#: win32\UploadFilteringPage.cpp:129
 msgid "M&odify"
 msgstr "수정"
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1544
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
 msgid "MAGNET Link detected"
 msgstr "MAGNET 링크 감지"
 
@@ -2652,7 +2667,7 @@ msgstr "MAGNET 링크 감지"
 msgid "MB"
 msgstr "MiB"
 
-#: win32\WinUtil.cpp:94
+#: win32\WinUtil.cpp:95
 #, fuzzy
 msgid "Main chat message received"
 msgstr "허브 창에 새로운 메시지를 받을 때마다 알림 소리를 냄"
@@ -2667,7 +2682,7 @@ msgstr "그룹 관리..."
 msgid "Manual configuration"
 msgstr "List configuration"
 
-#: win32\WinUtil.cpp:544
+#: win32\WinUtil.cpp:545
 msgid ""
 "Manually refreshes DC++'s share list by going through the shared directories "
 "and adding new folders and files. DC++ automatically refreshes once an hour "
@@ -2679,7 +2694,7 @@ msgstr ""
 msgid "Match bots"
 msgstr ""
 
-#: win32\MainWindow.cpp:321
+#: win32\MainWindow.cpp:326
 msgid "Match downloaded lists"
 msgstr "받은 파일-목록들에서 파일을 찾아 소유자로 추가하기"
 
@@ -2756,7 +2771,7 @@ msgstr "최대 다운로드 속도 (KiB/s) (0 = 무제한)"
 msgid "Maximum Upload Rate (KiB/s) (0 = infinite)"
 msgstr "최대 업로드 속도 (KiB/s) (0 = 무제한)"
 
-#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:878
+#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:893
 msgid "Maximum number of recent items to save"
 msgstr "보관할 최근 항목 개수"
 
@@ -2764,7 +2779,7 @@ msgstr "보관할 최근 항목 개수"
 msgid "Maximum simultaneous downloads (0 = infinite)"
 msgstr "최대 동시 다운로드 개수 (0=무제한)"
 
-#: win32\MainWindow.cpp:376
+#: win32\MainWindow.cpp:381
 #, fuzzy
 msgid "Menu bar\tCtrl+0"
 msgstr "상태 표시줄\tCtrl+3"
@@ -2775,7 +2790,7 @@ msgid "Message through hub: %1%"
 msgstr ""
 
 #: win32\ADLSProperties.cpp:101 win32\ExpertsPage.cpp:49
-#: win32\ListFilter.cpp:156 win32\SearchFrame.cpp:205
+#: win32\ListFilter.cpp:156 win32\SearchFrame.cpp:204
 msgid "MiB"
 msgstr "MiB"
 
@@ -2832,7 +2847,7 @@ msgstr "프로그램을 최소화하면 시스템 트레이 아이콘으로 숨�
 msgid "Modify value"
 msgstr "수정"
 
-#: win32\CertificatesPage.cpp:105
+#: win32\CertificatesPage.cpp:106
 #, fuzzy
 msgid "Most of these options require that you restart DC++."
 msgstr "주의; 이 옵션들 대부분은 변경한 후 DC++를 다시 실행하였을 때 적용됨"
@@ -2849,7 +2864,7 @@ msgstr "↓ 내리기"
 msgid "Move &Up"
 msgstr "↑ 올리기"
 
-#: win32\UsersFrame.cpp:329
+#: win32\UsersFrame.cpp:331
 msgid "NMDC"
 msgstr ""
 
@@ -2871,7 +2886,7 @@ msgstr "이름과 명령어는 필수적으로 입력해야 합니다"
 msgid "Name of the new search type"
 msgstr "검색 유형의 이름을 입력하세요"
 
-#: win32\UploadPage.cpp:239 win32\UploadPage.cpp:296
+#: win32\UploadPage.cpp:221 win32\UploadPage.cpp:278
 msgid "Name under which the others see the directory"
 msgstr "사람들이 보게 될 공유 디렉터리의 이름"
 
@@ -2885,15 +2900,15 @@ msgstr "평균: %1%"
 msgid "Name: %1%"
 msgstr "평균: %1%"
 
-#: win32\MainWindow.cpp:367 win32\MainWindow.cpp:472 win32\StatsFrame.cpp:31
+#: win32\MainWindow.cpp:372 win32\MainWindow.cpp:477 win32\StatsFrame.cpp:31
 msgid "Network Statistics"
 msgstr "네트워크 통계"
 
-#: win32\CertificatesPage.cpp:123
+#: win32\CertificatesPage.cpp:124
 msgid "New certificates are successfully generated."
 msgstr ""
 
-#: win32\MainWindow.cpp:938
+#: win32\MainWindow.cpp:953
 #, fuzzy
 msgid "New limit (KiB/s) (0 = infinite)"
 msgstr "최대 업로드 속도 (KiB/s) (0 = 무제한)"
@@ -2906,7 +2921,7 @@ msgstr "변경할 이름을 입력하세요"
 msgid "New search type"
 msgstr "새로운 검색 유형 등록"
 
-#: win32\UploadPage.cpp:248
+#: win32\UploadPage.cpp:230
 msgid "New virtual name matches old name, skipping..."
 msgstr "지정한 공유 디렉터리 이름이 이전 것과 같으므로 무시함..."
 
@@ -2923,12 +2938,12 @@ msgid "Nicks"
 msgstr "닉네임"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:280
-#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1173
+#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1174
 #: win32\FinishedFrameBase.h:262
 msgid "No"
 msgstr "아니오"
 
-#: win32\WinUtil.cpp:643
+#: win32\WinUtil.cpp:644
 msgid "No away message"
 msgstr ""
 
@@ -2940,7 +2955,7 @@ msgstr ""
 msgid "No errors"
 msgstr "없음"
 
-#: win32\MainWindow.cpp:1037
+#: win32\MainWindow.cpp:1053
 msgid "No favorite hub group found"
 msgstr "즐겨찾기-허브 그룹이 없음"
 
@@ -2952,12 +2967,12 @@ msgstr ""
 msgid "No full tree available"
 msgstr "유효한 전체 트리가 없음"
 
-#: win32\WinUtil.cpp:1104
+#: win32\WinUtil.cpp:1105
 #, fuzzy
 msgid "No help information available"
 msgstr "파일이 유효하지 않음"
 
-#: win32\UsersFrame.cpp:414
+#: win32\UsersFrame.cpp:416
 msgid "No information available"
 msgstr ""
 
@@ -2990,7 +3005,7 @@ msgstr "파일을 소유한 사용자가 없음"
 msgid "Noon"
 msgstr "정오"
 
-#: win32\QueueFrame.cpp:406 win32\QueueFrame.cpp:995 win32\SearchFrame.cpp:191
+#: win32\QueueFrame.cpp:406 win32\QueueFrame.cpp:995 win32\SearchFrame.cpp:190
 #: win32\TransferView.cpp:551
 msgid "Normal"
 msgstr "보통"
@@ -2999,11 +3014,11 @@ msgstr "보통"
 msgid "Normal prio max size"
 msgstr "'보통' 상한 크기"
 
-#: win32\CertificatesPage.cpp:106
+#: win32\CertificatesPage.cpp:107
 msgid "Note: TLS might not protect search results and non-keyprinted hubs."
 msgstr ""
 
-#: win32\AppearancePage.cpp:115
+#: win32\AppearancePage.cpp:116
 #, fuzzy
 msgid "Note: some of these options require that you restart DC++"
 msgstr "주의; 이 옵션들 대부분은 변경한 후 DC++를 다시 실행하였을 때 적용됨"
@@ -3021,7 +3036,7 @@ msgstr "주의; 파일들은 Hash(파일 ID)가 작성되어야만 공유에 나
 msgid "Note; because of changing download speeds, this is not 100% accurate..."
 msgstr "주의; 다운로드 속도가 수시로 변하기 때문에 100% 정확하지 않음"
 
-#: win32\MainWindow.cpp:484 win32\NotepadFrame.cpp:32
+#: win32\MainWindow.cpp:489 win32\NotepadFrame.cpp:33
 msgid "Notepad"
 msgstr "메모장"
 
@@ -3029,15 +3044,15 @@ msgstr "메모장"
 msgid "Notifications"
 msgstr "알림"
 
-#: win32\WinUtil.cpp:1119
+#: win32\WinUtil.cpp:1120
 msgid "OK"
 msgstr "확인"
 
-#: win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:357 win32\WinUtil.cpp:741
+#: win32\UsersFrame.cpp:344 win32\UsersFrame.cpp:359 win32\WinUtil.cpp:742
 msgid "Offline"
 msgstr "오프라인"
 
-#: win32\UsersFrame.cpp:201 win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:354
+#: win32\UsersFrame.cpp:203 win32\UsersFrame.cpp:344 win32\UsersFrame.cpp:356
 msgid "Online"
 msgstr "온라인"
 
@@ -3046,7 +3061,7 @@ msgstr "온라인"
 msgid "Online users"
 msgstr "즐겨찾기-사용자"
 
-#: win32\UploadFilteringPage.cpp:67
+#: win32\UploadFilteringPage.cpp:69
 msgid "Only share files whose file size is above/below"
 msgstr ""
 
@@ -3059,27 +3074,27 @@ msgstr "다운로드 완료된 파일만 보여줌"
 msgid "Only show joins / parts for favorite users"
 msgstr "허브 창에 즐겨찾기-사용자에 대해서만 입장/퇴장 상황을 표시함"
 
-#: win32\SearchFrame.cpp:226
+#: win32\SearchFrame.cpp:225
 msgid "Only users with free slots"
 msgstr "Slot이 남아 있는 사용자만 검색함"
 
-#: win32\SystemFrame.cpp:126 win32\FinishedFrameBase.h:464
+#: win32\SystemFrame.cpp:132 win32\FinishedFrameBase.h:464
 msgid "Open &folder"
 msgstr "폴더 열기"
 
-#: win32\MainWindow.cpp:326
+#: win32\MainWindow.cpp:331
 msgid "Open crash log"
 msgstr ""
 
-#: win32\MainWindow.cpp:325 win32\MainWindow.cpp:474 win32\MainWindow.cpp:1961
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
 msgid "Open downloads directory"
 msgstr "'기본 다운로드 디렉터리' 열기"
 
-#: win32\MainWindow.cpp:476
+#: win32\MainWindow.cpp:481
 msgid "Open file list..."
 msgstr "파일-목록 열기..."
 
-#: win32\MainWindow.cpp:319
+#: win32\MainWindow.cpp:324
 msgid "Open file list...\tCtrl+L"
 msgstr "파일-목록 열기...\tCtrl+L"
 
@@ -3098,7 +3113,7 @@ msgstr ""
 "을 켜면, 명령어를 입력한 현재 창을 재사용하지 않고 새로운 허브 창을 사용하여 "
 "접속하게 됨)"
 
-#: win32\MainWindow.cpp:320 win32\MainWindow.cpp:478
+#: win32\MainWindow.cpp:325 win32\MainWindow.cpp:483
 msgid "Open own list"
 msgstr "내 파일-목록 열기"
 
@@ -3120,7 +3135,7 @@ msgstr ""
 msgid "OpenSSL version"
 msgstr ""
 
-#: win32\WinUtil.cpp:548
+#: win32\WinUtil.cpp:549
 msgid ""
 "Opens a new search window with the specified search string. It does not "
 "automatically send the search."
@@ -3132,17 +3147,17 @@ msgid ""
 "message, if one was specified."
 msgstr ""
 
-#: win32\WinUtil.cpp:564
+#: win32\WinUtil.cpp:565
 msgid "Opens the internal settings list debugging tool window."
 msgstr ""
 
-#: win32\WinUtil.cpp:461
+#: win32\WinUtil.cpp:462
 #, boost-format
 msgid "Operators (added by %1%)"
 msgstr ""
 
-#: win32\ACFrame.cpp:142 win32\AppearancePage.cpp:63
-#: win32\UploadFilteringPage.cpp:58
+#: win32\ACFrame.cpp:142 win32\AppearancePage.cpp:64
+#: win32\UploadFilteringPage.cpp:60
 msgid "Options"
 msgstr "옵션"
 
@@ -3150,7 +3165,7 @@ msgstr "옵션"
 msgid "Other queue options"
 msgstr "기타 다운로드-큐 옵션"
 
-#: win32\CertificatesPage.cpp:77
+#: win32\CertificatesPage.cpp:78
 msgid "Own certificate file"
 msgstr "고유 인증서 파일"
 
@@ -3170,11 +3185,11 @@ msgstr "매개변수"
 msgid "Partial file list loaded"
 msgstr ""
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Partial match"
 msgstr ""
 
-#: win32\HubFrame.cpp:1007
+#: win32\HubFrame.cpp:1008
 #, boost-format
 msgid "Parts: %1%"
 msgstr ""
@@ -3192,16 +3207,16 @@ msgstr "Passive(피동) 모드 사용자"
 msgid "Password"
 msgstr "비밀번호"
 
-#: win32\QueueFrame.cpp:57 win32\SearchFrame.cpp:54 win32\TransferView.cpp:48
+#: win32\QueueFrame.cpp:57 win32\SearchFrame.cpp:53 win32\TransferView.cpp:48
 #: win32\FinishedFrameBase.h:728
 msgid "Path"
 msgstr "경로"
 
-#: win32\UploadFilteringPage.cpp:118
+#: win32\UploadFilteringPage.cpp:120
 msgid "Path filtering"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:128
+#: win32\UploadFilteringPage.cpp:130
 #, fuzzy
 msgid "Paths"
 msgstr "경로"
@@ -3220,21 +3235,21 @@ msgstr "일시 중지하기"
 msgid "Paused"
 msgstr "일시 중지"
 
-#: win32\UsersFrame.cpp:203
+#: win32\UsersFrame.cpp:205
 #, fuzzy
 msgid "Pending download"
 msgstr "파일 다운로드 Log"
 
-#: win32\UsersFrame.cpp:452
+#: win32\UsersFrame.cpp:454
 msgid "Pending downloads"
 msgstr ""
 
-#: win32\UsersFrame.cpp:204
+#: win32\UsersFrame.cpp:206
 #, fuzzy
 msgid "Pending upload"
 msgstr "파일 업로드 Log"
 
-#: win32\UsersFrame.cpp:459
+#: win32\UsersFrame.cpp:461
 msgid "Pending uploads"
 msgstr ""
 
@@ -3251,7 +3266,7 @@ msgstr ""
 msgid "Play a sound"
 msgstr "색상 및 사운드"
 
-#: win32\WinUtil.cpp:505
+#: win32\WinUtil.cpp:506
 msgid "Please enter a nickname in the settings dialog!"
 msgstr "'DC++ 환경설정'에서 닉네임을 입력하세요!"
 
@@ -3272,11 +3287,11 @@ msgstr ""
 msgid "Plugin information"
 msgstr "개인 정보"
 
-#: win32\MainWindow.cpp:426
+#: win32\MainWindow.cpp:431
 msgid "Plugin repository"
 msgstr ""
 
-#: win32\MainWindow.cpp:335 win32\MainWindow.cpp:488 win32\MainWindow.cpp:891
+#: win32\MainWindow.cpp:340 win32\MainWindow.cpp:493 win32\MainWindow.cpp:906
 #: win32\PluginPage.cpp:252 win32\PluginPage.cpp:337
 #: win32\SettingsDialog.cpp:199
 msgid "Plugins"
@@ -3313,7 +3328,7 @@ msgstr ""
 msgid "Priority"
 msgstr "우선순위"
 
-#: win32\CertificatesPage.cpp:69
+#: win32\CertificatesPage.cpp:70
 msgid "Private key file"
 msgstr "개인 키 파일"
 
@@ -3326,12 +3341,12 @@ msgstr "1:1"
 msgid "Private message from %1%: %2%"
 msgstr "%1%: %2%에게서 온 1:1 메시지"
 
-#: win32\WinUtil.cpp:95
+#: win32\WinUtil.cpp:96
 #, fuzzy
 msgid "Private message received"
 msgstr "1:1"
 
-#: win32\WinUtil.cpp:96
+#: win32\WinUtil.cpp:97
 #, fuzzy
 msgid "Private message window opened"
 msgstr "새로운 1:1 창이 열릴 때 알림 소리를 냄"
@@ -3352,7 +3367,7 @@ msgstr ""
 msgid "Proxy settings for outgoing connections"
 msgstr ""
 
-#: win32\MainWindow.cpp:453 win32\PublicHubsFrame.cpp:88
+#: win32\MainWindow.cpp:458 win32\PublicHubsFrame.cpp:88
 msgid "Public Hubs"
 msgstr "공개 허브"
 
@@ -3364,7 +3379,7 @@ msgstr "공개 허브 목록"
 msgid "Public Hubs list URL"
 msgstr "공개 허브 목록 URL"
 
-#: win32\SearchFrame.cpp:170
+#: win32\SearchFrame.cpp:169
 msgid "Purge"
 msgstr "비우기"
 
@@ -3372,17 +3387,17 @@ msgstr "비우기"
 msgid "Queue"
 msgstr "큐"
 
-#: win32\UsersFrame.cpp:454
+#: win32\UsersFrame.cpp:456
 #, boost-format
 msgid "Queued bytes: %1%"
 msgstr ""
 
-#: win32\UsersFrame.cpp:453
+#: win32\UsersFrame.cpp:455
 #, boost-format
 msgid "Queued files: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:970
+#: win32\MainWindow.cpp:986
 msgid "Quick Connect"
 msgstr "허브에 바로 접속하기"
 
@@ -3417,7 +3432,7 @@ msgstr "파일의 소유자 목록에서 삭제했던 사용자를 다시 추가
 msgid "Reached the %1% of the file list, continuing from the %2%"
 msgstr ""
 
-#: win32\SearchFrame.cpp:1149
+#: win32\SearchFrame.cpp:1146
 msgid "Ready to search..."
 msgstr "검색 대기..."
 
@@ -3430,17 +3445,17 @@ msgstr "정말로 닫겠습니까?"
 msgid "Really close?"
 msgstr "정말로 닫겠습니까?"
 
-#: win32\MainWindow.cpp:1098
+#: win32\MainWindow.cpp:1114
 msgid "Really exit?"
 msgstr "프로그램을 종료하겠습니까?"
 
 #: win32\ADLSearchFrame.cpp:249 win32\FavHubsFrame.cpp:302
 #: win32\PluginPage.cpp:337 win32\QueueFrame.cpp:666 win32\QueueFrame.cpp:671
-#: win32\UsersFrame.cpp:482
+#: win32\UsersFrame.cpp:484
 msgid "Really remove?"
 msgstr "정말로 삭제하겠습니까?"
 
-#: win32\WinUtil.cpp:556
+#: win32\WinUtil.cpp:557
 msgid ""
 "Rebuilds the HashIndex.xml and HashData.dat files, removing entries to files "
 "that are no longer shared, or old hashes for files that have since changed. "
@@ -3448,51 +3463,51 @@ msgid ""
 "rebuild is finished."
 msgstr ""
 
-#: win32\HubFrame.cpp:1024
+#: win32\HubFrame.cpp:1025
 #, boost-format
 msgid "Received a redirect request to %1%, click here to follow it"
 msgstr ""
 
-#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:870
+#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:885
 msgid "Recent PMs"
 msgstr "최근 1:1 창"
 
-#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:871
+#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:886
 msgid "Recent file lists"
 msgstr "최근 파일-목록 창"
 
-#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:869
+#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:884
 msgid "Recent hubs"
 msgstr "최근 허브 창"
 
-#: win32\MainWindow.cpp:480
+#: win32\MainWindow.cpp:485
 msgid "Recent windows"
 msgstr "최근 사용한 창"
 
-#: win32\MainWindow.cpp:455
+#: win32\MainWindow.cpp:460
 msgid "Reconnect"
 msgstr "재접속하기"
 
-#: win32\MainWindow.cpp:385
+#: win32\MainWindow.cpp:390
 #, fuzzy
 msgid "Reconnect disconnected hubs"
 msgstr "접속이 끊어진 모든 허브 창 닫기"
 
-#: win32\HubFrame.cpp:1016 win32\HubFrame.cpp:1514
+#: win32\HubFrame.cpp:1017 win32\HubFrame.cpp:1523
 msgid "Redirect request received to a hub that's already connected"
 msgstr ""
 "이미 접속하고 있는 허브로의 접속-전환(Redirect) 제안이므로 응할 필요가 없음"
 
-#: win32\HubFrame.cpp:1509
+#: win32\HubFrame.cpp:1518
 msgid "Redirect request to an empty hub address"
 msgstr ""
 
-#: win32\MainWindow.cpp:486
+#: win32\MainWindow.cpp:491
 #, fuzzy
 msgid "Refresh file list"
 msgstr "내 파일-목록 갱신하기\tF5"
 
-#: win32\MainWindow.cpp:322
+#: win32\MainWindow.cpp:327
 msgid "Refresh file list\tF5"
 msgstr "내 파일-목록 갱신하기\tF5"
 
@@ -3534,11 +3549,11 @@ msgstr ""
 "도록 물음)"
 
 #: win32\ADLSearchFrame.cpp:44 win32\ADLSProperties.cpp:67
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Regular Expression"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:96
+#: win32\UploadFilteringPage.cpp:98
 msgid "Regular expressions"
 msgstr ""
 
@@ -3576,7 +3591,7 @@ msgstr "다운로드 속도가 느린 파일-목록을 다운로드-큐에서 �
 msgid "Remove source"
 msgstr "파일의 소유자 목록에서 사용자를 삭제하기"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1657 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "다운로드-큐의 모든 파일 소유자 목록에서 사용자를 삭제하기"
 
@@ -3588,11 +3603,11 @@ msgstr ""
 msgid "Rename a search type"
 msgstr "검색 유형의 이름 변경"
 
-#: win32\MainWindow.cpp:421
+#: win32\MainWindow.cpp:426
 msgid "Report a bug"
 msgstr "버그 신고"
 
-#: win32\MainWindow.cpp:420
+#: win32\MainWindow.cpp:425
 msgid "Request a feature"
 msgstr "기능 개선 제안"
 
@@ -3631,21 +3646,26 @@ msgstr "프록시(SOCKS5)"
 msgid "Save settings now"
 msgstr "DC++ 환경설정"
 
-#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:468
-#: win32\NotepadFrame.cpp:108 win32\RichTextBox.cpp:111
-#: win32\SearchFrame.cpp:124 win32\SearchFrame.cpp:176 win32\TabsPage.cpp:39
+#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:473
+#: win32\RichTextBox.cpp:111 win32\SearchFrame.cpp:123
+#: win32\SearchFrame.cpp:175 win32\TabsPage.cpp:39
 msgid "Search"
 msgstr "검색"
 
-#: win32\SearchFrame.cpp:1022 win32\SearchFrame.cpp:1103
-#: win32\SearchFrame.cpp:1115 win32\SearchFrame.cpp:1145
+#: win32\SearchFrame.cpp:1020 win32\SearchFrame.cpp:1100
+#: win32\SearchFrame.cpp:1112 win32\SearchFrame.cpp:1142
 #, boost-format
 msgid "Search - %1%"
 msgstr "검색 - %1%"
 
-#: win32\SearchFrame.cpp:1150
+#: win32\SearchFrame.cpp:1147
 msgid "Search - Ready to search..."
 msgstr "검색 - 검색 대기..."
+
+#: win32\WinUtil.cpp:1729
+#, fuzzy, boost-format
+msgid "Search Hubs for \"%1%\""
+msgstr "\"%1%\" 검색..."
 
 #: win32\CommandDlg.cpp:115
 msgid "Search Menu"
@@ -3655,16 +3675,16 @@ msgstr "검색 창"
 msgid "Search String"
 msgstr "검색 키워드"
 
-#: win32\NotepadFrame.cpp:109
+#: win32\WinUtil.cpp:1735
 #, fuzzy
 msgid "Search by TTH"
 msgstr "검색 창"
 
-#: win32\SearchFrame.cpp:151
+#: win32\SearchFrame.cpp:150
 msgid "Search for"
 msgstr "검색 키워드"
 
-#: win32\WinUtil.cpp:804
+#: win32\WinUtil.cpp:805
 msgid "Search for alternates"
 msgstr "대체 파일 검색하기"
 
@@ -3672,7 +3692,7 @@ msgstr "대체 파일 검색하기"
 msgid "Search history"
 msgstr "검색 히스토리"
 
-#: win32\SearchFrame.cpp:221
+#: win32\SearchFrame.cpp:220
 msgid "Search options"
 msgstr "검색 옵션"
 
@@ -3686,7 +3706,7 @@ msgstr "검색 키워드"
 msgid "Search port (v6)"
 msgstr "검색 키워드"
 
-#: win32\HubFrame.cpp:1082
+#: win32\HubFrame.cpp:1083
 #, boost-format
 msgid "Search spam detected from %1%"
 msgstr "%1%로부터 검색 과용이 감지되었음"
@@ -3699,7 +3719,7 @@ msgstr "검색 유형"
 msgid "Search types"
 msgstr "검색 유형 정의"
 
-#: win32\SearchFrame.cpp:1097
+#: win32\SearchFrame.cpp:1094
 #, boost-format
 msgid "Searching for %1%..."
 msgstr "\"%1%\" 검색..."
@@ -3709,7 +3729,7 @@ msgstr "\"%1%\" 검색..."
 msgid "Searching for: %1%"
 msgstr "\"%1%\" 검색..."
 
-#: win32\SearchFrame.cpp:1113 win32\SearchFrame.cpp:1143
+#: win32\SearchFrame.cpp:1110 win32\SearchFrame.cpp:1140
 #, boost-format
 msgid "Searching too soon, next search in %1% second"
 msgid_plural "Searching too soon, next search in %1% seconds"
@@ -3723,7 +3743,7 @@ msgstr "보조 전송 속도 제한"
 msgid "Secondary Transfer Rate Limiting Settings"
 msgstr "보조 전송 속도 제한 설정"
 
-#: win32\CertificatesPage.cpp:103
+#: win32\CertificatesPage.cpp:104
 #, fuzzy
 msgid "Secure connection settings"
 msgstr "직접 연결"
@@ -3733,7 +3753,7 @@ msgstr "직접 연결"
 msgid "Security & certificates"
 msgstr "보안 인증"
 
-#: win32\CertificatesPage.cpp:55
+#: win32\CertificatesPage.cpp:56
 #, fuzzy
 msgid "Security certificates"
 msgstr "보안 인증"
@@ -3742,7 +3762,7 @@ msgstr "보안 인증"
 msgid "Select &All\tCtrl+A"
 msgstr "모두 선택하기\tCtrl+A"
 
-#: win32\MainWindow.cpp:1045
+#: win32\MainWindow.cpp:1061
 msgid "Select a favorite hub group"
 msgstr "그룹을 선택하세요"
 
@@ -3771,7 +3791,7 @@ msgstr ""
 "알 수 없는 명령어는 허브 창으로 보냄 (이 옵션을 켜면, DC++가 이해하지 못하는 "
 "명령어는 허브 창에 보통의 대화처럼 표시됨)"
 
-#: win32\WinUtil.cpp:550
+#: win32\WinUtil.cpp:551
 msgid ""
 "Sends a random DC++ advertising message to the chat, including a link to the "
 "DC++ homepage and the version number."
@@ -3799,31 +3819,31 @@ msgstr ""
 msgid "Set priority"
 msgstr "다운로드 우선순위 지정하기"
 
-#: win32\WinUtil.cpp:561
+#: win32\WinUtil.cpp:562
 msgid ""
 "Set the download speed limit in KiBs. Zero or omitted value disables the "
 "limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:562
+#: win32\WinUtil.cpp:563
 msgid ""
 "Set the upload speed limit in KiBs. Zero or omitted value disables the limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:551
+#: win32\WinUtil.cpp:552
 msgid ""
 "Sets Away status. New private message windows will be responded to, once, "
 "with the message you specified, or the default away message configured in "
 "the Personal information settings page."
 msgstr ""
 
-#: win32\WinUtil.cpp:547
+#: win32\WinUtil.cpp:548
 msgid ""
 "Sets the current number of download slots to the number you specify. If this "
 "is less than the current number of slots, no downloads are cancelled."
 msgstr ""
 
-#: win32\WinUtil.cpp:546
+#: win32\WinUtil.cpp:547
 msgid ""
 "Sets the current number of upload slots to the number you specify. If this "
 "is less than the current number of slots, no uploads are cancelled."
@@ -3834,12 +3854,12 @@ msgstr ""
 msgid "Setting name"
 msgstr "DC++ 환경설정"
 
-#: win32\MainWindow.cpp:482 win32\MainWindow.cpp:1963
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "DC++ 환경설정"
 
-#: win32\MainWindow.cpp:329
+#: win32\MainWindow.cpp:334
 msgid "Settings\tCtrl+F3"
 msgstr "DC++ 환경설정...\tCtrl+F3"
 
@@ -3856,12 +3876,17 @@ msgstr "DC++ 환경설정"
 msgid "Settings were exported to: "
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:61
+#: win32\UploadFilteringPage.cpp:63
 msgid "Share hidden files"
 msgstr "숨김 파일을 공유함"
 
+#: win32\MainWindow.cpp:1228
+#, fuzzy, boost-format
+msgid "Share size: %1%"
+msgstr "크기: %1%"
+
 #: win32\HubFrame.cpp:59 win32\HubFrame.cpp:438 win32\PublicHubsFrame.cpp:49
-#: win32\UserInfoBase.cpp:127
+#: win32\UserInfoBase.cpp:128
 msgid "Shared"
 msgstr "공유 크기"
 
@@ -3891,7 +3916,7 @@ msgstr "Windows 쉘(Shell)-메뉴"
 msgid "Shell menus"
 msgstr "Windows 쉘(Shell)-메뉴"
 
-#: win32\MainWindow.cpp:1960
+#: win32\MainWindow.cpp:2000
 msgid "Show"
 msgstr "보기"
 
@@ -3912,8 +3937,8 @@ msgstr ""
 msgid "Show timestamps in chat by default"
 msgstr "대화에 시간 스탬프를 기본으로 보여줌"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1824
-#: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:53 win32\SearchFrame.cpp:181
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
 msgstr "크기"
@@ -3944,11 +3969,11 @@ msgstr ""
 msgid "Slot granted"
 msgstr "허용된 슬롯"
 
-#: win32\SearchFrame.cpp:55 win32\UserInfoBase.cpp:140
+#: win32\SearchFrame.cpp:54 win32\UserInfoBase.cpp:141
 msgid "Slots"
 msgstr "슬롯"
 
-#: win32\WinUtil.cpp:615
+#: win32\WinUtil.cpp:616
 msgid "Slots set"
 msgstr "슬롯 설정"
 
@@ -3987,11 +4012,11 @@ msgstr "검색 유형"
 msgid "Source too slow"
 msgstr "너무 느린 소유자"
 
-#: win32\WinUtil.cpp:545
+#: win32\WinUtil.cpp:546
 msgid "Speak as a third person."
 msgstr ""
 
-#: win32\WinUtil.cpp:668
+#: win32\WinUtil.cpp:669
 msgid "Specify a URL"
 msgstr "URL을 지정하세요"
 
@@ -3999,8 +4024,8 @@ msgstr "URL을 지정하세요"
 msgid "Specify a name for this user matching definition"
 msgstr ""
 
-#: win32\WinUtil.cpp:631 win32\WinUtil.cpp:650 win32\WinUtil.cpp:656
-#: win32\WinUtil.cpp:662
+#: win32\WinUtil.cpp:632 win32\WinUtil.cpp:651 win32\WinUtil.cpp:657
+#: win32\WinUtil.cpp:663
 msgid "Specify a search string"
 msgstr "검색 키워드를 지정하세요"
 
@@ -4031,7 +4056,7 @@ msgstr "시작됨..."
 msgid "Start DC++ when Windows starts"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:516
+#: win32\PrivateFrame.cpp:521
 msgid "Start a direct encrypted channel"
 msgstr ""
 
@@ -4063,15 +4088,15 @@ msgstr "상태"
 msgid "Status / Time last seen"
 msgstr "마지막으로 발견한 시간"
 
-#: win32\MainWindow.cpp:379
+#: win32\MainWindow.cpp:384
 msgid "Status bar\tCtrl+3"
 msgstr "상태 표시줄\tCtrl+3"
 
-#: win32\MainWindow.cpp:1236
+#: win32\MainWindow.cpp:1263
 msgid "Status: Available - Double-click to switch to Away"
 msgstr ""
 
-#: win32\MainWindow.cpp:1235
+#: win32\MainWindow.cpp:1262
 msgid "Status: Away - Double-click to switch to Available"
 msgstr ""
 
@@ -4091,8 +4116,13 @@ msgstr "목록 추리기..."
 msgid "Support direct encrypted private message channels"
 msgstr ""
 
-#: win32\MainWindow.cpp:365 win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
+#: win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
 msgid "System Log"
+msgstr "시스템 Log"
+
+#: win32\MainWindow.cpp:370
+#, fuzzy
+msgid "System Log\tCtrl+O"
 msgstr "시스템 Log"
 
 #: win32\ListFilter.cpp:160
@@ -4105,7 +4135,7 @@ msgid "TLS Keyprint"
 msgstr ""
 
 #: win32\AboutDlg.cpp:114 win32\DirectoryListingFrame.cpp:67
-#: win32\QueueFrame.cpp:61 win32\SearchFrame.cpp:60 win32\TransferView.cpp:1003
+#: win32\QueueFrame.cpp:61 win32\SearchFrame.cpp:59 win32\TransferView.cpp:1003
 msgid "TTH"
 msgstr "TTH"
 
@@ -4126,34 +4156,34 @@ msgstr ""
 msgid "Tabs"
 msgstr "탭"
 
-#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:129 win32\UsersFrame.cpp:104
+#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:130 win32\UsersFrame.cpp:104
 msgid "Tag"
 msgstr "태그"
 
-#: win32\MainWindow.cpp:1538
+#: win32\MainWindow.cpp:1565
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 
-#: win32\MainWindow.cpp:1534
+#: win32\MainWindow.cpp:1561
 msgid "Testing version of DC++"
 msgstr ""
 
-#: win32\MainWindow.cpp:1535 win32\MainWindow.cpp:1546
+#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
 msgid "Thank you for using a testing version of DC++!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1682 win32\MainWindow.cpp:1752
+#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
 #, fuzzy, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "다운로드 - GeoIP 데이터베이스"
 
-#: win32\MainWindow.cpp:1711 win32\MainWindow.cpp:1713
-#: win32\MainWindow.cpp:1741
+#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
+#: win32\MainWindow.cpp:1768
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:572
+#: win32\PrivateFrame.cpp:577
 msgid "The direct encrypted channel has been disconnected"
 msgstr ""
 
@@ -4174,7 +4204,7 @@ msgstr ""
 "\n"
 "'아니오'를 선택하면, 이 허브들은 단순히 기본 그룹으로 이동되어집니다."
 
-#: win32\MainWindow.cpp:1855
+#: win32\MainWindow.cpp:1895
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4188,7 +4218,7 @@ msgstr ""
 msgid "The message cannot be delivered because the user is offline."
 msgstr ""
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1569
 msgid "The requested link is "
 msgstr ""
 
@@ -4200,7 +4230,7 @@ msgstr ""
 msgid "The user does not support the CCPM ADC extension"
 msgstr ""
 
-#: win32\HubFrame.cpp:1176
+#: win32\HubFrame.cpp:1177
 msgid "This hub is not a favorite hub"
 msgstr "이 허브는 즐겨찾기-허브가 아님"
 
@@ -4208,7 +4238,7 @@ msgstr "이 허브는 즐겨찾기-허브가 아님"
 msgid "This is an example of a balloon popup notification!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1537
+#: win32\MainWindow.cpp:1564
 msgid "This message will show up in the status bar in the future."
 msgstr ""
 
@@ -4237,7 +4267,7 @@ msgstr "시간"
 msgid "Time left"
 msgstr "남은 시간"
 
-#: win32\AppearancePage.cpp:69
+#: win32\AppearancePage.cpp:70
 #, fuzzy
 msgid "Timestamp format"
 msgstr "시간 스탬프 사용함"
@@ -4268,11 +4298,11 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr ""
 
-#: win32\MainWindow.cpp:1818
+#: win32\MainWindow.cpp:1858
 msgid "Toolbar"
 msgstr "도구 모음"
 
-#: win32\MainWindow.cpp:377
+#: win32\MainWindow.cpp:382
 msgid "Toolbar\tCtrl+1"
 msgstr "도구 모음\tCtrl+1"
 
@@ -4298,7 +4328,7 @@ msgstr "전송량"
 msgid "Transfer Rate Limiting"
 msgstr "전송 속도 제한"
 
-#: win32\MainWindow.cpp:378
+#: win32\MainWindow.cpp:383
 msgid "Transfer view\tCtrl+2"
 msgstr "전송 확인 영역\tCtrl+2"
 
@@ -4315,21 +4345,21 @@ msgstr "전송 용량 (비율)"
 msgid "Transfers"
 msgstr "전송량"
 
-#: win32\CertificatesPage.cpp:85
+#: win32\CertificatesPage.cpp:86
 msgid "Trusted certificates path"
 msgstr "공인된 인증서 경로"
 
 #: win32\ACFrame.cpp:39 win32\DirectoryListingFrame.cpp:64
-#: win32\QueueFrame.cpp:62 win32\SearchFrame.cpp:52
+#: win32\QueueFrame.cpp:62 win32\SearchFrame.cpp:51
 msgid "Type"
 msgstr "종류"
 
-#: win32\MainWindow.cpp:1214
+#: win32\MainWindow.cpp:1241
 #, boost-format
 msgid "U: %1%"
 msgstr "U: %1%"
 
-#: win32\MainWindow.cpp:1222
+#: win32\MainWindow.cpp:1249
 #, boost-format
 msgid "U: %1%/s (%2%)"
 msgstr "U: %1%/s (%2%)"
@@ -4338,11 +4368,11 @@ msgstr "U: %1%/s (%2%)"
 msgid "Un-ignore chat"
 msgstr ""
 
-#: win32\WinUtil.cpp:552
+#: win32\WinUtil.cpp:553
 msgid "Un-sets Away status."
 msgstr ""
 
-#: win32\MainWindow.cpp:1395
+#: win32\MainWindow.cpp:1422
 #, fuzzy, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4368,7 +4398,7 @@ msgstr "미완료된 파일이 발견되지 않음"
 msgid "Unfinished file too small"
 msgstr "미완료된 파일이 너무 작음"
 
-#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393 win32\UsersFrame.cpp:266
+#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393 win32\UsersFrame.cpp:268
 msgid "Unknown"
 msgstr "불명"
 
@@ -4390,7 +4420,7 @@ msgstr "모두 삭제하기"
 msgid "Updating a plugin"
 msgstr ""
 
-#: win32\MainWindow.cpp:1686
+#: win32\MainWindow.cpp:1713
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr ""
@@ -4399,26 +4429,26 @@ msgstr ""
 msgid "Upload Slots"
 msgstr "업로드 슬롯"
 
-#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1965
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
 #, fuzzy
 msgid "Upload limit"
 msgstr "업로드 슬롯"
 
-#: win32\WinUtil.cpp:678
+#: win32\WinUtil.cpp:679
 msgid "Upload limit disabled"
 msgstr "업로드 속도 제한이 중단됨"
 
-#: win32\WinUtil.cpp:678
+#: win32\WinUtil.cpp:679
 #, fuzzy, boost-format
 msgid "Upload limit set to %1% KiB/s"
 msgstr "업로드 속도가 %d KiB/s로 제한됨"
 
-#: win32\MainWindow.cpp:1230
+#: win32\MainWindow.cpp:1257
 #, fuzzy, boost-format
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr "업로드 속도가 %d KiB/s로 제한됨"
 
-#: win32\MainWindow.cpp:1924 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "업로드 슬롯 개수"
 
@@ -4467,16 +4497,16 @@ msgstr ""
 msgid "Use second set of bandwidth limits from"
 msgstr "두 번째 보조 대역폭 제한 설정을 작동시킬 시간 구간:"
 
-#: win32\UploadFilteringPage.cpp:114
-msgid "Use semicolon to separate multiple extensions."
+#: win32\UploadFilteringPage.cpp:116
+msgid "Use semicolons to separate multiple extensions."
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:130
-msgid "Use semicolon to separate multiple paths."
+#: win32\UploadFilteringPage.cpp:132
+msgid "Use semicolons to separate multiple paths."
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:98
-msgid "Use semicolon to separate multiple regular expressions."
+#: win32\UploadFilteringPage.cpp:100
+msgid "Use semicolons to separate multiple regular expressions."
 msgstr ""
 
 #: win32\TabsPage.cpp:73
@@ -4489,7 +4519,7 @@ msgstr ""
 "검색 창이나 파일-목록 창에 표시되는 파일의 아이콘으로 Windows의 시스템 아이콘"
 "을 사용함 (약간 속도가 느려질 수 있음)"
 
-#: win32\DirectoryListingFrame.cpp:916 win32\SearchFrame.cpp:51
+#: win32\DirectoryListingFrame.cpp:916 win32\SearchFrame.cpp:50
 #: win32\TransferView.cpp:50
 msgid "User"
 msgstr "사용자"
@@ -4511,7 +4541,7 @@ msgstr "공인되지 않은 사용자 인증서"
 msgid "User commands"
 msgstr "사용자 정의 명령어"
 
-#: win32\UsersFrame.cpp:161
+#: win32\UsersFrame.cpp:163
 msgid "User information"
 msgstr ""
 
@@ -4547,7 +4577,7 @@ msgstr "상대방이 오프라인 되었음"
 msgid "User went online"
 msgstr "상대방이 오프라인 되었음"
 
-#: win32\MainWindow.cpp:460 win32\PublicHubsFrame.cpp:46
+#: win32\MainWindow.cpp:465 win32\PublicHubsFrame.cpp:46
 #: win32\QueueFrame.cpp:56 win32\StylesPage.cpp:149 win32\UsersFrame.cpp:111
 msgid "Users"
 msgstr "사용자"
@@ -4574,12 +4604,12 @@ msgstr ""
 msgid "View status messages in chat"
 msgstr "허브 창에 상태 메시지를 표시함"
 
-#: win32\TextFrame.cpp:98
+#: win32\TextFrame.cpp:100
 #, boost-format
 msgid "Viewing text file: %1%"
 msgstr ""
 
-#: win32\UploadPage.cpp:45 win32\UploadPage.cpp:239 win32\UploadPage.cpp:296
+#: win32\UploadPage.cpp:45 win32\UploadPage.cpp:221 win32\UploadPage.cpp:278
 msgid "Virtual name"
 msgstr "공유 이름"
 
@@ -4609,7 +4639,7 @@ msgid ""
 "Click here to proceed."
 msgstr ""
 
-#: win32\WinUtil.cpp:1565
+#: win32\WinUtil.cpp:1566
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4636,7 +4666,7 @@ msgstr ""
 msgid "Website: "
 msgstr ""
 
-#: win32\MainWindow.cpp:491
+#: win32\MainWindow.cpp:496
 msgid "What's This?"
 msgstr "이것은?"
 
@@ -4657,7 +4687,7 @@ msgid "Write buffer size"
 msgstr "디스크 기록 버퍼 크기"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:287
-#: win32\WinUtil.cpp:1172 win32\FinishedFrameBase.h:262
+#: win32\WinUtil.cpp:1173 win32\FinishedFrameBase.h:262
 msgid "Yes"
 msgstr "예"
 
@@ -4673,7 +4703,7 @@ msgstr ""
 msgid "You must enter a name"
 msgstr "이름을 입력해야 합니다"
 
-#: win32\HubFrame.cpp:1078
+#: win32\HubFrame.cpp:1079
 msgid "Your nick was already taken, please change to something else!"
 msgstr "닉네임을 이미 다른 사람이 사용 중이므로 다른 것으로 바꾸어 접속하세요!"
 
@@ -4681,7 +4711,7 @@ msgstr "닉네임을 이미 다른 사람이 사용 중이므로 다른 것으�
 msgid "[Ignored some incomplete directories]"
 msgstr ""
 
-#: win32\AppearancePage.cpp:97
+#: win32\AppearancePage.cpp:98
 msgid "and"
 msgstr "~"
 
@@ -4689,11 +4719,11 @@ msgstr "~"
 msgid "beginning"
 msgstr ""
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 msgid "city"
 msgstr ""
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 #, fuzzy
 msgid "country"
 msgstr "국가"
@@ -4712,7 +4742,7 @@ msgstr "~"
 msgid "file list"
 msgstr "파일-목록"
 
-#: win32\AppearancePage.cpp:104
+#: win32\AppearancePage.cpp:105
 msgid "lines"
 msgstr "줄"
 

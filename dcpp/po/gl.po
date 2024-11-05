@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcpp\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2023-10-16 14:01+0200\n"
+"POT-Creation-Date: 2024-11-05 14:26+0100\n"
 "PO-Revision-Date: 2011-03-02 08:52+0000\n"
 "Last-Translator: Miguel Anxo Bouzada <mbouzada@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,40 +15,40 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
-"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
+"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
+"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
 
 #: dcpp\DownloadManager.cpp:359
 #, boost-format
 msgid " - Queued: %1%"
 msgstr ""
 
-#: dcpp\Util.cpp:564
+#: dcpp\Util.cpp:563
 #, c-format, boost-format
 msgid "%'lld B"
 msgstr "%'lld B"
 
-#: dcpp\Util.cpp:526
+#: dcpp\Util.cpp:525
 #, c-format, boost-format
 msgid "%.02f GiB"
 msgstr "%.02f GiB"
 
-#: dcpp\Util.cpp:522
+#: dcpp\Util.cpp:521
 #, c-format, boost-format
 msgid "%.02f KiB"
 msgstr "%.02f KiB"
 
-#: dcpp\Util.cpp:524
+#: dcpp\Util.cpp:523
 #, c-format, boost-format
 msgid "%.02f MiB"
 msgstr "%.02f MiB"
 
-#: dcpp\Util.cpp:530
+#: dcpp\Util.cpp:529
 #, c-format, boost-format
 msgid "%.02f PiB"
 msgstr "%.02f PiB"
 
-#: dcpp\Util.cpp:528
+#: dcpp\Util.cpp:527
 #, c-format, boost-format
 msgid "%.02f TiB"
 msgstr "%.02f TiB"
@@ -69,7 +69,7 @@ msgstr ""
 msgid "%1% (%2%)"
 msgstr ""
 
-#: dcpp\AdcHub.cpp:158
+#: dcpp\AdcHub.cpp:159
 #, boost-format
 msgid "%1% (%2%) has same CID {%3%} as %4% (%5%), ignoring"
 msgstr "%1% (%2%) ten o mesmo CID {%3%} que %4% (%5%), ignorando"
@@ -109,12 +109,12 @@ msgstr ""
 msgid "%1% not shared; hashing did not complete."
 msgstr ""
 
-#: dcpp\AdcHub.cpp:297
+#: dcpp\AdcHub.cpp:298
 #, boost-format
 msgid "%1% was kicked by %2%: %3%"
 msgstr "%1% foi expulsado de %2%: %3%"
 
-#: dcpp\AdcHub.cpp:300
+#: dcpp\AdcHub.cpp:301
 #, boost-format
 msgid "%1% was kicked: %2%"
 msgstr "%1% foi expulsado: %2%"
@@ -134,12 +134,12 @@ msgstr ""
 msgid "%1%: File not available"
 msgstr "%1%: O ficheiro non está dispoñíbel"
 
-#: dcpp\Util.cpp:520
+#: dcpp\Util.cpp:519
 #, c-format, boost-format
 msgid "%d B"
 msgstr "%d B"
 
-#: dcpp\Util.cpp:560
+#: dcpp\Util.cpp:559
 #, c-format, boost-format
 msgid "%s B"
 msgstr "%s B"
@@ -188,11 +188,11 @@ msgstr "Todas as rañuras de descarga están ocupadas"
 msgid "Another port mapping attempt is in progress..."
 msgstr ""
 
-#: dcpp\SearchManager.cpp:35
+#: dcpp\SearchManager.cpp:39
 msgid "Any"
 msgstr "Calquera"
 
-#: dcpp\SearchManager.cpp:36
+#: dcpp\SearchManager.cpp:40
 msgid "Audio"
 msgstr "Son"
 
@@ -206,21 +206,21 @@ msgstr ""
 msgid "Blocking '%1%', potential DDoS detected (originating hub '%2%')"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:1674
+#: dcpp\QueueManager.cpp:1668
 msgid "CRC32 inconsistency (SFV-Check)"
 msgstr "ERRO de inconsistencia CRC32 (SFV-Check)"
 
-#: dcpp\QueueManager.cpp:1665
+#: dcpp\QueueManager.cpp:1659
 #, fuzzy, boost-format
 msgid "CRC32 inconsistency (SFV-Check): %1%"
 msgstr "ERRO de CRC32 (¿ficheiro corrupto?) (SFV-Check)"
 
-#: dcpp\CryptoManager.cpp:566
+#: dcpp\CryptoManager.cpp:372
 #, boost-format
 msgid "Certificate verification for %1% failed with error: %2%"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:37
+#: dcpp\SearchManager.cpp:41
 msgid "Compressed"
 msgstr "Comprimido"
 
@@ -287,15 +287,15 @@ msgstr ""
 msgid "Determining the best connectivity settings..."
 msgstr ""
 
-#: dcpp\SearchManager.cpp:42
+#: dcpp\SearchManager.cpp:46
 msgid "Directory"
 msgstr "Directorio"
 
-#: dcpp\ShareManager.cpp:399
+#: dcpp\ShareManager.cpp:408
 msgid "Directory already shared"
 msgstr "Directorio xa compartido"
 
-#: dcpp\ShareManager.cpp:386
+#: dcpp\ShareManager.cpp:395
 msgid "Directory is hidden"
 msgstr "O dicionario está agochado"
 
@@ -320,7 +320,7 @@ msgstr "Desconectado"
 msgid "Disconnected user leaving the hub: %1%"
 msgstr "Usuario desconectado abandonando o hub: %1%"
 
-#: dcpp\SearchManager.cpp:38
+#: dcpp\SearchManager.cpp:42
 msgid "Document"
 msgstr "Documento"
 
@@ -328,7 +328,7 @@ msgstr "Documento"
 msgid "Download Queue"
 msgstr "Cola de descargas"
 
-#: dcpp\ShareManager.cpp:792
+#: dcpp\ShareManager.cpp:830
 #, boost-format
 msgid ""
 "Duplicate file will not be shared: %1% (Size: %2% B) Dupe matched against: "
@@ -341,7 +341,7 @@ msgstr ""
 msgid "Duplicate item in the file list"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:678 dcpp\QueueManager.cpp:682
+#: dcpp\QueueManager.cpp:672 dcpp\QueueManager.cpp:676
 #, boost-format
 msgid "Duplicate source: %1%"
 msgstr "Orixe duplicada: %1%"
@@ -366,13 +366,13 @@ msgid "Error during compression"
 msgstr "Produciuse un erro ao comprimir"
 
 #: dcpp\BZUtils.cpp:75 dcpp\BZUtils.cpp:97 dcpp\BZUtils.cpp:100
-#: dcpp\CryptoManager.cpp:717 dcpp\CryptoManager.cpp:736
-#: dcpp\CryptoManager.cpp:750 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
+#: dcpp\CryptoManager.cpp:523 dcpp\CryptoManager.cpp:542
+#: dcpp\CryptoManager.cpp:556 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
 #: dcpp\ZUtils.cpp:156
 msgid "Error during decompression"
 msgstr "Produciuse un erro ao descomprimir"
 
-#: dcpp\CryptoManager.cpp:184
+#: dcpp\CryptoManager.cpp:164
 msgid "Error generating certificate"
 msgstr "Produciuse un erro ao xerar o certificado"
 
@@ -396,7 +396,7 @@ msgstr "Produciuse un erro ao indexar %1%: %2%"
 msgid "Error saving hash data: %1%"
 msgstr "Produciuse un erro ao gardar os datos do «hash»: %1%"
 
-#: dcpp\SearchManager.cpp:39
+#: dcpp\SearchManager.cpp:43
 msgid "Executable"
 msgstr "Executábel"
 
@@ -413,15 +413,15 @@ msgstr "Non foi posíbel obter un IP externo"
 msgid "Failed to initialize the %1% interface"
 msgstr "Produciuse un fallo ao inicializar a interface %1%"
 
-#: dcpp\CryptoManager.cpp:433
+#: dcpp\CryptoManager.cpp:267
 msgid "Failed to load certificate file"
 msgstr "Produciuse un fallo ao cargar o ficheiro do certificado"
 
-#: dcpp\CryptoManager.cpp:441
+#: dcpp\CryptoManager.cpp:275
 msgid "Failed to load private key"
 msgstr "Produciuse un fallo ao cargar a chave privada"
 
-#: dcpp\CryptoManager.cpp:454
+#: dcpp\CryptoManager.cpp:288
 #, boost-format
 msgid "Failed to load trusted certificate from %1%"
 msgstr ""
@@ -431,7 +431,7 @@ msgstr ""
 msgid "Failed to map the %1% port (%2% %3%) with the %4% interface"
 msgstr "Non se pode iniciar tarea"
 
-#: dcpp\AdcHub.cpp:220
+#: dcpp\AdcHub.cpp:221
 msgid "Failed to negotiate base protocol"
 msgstr "Produciuse un fallo ao negociar o protocolo base"
 
@@ -449,25 +449,25 @@ msgstr ""
 "Produciuse un fallo ao conectar co zócolo do servidor por retardo UDP "
 "(comprobar o enderezo do zócolo e o porto)"
 
-#: dcpp\QueueManager.cpp:665
+#: dcpp\QueueManager.cpp:659
 msgid "File already exists at the target location"
 msgstr "O ficheiro xa existe na localización de destino"
 
-#: dcpp\ShareManager.cpp:958
+#: dcpp\ShareManager.cpp:996
 #, boost-format
 msgid "File list %1% generated"
 msgstr "Xerada a lista de ficheiros %1%"
 
-#: dcpp\ShareManager.cpp:824
+#: dcpp\ShareManager.cpp:862
 #, boost-format
 msgid "File list refresh failed: %1%"
 msgstr "Produciuse un fallo ao actualizar a lista de ficheiros: %1%"
 
-#: dcpp\ShareManager.cpp:887
+#: dcpp\ShareManager.cpp:925
 msgid "File list refresh finished"
 msgstr "Rematou a actualización de lista de ficheiros"
 
-#: dcpp\ShareManager.cpp:807
+#: dcpp\ShareManager.cpp:845
 msgid ""
 "File list refresh in progress, please wait for it to finish before trying to "
 "refresh again"
@@ -475,7 +475,7 @@ msgstr ""
 "A actualización da lista de ficheiros está a facerse, agarde a que remate "
 "antes de tentar actualizala de novo"
 
-#: dcpp\ShareManager.cpp:852
+#: dcpp\ShareManager.cpp:890
 msgid "File list refresh initiated"
 msgstr "Iniciouse a actualización da lista de ficheiros"
 
@@ -498,7 +498,7 @@ msgstr "Hash rematado: %1% (%2%/s)"
 msgid "Full tree does not match TTH root"
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:422
+#: dcpp\CryptoManager.cpp:256
 msgid "Generated new TLS certificate"
 msgstr "Novo certificado TLS xerado"
 
@@ -511,6 +511,11 @@ msgstr ""
 msgid "HTTP file download failed to create file %1%, error: %2%"
 msgstr ""
 
+#: dcpp\HashManager.cpp:257
+#, fuzzy, boost-format
+msgid "Hash data rebuilding failed: %1%"
+msgstr "Fallo de hash: %1%"
+
 #: dcpp\DCPlusPlus.cpp:120
 msgid "Hash database"
 msgstr "Base de datos TTH"
@@ -519,12 +524,12 @@ msgstr "Base de datos TTH"
 msgid "Hash database rebuilt"
 msgstr "Re-Construindo base de datos TTH"
 
-#: dcpp\HashManager.cpp:69 dcpp\HashManager.cpp:257
+#: dcpp\HashManager.cpp:69
 #, boost-format
 msgid "Hashing failed: %1%"
 msgstr "Fallo de hash: %1%"
 
-#: dcpp\AdcHub.cpp:226
+#: dcpp\AdcHub.cpp:227
 msgid ""
 "Hub probably uses an old version of ADC, please encourage the owner to "
 "upgrade"
@@ -556,7 +561,7 @@ msgstr "Tamaño non válido"
 msgid "Invalid file list extension (must be .xml or .bz2)"
 msgstr ""
 
-#: dcpp\ShareManager.cpp:577
+#: dcpp\ShareManager.cpp:615
 #, boost-format
 msgid "Invalid file name found while hashing folder %1%"
 msgstr ""
@@ -566,7 +571,7 @@ msgstr ""
 msgid "Invalid regular expression: %1%"
 msgstr ""
 
-#: dcpp\SettingsManager.cpp:708
+#: dcpp\SettingsManager.cpp:712
 msgid "Invalid search type name"
 msgstr ""
 
@@ -574,7 +579,7 @@ msgstr ""
 msgid "Invalid size"
 msgstr "Tamaño non válido"
 
-#: dcpp\QueueManager.cpp:652 dcpp\QueueManager.cpp:657
+#: dcpp\QueueManager.cpp:646 dcpp\QueueManager.cpp:651
 msgid ""
 "Invalid target file (missing directory, check default download directory "
 "setting)"
@@ -603,16 +608,16 @@ msgstr ""
 msgid "More bytes written than requested"
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:173
+#: dcpp\CryptoManager.cpp:153
 #, fuzzy
 msgid "No certificate file chosen"
 msgstr "TLS desactivado, arquivo do certificado non configurado"
 
-#: dcpp\ShareManager.cpp:382
+#: dcpp\ShareManager.cpp:391
 msgid "No directory specified"
 msgstr "Directorio non especificado"
 
-#: dcpp\CryptoManager.cpp:170
+#: dcpp\CryptoManager.cpp:150
 msgid "No private key file chosen"
 msgstr ""
 
@@ -620,7 +625,7 @@ msgstr ""
 msgid "No slots available"
 msgstr "Slots NON Dispoñibles"
 
-#: dcpp\SettingsManager.cpp:766
+#: dcpp\SettingsManager.cpp:770
 msgid "No such search type"
 msgstr ""
 
@@ -628,15 +633,15 @@ msgstr ""
 msgid "Non-UTF-8 data in an ADC connection"
 msgstr ""
 
-#: dcpp\AdcHub.cpp:696
+#: dcpp\AdcHub.cpp:697
 #, boost-format
 msgid "Not listening for connections - please restart %1%"
 msgstr "Sen esperar conexións - por favor reinicie %1%"
 
 #: dcpp\ClientManager.cpp:148 dcpp\ClientManager.cpp:179
 #: dcpp\FinishedManager.cpp:130 dcpp\FinishedManager.cpp:136
-#: dcpp\FinishedManager.cpp:142 dcpp\SearchManager.cpp:322
-#: dcpp\SearchManager.cpp:383 dcpp\Transfer.cpp:80 dcpp\Transfer.cpp:84
+#: dcpp\FinishedManager.cpp:142 dcpp\SearchManager.cpp:337
+#: dcpp\SearchManager.cpp:398 dcpp\Transfer.cpp:80 dcpp\Transfer.cpp:84
 msgid "Offline"
 msgstr "Desconectado"
 
@@ -648,7 +653,7 @@ msgstr ""
 msgid "Passive mode"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:40
+#: dcpp\SearchManager.cpp:44
 msgid "Picture"
 msgstr ""
 
@@ -666,7 +671,7 @@ msgstr ""
 msgid "Redirect user(s)"
 msgstr "Redireccionar usuario(s)"
 
-#: dcpp\ShareManager.cpp:402
+#: dcpp\ShareManager.cpp:411
 msgid "Remove all subdirectories before adding this one"
 msgstr "Eliminar tódolos subdirectorios antes de engadir este"
 
@@ -678,16 +683,16 @@ msgstr "A resposta non coincide coa solicitude"
 msgid "Search"
 msgstr ""
 
-#: dcpp\ConnectivityManager.cpp:364
+#: dcpp\ConnectivityManager.cpp:360
 msgid "Search (UDP)"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:159
+#: dcpp\SearchManager.cpp:174
 #, fuzzy, boost-format
 msgid "Search disabled: %1%"
 msgstr "Fallo de hash: %1%"
 
-#: dcpp\SearchManager.cpp:151
+#: dcpp\SearchManager.cpp:166
 msgid "Search enabled again"
 msgstr ""
 
@@ -729,21 +734,21 @@ msgid ""
 "Successfully removed port mappings from the %1% device with the %2% interface"
 msgstr "Non se pode iniciar tarea"
 
-#: dcpp\CryptoManager.cpp:665
+#: dcpp\CryptoManager.cpp:471
 #, boost-format
 msgid "Supplied KeyPrint %1% did not match %2%."
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:663
+#: dcpp\CryptoManager.cpp:469
 msgid "Supplied KeyPrint did not match any certificate."
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:424
+#: dcpp\CryptoManager.cpp:258
 #, boost-format
 msgid "TLS disabled, failed to generate certificate: %1%"
 msgstr "TLS desactivado, fallo o xerar certificado: %1%"
 
-#: dcpp\CryptoManager.cpp:414
+#: dcpp\CryptoManager.cpp:248
 msgid "TLS disabled, no certificate file set"
 msgstr "TLS desactivado, arquivo do certificado non configurado"
 
@@ -751,7 +756,7 @@ msgstr "TLS desactivado, arquivo do certificado non configurado"
 msgid "TLS error"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:43
+#: dcpp\SearchManager.cpp:47
 msgid "TTH"
 msgstr ""
 
@@ -764,7 +769,7 @@ msgstr "Erro de TTH"
 msgid "Target file is missing or wrong size"
 msgstr "Nome de ficheiro destino demasiado longo"
 
-#: dcpp\QueueManager.cpp:645
+#: dcpp\QueueManager.cpp:639
 msgid "Target filename too long"
 msgstr "Nome de ficheiro destino demasiado longo"
 
@@ -774,7 +779,7 @@ msgid ""
 "encrypted transfers will be disabled"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:1508
+#: dcpp\QueueManager.cpp:1502
 #, boost-format
 msgid ""
 "The queued file %1% already exists in your share, removing from the queue"
@@ -793,7 +798,7 @@ msgstr "Non se estableceu conexión có servidor socks"
 msgid "The socks server requires authentication"
 msgstr "O servidor socks require autentificación"
 
-#: dcpp\ShareManager.cpp:390
+#: dcpp\ShareManager.cpp:399
 msgid "The temporary download directory cannot be shared"
 msgstr "O directorio temporal de descargas NON pode compartirse"
 
@@ -813,7 +818,7 @@ msgid ""
 "fix this"
 msgstr ""
 
-#: dcpp\SettingsManager.cpp:712 dcpp\SettingsManager.cpp:734
+#: dcpp\SettingsManager.cpp:716 dcpp\SettingsManager.cpp:738
 msgid "This search type already exists"
 msgstr ""
 
@@ -826,7 +831,7 @@ msgstr ""
 msgid "Transfer"
 msgstr ""
 
-#: dcpp\ConnectivityManager.cpp:358
+#: dcpp\ConnectivityManager.cpp:354
 msgid "Transfer (TCP)"
 msgstr ""
 
@@ -843,12 +848,12 @@ msgstr ""
 msgid "Unable to create thread"
 msgstr "Non se pode iniciar tarea"
 
-#: dcpp\QueueManager.cpp:942
+#: dcpp\QueueManager.cpp:936
 #, boost-format
 msgid "Unable to move %1% to %2% (%3%) nor to rename to %4% (%5%)"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:939
+#: dcpp\QueueManager.cpp:933
 #, boost-format
 msgid "Unable to move %1% to %2% (%3%); renamed to %4%"
 msgstr ""
@@ -859,7 +864,7 @@ msgid ""
 "Unable to open %1% port(s); connectivity settings must be configured manually"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:1118
+#: dcpp\QueueManager.cpp:1112
 #, boost-format
 msgid "Unable to open filelist: %1%"
 msgstr "Non se puido abrir a lista: %1%"
@@ -893,7 +898,7 @@ msgstr ""
 msgid "Users"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:41
+#: dcpp\SearchManager.cpp:45
 msgid "Video"
 msgstr ""
 
@@ -905,7 +910,7 @@ msgstr "Intentas descargar de ti mesmo!"
 msgid "disabled"
 msgstr ""
 
-#: dcpp\SettingsManager.cpp:212 dcpp\SettingsManager.cpp:213
+#: dcpp\SettingsManager.cpp:213 dcpp\SettingsManager.cpp:214
 msgid "downloaded from"
 msgstr "baixado de"
 
@@ -921,6 +926,6 @@ msgstr ""
 msgid "undefined"
 msgstr ""
 
-#: dcpp\SettingsManager.cpp:214
+#: dcpp\SettingsManager.cpp:215
 msgid "uploaded to"
 msgstr "subido a"

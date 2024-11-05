@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2023-10-16 14:01+0200\n"
+"POT-Creation-Date: 2024-11-05 14:26+0100\n"
 "PO-Revision-Date: 2013-09-15 14:06+0000\n"
 "Last-Translator: Gabriel O <Unknown>\n"
 "Language-Team: Slovak <sk@li.org>\n"
@@ -15,40 +15,40 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
-"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
+"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
+"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
 
 #: dcpp\DownloadManager.cpp:359
 #, boost-format
 msgid " - Queued: %1%"
 msgstr " - Vo fronte: %1%"
 
-#: dcpp\Util.cpp:564
+#: dcpp\Util.cpp:563
 #, c-format, boost-format
 msgid "%'lld B"
 msgstr "%'lld B"
 
-#: dcpp\Util.cpp:526
+#: dcpp\Util.cpp:525
 #, c-format, boost-format
 msgid "%.02f GiB"
 msgstr "%.02f GiB"
 
-#: dcpp\Util.cpp:522
+#: dcpp\Util.cpp:521
 #, c-format, boost-format
 msgid "%.02f KiB"
 msgstr "%.02f KiB"
 
-#: dcpp\Util.cpp:524
+#: dcpp\Util.cpp:523
 #, c-format, boost-format
 msgid "%.02f MiB"
 msgstr "%.02f MiB"
 
-#: dcpp\Util.cpp:530
+#: dcpp\Util.cpp:529
 #, c-format, boost-format
 msgid "%.02f PiB"
 msgstr "%.02f PiB"
 
-#: dcpp\Util.cpp:528
+#: dcpp\Util.cpp:527
 #, c-format, boost-format
 msgid "%.02f TiB"
 msgstr "%.02f TiB"
@@ -69,7 +69,7 @@ msgstr "%1% %2% port (%3% %4%)"
 msgid "%1% (%2%)"
 msgstr "%1% (%2%)"
 
-#: dcpp\AdcHub.cpp:158
+#: dcpp\AdcHub.cpp:159
 #, boost-format
 msgid "%1% (%2%) has same CID {%3%} as %4% (%5%), ignoring"
 msgstr "%1% (%2%) má rovnaký CID {%3%} ako %4% (%5%), ignoruje sa"
@@ -108,12 +108,12 @@ msgstr ""
 msgid "%1% not shared; hashing did not complete."
 msgstr ""
 
-#: dcpp\AdcHub.cpp:297
+#: dcpp\AdcHub.cpp:298
 #, boost-format
 msgid "%1% was kicked by %2%: %3%"
 msgstr "%2% vykopol %1%: %3%"
 
-#: dcpp\AdcHub.cpp:300
+#: dcpp\AdcHub.cpp:301
 #, boost-format
 msgid "%1% was kicked: %2%"
 msgstr "%1% bol vykopnutý: %2%"
@@ -133,12 +133,12 @@ msgstr ""
 msgid "%1%: File not available"
 msgstr "%1%: Súbor nie je dostupný"
 
-#: dcpp\Util.cpp:520
+#: dcpp\Util.cpp:519
 #, c-format, boost-format
 msgid "%d B"
 msgstr "%d B"
 
-#: dcpp\Util.cpp:560
+#: dcpp\Util.cpp:559
 #, c-format, boost-format
 msgid "%s B"
 msgstr "%s B"
@@ -191,11 +191,11 @@ msgstr "Všetky sťahovacie sloty sú obsadené"
 msgid "Another port mapping attempt is in progress..."
 msgstr "Iný pokus pre mapovanie je momentálne v priebehu..."
 
-#: dcpp\SearchManager.cpp:35
+#: dcpp\SearchManager.cpp:39
 msgid "Any"
 msgstr "Akékoľvek"
 
-#: dcpp\SearchManager.cpp:36
+#: dcpp\SearchManager.cpp:40
 msgid "Audio"
 msgstr "Audio"
 
@@ -209,21 +209,21 @@ msgstr ""
 msgid "Blocking '%1%', potential DDoS detected (originating hub '%2%')"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:1674
+#: dcpp\QueueManager.cpp:1668
 msgid "CRC32 inconsistency (SFV-Check)"
 msgstr "nekonzistentný CRC32 (kontrola v SFV)"
 
-#: dcpp\QueueManager.cpp:1665
+#: dcpp\QueueManager.cpp:1659
 #, boost-format
 msgid "CRC32 inconsistency (SFV-Check): %1%"
 msgstr "CRC32 nekonzistencia (SFV-Check): %1%"
 
-#: dcpp\CryptoManager.cpp:566
+#: dcpp\CryptoManager.cpp:372
 #, boost-format
 msgid "Certificate verification for %1% failed with error: %2%"
 msgstr ""
 
-#: dcpp\SearchManager.cpp:37
+#: dcpp\SearchManager.cpp:41
 msgid "Compressed"
 msgstr "Komprimované"
 
@@ -301,15 +301,15 @@ msgstr "Informácie o krajine"
 msgid "Determining the best connectivity settings..."
 msgstr "Odhadujem najlepšie nastavenie konektivity..."
 
-#: dcpp\SearchManager.cpp:42
+#: dcpp\SearchManager.cpp:46
 msgid "Directory"
 msgstr "Priečinok"
 
-#: dcpp\ShareManager.cpp:399
+#: dcpp\ShareManager.cpp:408
 msgid "Directory already shared"
 msgstr "Adresár je už zdieľaný"
 
-#: dcpp\ShareManager.cpp:386
+#: dcpp\ShareManager.cpp:395
 msgid "Directory is hidden"
 msgstr "Priečinok je skrytý"
 
@@ -335,7 +335,7 @@ msgstr "Odpojený"
 msgid "Disconnected user leaving the hub: %1%"
 msgstr "Používateľ, ktorý opustil hub, bol odpojený: %1%"
 
-#: dcpp\SearchManager.cpp:38
+#: dcpp\SearchManager.cpp:42
 msgid "Document"
 msgstr "Dokument"
 
@@ -343,7 +343,7 @@ msgstr "Dokument"
 msgid "Download Queue"
 msgstr "Front sťahovaní"
 
-#: dcpp\ShareManager.cpp:792
+#: dcpp\ShareManager.cpp:830
 #, boost-format
 msgid ""
 "Duplicate file will not be shared: %1% (Size: %2% B) Dupe matched against: "
@@ -355,7 +355,7 @@ msgstr ""
 msgid "Duplicate item in the file list"
 msgstr "Duplikovať položky zo zoznamu súborov"
 
-#: dcpp\QueueManager.cpp:678 dcpp\QueueManager.cpp:682
+#: dcpp\QueueManager.cpp:672 dcpp\QueueManager.cpp:676
 #, boost-format
 msgid "Duplicate source: %1%"
 msgstr "Duplicitný zdroj: %1%"
@@ -380,13 +380,13 @@ msgid "Error during compression"
 msgstr "Chyba počas kompresie"
 
 #: dcpp\BZUtils.cpp:75 dcpp\BZUtils.cpp:97 dcpp\BZUtils.cpp:100
-#: dcpp\CryptoManager.cpp:717 dcpp\CryptoManager.cpp:736
-#: dcpp\CryptoManager.cpp:750 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
+#: dcpp\CryptoManager.cpp:523 dcpp\CryptoManager.cpp:542
+#: dcpp\CryptoManager.cpp:556 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
 #: dcpp\ZUtils.cpp:156
 msgid "Error during decompression"
 msgstr "Chyba počas dekompresie"
 
-#: dcpp\CryptoManager.cpp:184
+#: dcpp\CryptoManager.cpp:164
 msgid "Error generating certificate"
 msgstr "Chyba pri tvorbe certifikátu"
 
@@ -410,7 +410,7 @@ msgstr "Chyba načítavania %1%: %2%"
 msgid "Error saving hash data: %1%"
 msgstr "Chyba pri ukladaní hašov: %1%"
 
-#: dcpp\SearchManager.cpp:39
+#: dcpp\SearchManager.cpp:43
 msgid "Executable"
 msgstr "Spúšťací súbor"
 
@@ -427,15 +427,15 @@ msgstr "Zlyhalo zisťovanie externej IP"
 msgid "Failed to initialize the %1% interface"
 msgstr "Zlyhala inicializácia %1% rozhrania"
 
-#: dcpp\CryptoManager.cpp:433
+#: dcpp\CryptoManager.cpp:267
 msgid "Failed to load certificate file"
 msgstr "Nepodarilo sa načítať súbor s certifikátom"
 
-#: dcpp\CryptoManager.cpp:441
+#: dcpp\CryptoManager.cpp:275
 msgid "Failed to load private key"
 msgstr "Nepodarilo sa načítať privátny kľúč"
 
-#: dcpp\CryptoManager.cpp:454
+#: dcpp\CryptoManager.cpp:288
 #, boost-format
 msgid "Failed to load trusted certificate from %1%"
 msgstr "Zlyhalo načítanie dôveryhodného certifikátu od %1%"
@@ -445,7 +445,7 @@ msgstr "Zlyhalo načítanie dôveryhodného certifikátu od %1%"
 msgid "Failed to map the %1% port (%2% %3%) with the %4% interface"
 msgstr "Zlyhalo mapovanie %1% port (%2% %3%) s %4% rozhraním"
 
-#: dcpp\AdcHub.cpp:220
+#: dcpp\AdcHub.cpp:221
 msgid "Failed to negotiate base protocol"
 msgstr "Nepodarilo sa vyjednať základný protokol"
 
@@ -464,25 +464,25 @@ msgstr ""
 "Nepodarilo sa nastaviť SOCKS server, aby robil UDP relé (skontrolujte adresu "
 "a port SOCKS)"
 
-#: dcpp\QueueManager.cpp:665
+#: dcpp\QueueManager.cpp:659
 msgid "File already exists at the target location"
 msgstr "Súbor už existuje v cieľovom umiestnení"
 
-#: dcpp\ShareManager.cpp:958
+#: dcpp\ShareManager.cpp:996
 #, boost-format
 msgid "File list %1% generated"
 msgstr "Zoznam súborov %1% vygenerovaný"
 
-#: dcpp\ShareManager.cpp:824
+#: dcpp\ShareManager.cpp:862
 #, boost-format
 msgid "File list refresh failed: %1%"
 msgstr "Nepodarilo sa obnoviť zoznam súborov: %1%"
 
-#: dcpp\ShareManager.cpp:887
+#: dcpp\ShareManager.cpp:925
 msgid "File list refresh finished"
 msgstr "Obnovenie zoznamu súborov bolo dokončené"
 
-#: dcpp\ShareManager.cpp:807
+#: dcpp\ShareManager.cpp:845
 msgid ""
 "File list refresh in progress, please wait for it to finish before trying to "
 "refresh again"
@@ -490,7 +490,7 @@ msgstr ""
 "Prebieha obnovenie zoznamu súborov, počkajte prosím, kým skončí, než ho "
 "skúsite znova obnoviť"
 
-#: dcpp\ShareManager.cpp:852
+#: dcpp\ShareManager.cpp:890
 msgid "File list refresh initiated"
 msgstr "Obnovenie zoznamu súborov sa začalo"
 
@@ -513,7 +513,7 @@ msgstr "Dokončené hashovanie: %1% (%2%)"
 msgid "Full tree does not match TTH root"
 msgstr "Úplný strom nezodpovedá TTH koreňu"
 
-#: dcpp\CryptoManager.cpp:422
+#: dcpp\CryptoManager.cpp:256
 msgid "Generated new TLS certificate"
 msgstr "Vytvorený nový TLS certifikát"
 
@@ -526,6 +526,11 @@ msgstr "Štandardné"
 msgid "HTTP file download failed to create file %1%, error: %2%"
 msgstr ""
 
+#: dcpp\HashManager.cpp:257
+#, fuzzy, boost-format
+msgid "Hash data rebuilding failed: %1%"
+msgstr "Nepodarilo sa hašovanie: %1%"
+
 #: dcpp\DCPlusPlus.cpp:120
 msgid "Hash database"
 msgstr "Databáza hašov"
@@ -534,12 +539,12 @@ msgstr "Databáza hašov"
 msgid "Hash database rebuilt"
 msgstr "Databáza hašov znovu zostavená"
 
-#: dcpp\HashManager.cpp:69 dcpp\HashManager.cpp:257
+#: dcpp\HashManager.cpp:69
 #, boost-format
 msgid "Hashing failed: %1%"
 msgstr "Nepodarilo sa hašovanie: %1%"
 
-#: dcpp\AdcHub.cpp:226
+#: dcpp\AdcHub.cpp:227
 msgid ""
 "Hub probably uses an old version of ADC, please encourage the owner to "
 "upgrade"
@@ -569,7 +574,7 @@ msgstr "Neplatné dáta"
 msgid "Invalid file list extension (must be .xml or .bz2)"
 msgstr "Neplatná prípona zoznamu súborov (musí byť .xml or .bz2)"
 
-#: dcpp\ShareManager.cpp:577
+#: dcpp\ShareManager.cpp:615
 #, boost-format
 msgid "Invalid file name found while hashing folder %1%"
 msgstr "Invalid file name found while hashing folder %1%"
@@ -579,7 +584,7 @@ msgstr "Invalid file name found while hashing folder %1%"
 msgid "Invalid regular expression: %1%"
 msgstr "Neplatný regulérny výraz: %1%"
 
-#: dcpp\SettingsManager.cpp:708
+#: dcpp\SettingsManager.cpp:712
 msgid "Invalid search type name"
 msgstr "Neplatný názov typu hľadania"
 
@@ -587,7 +592,7 @@ msgstr "Neplatný názov typu hľadania"
 msgid "Invalid size"
 msgstr "Neplatná veľkosť"
 
-#: dcpp\QueueManager.cpp:652 dcpp\QueueManager.cpp:657
+#: dcpp\QueueManager.cpp:646 dcpp\QueueManager.cpp:651
 msgid ""
 "Invalid target file (missing directory, check default download directory "
 "setting)"
@@ -616,15 +621,15 @@ msgstr "Chýbajúce závislosti pre %1%"
 msgid "More bytes written than requested"
 msgstr "Bolo zapísaných viac bajtov ako bolo vyžiadaných"
 
-#: dcpp\CryptoManager.cpp:173
+#: dcpp\CryptoManager.cpp:153
 msgid "No certificate file chosen"
 msgstr "Nebol zvolený súbor s certifikátom"
 
-#: dcpp\ShareManager.cpp:382
+#: dcpp\ShareManager.cpp:391
 msgid "No directory specified"
 msgstr "Nebol zadaný adresár"
 
-#: dcpp\CryptoManager.cpp:170
+#: dcpp\CryptoManager.cpp:150
 msgid "No private key file chosen"
 msgstr "Nebol vybraný súbor s privátnym kľúčom"
 
@@ -632,7 +637,7 @@ msgstr "Nebol vybraný súbor s privátnym kľúčom"
 msgid "No slots available"
 msgstr "Nie sú dostupné sloty"
 
-#: dcpp\SettingsManager.cpp:766
+#: dcpp\SettingsManager.cpp:770
 msgid "No such search type"
 msgstr "Žiadny takýto typ hľadania"
 
@@ -640,15 +645,15 @@ msgstr "Žiadny takýto typ hľadania"
 msgid "Non-UTF-8 data in an ADC connection"
 msgstr "Non-UTF-8 dáta v ADC spojení"
 
-#: dcpp\AdcHub.cpp:696
+#: dcpp\AdcHub.cpp:697
 #, boost-format
 msgid "Not listening for connections - please restart %1%"
 msgstr "Nepočúvajú sa nové spojenia - prosím reštartujte %1%"
 
 #: dcpp\ClientManager.cpp:148 dcpp\ClientManager.cpp:179
 #: dcpp\FinishedManager.cpp:130 dcpp\FinishedManager.cpp:136
-#: dcpp\FinishedManager.cpp:142 dcpp\SearchManager.cpp:322
-#: dcpp\SearchManager.cpp:383 dcpp\Transfer.cpp:80 dcpp\Transfer.cpp:84
+#: dcpp\FinishedManager.cpp:142 dcpp\SearchManager.cpp:337
+#: dcpp\SearchManager.cpp:398 dcpp\Transfer.cpp:80 dcpp\Transfer.cpp:84
 msgid "Offline"
 msgstr "Odpojený"
 
@@ -660,7 +665,7 @@ msgstr "Čiastočný zoznam súborov"
 msgid "Passive mode"
 msgstr "Pasívny režim"
 
-#: dcpp\SearchManager.cpp:40
+#: dcpp\SearchManager.cpp:44
 msgid "Picture"
 msgstr "Obrázok"
 
@@ -679,7 +684,7 @@ msgstr ""
 msgid "Redirect user(s)"
 msgstr "Presmerovať používateľov"
 
-#: dcpp\ShareManager.cpp:402
+#: dcpp\ShareManager.cpp:411
 msgid "Remove all subdirectories before adding this one"
 msgstr "Odstrániť všetky podadresáre pred pridaním tohto"
 
@@ -691,16 +696,16 @@ msgstr "Odpoveď nezodpovedá požiadavke"
 msgid "Search"
 msgstr "Vyhľadávanie"
 
-#: dcpp\ConnectivityManager.cpp:364
+#: dcpp\ConnectivityManager.cpp:360
 msgid "Search (UDP)"
 msgstr "Vyhľadávanie (UDP)"
 
-#: dcpp\SearchManager.cpp:159
+#: dcpp\SearchManager.cpp:174
 #, boost-format
 msgid "Search disabled: %1%"
 msgstr "Hľadanie vypnuté: %1%"
 
-#: dcpp\SearchManager.cpp:151
+#: dcpp\SearchManager.cpp:166
 msgid "Search enabled again"
 msgstr "Hľadanie znova zapnuté"
 
@@ -744,21 +749,21 @@ msgid ""
 msgstr ""
 "Úspešne odstránenie namapovania portov zo zariadenia %1% s rozhraním %2%"
 
-#: dcpp\CryptoManager.cpp:665
+#: dcpp\CryptoManager.cpp:471
 #, boost-format
 msgid "Supplied KeyPrint %1% did not match %2%."
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:663
+#: dcpp\CryptoManager.cpp:469
 msgid "Supplied KeyPrint did not match any certificate."
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:424
+#: dcpp\CryptoManager.cpp:258
 #, boost-format
 msgid "TLS disabled, failed to generate certificate: %1%"
 msgstr "TLS vypnuté, nepodarilo sa vygenerovať certifikát: %1%"
 
-#: dcpp\CryptoManager.cpp:414
+#: dcpp\CryptoManager.cpp:248
 msgid "TLS disabled, no certificate file set"
 msgstr "TLS vypnuté, nebol nastavený súbor s certifikátom"
 
@@ -766,7 +771,7 @@ msgstr "TLS vypnuté, nebol nastavený súbor s certifikátom"
 msgid "TLS error"
 msgstr "TLS chyba"
 
-#: dcpp\SearchManager.cpp:43
+#: dcpp\SearchManager.cpp:47
 msgid "TTH"
 msgstr "TTH"
 
@@ -778,7 +783,7 @@ msgstr "nekonzistencia TTH"
 msgid "Target file is missing or wrong size"
 msgstr "Cieľový súbor chýba alebo má chybnú veľkosť"
 
-#: dcpp\QueueManager.cpp:645
+#: dcpp\QueueManager.cpp:639
 msgid "Target filename too long"
 msgstr "Cieľový názov súboru je príliš dlhý"
 
@@ -788,7 +793,7 @@ msgid ""
 "encrypted transfers will be disabled"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:1508
+#: dcpp\QueueManager.cpp:1502
 #, boost-format
 msgid ""
 "The queued file %1% already exists in your share, removing from the queue"
@@ -807,7 +812,7 @@ msgstr "SOCKS serveru sa nepodarilo nadviazať spojenie"
 msgid "The socks server requires authentication"
 msgstr "SOCKS server vyžaduje overenie"
 
-#: dcpp\ShareManager.cpp:390
+#: dcpp\ShareManager.cpp:399
 msgid "The temporary download directory cannot be shared"
 msgstr "Dočasný adresár sťahovaní nemožno zdieľať"
 
@@ -828,7 +833,7 @@ msgstr ""
 "Tento hub sa pokúša použiť vás klient na spamovanie %1%, prosím naliehajte "
 "na majiteľa hub-u aby s tým niečo spravil"
 
-#: dcpp\SettingsManager.cpp:712 dcpp\SettingsManager.cpp:734
+#: dcpp\SettingsManager.cpp:716 dcpp\SettingsManager.cpp:738
 msgid "This search type already exists"
 msgstr "Tento typ hľadania už existuje"
 
@@ -841,7 +846,7 @@ msgstr "Príliš veľa dát v tele odpovedi (%1%)"
 msgid "Transfer"
 msgstr "Prenos"
 
-#: dcpp\ConnectivityManager.cpp:358
+#: dcpp\ConnectivityManager.cpp:354
 msgid "Transfer (TCP)"
 msgstr "Prenos (TCP)"
 
@@ -858,12 +863,12 @@ msgstr "Neignorovať"
 msgid "Unable to create thread"
 msgstr "Nepodarilo sa vytvoriť vlákno"
 
-#: dcpp\QueueManager.cpp:942
+#: dcpp\QueueManager.cpp:936
 #, boost-format
 msgid "Unable to move %1% to %2% (%3%) nor to rename to %4% (%5%)"
 msgstr "Zlyhalo premiestnenie %1% do %2% (%3%) aj premiestnenie do %4% (%5%)"
 
-#: dcpp\QueueManager.cpp:939
+#: dcpp\QueueManager.cpp:933
 #, boost-format
 msgid "Unable to move %1% to %2% (%3%); renamed to %4%"
 msgstr "Zlyhalo premiestnenie %1% do %2% (%3%); premenované na %4%"
@@ -875,7 +880,7 @@ msgid ""
 msgstr ""
 "Zlyhalo otvorenie portu/portov %1%; konektivita sa musí nastaviť manuálne"
 
-#: dcpp\QueueManager.cpp:1118
+#: dcpp\QueueManager.cpp:1112
 #, boost-format
 msgid "Unable to open filelist: %1%"
 msgstr "Nepodarilo sa otvoriť zoznam súborov: %1%"
@@ -908,7 +913,7 @@ msgstr "Aktualizácia zásuvného modulu %1%  z verzie %2% na verziu %3%"
 msgid "Users"
 msgstr "Používatelia"
 
-#: dcpp\SearchManager.cpp:41
+#: dcpp\SearchManager.cpp:45
 msgid "Video"
 msgstr "Video"
 
@@ -920,7 +925,7 @@ msgstr "Pokúšate sa sťahovať sám od seba!"
 msgid "disabled"
 msgstr "Vypnuté"
 
-#: dcpp\SettingsManager.cpp:212 dcpp\SettingsManager.cpp:213
+#: dcpp\SettingsManager.cpp:213 dcpp\SettingsManager.cpp:214
 msgid "downloaded from"
 msgstr "stiahnuté od"
 
@@ -936,6 +941,6 @@ msgstr ""
 msgid "undefined"
 msgstr "nedefinované"
 
-#: dcpp\SettingsManager.cpp:214
+#: dcpp\SettingsManager.cpp:215
 msgid "uploaded to"
 msgstr "nahrané komu"

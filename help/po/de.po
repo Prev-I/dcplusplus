@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2023-10-16 14:01+0300\n"
-"PO-Revision-Date: 2013-11-07 15:50+0000\n"
-"Last-Translator: Tobias Bannert <tobannert@gmail.com>\n"
+"POT-Creation-Date: 2024-10-14 13:33+0300\n"
+"PO-Revision-Date: 2024-08-27 13:36+0000\n"
+"Last-Translator: TiLTED <Unknown>\n"
 "Language-Team: German <de@li.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2023-11-04 11:17+0000\n"
-"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
+"X-Launchpad-Export-Date: 2024-11-05 13:13+0000\n"
+"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
 
 #. type: Content of: <html><body><dl><dd><dl><dd><div><placeholder><a>
 #: help/chat_commands.html:9 help/index.html:148 help/window_main.html:116
@@ -26,7 +26,7 @@ msgstr "Chat-Befehle"
 #. type: Content of: <html><body><h2>
 #: help/chat_commands.html:10
 msgid "Main Chat"
-msgstr "Haupt Chat"
+msgstr "Hauptchat"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:13
@@ -67,6 +67,9 @@ msgid ""
 "chosen connection mode, IP and ports that DC++ is currently using for "
 "connections with all users."
 msgstr ""
+"Zeigt die Verbindungsstatus-Information an, automatisch festgestellter oder "
+"manuell gewählter Verbindungsmodus, IP und Ports, die DC++ zur Zeit für die "
+"Verbindung mit allen Benutzern nutzt."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:30
@@ -104,6 +107,9 @@ msgid ""
 "Adds a user matching definition (or modifies an existing one, if possible) "
 "to ignore chat messages from the specified user."
 msgstr ""
+"Fügt eine benutzerspezifische Definition hinzu (oder verändert eine "
+"existierende, wenn möglich) um Chat-Nachrichten des angegebenen Nutzers zu "
+"ignorieren."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:44
@@ -111,6 +117,9 @@ msgid ""
 "Adds a user matching definition (or modifies an existing one, if possible) "
 "to stop ignoring chat messages from the specified user."
 msgstr ""
+"Fügt eine benutzerspezifische Definition hinzu (oder verändert eine "
+"existierende, wenn möglich) um das Ignorieren der Chat-Nachrichten des "
+"angegebenen Nutzers zu stoppen."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:47
@@ -118,15 +127,17 @@ msgid ""
 "Prints the current hub's topic. Useful if you want to copy the topic or it "
 "contains a link you'd like to easily open."
 msgstr ""
+"Zeigt das derzeitige Hubthema an. Nützlich, wenn Sie das Thema kopieren "
+"wollen oder es einen Link enthält, den Sie einfacher öffnen möchten."
 
 #. type: Content of: <html><body><dl><dd><placeholder><a>
 #: help/chat_commands.html:49
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:11
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:11
 #: help/index.html:30 help/keyboard_commands.html:41
-#: help/keyboard_commands.html:68 help/keyboard_commands.html:70
-#: help/keyboard_commands.html:72 help/keyboard_commands.html:76
-#: help/keyboard_commands.html:79 help/keyboard_commands.html:80
-#: help/keyboard_commands.html:84 help/settings_appearance.html:102
+#: help/keyboard_commands.html:70 help/keyboard_commands.html:72
+#: help/keyboard_commands.html:74 help/keyboard_commands.html:78
+#: help/keyboard_commands.html:81 help/keyboard_commands.html:82
+#: help/keyboard_commands.html:86 help/settings_appearance.html:107
 #: help/settings_expert.html:51 help/settings_expert.html:53
 #: help/settings_history.html:25 help/settings_history.html:43
 #: help/settings_notifications.html:37 help/window_main.html:155
@@ -140,6 +151,8 @@ msgid ""
 "Starts a direct encrypted communication channel to avoid spying on your "
 "private messages."
 msgstr ""
+"Startet einen direkt-verschlüsselten Kommunikations-Kanal, um das "
+"Ausspionieren Ihrer privaten Nachrichten zu verhindern."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:55
@@ -166,6 +179,9 @@ msgid ""
 "Adds a user matching definition (or modifies an existing one, if possible) "
 "to ignore chat messages from the current user."
 msgstr ""
+"Fügt eine benutzerspezifische Definition hinzu (oder verändert eine "
+"existierende, wenn möglich) um Chat-Nachrichten des derzeitigen Nutzers zu "
+"ignorieren."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:67
@@ -173,12 +189,16 @@ msgid ""
 "Adds a user matching definition (or modifies an existing one, if possible) "
 "to stop ignoring chat messages from the current user."
 msgstr ""
+"Fügt eine benutzerspezifische Definition hinzu (oder verändert eine "
+"existierende, wenn möglich) um das Ignorieren der Chat-Nachrichten des "
+"derzeitigen Nutzers zu stoppen."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:70
-#, fuzzy
 msgid "Lists the date and time when the last message was sent or received."
-msgstr "Bei jeder privaten Nachricht"
+msgstr ""
+"Liste Datum und Uhrzeit der letzten gesendeten oder empfangenen Nachricht "
+"auf."
 
 #. type: Content of: <html><body><h2>
 #: help/chat_commands.html:72
@@ -201,7 +221,7 @@ msgstr ""
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:80
 msgid "Speak as a third person."
-msgstr ""
+msgstr "Sprechen Sie in der dritten Person."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:82
@@ -260,6 +280,10 @@ msgid ""
 "with the message you specified, or the default away message configured in "
 "the <a po4a-id=0>Personal information</a> settings page."
 msgstr ""
+"Legt den Abwesenheitsstatus fest. Neue Fenster mit privaten Nachrichten "
+"werden einmalig mit der von Ihnen angegebenen Nachricht oder mit der auf der "
+"Einstellungsseite <a po4a-id=0>Persönliche Informationen</a> konfigurierten "
+"Standardabwesenheitsnachricht beantwortet."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:107
@@ -268,12 +292,11 @@ msgstr "Entfernt Abwesenheitsstatus"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:109
-#, fuzzy
 msgid ""
 "Launches your default web browser to the DuckDuckGo search engine with the "
 "specified search."
 msgstr ""
-"Öffnet die Googlesuchseite im Standartbowser und dem eingegebenen "
+"Öffnet die DuckDuckGo-Suchmaschine im Standardbrowser mit dem eingegebenen "
 "Suchbegriff."
 
 #. type: Content of: <html><body><dl><dd>
@@ -297,18 +320,16 @@ msgstr ""
 #. type: Content of: <html><body><dl><dd>
 #: help/chat_commands.html:118
 msgid ""
-"Rebuilds the HashIndex.xml and HashData.dat files, removing entries to files "
-"that are no longer shared, or old hashes for files that have since changed. "
-"This runs in the main DC++ thread, so the interface will freeze until the "
-"rebuild is finished."
+"Rebuilds the hash storage files (HashIndex.xml and HashData.dat) by removing "
+"entries to files that are no longer shared and old hashes for files that "
+"have changed or removed since. This can notably improve the startup time of "
+"DC++ when large number of files are shared. Note that rebuilding is most "
+"effective when shares have not changed a lot in the current DC++ session so "
+"it is recommended to restart DC++ before issuing a /rebuild command."
 msgstr ""
-"Erzeugt neue HashIndex.xml und HashData.dat Dateien, entfernt unbenutzte "
-"Einträge für nicht mehr freigegebene Dateien, oder alte Hashes für "
-"veränderte Dateien. Dies läuft im Hauptthread von DC++, desshalb friert die "
-"Anzeige während der Neuerzeugung ein."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:123
+#: help/chat_commands.html:125
 msgid ""
 "If no parameter is specified, it launches the log for the hub or private "
 "chat with the associated application in Windows. If one of the parameters is "
@@ -321,46 +342,55 @@ msgstr ""
 "aufgerufen werden.."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:128
-#, fuzzy
+#: help/chat_commands.html:130
 msgid ""
 "Displays available commands. (The ones listed on this page.) Optionally, you "
 "can specify &quot;brief&quot; to have a brief listing."
-msgstr "Zeigt die verfügbare Kommandos. (Die auf dieser Seite aufgeführten)"
+msgstr ""
+"Zeigt die verfügbaren Befehle an. (Die auf dieser Seite aufgeführten.) "
+"Optional können Sie \"kurz\" angeben, um eine kurze Auflistung zu erhalten."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:130
+#: help/chat_commands.html:132
 msgid "Launches your default web browser with the given URL."
 msgstr "Öffnet den standard Webbrowser mit der angegebenen URL."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:132
+#: help/chat_commands.html:134
 msgid ""
 "Highlights the last occourrence of the specified search string in the chat "
 "window."
 msgstr "Markiert das letzte vorkommende Suchergebnis im Chatfenster."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:135
+#: help/chat_commands.html:137
 msgid ""
 "Set the download speed limit in KiBs. Zero or omitted value disables the "
 "limit."
 msgstr ""
+"Legen Sie das Limit für die Download-Geschwindigkeit in KiBs fest. Null oder "
+"ein fehlender Wert deaktiviert das Limit."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:137
+#: help/chat_commands.html:139
 msgid ""
 "Set the upload speed limit in KiBs. Zero or omitted value disables the limit."
 msgstr ""
+"Legen Sie das Limit für die Upload-Geschwindigkeit in KiBs fest. Null oder "
+"ein fehlender Wert deaktiviert das Limit."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/chat_commands.html:141
+#: help/chat_commands.html:143
 msgid ""
 "Opens the <a po4a-id=0>internal settings list</a> debugging and testing tool "
 "window. Note that this tool provides bulk access to the low level "
 "application settings; incorrect use can be harmful to the stability, "
 "security, and performance of the application."
 msgstr ""
+"Öffnet das Fenster <a po4a-id=0>Internen Einstellungen</a> des Debugging- "
+"und Testtools. Beachten Sie, dass dieses Tool einen umfassenden Zugriff auf "
+"die Einstellungen der Anwendung bietet. Eine falsche Verwendung kann sich "
+"negativ auf die Stabilität, Sicherheit und Leistung der Anwendung auswirken."
 
 #. type: Content of: <html><body><h1>
 #: help/commands_file.html:10
@@ -379,12 +409,12 @@ msgstr ""
 "sind, siehe die Hilfeseiten der einzelnen Fenster."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:2
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_general.inc:2
 msgid "Search for alternates"
 msgstr "Nach Alternativen suchen"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:3
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_general.inc:3
 msgid ""
 "Will open a new <a po4a-id=0>Search window</a> to search for alternate "
 "sources for the selected file."
@@ -393,37 +423,23 @@ msgstr ""
 "für die ausgewählte Datei zu suchen."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:5
-msgid "Lookup TTH at Bitzi.com"
-msgstr "TTH bei Bitzi.com nachschlagen"
-
-#. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:6
-msgid ""
-"Will trigger the default browser to lookup the TTH of the selected file at "
-"Bitzi.com."
-msgstr ""
-"Öffnet den Standard-Browser um TTH der ausgwählten Datei auf Bitzi.com "
-"nachzuschlagen."
-
-#. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:8
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_general.inc:5
 msgid "Copy magnet link to clipboard"
 msgstr "Magnet-Link kopieren"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_general.inc:9
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_general.inc:6
 msgid "Will copy the file's <a po4a-id=0>magnet link</a> to the clipboard."
 msgstr ""
 "Kopiert den <a po4a-id=0>Magnet Link</a> der Datei in die Zwischenablage."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_download.inc:2
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_download.inc:2
 msgid "Download"
 msgstr "Treffer im Download"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_download.inc:3
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_download.inc:3
 msgid ""
 "Adds the selected file(s) or director(ies) to the Download Queue. They will "
 "be downloaded to the <a po4a-id=0>Default download directory</a>."
@@ -432,12 +448,12 @@ msgstr ""
 "werden im <a po4a-id=0>Standard Download Verzeichniss</a> gespeichert."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_download.inc:6
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_download.inc:6
 msgid "Download to..."
 msgstr "Treffer im Download"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_download.inc:7
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_download.inc:7
 msgid ""
 "Adds the selected file(s) or director(ies) to the Download Queue. The "
 "download target can be selected using the submenu elements : either a "
@@ -450,12 +466,12 @@ msgstr ""
 "ein anderer spezifischer Ordner über das <i>Durchsuchen...</i> submenü."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:2
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_management.inc:2
 msgid "Open"
 msgstr "Öffnen"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:3
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_management.inc:3
 msgid ""
 "Opens the file with its respective external viewer software. You should have "
 "the appropriate viewer / player software installed and correctly registered "
@@ -466,12 +482,12 @@ msgstr ""
 "um die Datei öffnen zu können."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:6
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_management.inc:6
 msgid "Open folder"
 msgstr "Ordner öffnen"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:7
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_management.inc:7
 msgid ""
 "Opens the selected folder (or the folder containing the selected file) in "
 "Windows Explorer."
@@ -480,12 +496,12 @@ msgstr ""
 "enthält) im Windows Explorer."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:9
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_management.inc:9
 msgid "Shell menu"
 msgstr "Shell-Menü"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_file_management.inc:10
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_file_management.inc:10
 msgid ""
 "Opens the Windows shell menu as submenu items. This menu contains the same "
 "items as in the context menu of Windows Explorer. Note that the submenu "
@@ -518,7 +534,7 @@ msgstr ""
 "siehe die jeweilige Hilfeseite des Fensters."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_listview.inc:2
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_listview.inc:2
 #: help/dialog_fav_hub_groups.html:16 help/dialog_public_hub_lists.html:28
 #: help/dialog_string_list.html:29 help/settings_favoritedirs.html:22
 #: help/settings_plugins.html:51 help/settings_search_types.html:28
@@ -529,7 +545,7 @@ msgid "Remove"
 msgstr "Entfernen"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_listview.inc:3
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_listview.inc:3
 msgid ""
 "Deletes the actual item from the list. If the corresponding setting in <a "
 "po4a-id=0>Confirm dialog options</a> is enabled, you will be prompted before "
@@ -540,12 +556,12 @@ msgstr ""
 "der löschvorgang vorerst bestätigt werden."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_listview.inc:6
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_listview.inc:6
 msgid "Remove all"
 msgstr "Entfernen"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_listview.inc:7
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_listview.inc:7
 msgid ""
 "Deletes all the selected items from the list. If the corresponding setting "
 "in <a po4a-id=0>Confirm dialog options</a> is enabled, you will be prompted "
@@ -572,37 +588,42 @@ msgstr ""
 "Hilfeseite des Fensters."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:2
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:2
 msgid "Get file list"
 msgstr "Dateiliste anfordern"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:3
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:3
 msgid "Download the file list of the selected users."
 msgstr "Dateiliste der ausgewählten Benutzer herunterladen."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:4
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:4
 msgid "Browse file list"
 msgstr "Dateiliste Öffnen"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:5
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:5
 msgid ""
 "Download only the required pieces of the file lists of the selected users in "
 "form of a partial file list. Note that you may not able to fully exploit "
 "certain file list functions in a partial list window until you get the whole "
 "list using the \"Download full list\" button."
 msgstr ""
+"Laden Sie nur die gewünschten Teile der Dateilisten der ausgewählten "
+"Benutzer in Form einer Teilliste herunter. Beachten Sie, dass Sie bestimmte "
+"Funktionen der Dateiliste in einem Fenster mit einer Teilliste "
+"möglicherweise nicht in vollem Umfang nutzen können, bis Sie die gesamte "
+"Liste über die Schaltfläche \"Vollständige Liste herunterladen\" erhalten."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:6
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:6
 #: help/window_file_list.html:24
 msgid "Match queue"
 msgstr "Warteschlange abgleichen"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:7
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:7
 msgid ""
 "Matches the files in your download queue to the file lists of the selected "
 "users. 2 files are considered to be the same if their TTH is the same. If "
@@ -616,12 +637,12 @@ msgstr ""
 "relevanten Download hinzugefügt."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:10
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:10
 msgid "Send private message"
 msgstr "Private Nachricht senden"
 
 #. type: Content of: <html><body><dl><dd><placeholder>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:11
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:11
 #: help/dialog_fav_hub_groups.html:10 help/dialog_fav_hub_groups.html:15
 #: help/dialog_favorite_hub.html:38 help/dialog_favorite_hub.html:42
 #: help/dialog_favorite_hub.html:43 help/dialog_user_matching.html:13
@@ -653,136 +674,144 @@ msgstr "Private Nachricht senden"
 #: help/index.html:166 help/index.html:170 help/keyboard_commands.html:35
 #: help/keyboard_commands.html:41 help/keyboard_commands.html:46
 #: help/keyboard_commands.html:48 help/keyboard_commands.html:52
-#: help/keyboard_commands.html:55 help/keyboard_commands.html:58
-#: help/keyboard_commands.html:60 help/keyboard_commands.html:68
+#: help/keyboard_commands.html:54 help/keyboard_commands.html:57
+#: help/keyboard_commands.html:60 help/keyboard_commands.html:62
 #: help/keyboard_commands.html:70 help/keyboard_commands.html:72
 #: help/keyboard_commands.html:74 help/keyboard_commands.html:76
-#: help/keyboard_commands.html:78 help/keyboard_commands.html:79
-#: help/keyboard_commands.html:80 help/keyboard_commands.html:82
-#: help/keyboard_commands.html:84 help/keyboard_commands.html:89
-#: help/settings_appearance.html:102 help/settings_connectivity.html:17
-#: help/settings_connectivity.html:54 help/settings_connectivity.html:64
-#: help/settings_downloads.html:97 help/settings_expert.html:51
-#: help/settings_expert.html:53 help/settings_expert.html:55
-#: help/settings_history.html:17 help/settings_history.html:25
-#: help/settings_history.html:36 help/settings_history.html:43
-#: help/settings_history.html:50 help/settings_history.html:58
-#: help/settings_notifications.html:26 help/settings_notifications.html:37
-#: help/settings_search_types.html:12 help/settings_styles.html:79
-#: help/settings_user_matching.html:22 help/settings_user_matching.html:29
-#: help/settings_user_matching.html:50 help/window_download_queue.html:54
-#: help/window_favorite_hubs.html:30 help/window_favorite_hubs.html:50
-#: help/window_favorite_hubs.html:51 help/window_hub.html:91
-#: help/window_main.html:28 help/window_main.html:29 help/window_main.html:47
-#: help/window_main.html:58 C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:6
-#: help/window_main.html:71 help/window_main.html:75 help/window_main.html:79
-#: help/window_main.html:83 help/window_main.html:87 help/window_main.html:91
-#: help/window_main.html:95 help/window_main.html:99 help/window_main.html:103
-#: help/window_main.html:107 help/window_main.html:111
-#: help/window_main.html:115 help/window_main.html:116
-#: help/window_main.html:119 help/window_main.html:143
-#: help/window_main.html:146 help/window_main.html:147
-#: help/window_main.html:151 help/window_main.html:152
-#: help/window_main.html:155 help/window_main.html:157
-#: help/window_main.html:161 help/window_main.html:240
-#: help/window_main.html:247 help/window_main.html:248
-#: help/window_main.html:249 help/window_main.html:253
-#: help/window_main.html:256 help/window_main.html:259
-#: help/window_main.html:262 help/window_main.html:265
-#: help/window_main.html:268 help/window_main.html:271
-#: help/window_main.html:301 help/window_main.html:306
-#: help/window_main.html:369 help/window_main.html:373
-#: help/window_main.html:377 help/window_main.html:381 help/window_pm.html:27
-#: help/window_pm.html:69
+#: help/keyboard_commands.html:78 help/keyboard_commands.html:80
+#: help/keyboard_commands.html:81 help/keyboard_commands.html:82
+#: help/keyboard_commands.html:84 help/keyboard_commands.html:86
+#: help/keyboard_commands.html:91 help/settings_appearance.html:107
+#: help/settings_connectivity.html:17 help/settings_connectivity.html:54
+#: help/settings_connectivity.html:64 help/settings_downloads.html:97
+#: help/settings_expert.html:51 help/settings_expert.html:53
+#: help/settings_expert.html:55 help/settings_history.html:17
+#: help/settings_history.html:25 help/settings_history.html:36
+#: help/settings_history.html:43 help/settings_history.html:50
+#: help/settings_history.html:58 help/settings_notifications.html:26
+#: help/settings_notifications.html:37 help/settings_search_types.html:12
+#: help/settings_styles.html:79 help/settings_user_matching.html:22
+#: help/settings_user_matching.html:29 help/settings_user_matching.html:50
+#: help/window_download_queue.html:54 help/window_favorite_hubs.html:30
+#: help/window_favorite_hubs.html:50 help/window_favorite_hubs.html:51
+#: help/window_hub.html:97 help/window_main.html:28 help/window_main.html:29
+#: help/window_main.html:47 help/window_main.html:58
+#: C:/DcDev/dcpphg/dcplusplus/help/menu_plugins.inc:6 help/window_main.html:71
+#: help/window_main.html:75 help/window_main.html:79 help/window_main.html:83
+#: help/window_main.html:87 help/window_main.html:91 help/window_main.html:95
+#: help/window_main.html:99 help/window_main.html:103 help/window_main.html:107
+#: help/window_main.html:111 help/window_main.html:115
+#: help/window_main.html:116 help/window_main.html:119
+#: help/window_main.html:143 help/window_main.html:146
+#: help/window_main.html:147 help/window_main.html:151
+#: help/window_main.html:152 help/window_main.html:155
+#: help/window_main.html:157 help/window_main.html:161
+#: help/window_main.html:240 help/window_main.html:247
+#: help/window_main.html:248 help/window_main.html:249
+#: help/window_main.html:253 help/window_main.html:256
+#: help/window_main.html:259 help/window_main.html:262
+#: help/window_main.html:265 help/window_main.html:268
+#: help/window_main.html:271 help/window_main.html:301
+#: help/window_main.html:306 help/window_main.html:375
+#: help/window_main.html:379 help/window_main.html:383
+#: help/window_main.html:387 help/window_pm.html:32 help/window_pm.html:74
 msgid "<placeholder id=0/>"
 msgstr "<placeholder id=0/>"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:11
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:11
 msgid ""
 "Open <placeholder id=0/> windows to chat privately with the selected users."
 msgstr ""
 "Open <placeholder id=0/> windows to chat privately with the selected users."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:13
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:13
 msgid "Grant extra slot"
 msgstr "Extraslot gewähren"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:14
-#, fuzzy
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:14
 msgid ""
 "In addition to your regular upload slots, an extra upload slot will be given "
 "to the selected users until the end of the current DC++ session."
 msgstr ""
-"Neben Deinen eingestellten Slots wird für die ausgewählten Benutzer jeweils "
-"ein zusätzlicher Slot geöffnet bis die aktuelle DC++ Sitzung beendet ist."
+"Zusätzlich zu Ihren regulären Upload-Slots wird den ausgewählten Benutzern "
+"bis zum Ende der aktuellen DC++ Sitzung ein zusätzlicher Upload-Slot zur "
+"Verfügung gestellt."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:16
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:16
 #: help/window_download_queue.html:139
 msgid "Remove user from queue"
 msgstr "Benutzer von Warteschlange entfernen"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:17
-#, fuzzy
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:17
 msgid ""
 "Remove the selected users from the source list of all queued files. Pending "
 "file list requests will be removed as well."
 msgstr ""
-"Entfernt den ausgewählten Benutzer von der Quellliste aller Dateien in der "
-"Download-Warteschlange. Wartende Dateilistenanforderungen werden dabei auch "
-"gelöscht."
+"Entfernen Sie die ausgewählten Benutzer aus der Quellliste aller Dateien in "
+"der Warteschlange. Ausstehende Dateilistenanfragen werden ebenfalls entfernt."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:19
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:19
 msgid "Ignore chat"
 msgstr "Chat ignorieren"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:20
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:20
 msgid ""
 "Add user matching definitions (or modify existing ones, if possible) to "
 "ignore chat messages from the selected users."
 msgstr ""
+"Fügen Sie Definitionen für den Benutzerabgleich hinzu (oder ändern Sie "
+"vorhandene, falls möglich), um Chat-Nachrichten von den ausgewählten "
+"Benutzern zu ignorieren."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:22
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:22
 msgid "Un-ignore chat"
-msgstr ""
+msgstr "Chat nicht mehr ignorieren"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:23
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:23
 msgid ""
 "Add user matching definitions (or modify existing ones, if possible) to stop "
 "ignoring chat messages from the selected users."
 msgstr ""
+"Fügen Sie Definitionen für den Benutzerabgleich hinzu (oder ändern Sie "
+"vorhandene, falls möglich), um das Ignorieren von Chat-Nachrichten der "
+"ausgewählten Benutzer zu beenden."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:25
-#, fuzzy
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:25
 msgid "Copy user information"
-msgstr "Land"
+msgstr "Benutzerinformationen kopieren"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_general.inc:26
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_general.inc:26
 msgid ""
 "Copy a few lines containing user information to the clipboard. The data may "
 "include: the user's nick(s), her hub address(es), her IP, country, email, "
 "CID (not exhaustive). When multiple users are selected, each user "
 "information blob is separated with a blank line."
 msgstr ""
+"Kopieren Sie ein paar Zeilen mit Benutzerinformationen in die "
+"Zwischenablage. Die Daten können Folgendes enthalten: den/die Nickname(n) "
+"des Benutzers, seine Hub-Adresse(n), seine IP, sein Land, seine E-Mail, "
+"seine CID (nicht vollständig). Wenn mehrere Benutzer ausgewählt sind, wird "
+"jeder Benutzerinformations-Blob durch eine Leerzeile getrennt."
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_favorites.inc:2
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_favorites.inc:2
 #: help/window_public_hubs.html:42
 msgid "Add to favorites"
 msgstr "Zu Favoriten hinzufügen"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_user_favorites.inc:3
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_user_favorites.inc:3
 msgid "Adds the selected users to your <a po4a-id=0>Favorite Users</a> list."
 msgstr ""
 "Fügt die ausgewählten Benutzer zur Liste der <a po4a-id=0>Bevorzugten "
@@ -832,6 +861,7 @@ msgstr ""
 "  Keruskerfuerst https://launchpad.net/~arminmohring\n"
 "  Lukas Bögelein https://launchpad.net/~lukas-boegelein\n"
 "  Navsim https://launchpad.net/~navsim\n"
+"  TiLTED https://launchpad.net/~xtiltedx\n"
 "  Tobias Bannert https://launchpad.net/~toba\n"
 "  Wolfgang Fischer https://launchpad.net/~officerurl\n"
 "  bigpet https://launchpad.net/~dravorek\n"
@@ -871,10 +901,10 @@ msgid ""
 "against current subdirectory and places the whole structure in the special "
 "folder; \"Full Path\": Matches against whole directory + filename."
 msgstr ""
-"'Dateiname': Übereinstimmung der Suche beim Dateinamen; 'Verzeichnis': "
-"Übereinstimmung der Suche beim Unterverzeichnis und plaziert die gesamte "
-"Struktur in einem speziellen Ordner, 'voller Pfad': Übereinstimmung der "
-"Suche beim Verzeichnis und Dateiname."
+"\"Dateiname\": Entspricht der Suche nach dem Dateinamen; \"Verzeichnis\": "
+"Entspricht dem aktuellen Unterverzeichnis und legt die gesamte Struktur in "
+"dem speziellen Ordner ab; \"Vollständiger Pfad\": Entspricht dem gesamten "
+"Verzeichnis + Dateiname."
 
 #. type: Content of: <html><body><ul><li><ul><li><placeholder><a>
 #: help/dev_applypatch.html:9 help/index.html:143
@@ -1069,14 +1099,15 @@ msgstr "Suchausdruck"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_adls_properties.html:12
-#, fuzzy
 msgid "This is the set of search strings or expressions to search for."
-msgstr "Das ist die Gruppe an Suchbegriffen nach denen gesucht wird."
+msgstr ""
+"Dies ist die Reihe von Suchzeichenfolgen oder Ausdrücken, nach denen gesucht "
+"werden soll."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_adls_properties.html:13
 msgid "Regular Expression"
-msgstr ""
+msgstr "Regulärer Ausdruck"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_adls_properties.html:14
@@ -1084,6 +1115,9 @@ msgid ""
 "If enabled then the Search String is interpreted as a <a po4a-id=0>regular "
 "expression</a>; otherwise it will be used for normal textual search."
 msgstr ""
+"Wenn diese Option aktiviert ist, wird der Suchstring als <a po4a-"
+"id=0>regulärer Ausdruck</a> interpretiert; andernfalls wird er für die "
+"normale Textsuche verwendet."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_adls_properties.html:15 help/window_adlsearch.html:23
@@ -1387,7 +1421,7 @@ msgstr ""
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_fav_hub_groups.html:21 help/dialog_favorite_hub.html:12
 #: help/dialog_user_command.html:37 help/dialog_user_matching.html:17
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:9
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:9
 msgid "Name"
 msgstr "Name"
 
@@ -1422,17 +1456,17 @@ msgstr "Bevorzugte Hubs Einstellungen"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:10 help/index.html:29
-#: help/keyboard_commands.html:41 help/keyboard_commands.html:55
-#: help/keyboard_commands.html:68 help/keyboard_commands.html:70
-#: help/keyboard_commands.html:72 help/keyboard_commands.html:74
-#: help/keyboard_commands.html:76 help/keyboard_commands.html:78
-#: help/keyboard_commands.html:80 help/keyboard_commands.html:82
-#: help/keyboard_commands.html:84 help/settings_appearance.html:102
+#: help/keyboard_commands.html:41 help/keyboard_commands.html:57
+#: help/keyboard_commands.html:70 help/keyboard_commands.html:72
+#: help/keyboard_commands.html:74 help/keyboard_commands.html:76
+#: help/keyboard_commands.html:78 help/keyboard_commands.html:80
+#: help/keyboard_commands.html:82 help/keyboard_commands.html:84
+#: help/keyboard_commands.html:86 help/settings_appearance.html:107
 #: help/settings_expert.html:55 help/settings_history.html:17
 #: help/settings_history.html:36 help/settings_notifications.html:26
 #: help/settings_tabs.html:41
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:4
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:5
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:4
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:5
 #: help/window_finished_downloads.html:36 help/window_finished_uploads.html:36
 #: help/window_hub.html:10 help/window_hub.html:11 help/window_main.html:28
 #: help/window_main.html:143 help/window_main.html:146
@@ -1459,8 +1493,8 @@ msgstr "Die Adresse des Hubs."
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:16 help/dialog_favorite_hub.html:27
 #: help/settings_general.html:25
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:11
-#: help/window_hub.html:49 help/window_users.html:34 help/window_users.html:44
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:11
+#: help/window_hub.html:54 help/window_users.html:34 help/window_users.html:44
 msgid "Description"
 msgstr "Beschreibung"
 
@@ -1472,7 +1506,7 @@ msgstr "Beschreibung des Hubs"
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:18
 msgid "Encoding"
-msgstr ""
+msgstr "Zeichenkodierung"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_favorite_hub.html:19
@@ -1481,6 +1515,10 @@ msgid ""
 "setting has effect on NMDC hubs and the dropdown list may not appear if a "
 "non-NMDC hub address has been specified."
 msgstr ""
+"Eine spezielle Kodierung, die für diesen bestimmten Hub verwendet werden "
+"soll. Beachten Sie, dass diese Einstellung nur für NMDC-Hubs gilt und die "
+"Dropdown-Liste möglicherweise nicht erscheint, wenn eine Nicht-NMDC-Hub-"
+"Adresse angegeben wurde."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_favorite_hub.html:21
@@ -1489,7 +1527,7 @@ msgstr "Identifizierung (leer lassen, für Standardwerte)"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:23 help/settings_general.html:19
-#: help/window_favorite_hubs.html:16 help/window_hub.html:45
+#: help/window_favorite_hubs.html:16 help/window_hub.html:50
 #: help/window_users.html:22
 msgid "Nick"
 msgstr "Nickname"
@@ -1530,49 +1568,51 @@ msgstr ""
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:29 help/settings_general.html:31
 msgid "Email"
-msgstr ""
+msgstr "E-Mail"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_favorite_hub.html:30
-#, fuzzy
 msgid ""
 "If you would like to use a special email (shown in the user list) for a "
 "specific hub. Leave this blank for default."
 msgstr ""
-"Wenn Du eine Benutzerbeschreibung willst. (diese erscheint in der "
-"Benutzerliste) für einen Hub. Leer lassen für Standard."
+"Wenn Sie eine spezielle E-Mail (die in der Benutzerliste angezeigt wird) für "
+"einen bestimmten Hub verwenden möchten. Lassen Sie dieses Feld als Standard "
+"leer."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:31
 msgid "IPv4"
-msgstr ""
+msgstr "IPv4"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_favorite_hub.html:32
-#, fuzzy
 msgid ""
 "If you would like to use a special external IPv4 address for a specific hub. "
 "Useful to log to local &amp; remote hubs at the same time. Leave this blank "
 "for default."
 msgstr ""
-"Wenn Du einen speziellen Nicknamen für einen speziellen Hub wählen willst. "
-"Lasse es leer für den Standard-Nick."
+"Wenn Sie eine spezielle externe IPv4-Adresse für einen bestimmten Hub "
+"verwenden möchten. Nützlich für die gleichzeitige Anmeldung bei lokalen & "
+"entfernten Hubs. Um die Standardeinstellungen zu verwenden, lassen Sie "
+"dieses Feld leer."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:33
 msgid "IPv6"
-msgstr ""
+msgstr "IPv6"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_favorite_hub.html:34
-#, fuzzy
 msgid ""
 "If you would like to use a special external IPv6 address for a specific hub. "
 "Useful to log to local &amp; remote hubs at the same time. Leave this blank "
 "for default."
 msgstr ""
-"Wenn Du einen speziellen Nicknamen für einen speziellen Hub wählen willst. "
-"Lasse es leer für den Standard-Nick."
+"Wenn Sie eine spezielle externe IPv6-Adresse für einen bestimmten Hub "
+"verwenden möchten. Nützlich für die gleichzeitige Anmeldung bei lokalen & "
+"entfernten Hubs. Um die Standardeinstellungen zu verwenden, lassen Sie "
+"dieses Feld leer."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/dialog_favorite_hub.html:35 help/window_favorite_hubs.html:24
@@ -1765,7 +1805,7 @@ msgstr "Entfernt die markierte Hubliste von Deinen öffentlichen Hublisten."
 #. type: Content of: <html><body><ul><li><ul><li><placeholder><a>
 #: help/dialog_string_list.html:9 help/index.html:66
 msgid "List configuration"
-msgstr ""
+msgstr "Konfiguration zeigen"
 
 #. type: Content of: <html><body>
 #: help/dialog_string_list.html:10
@@ -1990,13 +2030,12 @@ msgstr "Einmal pro Benutzer senden."
 
 #. type: Content of: <html><body><dl><dd>
 #: help/dialog_user_command.html:52
-#, fuzzy
 msgid ""
 "Send only once per user from search or file lists, regardless of how many "
 "files have been selected per user."
 msgstr ""
-"Sende nur einmal pro Benutzer des Suchframes, egal wieviele Dateien Du "
-"dieses Benutzers markiert hast."
+"Sende nur einmal pro Nutzer egal wieviele Dateien pro Nutzer in den Such- "
+"oder Dateiliste ausgewählt wurden."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_user_command.html:55
@@ -2224,14 +2263,13 @@ msgstr "%[shareshort] = %[userSSshort]"
 #: help/dialog_user_matching.html:9 help/index.html:60
 #: help/settings_user_matching.html:22 help/settings_user_matching.html:29
 msgid "User matching definition"
-msgstr ""
+msgstr "Benutzer-Übereinstimmungs-Definition"
 
 #. type: Content of: <html><body><p><placeholder><a>
 #: help/dialog_user_matching.html:13 help/dialog_user_matching.html:20
 #: help/index.html:114 help/settings_styles.html:79
-#, fuzzy
 msgid "User matching"
-msgstr "Benutzer Kommandos"
+msgstr "Benutzer-Übereinstimmung"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:11
@@ -2240,12 +2278,15 @@ msgid ""
 "user matching definitions is available in the page about the <placeholder "
 "id=0/> settings page."
 msgstr ""
+"Dieses Dialogfeld konfiguriert eine Benutzerabgleichsdefinition. Weitere "
+"Informationen über Definitionen für den Benutzerabgleich finden Sie auf der "
+"Seite über die <placeholder id=0/> Einstellungen."
 
 #. type: Content of: <html><body><dl><dd><placeholder><a>
 #: help/dialog_user_matching.html:21 help/index.html:95
 #: help/settings_styles.html:9 help/settings_user_matching.html:50
 msgid "Styles"
-msgstr ""
+msgstr "Stile"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:19
@@ -2253,18 +2294,20 @@ msgid ""
 "The name this user matching definition will be identified as in the "
 "<placeholder id=0/> and the <placeholder id=1/> settings page."
 msgstr ""
+"Der Name, unter dem diese Definition des Benutzerabgleichs auf der Seite "
+"<placeholder id=0/> und der Einstellungsseite <placeholder id=1/> angezeigt "
+"wird."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_user_matching.html:24
-#, fuzzy
 msgid "Match favorite users"
-msgstr "Bevorzugte Benutzer"
+msgstr "Bevorzugte Benutzer zuordnen"
 
 #. type: Content of: <html><body><h1>
 #: help/dialog_user_matching.html:27 help/index.html:34
-#: help/keyboard_commands.html:60 help/keyboard_commands.html:89
+#: help/keyboard_commands.html:62 help/keyboard_commands.html:91
 #: help/settings_styles.html:47 help/window_download_queue.html:74
-#: help/window_hub.html:113 help/window_main.html:78 help/window_main.html:79
+#: help/window_hub.html:121 help/window_main.html:78 help/window_main.html:79
 #: help/window_main.html:213 help/window_main.html:252
 #: help/window_main.html:253 help/window_public_hubs.html:16
 #: help/window_public_hubs.html:84 help/window_users.html:10
@@ -2279,11 +2322,14 @@ msgid ""
 "<placeholder id=0/> window in order for this user matching definition to be "
 "applied to them."
 msgstr ""
+"Wenn diese Option aktiviert ist, müssen die Benutzer im Fenster <placeholder "
+"id=0/> als bevorzugte Benutzer markiert worden sein, damit diese Definition "
+"der Benutzerzuordnung auf sie angewendet werden kann."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_user_matching.html:31
 msgid "Match operators"
-msgstr ""
+msgstr "Operatoren zuordnen"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:33
@@ -2291,11 +2337,13 @@ msgid ""
 "If checked, users will have to be hub operators in order for this user "
 "matching definition to be applied to them."
 msgstr ""
+"Wenn diese Option aktiviert ist, müssen die Benutzer Hub-Operatoren sein, "
+"damit diese Definition auf sie angewendet werden kann."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_user_matching.html:37
 msgid "Match bots"
-msgstr ""
+msgstr "Bots zuordnen"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:39
@@ -2303,16 +2351,18 @@ msgid ""
 "If checked, users will have to be hub bots in order for this user matching "
 "definition to be applied to them."
 msgstr ""
+"Wenn diese Option aktiviert ist, müssen die Benutzer Hub-Bots sein, damit "
+"diese Definition auf sie angewendet werden kann."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_user_matching.html:43
 msgid "Rules"
-msgstr ""
+msgstr "Regeln"
 
 #. type: Content of: <html><body><h3>
 #: help/dialog_user_matching.html:45
 msgid "Add a rule"
-msgstr ""
+msgstr "Eine Regel hinzufügen"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:47
@@ -2320,31 +2370,34 @@ msgid ""
 "Add a line to define a rule that users will have to match in order for this "
 "user matching definition to be applied to them."
 msgstr ""
+"Fügen Sie eine Zeile hinzu, um eine Regel zu definieren, die ein Benutzer "
+"erfüllen muss, damit diese Definition auf ihn angewendet wird."
 
 #. type: Content of: <html><body><h3>
 #: help/dialog_user_matching.html:51
 msgid "Field selection drop-down (left)"
-msgstr ""
+msgstr "Dropdown-Menü zur Feldauswahl (links)"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:53
 msgid "The user property to be matched against for the current rule."
 msgstr ""
+"Die Benutzereigenschaft, mit der die aktuelle Regel abgeglichen werden soll."
 
 #. type: Content of: <html><body><h3>
 #: help/dialog_user_matching.html:56
 msgid "Pattern text-box"
-msgstr ""
+msgstr "Muster-Textfeld"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:58
 msgid "Pattern for the current rule."
-msgstr ""
+msgstr "Muster für die aktuelle Regel."
 
 #. type: Content of: <html><body><h3>
 #: help/dialog_user_matching.html:61
 msgid "Method selection drop-down (right)"
-msgstr ""
+msgstr "Dropdown-Menü zur Methodenauswahl (rechts)"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:63
@@ -2352,24 +2405,23 @@ msgid ""
 "Define how the pattern will be matched against the user property selected in "
 "the field selection drop-down."
 msgstr ""
+"Legen Sie fest, wie das Schema mit der in der Dropdown-Liste für die "
+"Feldauswahl ausgewählten Benutzereigenschaft abgeglichen werden soll."
 
 #. type: Content of: <html><body><h3>
 #: help/dialog_user_matching.html:67
-#, fuzzy
 msgid "X button (right)"
-msgstr "Knopf (rechts)"
+msgstr "Schaltfläche X (rechts)"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:69
-#, fuzzy
 msgid "Remove the current rule."
-msgstr "Schliesst das aktuelle Fenster oder Hub."
+msgstr "Entfernen Sie die aktuelle Regel."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_user_matching.html:72
-#, fuzzy
 msgid "Always show chat messages"
-msgstr "Chat Nachricht senden."
+msgstr "Chat-Nachrichten immer anzeigen"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:74
@@ -2377,24 +2429,27 @@ msgid ""
 "Chat messages for users that match this user matching definition will always "
 "be shown. Use this to override other \"chat ignore\" definitions."
 msgstr ""
+"Chat-Nachrichten von Benutzern, die dieser Definition entsprechen, werden "
+"immer angezeigt. Verwenden Sie diese Option, um andere Definitionen von "
+"\"Chat ignorieren\" außer Kraft zu setzen."
 
 #. type: Content of: <html><body><h2>
 #: help/dialog_user_matching.html:78
-#, fuzzy
 msgid "Ignore chat messages"
-msgstr "Chat Nachricht senden."
+msgstr "Chat-Nachrichten ignorieren"
 
 #. type: Content of: <html><body><p>
 #: help/dialog_user_matching.html:80
 msgid ""
 "Do not show chat messages for users that match this user matching definition."
 msgstr ""
+"Chatnachrichten für Benutzer, die dieser Definition entsprechen, nicht "
+"anzeigen."
 
 #. type: Content of: <html><body><ul><li><ul><li><placeholder><a>
 #: help/faq_connection.html:10 help/index.html:124
-#, fuzzy
 msgid "How to set up connection manually?"
-msgstr "Konfigurieren des Aktiv Modus"
+msgstr "Wie stelle ich die Verbindung manuell her?"
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:12
@@ -2404,15 +2459,19 @@ msgid ""
 "incoming connection manually in case of the <a po4a-id=0> automatic "
 "detection</a> fails or its result isn't acceptable for you."
 msgstr ""
+"In den meisten Fällen sollte DC++ in der Lage sein, die passende "
+"Verbindungsmethode automatisch zu erkennen. Diese FAQ enthält detaillierte "
+"Informationen darüber, wie Sie Ihre eingehende Verbindung manuell "
+"einrichten, falls die <a po4a-id=0> automatische Erkennung</a> fehlschlägt "
+"oder ihr Ergebnis für Sie nicht zufriedenstellend ist."
 
 #. type: Content of: <html><body><h2>
 #: help/faq_connection.html:17
 msgid "Understanding DC++ connectivity"
-msgstr ""
+msgstr "DC++ Konnektivität verstehen"
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:19
-#, fuzzy
 msgid ""
 "To make your life easier while using DC++ your connection must be set up "
 "correctly.  In other words your incoming connection type must be correctly "
@@ -2424,13 +2483,16 @@ msgid ""
 "mode connection. For a more in-depth explanation, read <a po4a-id=0>Why do I "
 "need active mode?</a>"
 msgstr ""
-"Um dir das Leben einfacher zu machen während du DC++ benutzt solltest du "
-"zunächst herausfinden welche Verbindungsmethode für dich funktioniert. Auf "
-"Protokollebene sind zwei Methoden verfügbar: <b>Aktiver Modus</b> and "
-"<b>Passiver Modus</b>.  Während der Passive Modus fast immer funktioniert, "
-"arbeitet es nicht so gut wie ein gut eingestellter Aktiver Modus. Für eine "
-"tiefgreifendere Erklärung, lese <a po4a-id=0>Warum brauche ich den aktiven "
-"Modus?</a>."
+"Um Ihnen das Leben bei der Verwendung von DC++ zu erleichtern, muss Ihre "
+"Verbindung korrekt eingerichtet sein. Mit anderen Worten, die Art Ihrer "
+"eingehenden Verbindung muss richtig gewählt sein, damit Suchen und Downloads "
+"funktionieren. Die verfügbaren Verbindungsarten hängen von der Struktur "
+"Ihres Netzwerks und der Art Ihres Internetzugangs ab. Aus Sicht des "
+"Protokolls sind zwei Verbindungsmethoden verfügbar: <b>aktiver Modus</b> und "
+"<b>passiver Modus</b>. Der passive Modus funktioniert zwar so gut wie immer, "
+"aber nicht so gut wie eine richtig konfigurierte Verbindung im aktiven "
+"Modus. Für eine ausführlichere Erklärung lesen Sie <a po4a-id=0>Warum "
+"brauche ich den aktiven Modus?</a>"
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:28
@@ -2442,6 +2504,14 @@ msgid ""
 "other peers can upload files from you. If this is not true then you must "
 "elminate another kind of problems before go on with this FAQ:"
 msgstr ""
+"Beachten Sie, dass die korrekten <b>Einstellungen für eingehende "
+"Verbindungen</b> erforderlich sind, damit die Suche und das Herunterladen "
+"von Dateien funktionieren. Diese Einstellungen <b>haben keinen Einfluss auf "
+"die Möglichkeit, sich mit Hubs zu verbinden oder Hublists herunterzuladen</"
+"b>. Diese FAQ geht davon aus, dass <u>Sie in der Lage sind, Hublisten "
+"herunterzuladen und sich mit Hubs zu verbinden</u> und dass andere Benutzer "
+"Dateien von Ihnen herunterladen können. Wenn dies nicht der Fall ist, müssen "
+"Sie andere Probleme beseitigen, bevor Sie mit dieser FAQ fortfahren:"
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:34
@@ -2450,6 +2520,10 @@ msgid ""
 "For tips how to workaround this situation and unblock DC++ please follow <a "
 "po4a-id=0> this guide</a>."
 msgstr ""
+"Stellen Sie sicher, dass DC++ nicht durch eine Firewall oder ähnliche "
+"Sicherheitssoftware blockiert wird. Für Tipps, wie Sie diese Situation "
+"umgehen und DC++ entsperren können, folgen Sie bitte <a po4a-id=0> dieser "
+"Anleitung</a>."
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:37
@@ -2459,11 +2533,17 @@ msgid ""
 "tunneling (<a po4a-id=0>VPN</a>)  software. You can specify the correct "
 "interface to use with DC++ <a po4a-id=1> here</a>."
 msgstr ""
+"Vergewissern Sie sich, dass DC++ die richtige Netzwerkschnittstelle für den "
+"Zugriff auf das Internet verwendet, insbesondere wenn Sie mehrere "
+"Internetverbindungen oder eine IP-Tunneling-Software (<a po4a-id=0>VPN</a>) "
+"verwenden. Sie können die richtige Schnittstelle für DC++ <a po4a-id=1> hier "
+"angeben</a>."
 
 #. type: Content of: <html><body><h2>
 #: help/faq_connection.html:45
 msgid "Decide what active mode setting to choose"
 msgstr ""
+"Entscheiden Sie, welche Einstellung für den aktiven Modus Sie wählen möchten"
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:47
@@ -2475,6 +2555,13 @@ msgid ""
 "router or other gateway? If unsure, <a po4a-id=0>this page</a> should help "
 "you figure it out."
 msgstr ""
+"Es ist notwendig, zu entscheiden, welcher <i>aktive Verbindungsmodus</i> für "
+"Sie verfügbar ist. Das hängt von Ihrer Netzwerkstruktur ab. Sie müssen also "
+"genau wissen, wie Sie auf das Internet zugreifen. Ist es eine direkte "
+"Verbindung über ein Modem oder haben Sie ein lokales Netzwerk und greifen "
+"über einen Router oder ein anderes Gateway auf das Internet zu? Wenn Sie "
+"unsicher sind, sollte <a po4a-id=0>diese Seite</a> Ihnen helfen, das "
+"herauszufinden."
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:53
@@ -2485,6 +2572,12 @@ msgid ""
 "printed on the device.  Many ISPs call their device a simple modem when it "
 "is actually a router, so it never hurts to check."
 msgstr ""
+"Wenn Sie immer noch unsicher sind, welche Netzwerkgeräte Sie für die "
+"Verbindung zum Internet verwenden, dann nutzen Sie <a po4a-id=0>Google</a>! "
+"Sie können Informationen zu Ihrem Netzwerkgerät finden, indem Sie einfach "
+"nach der <u>Modellnummer</u> suchen, die auf dem Gerät aufgedruckt ist. "
+"Viele Internetanbieter bezeichnen ihr Gerät als einfaches Modem, obwohl es "
+"eigentlich ein Router ist."
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:59
@@ -2496,6 +2589,13 @@ msgid ""
 "<b>do NOT match then you access the Internet through a local gateway or "
 "router</b>."
 msgstr ""
+"Um einen geeigneten aktiven Verbindungsmodus zu wählen, müssen Sie wissen, "
+"ob Sie sich <i>hinter einem Router oder Gateway</i> befinden oder ob Sie "
+"<i>direkt auf das Internet zugreifen</i>.Sie können auch feststellen, ob Sie "
+"einen Router haben oder nicht, indem Sie Ihre <i>externen</i> und "
+"<i>internen</i> IP-Adressen überprüfen. Wenn diese IP-Adressen <b>NICHT "
+"übereinstimmen, greifen Sie über ein lokales Gateway oder einen Router auf "
+"das Internet zu</b>."
 
 #. type: Content of: <html><body><ul><li>
 #: help/faq_connection.html:66
@@ -2513,6 +2613,9 @@ msgid ""
 "<a po4a-id=0>www.whatismyip.com</a>, <a po4a-id=1>www.ip2location.com</a>, "
 "or <a po4a-id=2>checkip.net</a>"
 msgstr ""
+"Um Ihre <i>externe IP-Adresse</i> herauszufinden, besuchen Sie eine der "
+"folgenden Websites: <a po4a-id=0>www.whatismyip.com</a>, <a po4a-id=1>www."
+"ip2location.com</a>, oder <a po4a-id=2>checkip.net</a>"
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:73
@@ -2520,6 +2623,9 @@ msgid ""
 "If you are still unsure you may want to consult your ISP support hotline or "
 "system administrator (if on an organization's network)."
 msgstr ""
+"Wenn Sie sich immer noch unsicher sind, wenden Sie sich an die Support-"
+"Hotline Ihres Internetanbieters oder an den Systemadministrator (wenn Sie in "
+"einem Unternehmensnetzwerk arbeiten)."
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:76
@@ -2530,6 +2636,12 @@ msgid ""
 "<a po4a-id=1>Manual configuration</a> pane where you can alter connectivity "
 "settings manually."
 msgstr ""
+"Um Ihre Konnektivitätseinstellungen manuell zu konfigurieren, deaktivieren "
+"Sie <a po4a-id=0> DC++ die besten Konnektivitätseinstellungen ermitteln "
+"lassen</a> im Bereich Konnektivitätseinstellungen des Einstellungsfensters. "
+"Dadurch werden die Steuerelemente im Bereich <a po4a-id=1>Manuelle "
+"Konfiguration</a> aktiviert, in dem Sie die Konnektivitätseinstellungen "
+"manuell ändern können."
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:81
@@ -2538,6 +2650,9 @@ msgid ""
 "find 2 options for active mode and the last option for being passive as a "
 "last resort. For being active:"
 msgstr ""
+"In den <a po4a-id=0>Eingehende Verbindungseinstellungen</a> finden Sie 2 "
+"Optionen für den aktiven Modus und die Option für den passiven Modus als "
+"letzte Möglichkeit. Für den aktiven Modus:"
 
 #. type: Content of: <html><body><ul><li>
 #: help/faq_connection.html:86
@@ -2545,6 +2660,9 @@ msgid ""
 "<b>If you don't have a router/gateway</b> you need to set the <i>Active mode "
 "(I have no router / I have configured my router)</i> option."
 msgstr ""
+"<b>Wenn Sie keinen Router/Gateway</b> haben, müssen Sie die Option "
+"<i>Aktiver Modus (Ich habe keinen Router / Ich habe meinen Router "
+"konfiguriert)</i> einstellen."
 
 #. type: Content of: <html><body><ul><li>
 #: help/faq_connection.html:88
@@ -2554,75 +2672,80 @@ msgid ""
 "my router)</i> or <i>Active mode (let DC++ configure my router with NAT-"
 "PMP / UPnP)</i>."
 msgstr ""
+"Wenn Sie eine <b>Verbindung über einen Router/Gateway herstellen, können Sie "
+"zwischen der 1. und der 2. Option</b> wählen: <i>Aktiver Modus (ich habe "
+"keinen Router / ich habe meinen Router konfiguriert)</i> oder <i>Aktiver "
+"Modus (ich lasse DC++ meinen Router mit NAT-PMP / UPnP konfigurieren)</i>."
 
 #. type: Content of: <html><body><h2>
 #: help/faq_connection.html:93
 msgid ""
 "Setting up active mode if you are directly connected (NOT behind a router)"
 msgstr ""
+"Einrichten des aktiven Modus, wenn Sie direkt verbunden sind (NICHT hinter "
+"einem Router)"
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:97 help/faq_connection.html:148
-#, fuzzy
 msgid ""
 "Click on File menu and then Settings. Click on the <a po4a-id=0>Manual "
 "configuration pane</a>."
 msgstr ""
-"Klicke auf \"Datei\" -> \"Einstellungen\" -> <a po4a-id=0>"
-"\"Verbindungseinstellungen\"</a>."
+"Klicken Sie auf das Menü Datei und dann auf Einstellungen. Klicken Sie auf "
+"den Bereich <a po4a-id=0>Manuelle Konfiguration</a>."
 
 #. type: Content of: <html><body><ul><li>
 #: help/faq_connection.html:100
-#, fuzzy
 msgid ""
 "Select the <b>Active mode (I have no router / I have configured my router)</"
 "b> radio button. Leave the fields in the 'External / WAN IP' box blank. This "
 "will make DC++ use the current IP assigned to your network card.  You must "
 "NOT have an internal IP address for this to work."
 msgstr ""
-"Wähle <b>\"Mein Computer ist direkt mit dem Internet verbunden (kein "
-"Router)\"</b> aus und lasse die IP felder leer. Dadurch benutzt DC++ die IP "
-"die momentan der Netwerkkarte zugewiesen ist. Du benötigst dazu KEINE "
-"interne IP-Adresse damit dies funktioniert."
+"Wählen Sie das Optionsfeld <b>Aktiver Modus (Ich habe keinen Router / Ich "
+"habe meinen Router konfiguriert)</b>. Lassen Sie die Felder im Feld "
+"'Externe / WAN IP' leer. Dadurch verwendet DC++ die aktuelle IP-Adresse, die "
+"Ihrer Netzwerkkarte zugewiesen ist. Dies darf KEINE interne IP-Adresse sein, "
+"damit dies funktioniert."
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:105 help/faq_connection.html:154
-#, fuzzy
 msgid ""
 "Leave the transfers and search port fields blank also. This will make DC++ "
 "randomize the port it uses each time."
 msgstr ""
-"Lasse die TCP/UDP/TLS Ports frei damit DC++ diese jedesmal wieder zufällig "
-"auswählt."
+"Lassen Sie auch die Felder Übertragungen und Suchport leer. Dadurch wird DC+"
+"+ den Port, den es verwendet, jedes Mal neu bestimmen."
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:108 help/faq_connection.html:157
-#, fuzzy
 msgid ""
 "Leave the Outgoing Connection settings in the Proxy pane set to Direct "
 "Connection."
 msgstr ""
-"Belasse die \"Ausgehende Verbindung\"-Einstellung auf \"Direkte Verbindung\" "
-"und klicke \"OK\"."
+"Lassen Sie die Einstellungen für ausgehende Verbindungen im Bereich Proxy "
+"auf Direktverbindung eingestellt."
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:111 help/faq_connection.html:160
 msgid "Click OK. This will close the Settings window."
 msgstr ""
+"Klicken Sie auf OK. Dadurch wird das Fenster Einstellungen geschlossen."
 
 #. type: Content of: <html><body><ul><li>
 #: help/faq_connection.html:114
-#, fuzzy
 msgid ""
 "Test active mode by joining several hubs and doing a search for a common "
 "term. You should get results back.  If not, then you are likely behind a "
 "router, have an internal IP address or haven't properly configured your <a "
 "po4a-id=0>security software to unblock DC++</a>."
 msgstr ""
-"Teste den Aktiv modus indem Du mehrere Hubs betrittst und eine suche nach "
-"typischen Begriffen machst. Du solltest Resultate zurück bekommen. Wenn "
-"nicht, dann bist Du sicherlich hinter einem Router, hast eine interne IP "
-"oder die <a po4a-id=0>Software Firewall</a> ist nicht korrekt eingestellt."
+"Testen Sie den aktiven Modus, indem Sie mehreren Hubs beitreten und eine "
+"Suche nach einem gemeinsamen Begriff durchführen. Sie sollten Ergebnisse "
+"zurückbekommen. Wenn nicht, dann befinden Sie sich wahrscheinlich hinter "
+"einem Router, haben eine interne IP-Adresse oder haben Ihre <a po4a-"
+"id=0>Sicherheitssoftware nicht richtig konfiguriert, um DC++</a> zu "
+"entsperren."
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:118
@@ -2631,12 +2754,14 @@ msgid ""
 "+ to connect to local hubs</b> and you plan to connect to users in your "
 "local network only."
 msgstr ""
+"Beachten Sie, dass dies der richtige Verbindungsmodus ist, wenn Sie <b>DC++ "
+"für die Verbindung zu lokalen Hubs</b> verwenden und nur mit Benutzern in "
+"Ihrem lokalen Netzwerk verbunden werden sollen."
 
 #. type: Content of: <html><body><h2>
 #: help/faq_connection.html:120
-#, fuzzy
 msgid "Setting up active mode if you are behind a router"
-msgstr "Wenn Du hinter einem Router bist:"
+msgstr "Aktiven Modus einrichten, wenn Sie sich hinter einem Router befinden"
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:122
@@ -2654,11 +2779,25 @@ msgid ""
 "by the router, the configuration should be done manually to achieve a "
 "working active connection mode."
 msgstr ""
+"Wenn Sie sich hinter einem Router (Gateway) befinden, ist Ihr Computer ein "
+"<b>Mitglied eines separaten lokalen Netzwerks, sodass Verbindungen aus dem "
+"Internet ihren Weg zu Ihrem Computer finden müssen</b>, der sich in einem "
+"privaten Netzwerk befindet. Für eine erfolgreiche Verbindung muss <b>der "
+"Router so eingerichtet werden</b>, dass er die von DC++ verwendeten "
+"Kommunikationsports öffnet und die eingehenden Informationen aus dem "
+"Internet an den richtigen Computer weiterleitet (den, auf dem DC++ läuft). "
+"Dies wird <b>Portweiterleitung</b> oder <b>Port Mapping</b> genannt und "
+"erfordert eine Konfiguration im Router-Gerät. Es gibt Möglichkeiten, die "
+"Port-Zuordnung <i>automatisch</i> vorzunehmen, wenn Ihr Router eines der in "
+"DC++ verfügbaren automatischen Port-Zuordnungsprotokolle unterstützt. Wenn "
+"der Router keine der automatischen Portzuordnungen unterstützt, müssen Sie "
+"die Konfiguration manuell vornehmen, um einen funktionierenden aktiven "
+"Verbindungsmodus zu erreichen."
 
 #. type: Content of: <html><body><h3>
 #: help/faq_connection.html:131
 msgid "Automatic port mapping configuration"
-msgstr ""
+msgstr "Automatische Konfiguration der Port-Zuordnung"
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:133
@@ -2668,6 +2807,10 @@ msgid ""
 "id=0>UPnP</acronym>. For more information, see <a po4a-id=1>What is NAT-"
 "PMP / UPnP?</a>."
 msgstr ""
+"Sie können die Einrichtung der Portweiterleitung vereinfachen, wenn Ihr "
+"Router automatische Portzuordnungsprotokolle wie NAT-PMP oder <acronym po4a-"
+"id=0>UPnP</acronym> unterstützt. Weitere Informationen finden Sie unter <a "
+"po4a-id=1>Was ist NAT-PMP / UPnP?</a>."
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:137
@@ -2678,6 +2821,11 @@ msgid ""
 "to consult the documentation of the device about what port mapping protocol "
 "does the router support and how to enable it."
 msgstr ""
+"Alle <acronym po4a-id=0>SOHO</acronym> Router, die in den letzten Jahren hergestellt wurden, sollten zumindest "
+"UPnP unterstützen und es sollte standardmäßig aktiviert sein (bei einigen "
+"Modellen trifft dies nicht immer zu). In jedem Fall sollten Sie in der "
+"Dokumentation des Geräts nachlesen, welches Port-Mapping-Protokoll der "
+"Router unterstützt und wie Sie es aktivieren können."
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:142
@@ -2687,6 +2835,11 @@ msgid ""
 "map the ports with all the available mapper interfaces until a successful "
 "attempt. To enable automatic port mapping"
 msgstr ""
+"Derzeit bietet DC++ Unterstützung sowohl für UPnP als auch für NAT-PMP. Wenn "
+"die automatische Port-Zuordnung in der Verbindungskonfiguration aktiviert "
+"ist, versucht DC++, die Ports mit allen verfügbaren Mapper-Schnittstellen "
+"zuzuordnen, bis ein Versuch erfolgreich ist. So aktivieren Sie die "
+"automatische Port-Zuordnung"
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:151
@@ -2695,20 +2848,23 @@ msgid ""
 "UPnP)</b> radio button. Leave the fields in the &quot;External / WAN "
 "IP&quot; box blank."
 msgstr ""
+"Wählen Sie das Optionsfeld <b>Aktiver Modus (DC++ konfiguriert meinen Router "
+"mit NAT-PMP / UPnP)</b>. Lassen Sie die Felder im Feld \"Externe / WAN IP\" "
+"leer."
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:163
-#, fuzzy
 msgid ""
 "Test active mode by joining several hubs and doing a search for a common "
 "term. You should get results back. If not, then open the <a po4a-id=0>System "
 "Log</a> window and check the last log messages about the port mapping "
 "attempts and possible errors."
 msgstr ""
-"Teste den Aktiv modus indem Du mehrere Hubs betrittst und eine suche nach "
-"typischen Begriffen machst. Du solltest Resultate zurück bekommen. Wenn "
-"nicht, dann bist Du sicherlich hinter einem Router, hast eine interne IP "
-"oder die <a po4a-id=0>Software Firewall</a> ist nicht korrekt eingestellt."
+"Testen Sie den aktiven Modus, indem Sie mehreren Hubs beitreten und eine "
+"Suche nach einem gemeinsamen Begriff durchführen. Sie sollten Ergebnisse "
+"zurückbekommen. Falls nicht, öffnen Sie das Fenster <a po4a-"
+"id=0>Systemprotokoll</a> und überprüfen Sie die letzten Meldungen über die "
+"Port-Mapping-Versuche und mögliche Fehler."
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:170
@@ -2716,6 +2872,8 @@ msgid ""
 "Here are some tips if you can't make the automatic port mapping work and "
 "unable to figure out what's the problem:"
 msgstr ""
+"Hier finden Sie einige Tipps, wenn die automatische Portzuordnung nicht "
+"funktioniert und Sie nicht herausfinden können, wo das Problem liegt:"
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:172
@@ -2723,6 +2881,8 @@ msgid ""
 "Make absolutely sure you have properly configured your <a po4a-id=0>security "
 "software to unblock DC++</a>"
 msgstr ""
+"Stellen Sie sicher, dass Sie Ihre <a po4a-id=0>Sicherheitssoftware richtig "
+"konfiguriert haben, um DC++</a> zu entsperren."
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:173
@@ -2737,6 +2897,17 @@ msgid ""
 "id=1>select another mapping interface to try first</a> in a hope of a better "
 "result."
 msgstr ""
+"Wenn die automatische Portzuordnung ausgewählt ist, probiert DC++ alle "
+"enthaltenen Mapping-Schnittstellen eine nach der anderen aus, bis ein "
+"erfolgreiches Ergebnis erzielt wird. Die Standardreihenfolge der "
+"Implementierungen ist vorgegeben, aber Sie können erzwingen, welchen Mapper "
+"DC++ zuerst versuchen soll. Es ist möglich, dass DC++ ein erfolgreiches "
+"Signal von einer bestimmten Mapping-Schnittstelle erhält (Sie sehen "
+"erfolgreiche Port-Mapping-Ergebnisse im <a po4a-id=0>System Log</a>-"
+"Fenster), aber Suchvorgänge und Downloads trotzdem nicht funktionieren, da "
+"die Port-Mapping-Operation eigentlich fehlgeschlagen ist. In diesem Fall "
+"können Sie <a po4a-id=1>eine andere Mapping-Schnittstelle wählen, um es "
+"erneut zu versuchen</a>, in der Hoffnung auf ein besseres Resultat."
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_connection.html:180
@@ -2747,11 +2918,17 @@ msgid ""
 "shown if you use the /conn chat command. Don't forget to <a po4a-"
 "id=2>disallow the automatic IP override</a> in these cases."
 msgstr ""
+"Versuchen Sie, <a po4a-id=0>ihre externe IP manuell einzustellen</a> (siehe "
+"oben, wie Sie sie ermitteln), insbesondere wenn Sie die Meldung "
+"'Portzuordnung: Failed to get external IP' im <a po4a-id=1> System Log</a> "
+"Fenster sehen oder eine falsche IP-Adresse angezeigt wird, wenn Sie den Chat-"
+"Befehl /conn verwenden. Vergessen Sie nicht, in diesen Fällen <a po4a-"
+"id=2>die automatische IP-Überschreibung zu deaktivieren</a>."
 
 #. type: Content of: <html><body><h3>
 #: help/faq_connection.html:192
 msgid "Manual port mapping configuration"
-msgstr ""
+msgstr "Manuelle Konfiguration der Port-Zuordnung"
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:194
@@ -2761,12 +2938,16 @@ msgid ""
 "connection mode. Note that manual port forwarding is an advanced task and it "
 "requires a minimal knowledge of computer networking."
 msgstr ""
+"Wenn Sie die Portweiterleitung mit NAT-PMP oder UPnP nicht automatisieren "
+"können, können Sie die <a po4a-id=0> Manuelle Portweiterleitung FAQ</a> "
+"befolgen, um den Aktiven Modus der Verbindung zu erreichen. Beachten Sie, "
+"dass die manuelle Portweiterleitung eine fortgeschrittene Aufgabe ist und "
+"ein gewisses Grundwissen erfordert."
 
 #. type: Content of: <html><body><h3>
 #: help/faq_connection.html:198
-#, fuzzy
 msgid "Select passive mode as the last resort"
-msgstr "Firewall (Passiv, letzter Ausweg)"
+msgstr "Wählen Sie als letzte Option den passiven Modus"
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:200
@@ -2778,6 +2959,13 @@ msgid ""
 "<a po4a-id=0>Connectivity Settings</a>. As linked above, however, passive "
 "mode has several disadvantages."
 msgstr ""
+"Wenn keine der oben genannten Möglichkeiten hilft oder Sie den aktiven Modus "
+"in Ihrem Netzwerk nicht verwenden können (z.B. weil Sie keinen Zugriff auf "
+"die Konfigurationsseite des Routers/Gateways haben oder weil Ihr ISP eine "
+"Firewall zur Verfügung stellt), müssen Sie die Option <i>Passivmodus "
+"(letzter Ausweg - hat schwerwiegende Einschränkungen)</i> in <a po4a-"
+"id=0>Verbindungseinstellungen</a> wählen. Wie oben verlinkt, hat der passive "
+"Modus jedoch mehrere Nachteile."
 
 #. type: Content of: <html><body><p>
 #: help/faq_connection.html:207
@@ -2787,18 +2975,21 @@ msgid ""
 "as well). This is also common at universities, at the workplace or other "
 "organizations, and is <a po4a-id=0>the topic of another FAQ</a>."
 msgstr ""
+"Wenn Sie auch im passiven Modus nicht suchen und/oder herunterladen können, "
+"besteht eine weitere Möglichkeit darin, dass Ihr ISP DC (und oft auch andere "
+"P2P-Protokolle) blockiert. Dies ist auch an Universitäten, am Arbeitsplatz "
+"oder in anderen Organisationen üblich und ist <a po4a-id=0>das Thema einer "
+"anderen FAQ</a>."
 
 #. type: Content of: <html><body><ul><li><ul><li><placeholder><a>
 #: help/faq_different_icons.html:9 help/index.html:131
-#, fuzzy
 msgid "What do the different user icons mean?"
-msgstr "Was bedeuten die unterschiedlichen Icons?"
+msgstr "Was bedeuten die verschiedenen Benutzersymbole?"
 
 #. type: Content of: <html><body>
 #: help/faq_different_icons.html:10
-#, fuzzy
 msgid "Base icons:"
-msgstr "Benutzer Icons"
+msgstr "Basis-Symbole:"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/faq_different_icons.html:12
@@ -2808,39 +2999,39 @@ msgstr "Grün"
 #. type: Content of: <html><body><dl><dd>
 #: help/faq_different_icons.html:13
 msgid "Standard user icon (no particular attribute)."
-msgstr ""
+msgstr "Standard-Benutzersymbol (kein besonderes Attribut)."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/faq_different_icons.html:14
-#, fuzzy
 msgid "Grey"
-msgstr "Grün"
+msgstr "Grau"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/faq_different_icons.html:15
-#, fuzzy
 msgid "The user is in away mode."
-msgstr "Der Nickname des Benutzers."
+msgstr "Der Benutzer ist im Abwesend-Modus."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/faq_different_icons.html:16
 msgid "Yellow"
-msgstr ""
+msgstr "Gelb"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/faq_different_icons.html:17
 msgid "The user represents a bot the hub uses to issue automatic commands."
 msgstr ""
+"Der Benutzer stellt einen Bot dar, den der Hub verwendet, um automatische "
+"Befehle auszuführen."
 
 #. type: Content of: <html><body>
 #: help/faq_different_icons.html:19
 msgid "Icon modifiers:"
-msgstr ""
+msgstr "Symbol-Modifikatoren:"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/faq_different_icons.html:21
 msgid "Red bricks"
-msgstr ""
+msgstr "Rote Blöcke"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/faq_different_icons.html:22
@@ -2848,28 +3039,28 @@ msgid ""
 "The user cannot be connected to, for he is in passive mode and does not "
 "support NAT traversal."
 msgstr ""
+"Der Benutzer kann nicht verbunden werden, da er sich im passiven Modus "
+"befindet und NAT-Traversal nicht unterstützt."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/faq_different_icons.html:23
-#, fuzzy
 msgid "Red circle"
-msgstr "Quelle wieder hinzufügen"
+msgstr "Roter Kreis"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/faq_different_icons.html:24
 msgid "The user has no free slot available."
-msgstr ""
+msgstr "Der Benutzer hat keinen freien Slot mehr."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/faq_different_icons.html:25
 msgid "Yellow key"
-msgstr ""
+msgstr "Gelber Schlüssel"
 
 #. type: Content of: <html><body><dl><dd>
 #: help/faq_different_icons.html:26
-#, fuzzy
 msgid "The user is a hub operator."
-msgstr "Benutzer ist ein Operator"
+msgstr "Der Benutzer ist ein Hub-Operator."
 
 #. type: Content of: <html><body><h1>
 #: help/faq_install.html:9
@@ -2878,7 +3069,6 @@ msgstr "Wie installiere ich DC++?"
 
 #. type: Content of: <html><body><p>
 #: help/faq_install.html:11
-#, fuzzy
 msgid ""
 "Just run the installer and fire up DC++, then enter the settings to set it "
 "up according to your preferences (the most important are <a po4a-id=0>nick</"
@@ -2886,14 +3076,16 @@ msgid ""
 "a>). When using the installer, DC++ will store its settings and create the "
 "default downloads directory in the current user's profile directory."
 msgstr ""
-"Lasse einfach die Installation laufen und starte DC++. Gib die Einstellungen "
-"nach deinen belieben ein (am wichtigsten ist <a po4a-id=0>nick</a>, <a po4a-"
-"id=1>connection mode</a>, <a po4a-id=2>download location</a> and <a po4a-"
-"id=3>shared folders</a>)."
+"Führen Sie einfach das Installationsprogramm aus und starten Sie DC++. Geben "
+"Sie dann die Einstellungen ein, um es nach Ihren Vorlieben einzurichten (die "
+"wichtigsten sind <a po4a-id=0>Nick</a>, <a po4a-id=1>Download-Ort</a> und <a "
+"po4a-id=2>Gemeinsame Verzeichnisse</a>). Wenn Sie das Installationsprogramm "
+"verwenden, speichert DC++ seine Einstellungen und legt das "
+"Standardverzeichnis für Downloads im Profilverzeichnis des aktuellen "
+"Benutzers an."
 
 #. type: Content of: <html><body><p>
 #: help/faq_install.html:14
-#, fuzzy
 msgid ""
 "You can also download the .zip file (Binary, portable version) and unpack it "
 "to any directory you like. If you use the portable version, all the settings "
@@ -2903,10 +3095,15 @@ msgid ""
 "You can read more about the storage of settings and downloaded files in <a "
 "po4a-id=0>this FAQ</a>."
 msgstr ""
-"Lasse einfach die Installation laufen und starte DC++. Gib die Einstellungen "
-"nach deinen belieben ein (am wichtigsten ist <a po4a-id=0>nick</a>, <a po4a-"
-"id=1>connection mode</a>, <a po4a-id=2>download location</a> and <a po4a-"
-"id=3>shared folders</a>)."
+"Sie können auch die .zip-Datei (binäre, portable Version) herunterladen und "
+"sie in ein beliebiges Verzeichnis entpacken. Wenn Sie die portable Version "
+"verwenden, werden alle Einstellungen und das Download-Verzeichnis in dem "
+"Verzeichnis gespeichert, in das DC++ entpackt wurde. Sie können DC++ so "
+"konfigurieren, dass ein anderes Verzeichnis für die Einstellungen verwendet "
+"wird, indem Sie eine Datei namens dcppboot.xml bearbeiten, die sich neben "
+"der ausführbaren DC++-Datei befindet. Mehr über die Speicherung von "
+"Einstellungen und heruntergeladenen Dateien können Sie in <a po4a-"
+"id=0>diesem FAQ</a> nachlesen."
 
 #. type: Content of: <html><body><p>
 #: help/faq_install.html:17
@@ -2916,6 +3113,10 @@ msgid ""
 "loss of settings and/or unfinished downloads due to the <a po4a-id=0>User "
 "Account Control Data Redirection</a> technology."
 msgstr ""
+"Hinweis: Wenn Sie die portable (.zip) Version von DC++ verwenden, ist es "
+"nicht empfehlenswert, sie in das Verzeichnis Programme zu entpacken. "
+"Andernfalls kann es aufgrund der <a po4a-id=0>Benutzerkontensteuerung</a>  "
+"zum Verlust von Einstellungen und/oder unvollständigen Downloads kommen."
 
 #. type: Content of: <html><body><h1>
 #: help/faq_install.html:20
@@ -2929,6 +3130,10 @@ msgid ""
 "remove all installed program files and (if you choose so) will delete all of "
 "your settings and unfinished downloads as well."
 msgstr ""
+"Verwenden Sie das Deinstallationsprogramm, das Sie bei der Verwendung des "
+"Installationsprogramms erhalten haben. Dabei werden alle installierten "
+"Programmdateien und (wenn Sie dies wünschen) auch alle Ihre Einstellungen "
+"und noch nicht abgeschlossenen Downloads gelöscht."
 
 #. type: Content of: <html><body><p>
 #: help/faq_install.html:23
@@ -2941,6 +3146,14 @@ msgid ""
 "Windows to Handle magnet: URI Links</a> options before uninstalling, these "
 "registry settings will be removed."
 msgstr ""
+"Wenn Sie nicht das Installationsprogramm (portable Version) verwendet haben: "
+"Sie können Ihr DC++ Verzeichnis gefahrlos löschen, aber beachten Sie, dass "
+"die Links dchub://, adc://, adcs:// und magnet: in der Registrierung "
+"verbleiben und auf die nicht vorhandene Anwendung verweisen. Wenn Sie die "
+"Optionen <a po4a-id=0>Registrieren von dchub://, adc:// und adcs:// URL-"
+"Links für DC++ in Windows  </a> und <a po4a-id=1>Registrieren von magnet: "
+"URI Links für DC++ in Windows </a> vor der Deinstallation, werden diese "
+"Registrierungseinstellungen entfernt."
 
 #. type: Content of: <html><body><p>
 #: help/faq_install.html:24
@@ -2948,6 +3161,9 @@ msgid ""
 "If you want to move your settings, unfinished downloads and other DC++ data "
 "to another computer, follow the <a po4a-id=0>Settings files guide</a>."
 msgstr ""
+"Wenn Sie Ihre Einstellungen, unvollendete Downloads und andere DC++ Daten "
+"auf einen anderen Computer übertragen möchten, folgen Sie der <a po4a-"
+"id=0>Anleitung für Konfigurationsdateien</a>."
 
 #. type: Content of: <html><body><h1>
 #: help/faq_install.html:27
@@ -2956,18 +3172,15 @@ msgstr "Wie upgrade ich DC++? [neue Version installieren]"
 
 #. type: Content of: <html><body><p>
 #: help/faq_install.html:29
-#, fuzzy
 msgid ""
 "Just install the new version (or unpack the .zip) in the directory your old "
 "version was in. Your old settings, queue, favorites will still be used by "
 "the new version."
 msgstr ""
-"Installiere einfach die neue Version (oder Entpacke die .zip-Datei) in das "
-"gleiche Verzeichniss in dem deine alte Version ist. Deine alten Einstellung, "
-"die Warteschlange und die Favoriten werden in die neue Version übernommen."
-"<br/> <b>ACHTUNG : </b>Es gibt ein paar Fälle in denen es wegen eines "
-"Feature-Upgrades unmöglich ist einige Einstellungen oder Daten aus alten DC+"
-"+ Versionen zu übernehmen."
+"Installieren Sie einfach die neue Version (oder entpacken Sie die .zip-"
+"Datei) in das Verzeichnis, in dem sich Ihre alte Version befand. Ihre alten "
+"Einstellungen, Warteschlangen und Favoriten werden von der neuen Version "
+"nicht überschrieben."
 
 #. type: Content of: <html><body><p>
 #: help/faq_install.html:31
@@ -2989,6 +3202,8 @@ msgid ""
 "Old (ver &lt;= 0.163) Notepad notes will get lost, due to a format change in "
 "0.17"
 msgstr ""
+"Alte (ver <= 0.163) Notepad-Notizen gehen verloren, aufgrund einer "
+"Formatänderung in 0.17"
 
 #. type: Content of: <html><body><ul><li>
 #: help/faq_install.html:35
@@ -2999,6 +3214,13 @@ msgid ""
 "directory box in the settings (finish it with version 0.181 or edit your "
 "queue.xml file and add a directory to all targets without...)."
 msgstr ""
+"Wenn Sie ein Upgrade auf 0.22 durchführen, werden alle alten "
+"Warteschlangenelemente, denen ein Verzeichnis im Zieldateinamen fehlt, "
+"entfernt. Führen Sie kein Upgrade durch, wenn Ihnen Ihre Warteschlange "
+"wichtig ist und Sie in den Einstellungen im Feld für das Standard-Download-"
+"Verzeichnis nichts angegeben haben (beenden Sie vorher die Downloads mit "
+"Version 0.181 oder bearbeiten Sie Ihre queue.xml-Datei und fügen Sie allen "
+"Zielen ein Verzeichnis ohne... hinzu)."
 
 #. type: Content of: <html><body><ul><li>
 #: help/faq_install.html:36
@@ -3008,6 +3230,11 @@ msgid ""
 "upgrading if you care for your international filenames in it - they will not "
 "be correctly converted."
 msgstr ""
+"Wenn Sie auf 0.4033 aktualisieren, werden alle Protokolle als UTF-8 "
+"(Unicode) formatiert, statt als ASCII. Beenden Sie außerdem Ihre "
+"Warteschlange mit der älteren Version, bevor Sie ein Upgrade durchführen, "
+"wenn Ihnen Ihre internationalen Dateinamen darin wichtig sind - sie werden "
+"nicht korrekt konvertiert."
 
 #. type: Content of: <html><body><ul><li>
 #: help/faq_install.html:37
@@ -3015,6 +3242,9 @@ msgid ""
 "If you upgrade to 0.685, as the user identification method has been changed, "
 "you will lose your favorite users and all sources from your queue."
 msgstr ""
+"Wenn Sie auf 0.685 aktualisieren, da die Methode zur Benutzeridentifizierung "
+"geändert wurde, verlieren Sie Ihre bevorzugten Benutzer und alle Quellen aus "
+"Ihrer Warteschlange."
 
 #. type: Content of: <html><body><ul><li>
 #: help/faq_install.html:38
@@ -3023,11 +3253,14 @@ msgid ""
 "dropped, sources with no TTH support will no longer appear and files without "
 "TTH will be removed from your queue."
 msgstr ""
+"Wenn Sie auf 0.695 aktualisieren, werden Quellen ohne TTH-Unterstützung "
+"nicht mehr angezeigt und Dateien ohne TTH werden aus Ihrer Warteschlange "
+"entfernt, da die Kompatibilität mit Nicht-TTH-Clients eingestellt wurde."
 
 #. type: Content of: <html><body><ul><li><ul><li><placeholder><a>
 #: help/faq_mapping.html:9 help/index.html:127
 msgid "What is NAT-PMP / UPnP?"
-msgstr ""
+msgstr "Was ist NAT-PMP / UPnP?"
 
 #. type: Content of: <html><body><p>
 #: help/faq_mapping.html:10
@@ -3037,6 +3270,11 @@ msgid ""
 "gateways, bypassing manual port forwarding configuration. To take advantage "
 "of these methods, you must have NAT-PMP or UPnP capable hardware."
 msgstr ""
+"NAT-PMP und Universal Plug And Play (UPnP) sind Technologien, die es u.a. "
+"Internetanwendungen ermöglichen, Heimrouter und Gateways zu konfigurieren "
+"und dabei die manuelle Konfiguration der Portweiterleitung zu vermeiden. Um "
+"die Vorteile dieser Methoden nutzen zu können, müssen Sie über NAT-PMP- oder "
+"UPnP-fähige Hardware verfügen."
 
 #. type: Content of: <html><body><p>
 #: help/faq_mapping.html:13
@@ -3045,6 +3283,10 @@ msgid ""
 "to automatically create the required port mappings and gather your external "
 "IP address; this allows DC++ to fully operate in Active mode."
 msgstr ""
+"Wenn DC++ eine funktionierende NAT-PMP- oder UPnP-Implementierung erkennt, "
+"nutzt es diese, um automatisch die erforderlichen Port-Zuordnungen zu "
+"erstellen und Ihre externe IP-Adresse zu erfassen; dadurch kann DC++ "
+"vollständig im aktiven Modus arbeiten."
 
 #. type: Content of: <html><body><p>
 #: help/faq_mapping.html:16
@@ -3053,6 +3295,10 @@ msgid ""
 "po4a-id=0>Manual port forwarding</a> guide for information on how to "
 "manually set up the ports that DC++ needs for its active mode."
 msgstr ""
+"Wenn Ihr Router NAT-PMP oder UPnP nicht unterstützt, folgen Sie der "
+"Anleitung <a po4a-id=0>Manuelle Portweiterleitung</a>, um zu erfahren, wie "
+"Sie die Ports, die DC++ für seinen aktiven Modus benötigt, manuell "
+"einrichten können."
 
 #. type: Content of: <html><body><ul><li><ul><li><placeholder><a>
 #: help/faq_nosearch.html:9 help/index.html:129
@@ -3067,12 +3313,20 @@ msgid ""
 "that you do not meet a certain criteria on a hub so you are not able to "
 "perform searches as often as you like.  There are several things you can try:"
 msgstr ""
+"Angenommen, Sie können sich mit einem Hub verbinden und mit Benutzern "
+"chatten, so liegt dies in der Regel an einer Firewall, einem Router oder der "
+"gemeinsamen Nutzung von Verbindungen. Eine andere Möglichkeit ist, dass Sie "
+"ein bestimmtes Kriterium auf einem Hub nicht erfüllen, so dass Sie nicht so "
+"oft suchen können, wie Sie möchten. Es gibt mehrere Möglichkeiten, die Sie "
+"ausprobieren können:"
 
 #. type: Content of: <html><body><h2>
 #: help/faq_nosearch.html:15
 msgid ""
 "If you can't get search results on a particular hub while you can on others"
 msgstr ""
+"Wenn Sie auf einem bestimmten Hub keine Suchergebnisse erhalten, auf anderen "
+"aber schon"
 
 #. type: Content of: <html><body><ol><li>
 #: help/faq_nosearch.html:17
@@ -3081,6 +3335,10 @@ msgid ""
 "search as it stresses the hub a lot. Try to set up active mode following the "
 "<a po4a-id=0>Connection setup guide</a>."
 msgstr ""
+"Wenn Sie sich im passiven Verbindungsmodus befinden, kann es sein, dass "
+"einige Hubs die Suche nicht zulassen, da dies den Hub stark belastet. "
+"Versuchen Sie, den aktiven Modus gemäß der <a po4a-id=0>Anleitung zur "
+"Einrichtung der Verbindung</a> einzurichten."
 
 #. type: Content of: <html><body><ol><li>
 #: help/faq_nosearch.html:21
@@ -3088,6 +3346,9 @@ msgid ""
 "Some hubs allow searches for registered users only.  Check login messages, "
 "banners, hub addresses or ask an operator how to register yourself."
 msgstr ""
+"Einige Hubs erlauben die Suche nur für registrierte Benutzer. Prüfen Sie "
+"Login-Nachrichten, Banner, Hub-Adressen oder fragen Sie einen Betreiber, wie "
+"Sie sich registrieren können."
 
 #. type: Content of: <html><body><ol><li>
 #: help/faq_nosearch.html:24
@@ -3099,11 +3360,18 @@ msgid ""
 "you are in a hub of this kind as it could prevent you to get manual search "
 "results."
 msgstr ""
+"Einige Hubs haben vordefinierte Suchintervallregeln, um eine Überlastung des "
+"Hubs mit passiven Suchen zu vermeiden. Das bedeutet, dass Sie einige Zeit "
+"warten müssen, bevor Sie eine neue Suche starten können. Vergewissern Sie "
+"sich, dass in den Einstellungen der Warteschlange die Option <a po4a-id=0> "
+"Automatisch nach alternativen Download-Orten suchen</a> nicht aktiviert ist, "
+"wenn Sie sich in einem solchen Hub befinden, da dies dazu führen kann, dass "
+"Sie keine manuellen Suchergebnisse erhalten."
 
 #. type: Content of: <html><body><h2>
 #: help/faq_nosearch.html:33
 msgid "If you are unable to search on all hubs"
-msgstr ""
+msgstr "Wenn Sie nicht auf allen Hubs suchen können"
 
 #. type: Content of: <html><body><ol><li>
 #: help/faq_nosearch.html:35
@@ -3113,6 +3381,11 @@ msgid ""
 "po4a-id=1> Connection settings dialog</a> and try to search again.  Find out "
 "the IP from <a po4a-id=2>What Is My IP</a>."
 msgstr ""
+"Wenn Sie einen der aktiven Verbindungsmodi verwenden, geben Sie Ihre externe "
+"<acronym po4a-id=0>IP</acronym> Adresse in das Feld <i>Externe/WAN IP</i> im "
+"<a po4a-id=1>Dialogfeld Verbindungseinstellungen</a> ein und versuchen Sie "
+"erneut zu suchen. Ermitteln Sie die IP über <a po4a-id=2>Was ist meine IP</"
+"a>."
 
 #. type: Content of: <html><body><ol><li>
 #: help/faq_nosearch.html:41
@@ -3124,6 +3397,13 @@ msgid ""
 "search, UDP is blocked. Please read the <a po4a-id=2>Connection setup guide</"
 "a>."
 msgstr ""
+"Überprüfen Sie die Konfiguration Ihres Routers/Gateways/Firewalls. "
+"Vergewissern Sie sich, dass er eingehende Verbindungen auf dem in den "
+"Einstellungen angegebenen Port zulässt oder weiterleitet. Sie müssen sowohl "
+"<acronym po4a-id=0>TCP</acronym> als auch <acronym po4a-id=1>UDP</acronym> "
+"Verkehr zulassen. Wenn Sie zwar herunterladen, aber nicht suchen können, ist "
+"UDP blockiert. Bitte lesen Sie die <a po4a-id=2>Anleitung zum "
+"Verbindungsaufbau</a>."
 
 #. type: Content of: <html><body><ol><li>
 #: help/faq_nosearch.html:48
@@ -3131,6 +3411,9 @@ msgid ""
 "Your school or work might be blocking DC traffic. Read the FAQ on types of "
 "blocks, and what you <a po4a-id=0>might be able to do about it</a>."
 msgstr ""
+"Ihre Schule oder Ihr Arbeitsplatz könnte den Verkehr in DC blockieren. Lesen "
+"Sie die FAQ über die Arten von Blockaden und was Sie <a po4a-id=0>dazu tun "
+"können</a>."
 
 #. type: Content of: <html><body><ol><li>
 #: help/faq_nosearch.html:51
@@ -3138,6 +3421,8 @@ msgid ""
 "If the above things don't work for you, you'll have to use passive mode (if "
 "the hub allows it)."
 msgstr ""
+"Wenn die oben genannten Dinge bei Ihnen nicht funktionieren, müssen Sie den "
+"passiven Modus verwenden (wenn der Hub dies zulässt)."
 
 #. type: Content of: <html><body><ol><li>
 #: help/faq_nosearch.html:54
@@ -3146,6 +3431,10 @@ msgid ""
 "by a software firewall. Please follow the <a po4a-id=0>guide how to unblock "
 "DC++ in firewalls and other types of security sofware</a>."
 msgstr ""
+"Wenn Sie immer noch nicht suchen können (im passiven Modus), wird Ihr DC++ "
+"wahrscheinlich von einer Software-Firewall blockiert. Bitte folgen Sie dem "
+"<a po4a-id=0>Leitfaden zum Aufheben der Blockierung von DC++ durch Firewalls "
+"und andere Arten von Sicherheitssoftware</a>."
 
 #. type: Content of: <html><body><ol><li>
 #: help/faq_nosearch.html:59
@@ -3155,6 +3444,11 @@ msgid ""
 "when you always get few results even if you searched for a common term. You "
 "can read more about this topic in the <a po4a-id=0>Slow downloads FAQ</a>."
 msgstr ""
+"Auch eine Schutzsoftware / ein Netzwerkgerät kann Ihre Suche (teilweise) "
+"blockieren. Sie können dieses Problem erkennen, wenn Sie immer nur wenige "
+"Ergebnisse erhalten, auch wenn Sie nach einem gängigen Begriff gesucht "
+"haben. Mehr zu diesem Thema erfahren Sie in der <a po4a-id=0>Faq zu "
+"langsamen Downloads</a>."
 
 #. type: Content of: <html><body><h1>
 #: help/faq_plusplus_tag.html:11
@@ -3164,7 +3458,7 @@ msgstr ""
 #. type: Content of: <html><body><h2>
 #: help/faq_plusplus_tag.html:13
 msgid "Notation"
-msgstr ""
+msgstr "Schreibweise"
 
 #. type: Content of: <html><body>
 #: help/faq_plusplus_tag.html:13
@@ -3173,6 +3467,9 @@ msgid ""
 "every user in the user list of the <a po4a-id=1>Hub window</a>: &lt;++ V:x,M:"
 "x,H:x/y/z,S:x[,O:x]&gt;, where"
 msgstr ""
+"Die folgenden Informationen erscheinen in der <a po4a-id=0>Tag-Spalte</a> "
+"für jeden Benutzer in der Benutzerliste des <a po4a-id=1>Hub-Fensters</a>: "
+"&lt;++ V:x,M:x,H:x/y/z,S:x[,O:x]&gt;, wobei"
 
 #. type: Content of: <html><body><div><dl><dt>
 #: help/faq_plusplus_tag.html:20
@@ -3203,16 +3500,18 @@ msgstr "H(ubs)"
 #: help/faq_plusplus_tag.html:30
 msgid "x = number of hubs connected to where you're not a registered user"
 msgstr ""
+"x = Anzahl der Hubs, mit denen Sie als nicht registrierter Benutzer "
+"verbunden sind"
 
 #. type: Content of: <html><body><div><dl><dd>
 #: help/faq_plusplus_tag.html:32
 msgid "y = number of hubs you're registered in"
-msgstr ""
+msgstr "y = Anzahl der Hubs, in denen Sie registriert sind"
 
 #. type: Content of: <html><body><div><dl><dd>
 #: help/faq_plusplus_tag.html:33
 msgid "z = number of hubs you're registered as an operator"
-msgstr ""
+msgstr "z = Anzahl der Hubs, für die Sie als Operator registriert sind"
 
 #. type: Content of: <html><body><div><dl><dt>
 #: help/faq_plusplus_tag.html:36
@@ -3225,21 +3524,27 @@ msgid ""
 "x = number of upload slots you have open (note that they may be in use "
 "already)"
 msgstr ""
+"x = Anzahl der offenen Upload-Slots (beachten Sie, dass diese bereits belegt "
+"sein können)"
 
 #. type: Content of: <html><body><div><dl><dt>
 #: help/faq_plusplus_tag.html:41
 msgid "O(pen an extra slot if speed is below)"
 msgstr ""
+"O(effnen Sie einen zusätzlichen Slot, wenn die Geschwindigkeit niedriger ist)"
 
 #. type: Content of: <html><body><div><dl><dd>
 #: help/faq_plusplus_tag.html:43
 msgid "x = if total upload is below this value DC++ will open another slot"
 msgstr ""
+"x = wenn die gesamte Uploadgeschwindigkeit unter diesem Wert liegt, öffnet DC"
+"++ einen weiteren Slot"
 
 #. type: Content of: <html><body><div><dl><dd>
 #: help/faq_plusplus_tag.html:45
 msgid "This part of the tag is only shown when the option for it is enabled."
 msgstr ""
+"Dieser Teil des Tags wird nur angezeigt, wenn die Option dafür aktiviert ist."
 
 #. type: Content of: <html><body>
 #: help/faq_plusplus_tag.html:49
@@ -3249,12 +3554,16 @@ msgid ""
 "upload bandwidth limiter where x is the amount of maximal upload bandwidth "
 "in KiBs."
 msgstr ""
+"Das Tag wird alle 1-2 Minuten aktualisiert. Andere Clients können weitere "
+"Tag-Elemente hinzufügen, wie z.B. L:x oder B:x, was die Nutzung des Upload-"
+"Bandbreitenbegrenzers bedeutet, wobei x die maximale Upload-Bandbreite in "
+"KiBs angibt."
 
 #. type: Content of: <html><body><h1>
 #: help/faq_plusplus_tag.html:54 help/index.html:102
 #: help/settings_history.html:9
 msgid "History"
-msgstr ""
+msgstr "Verlauf"
 
 #. type: Content of: <html><body>
 #: help/faq_plusplus_tag.html:54
@@ -3268,6 +3577,15 @@ msgid ""
 "if the users were connected to a reasonable amount of hubs and had enough "
 "upload slots available for sharing."
 msgstr ""
+"Das DC++ Tag wurde eingeführt, als der einzige verfügbare Direct Connect "
+"Client Neo-Modus DirectConnect (NMDC) v1.0 war. Dieser spezielle Client "
+"konnte sich immer nur mit einem Hub verbinden, wodurch sichergestellt wurde, "
+"dass die verfügbaren Upload-Slots anderen Benutzern zugewiesen wurden, die "
+"mit diesem Hub verbunden waren. Anfangs hielten Hub-Besitzer DC++ für einen "
+"Schummel-Client, weil er sich mit mehreren Hubs gleichzeitig verbinden "
+"konnte. Das DC++ Tag wurde eingeführt, damit Hub-Besitzer überprüfen "
+"konnten, ob die Benutzer mit einer angemessenen Anzahl von Hubs verbunden "
+"waren und genügend Upload-Slots zur gemeinsamen Nutzung zur Verfügung hatten."
 
 #. type: Content of: <html><body>
 #: help/faq_plusplus_tag.html:64
@@ -3277,12 +3595,16 @@ msgid ""
 "replace \"++\" with some other identifier uniquely identifying the client "
 "type (common are \"StrgDC++\", \"ApexDC++\" and \"RSX++\")."
 msgstr ""
+"Inzwischen hat fast jeder Client, unabhängig davon, ob er in der Lage ist, "
+"mehreren Hubs beizutreten oder nicht, ein ähnliches Tag in seinem "
+"Beschreibungsfeld. In der Regel wird \"++\" durch eine andere Kennung "
+"ersetzt, die den Client-Typ eindeutig identifiziert (üblich sind \"StrgDC++"
+"\", \"ApexDC++\" und \"RSX++\")."
 
 #. type: Content of: <html><body><ul><li><ul><li><placeholder><a>
 #: help/faq_portforward.html:9 help/index.html:125
-#, fuzzy
 msgid "How to set up manual port forwarding?"
-msgstr "Firewall mit manueller Port-Weiterleitung"
+msgstr "Wie richtet man eine manuelle Portweiterleitung ein?"
 
 #. type: Content of: <html><body><p>
 #: help/faq_portforward.html:11
@@ -3295,17 +3617,24 @@ msgid ""
 "setup</a> fails or you have gateway devices without <a po4a-id=1>automatic "
 "port mapping</a> support."
 msgstr ""
+"In den meisten Fällen sollte DC++ in der Lage sein, die passende "
+"Verbindungsmethode für den Nutzer automatisch zu erkennen. Dennoch kann es "
+"Fälle geben, in denen es keine Möglichkeit gibt, den Port automatisch "
+"zuzuordnen, sodass eine manuelle Konfiguration erforderlich ist, um den "
+"aktiven Modus zu erreichen. Diese FAQ enthält detaillierte Informationen, "
+"wie du die Portweiterleitung manuell einrichtest, wenn die <a po4a-"
+"id=0>automatische Verbindungseinrichtung</a> fehlschlägt oder du Gateway-"
+"Geräte ohne <a po4a-id=1>automatische Portzuordnung</a> Unterstützung hast."
 
 #. type: Content of: <html><body><p>
 #: help/faq_portforward.html:19
 msgid "This FAQ assumes that"
-msgstr ""
+msgstr "Diese FAQ setzt voraus, dass"
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_portforward.html:21
-#, fuzzy
 msgid "You're familiar with <a po4a-id=0>DC++ connectivity concepts</a>"
-msgstr "Verbindungseinstellungen"
+msgstr "Du bist vertraut mit den<a po4a-id=0>DC++ Verbindungskonzepten</a>"
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_portforward.html:22
@@ -3314,11 +3643,14 @@ msgid ""
 "without success (or you are certain that you don't have supporting devices "
 "in your network)"
 msgstr ""
+"Du hast bereits die <a po4a-id=0>automatische Portzuordnung</a> ohne Erfolg "
+"ausprobiert (oder du bist sicher, dass du keine unterstützenden Geräte in "
+"deinem Netzwerk hast)"
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_portforward.html:24
 msgid "You have basic understanding of computer networking"
-msgstr ""
+msgstr "Du hast ein grundlegendes Verständnis von Computernetzwerken"
 
 #. type: Content of: <html><body><p><ul><li>
 #: help/faq_portforward.html:25
@@ -3326,6 +3658,7 @@ msgid ""
 "You have proper access to the configuration layout of your gateway (router) "
 "device"
 msgstr ""
+"Du hast Zugriff auf die Konfigurationsoberfläche deines Gateways (Routers)"
 
 #. type: Content of: <html><body><p>
 #: help/faq_portforward.html:29
@@ -3384,10 +3717,10 @@ msgid ""
 "UDP protocol. You can use the same port number for transfers and searches, "
 "but <b>you need a different one for the encrypted transfers</b>. Of course "
 "you can choose different port numbers for each as well. So select two or "
-"three numbers between 1024 - 65535, they should mostly all be free.  Make "
-"sure you <b>select the correct protocol types</b> (TCP, UDP or Both) for "
-"each port number when you cerate the port forwarding rules in the gateway's "
-"config interface."
+"three numbers between 49152 - 65535, they should all be free for private use "
+"according to the current Internet standards.  Make sure you <b>select the "
+"correct protocol types</b> (TCP, UDP or Both) for each port number when you "
+"cerate the port forwarding rules in the gateway's config interface."
 msgstr ""
 "Du musst einen Port für die Protokolle TCP und UDP weiterleiten. Du kannst "
 "dabei für beide Protkolltypen die gleiche oder verschiedene Portnummern "
@@ -3396,7 +3729,7 @@ msgstr ""
 "Protokolltypen TCP, UDP oder gleich beide, bei nur einer Regel, auswählst."
 
 #. type: Content of: <html><body><ol><li>
-#: help/faq_portforward.html:51
+#: help/faq_portforward.html:52
 msgid ""
 "The IP that you are forwarding to should be the <b>internal</b> IP address "
 "of your computer running DC++.  It usually begins with <a po4a-id=0>"
@@ -3411,7 +3744,7 @@ msgstr ""
 "ein (bzw. Start -> Ausführen -> <i>cmd /k ipconfig</i>)."
 
 #. type: Content of: <html><body><ol><li>
-#: help/faq_portforward.html:56
+#: help/faq_portforward.html:57
 #, fuzzy
 msgid ""
 "When you have mapped the port(s) on the router, open up DC++ and go to <a "
@@ -3425,7 +3758,7 @@ msgstr ""
 "konfiguriert)</b> aus und gib Deine weitergeleiteten Portnummer(n) an."
 
 #. type: Content of: <html><body><ol><li>
-#: help/faq_portforward.html:60
+#: help/faq_portforward.html:61
 msgid ""
 "In the External / WAN IP field, you need to enter the <b>external</b> IP "
 "address of your router.  Your external IP can be checked on <a po4a-"
@@ -3437,7 +3770,7 @@ msgstr ""
 "herausfinden."
 
 #. type: Content of: <html><body><ol><li>
-#: help/faq_portforward.html:65
+#: help/faq_portforward.html:66
 #, fuzzy
 msgid ""
 "Active mode should now be working. For checking or troubleshooting if you "
@@ -3459,7 +3792,7 @@ msgstr ""
 "Einstellungen deiner <a po4a-id=1>Software Firewall</a> überprüfen."
 
 #. type: Content of: <html><body><p>
-#: help/faq_portforward.html:70
+#: help/faq_portforward.html:71
 msgid ""
 "<u>TIP:</u>Before you fill out the required settings it may worth to check "
 "if DC++ is able to automatically detect some of the required parameters. To "
@@ -3471,12 +3804,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/faq_portforward.html:76
+#: help/faq_portforward.html:77
 msgid "Troubleshooting"
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/faq_portforward.html:78
+#: help/faq_portforward.html:79
 msgid ""
 "If you have problems finding the correct port forwarding settings in your "
 "gateway setup you may get detailed help, how-to guide and screen shots for "
@@ -3489,7 +3822,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/faq_portforward.html:84
+#: help/faq_portforward.html:85
 msgid ""
 "If active mode is working for a while, but <u>the next time when you use DC+"
 "+</u>, you only get <i>Connection Timeout</i>s or no results when searching, "
@@ -3504,7 +3837,7 @@ msgstr ""
 "bessere lösungen um die dauerhaften manuellen IP-Updates zu vermeiden:"
 
 #. type: Content of: <html><body><ul><li>
-#: help/faq_portforward.html:89
+#: help/faq_portforward.html:90
 msgid ""
 "If you find the external IP is constantly changing, you can sign up to a "
 "free dynamic DNS service such as <a po4a-id=0>No-IP</a> or <a po4a-"
@@ -3520,7 +3853,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><ul><li>
-#: help/faq_portforward.html:94
+#: help/faq_portforward.html:95
 msgid ""
 "If you find that your internal IP changes when you restart your computer "
 "then your operating system is obtaining an IP address from your router at "
@@ -3533,7 +3866,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><ul><li>
-#: help/faq_portforward.html:95
+#: help/faq_portforward.html:96
 msgid ""
 "Another option to ensure you'll always have the same internal IP address is "
 "to set up static IP address for your computer. Here's a <a po4a-id=0>FAQ</a> "
@@ -3541,7 +3874,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/faq_portforward.html:98
+#: help/faq_portforward.html:99
 msgid ""
 "Besides normal file transfers DC++ is capable of <a po4a-id=0>secure</a> (<a "
 "po4a-id=1>SSL encrypted</a>) way of receiving and transmitting files on ADC "
@@ -4035,7 +4368,7 @@ msgstr ""
 #. type: Content of: <html><body><h1>
 #: help/faq_slowdownload.html:31 help/faq_slowdownload.html:71
 #: help/index.html:44 help/settings_styles.html:24
-#: help/window_download_queue.html:54 help/window_pm.html:69
+#: help/window_download_queue.html:54 help/window_pm.html:74
 #: help/window_transfers.html:9
 #, fuzzy
 msgid "Transfers"
@@ -4110,7 +4443,7 @@ msgstr "Download Warteschlange"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/faq_slowdownload.html:73 help/index.html:38
-#: help/keyboard_commands.html:58 help/settings_history.html:58
+#: help/keyboard_commands.html:60 help/settings_history.html:58
 #: help/settings_search_types.html:12 help/settings_tabs.html:50
 #: help/window_main.html:94 help/window_main.html:95 help/window_main.html:161
 #: help/window_main.html:217 help/window_main.html:264
@@ -5189,8 +5522,8 @@ msgid "File List"
 msgstr "Dateiliste"
 
 #. type: Content of: <html><body><dl><dd><placeholder><a>
-#: help/index.html:32 help/keyboard_commands.html:52
-#: help/keyboard_commands.html:89 help/window_main.html:70
+#: help/index.html:32 help/keyboard_commands.html:54
+#: help/keyboard_commands.html:91 help/window_main.html:70
 #: help/window_main.html:71 help/window_main.html:210 help/window_main.html:239
 #: help/window_main.html:240
 msgid "Public Hubs"
@@ -5229,17 +5562,18 @@ msgid "Text viewer"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><dl><dd><div><placeholder><a>
-#: help/index.html:42 help/settings_connectivity.html:54
-#: help/window_main.html:106 help/window_main.html:107
+#: help/index.html:42 help/keyboard_commands.html:52
+#: help/settings_connectivity.html:54 help/window_main.html:106
+#: help/window_main.html:107
 msgid "System Log"
 msgstr "Systemprotokoll"
 
 #. type: Content of: <html><body><dl><dd><div><placeholder><a>
 #: help/index.html:43 help/window_main.html:110 help/window_main.html:111
 #: help/window_main.html:219 help/window_main.html:270
-#: help/window_main.html:271 help/window_main.html:369
-#: help/window_main.html:373 help/window_main.html:377
-#: help/window_main.html:381
+#: help/window_main.html:271 help/window_main.html:375
+#: help/window_main.html:379 help/window_main.html:383
+#: help/window_main.html:387
 msgid "Network Statistics"
 msgstr "Netzwerkstatistik"
 
@@ -5383,7 +5717,7 @@ msgstr "Suchspion"
 
 #. type: Content of: <html><body><dl><dd><ul><li><placeholder><a>
 #: help/index.html:117 help/window_main.html:57 help/window_main.html:58
-#: C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:6 help/window_main.html:227
+#: C:/DcDev/dcpphg/dcplusplus/help/menu_plugins.inc:6 help/window_main.html:227
 #: help/window_main.html:303 help/window_main.html:306
 msgid "Plugins"
 msgstr ""
@@ -5618,17 +5952,17 @@ msgstr "Strg +D"
 #. type: Content of: <html><body><dl><dd>
 #: help/keyboard_commands.html:35 help/keyboard_commands.html:46
 #: help/keyboard_commands.html:48 help/keyboard_commands.html:52
-#: help/keyboard_commands.html:58 help/keyboard_commands.html:60
-#: help/window_main.html:71 help/window_main.html:75 help/window_main.html:79
-#: help/window_main.html:83 help/window_main.html:87 help/window_main.html:91
-#: help/window_main.html:95 help/window_main.html:99 help/window_main.html:103
-#: help/window_main.html:107 help/window_main.html:111
-#: help/window_main.html:115 help/window_main.html:240
-#: help/window_main.html:247 help/window_main.html:253
-#: help/window_main.html:256 help/window_main.html:259
-#: help/window_main.html:262 help/window_main.html:265
-#: help/window_main.html:268 help/window_main.html:271
-#: help/window_main.html:301
+#: help/keyboard_commands.html:54 help/keyboard_commands.html:60
+#: help/keyboard_commands.html:62 help/window_main.html:71
+#: help/window_main.html:75 help/window_main.html:79 help/window_main.html:83
+#: help/window_main.html:87 help/window_main.html:91 help/window_main.html:95
+#: help/window_main.html:99 help/window_main.html:103 help/window_main.html:107
+#: help/window_main.html:111 help/window_main.html:115
+#: help/window_main.html:240 help/window_main.html:247
+#: help/window_main.html:253 help/window_main.html:256
+#: help/window_main.html:259 help/window_main.html:262
+#: help/window_main.html:265 help/window_main.html:268
+#: help/window_main.html:271 help/window_main.html:301
 #, fuzzy
 msgid "Open the <placeholder id=0/> window."
 msgstr ""
@@ -5710,60 +6044,66 @@ msgstr "Dateiliste Öffnen"
 
 #. type: Content of: <html><body><dl><dt>
 #: help/keyboard_commands.html:51
+#, fuzzy
+msgid "Ctrl + O"
+msgstr "Strg + 1"
+
+#. type: Content of: <html><body><dl><dt>
+#: help/keyboard_commands.html:53
 msgid "Ctrl + P"
 msgstr "Strg + P"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:53
+#: help/keyboard_commands.html:55
 msgid "Ctrl + Q"
 msgstr "Strg +Q"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:54
+#: help/keyboard_commands.html:56
 #, fuzzy
 msgid "Quick connect to a hub."
 msgstr "Schnell Verbinden"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:55
+#: help/keyboard_commands.html:57
 #, fuzzy
 msgid "Ctrl + R (in <placeholder id=0/> windows)"
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:56
+#: help/keyboard_commands.html:58
 msgid "Reconnect."
 msgstr "Neu Verbinden"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:57
+#: help/keyboard_commands.html:59
 msgid "Ctrl + S"
 msgstr "Strg +S"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:59
+#: help/keyboard_commands.html:61
 msgid "Ctrl + U"
 msgstr "Strg + U"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:61
+#: help/keyboard_commands.html:63
 #, fuzzy
 msgid "Ctrl + F3"
 msgstr "Strg + 3"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:62 help/window_main.html:298
+#: help/keyboard_commands.html:64 help/window_main.html:298
 msgid "Open the Settings dialog."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:63
+#: help/keyboard_commands.html:65
 msgid "Ctrl and + (on the numeric keyboard)"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:64
+#: help/keyboard_commands.html:66
 msgid ""
 "If certain columns, e.g. those in the user list, search and the transfer "
 "view are not visible, pressing Ctrl and + (on the numeric keyboard) will "
@@ -5772,149 +6112,149 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:68
+#: help/keyboard_commands.html:70
 msgid ""
 "Ctrl + up arrow (in <placeholder id=0/> and <placeholder id=1/> windows)"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:69
+#: help/keyboard_commands.html:71
 #, fuzzy
 msgid "Move up in chat messages."
 msgstr "Chat Nachricht senden."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:70
+#: help/keyboard_commands.html:72
 msgid ""
 "Ctrl + down arrow (in <placeholder id=0/> and <placeholder id=1/> windows)"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:71
+#: help/keyboard_commands.html:73
 #, fuzzy
 msgid "Move down in chat messages."
 msgstr "Chat Nachricht senden."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:72
+#: help/keyboard_commands.html:74
 #, fuzzy
 msgid "Alt + C (in <placeholder id=0/> and <placeholder id=1/> windows)"
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:73
+#: help/keyboard_commands.html:75
 #, fuzzy
 msgid "Focus the chat part of the window."
 msgstr "Schliesst das aktuelle Fenster oder Hub."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:74
+#: help/keyboard_commands.html:76
 #, fuzzy
 msgid "Alt + G (in <placeholder id=0/> windows)"
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:75
+#: help/keyboard_commands.html:77
 #, fuzzy
 msgid "Get the file lists of the selected users."
 msgstr "Setzt die Einheit für die Suchgrösse"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:76
+#: help/keyboard_commands.html:78
 #, fuzzy
 msgid "Alt + M (in <placeholder id=0/> and <placeholder id=1/> windows)"
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/keyboard_commands.html:77 help/keyboard_commands.html:86
+#: help/keyboard_commands.html:79 help/keyboard_commands.html:88
 msgid "Focus the message writing box of the window."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:78
+#: help/keyboard_commands.html:80
 #, fuzzy
 msgid "Alt + P (in <placeholder id=0/> windows)"
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:79
+#: help/keyboard_commands.html:81
 #, fuzzy
 msgid "Open <placeholder id=0/> windows for the selected users."
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:80
+#: help/keyboard_commands.html:82
 #, fuzzy
 msgid "Alt + S (in <placeholder id=0/> and <placeholder id=1/> windows)"
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:81
+#: help/keyboard_commands.html:83
 msgid "Send chat message."
 msgstr "Chat Nachricht senden."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:82
+#: help/keyboard_commands.html:84
 #, fuzzy
 msgid "Alt + U (in <placeholder id=0/> windows)"
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:83
+#: help/keyboard_commands.html:85
 #, fuzzy
 msgid "Focus the user list."
 msgstr "In welchem Hub der Benutzer ist."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:84
+#: help/keyboard_commands.html:86
 #, fuzzy
 msgid "Escape (in <placeholder id=0/> and <placeholder id=1/> windows)"
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/keyboard_commands.html:87
+#: help/keyboard_commands.html:89
 msgid "Cancel the current chat search if there is any."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:89
+#: help/keyboard_commands.html:91
 #, fuzzy
 msgid "Alt + I (in the <placeholder id=0/> and <placeholder id=1/> windows)"
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:90
+#: help/keyboard_commands.html:92
 msgid "Set focus on the filter input box."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:91
+#: help/keyboard_commands.html:93
 msgid "+ (on the numeric keyboard)"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:92
+#: help/keyboard_commands.html:94
 msgid ""
 "In the download queue, pressing + (on the numeric keyboard) sets a higher "
 "priority on a download."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/keyboard_commands.html:94
+#: help/keyboard_commands.html:96
 msgid "- (on the numeric keyboard)"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/keyboard_commands.html:95
+#: help/keyboard_commands.html:97
 msgid ""
 "In the download queue, pressing - (on the numeric keyboard) sets a lower "
 "priority on a download."
@@ -6091,7 +6431,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/netiquette.html:77 help/settings_appearance.html:66
+#: help/netiquette.html:77 help/settings_appearance.html:71
 msgid "Miscellaneous"
 msgstr ""
 
@@ -6653,12 +6993,24 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/settings_appearance.html:68
+#: help/settings_appearance.html:65
+msgid "Enable window previews in the taskbar (requires restart)"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
+#: help/settings_appearance.html:67
+msgid ""
+"Enables showing previews for all open windows when you hover the mouse over "
+"the DC++ program icon in the taskbar."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dt>
+#: help/settings_appearance.html:73
 msgid "Timestamp format"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/settings_appearance.html:69
+#: help/settings_appearance.html:74
 msgid ""
 "This lets you select the format of the time stamps that can appear in the "
 "chat and private message windows. For the available formatting variables, "
@@ -6666,63 +7018,63 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/settings_appearance.html:72
+#: help/settings_appearance.html:77
 msgid "(default: %H:%M)"
 msgstr "(Standard: %H:%M)"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/settings_appearance.html:73
+#: help/settings_appearance.html:78
 #, fuzzy
 msgid "Country format"
 msgstr "Land"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/settings_appearance.html:75
+#: help/settings_appearance.html:80
 msgid ""
 "This box allows customization of the way user country information is "
 "displayed throughout the interface. <b>Default: %[2code] - %[name]</b>"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/settings_appearance.html:77
+#: help/settings_appearance.html:82
 #, fuzzy
 msgid "Available variables:"
 msgstr "Kompatible Variablen"
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:79
+#: help/settings_appearance.html:84
 msgid "<b>%[2code]</b> gets replaced by a 2-letters country code (eg DE, FR)."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:80
+#: help/settings_appearance.html:85
 msgid ""
 "<b>%[3code]</b> gets replaced by a 3-letters country code (eg DEU, FRA)."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:81
+#: help/settings_appearance.html:86
 msgid ""
 "<b>%[continent]</b> gets replaced by a continent code (AF, AS, EU, NA, OC, "
 "SA for Africa, Asia, Europe, North America, Oceania and South America)."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:83
+#: help/settings_appearance.html:88
 msgid ""
 "<b>%[engname]</b> gets replaced by the English country friendly name (eg "
 "Germany, France)."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:84
+#: help/settings_appearance.html:89
 msgid ""
 "<b>%[name]</b> gets replaced by the localized country friendly name (eg "
 "Germany, France on an English operating system)."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:86
+#: help/settings_appearance.html:91
 msgid ""
 "<b>%[officialname]</b> gets replaced by the localized country official name "
 "(eg Federal Republic of Germany, French Republic on an English operating "
@@ -6730,55 +7082,55 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/settings_appearance.html:89
+#: help/settings_appearance.html:94
 msgid "Additional available variables when using the city-level database:"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:91
+#: help/settings_appearance.html:96
 msgid "<b>%[areacode]</b> gets replaced by the area code (United States only)."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:92
+#: help/settings_appearance.html:97
 msgid "<b>%[city]</b> gets replaced by the city's name."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:93
+#: help/settings_appearance.html:98
 msgid "<b>%[lat]</b> gets replaced by the latitude."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:94
+#: help/settings_appearance.html:99
 msgid "<b>%[long]</b> gets replaced by the longitude."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:95
+#: help/settings_appearance.html:100
 msgid ""
 "<b>%[metrocode]</b> gets replaced by the DMA / metro code (United States "
 "only)."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:96
+#: help/settings_appearance.html:101
 msgid "<b>%[postcode]</b> gets replaced by the city's postal code."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/settings_appearance.html:97
+#: help/settings_appearance.html:102
 msgid "<b>%[region]</b> gets replaced by the region's name."
 msgstr ""
 
 #. type: Content of: <html><body><p><div><placeholder><a>
-#: help/settings_appearance.html:100 help/window_hub.html:91
-#: help/window_pm.html:27
+#: help/settings_appearance.html:105 help/window_hub.html:97
+#: help/window_pm.html:32
 msgid "Height of the message editing box"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/settings_appearance.html:102
+#: help/settings_appearance.html:107
 msgid ""
 "Use these 2 boxes to control how much you want message editing boxes (in "
 "<placeholder id=0/> and <placeholder id=1/> windows) to resize themselves "
@@ -6788,12 +7140,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/settings_appearance.html:104
+#: help/settings_appearance.html:109
 msgid "Language"
 msgstr "Sprache"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/settings_appearance.html:105
+#: help/settings_appearance.html:110
 msgid ""
 "This drop-down list allows you to choose which language DC++ should use for "
 "its user interface and messages. \"Default\" means \"use the same language "
@@ -7021,16 +7373,24 @@ msgid ""
 "information.</a>"
 msgstr ""
 
-#. type: Content of: <html><body><p>
+#. type: Content of: <html><body><dl><dt>
+#: help/settings_certs.html:41
+msgid "Enable encrypted active search results in ADCS hubs"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
 #: help/settings_certs.html:43
-msgid "To see effects, please restart DC++."
+msgid ""
+"Enable support of sending and processing encrypted search results when "
+"they're coming directly from other clients with support of this feature. "
+"Note that this setting has only effect searching secure ADCS hubs and "
+"provides full security only if all other active clients in the hub has "
+"support of and enable the feature."
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/settings_certs.html:46
-msgid ""
-"Note: TLS support is an experimental feature and doesn't imply that DC++ is "
-"secure in any way."
+#: help/settings_certs.html:47
+msgid "For some of these settings to take effect, you have to restart DC++."
 msgstr ""
 
 #. type: Content of: <html><body><h2>
@@ -10331,7 +10691,7 @@ msgstr "Der Name des Hubs."
 
 #. type: Content of: <html><body><dl><dt>
 #: help/window_about_config.html:23 help/window_download_queue.html:47
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:1
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:1
 #: help/window_transfers.html:26
 msgid "Status"
 msgstr "Status"
@@ -10432,7 +10792,7 @@ msgid "Filter"
 msgstr "Filter"
 
 #. type: Content of: <html><body><dl><dd><p><div>
-#: C:/dcdev/dcpphg/dcplusplus/help/window_list_filter.inc:1
+#: C:/DcDev/dcpphg/dcplusplus/help/window_list_filter.inc:1
 msgid ""
 "The filter, consisting of an input box, a column selection box and a method "
 "selection box, can help filter the list on the fly based on textual "
@@ -10444,7 +10804,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><p><div>
-#: C:/dcdev/dcpphg/dcplusplus/help/window_list_filter.inc:2
+#: C:/DcDev/dcpphg/dcplusplus/help/window_list_filter.inc:2
 #: help/window_public_hubs.html:56
 msgid "The filter input box can be focused with Alt+I."
 msgstr ""
@@ -10527,7 +10887,7 @@ msgstr ""
 #: help/window_adlsearch.html:19 help/window_download_queue.html:43
 #: help/window_favorite_hubs.html:13 help/window_file_list.html:64
 #: help/window_finished_downloads.html:16 help/window_finished_uploads.html:16
-#: help/window_hub.html:43 help/window_public_hubs.html:13
+#: help/window_hub.html:48 help/window_public_hubs.html:13
 #: help/window_search.html:62 help/window_transfers.html:13
 msgid "Columns"
 msgstr "Spalten"
@@ -11061,9 +11421,10 @@ msgstr ""
 #. type: Content of: <html><body><h2>
 #: help/window_download_queue.html:119 help/window_file_list.html:78
 #: help/window_finished_downloads.html:44 help/window_finished_uploads.html:44
-#: help/window_hub.html:66 help/window_public_hubs.html:38
+#: help/window_hub.html:35 help/window_hub.html:71 help/window_notepad.html:16
+#: help/window_pm.html:20 help/window_public_hubs.html:38
 #: help/window_search.html:93 help/window_system_log.html:14
-#: help/window_transfers.html:88
+#: help/window_text_viewer.html:16 help/window_transfers.html:88
 msgid "Context menu commands"
 msgstr ""
 
@@ -11128,12 +11489,12 @@ msgid "Removes the user from all files in the queue."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_copy.inc:2
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_copy.inc:2
 msgid "Copy"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_copy.inc:3
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_copy.inc:3
 msgid ""
 "Allows copying the content of any column to the clipboard. An &quot;All "
 "columns&quot;\r command is available as well to gather all the columns in "
@@ -11142,8 +11503,8 @@ msgstr ""
 
 #. type: Content of: <html><body><h2>
 #: help/window_download_queue.html:146 help/window_finished_downloads.html:58
-#: help/window_finished_uploads.html:58 help/window_hub.html:96
-#: help/window_main.html:134 help/window_pm.html:31
+#: help/window_finished_uploads.html:58 help/window_hub.html:102
+#: help/window_main.html:134 help/window_pm.html:36
 #: help/window_public_hubs.html:69 help/window_search.html:127
 msgid "Status bar"
 msgstr "Statusleiste"
@@ -11205,32 +11566,32 @@ msgid "Favorite hubs"
 msgstr "Bevorzugte Hubs"
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:2
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:2
 msgid "Connection status of the hub. Possible indicators:"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:4
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:4
 msgid "Connected - Hub is connected, hub window is open."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:5
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:5
 msgid "Disconnected - Hub is disconnected, but the hub window is still open."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:6
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:6
 msgid "Empty - No window opened for the hub."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:10
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:10
 msgid "The name of the hub."
 msgstr "Der Name des Hubs."
 
 #. type: Content of: <html><body><dl><dd>
-#: C:/dcdev/dcpphg/dcplusplus/help/window_hublists.inc:12
+#: C:/DcDev/dcpphg/dcplusplus/help/window_hublists.inc:12
 msgid "The hub's description."
 msgstr "Die Beschreibung des Hubs."
 
@@ -11524,7 +11885,7 @@ msgid "View as text"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><p>
-#: C:/dcdev/dcpphg/dcplusplus/help/commands_viewastext.inc:1
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_viewastext.inc:1
 msgid ""
 "This function is useful for previewing small text based info files as they "
 "may contain more information about other files in the same folder.  Note "
@@ -11903,31 +12264,102 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_hub.html:32 help/window_pm.html:18
+#: help/window_hub.html:32 help/window_pm.html:17
 msgid ""
 "Click on links (URLs that start with https://, ftp://, www, etc) shown in "
 "the chat window to open them with the registered browser/viewer software."
 msgstr ""
 
+#. type: Content of: <html><body><p>
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_find.inc:1
+#: help/window_text_viewer.html:17
+msgid ""
+"Above the basic text selection and copy to clipboard commands the following "
+"search related commands will appear in the menu:"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dt>
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_find.inc:3
+msgid "Find..."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_find.inc:4
+msgid ""
+"This will show an input box for textual searches within the chat content. "
+"Searches will be performed from the bottom to the top."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dt>
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_find.inc:5
+msgid "Find Next"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_find.inc:6
+msgid ""
+"This will repeat the last textual search within the chat content in upward "
+"direction."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dt>
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_search.inc:2
+msgid "Search for &quot;text&quot;"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_search.inc:3
+#, fuzzy
+msgid ""
+"Will open a new <a po4a-id=0>Search window</a> to search hubs for selected "
+"text or the text under the cursor."
+msgstr ""
+"Öffnet ein neues <a po4a-id=0>Such-Fenster</a> um nach alternativen Quellen "
+"für die ausgewählte Datei zu suchen."
+
+#. type: Content of: <html><body><dl><dt>
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_search.inc:5
+#, fuzzy
+msgid "Search by TTH"
+msgstr "Suchspion"
+
+#. type: Content of: <html><body><dl><dd>
+#: C:/DcDev/dcpphg/dcplusplus/help/commands_search.inc:6
+#, fuzzy
+msgid ""
+"If a selection is detected as a Tiger Tree Hash this will open a new <a po4a-"
+"id=0>Search window</a> to search hubs for the selected or under cursor TTH "
+"value."
+msgstr ""
+"Öffnet ein neues <a po4a-id=0>Such-Fenster</a> um nach alternativen Quellen "
+"für die ausgewählte Datei zu suchen."
+
+#. type: Content of: <html><body><p>
+#: C:/DcDev/dcpphg/dcplusplus/help/menu_user_commands.inc:1
+msgid ""
+"Note that commands specific to and provided by the hub can additionally "
+"appear in this context menu."
+msgstr ""
+
 #. type: Content of: <html><body><h2>
-#: help/window_hub.html:35
+#: help/window_hub.html:40
 msgid "Users list (right)"
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_hub.html:37
+#: help/window_hub.html:42
 msgid ""
 "List of users connected to the hub. You can right-click them to see the menu "
 "options available for each."
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_hub.html:38
+#: help/window_hub.html:43
 msgid "<a po4a-id=0>Follow this link to see what the different icons mean</a>."
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_hub.html:39
+#: help/window_hub.html:44
 msgid ""
 "The users list can be shown or hidden by using the checkbox available in the "
 "bottom right of the hub window, in the status bar, right below the users "
@@ -11935,37 +12367,37 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_hub.html:40
+#: help/window_hub.html:45
 msgid "This window can be focused with Alt+U."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:46
+#: help/window_hub.html:51
 msgid "The nicknames of the people currently connected to the hub."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:47 help/window_public_hubs.html:22
+#: help/window_hub.html:52 help/window_public_hubs.html:22
 msgid "Shared"
 msgstr "Freigegeben"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:48
+#: help/window_hub.html:53
 msgid "How much each person is sharing."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:50
+#: help/window_hub.html:55
 msgid "How the people have described themselves."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:51
+#: help/window_hub.html:56
 msgid "Tag"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:52
+#: help/window_hub.html:57
 msgid ""
 "This shows information about what client they are using, how it's setup and "
 "how many hubs they are in. For example a tag like this &lt;++ V:705,M:A,"
@@ -11978,88 +12410,88 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:54 help/window_search.html:79
+#: help/window_hub.html:59 help/window_search.html:79
 msgid "Connection"
 msgstr "Verbindung"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:55
+#: help/window_hub.html:60
 msgid "The upload speed the user has."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:56 help/window_search.html:85
+#: help/window_hub.html:61 help/window_search.html:85
 #: help/window_transfers.html:77
 msgid "IP"
 msgstr "IP"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:57
+#: help/window_hub.html:62
 #, fuzzy
 msgid "The IP adress of the user."
 msgstr "Die Adresse des Hubs."
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:58 help/window_public_hubs.html:20
+#: help/window_hub.html:63 help/window_public_hubs.html:20
 #: help/window_transfers.html:82
 msgid "Country"
 msgstr "Land"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:59
+#: help/window_hub.html:64
 msgid "The country code of the user (if available)."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:60
+#: help/window_hub.html:65
 msgid "E-Mail"
 msgstr "E-Mail"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:61
+#: help/window_hub.html:66
 msgid "Their E-Mail address. Normally blank or false."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:62 help/window_search.html:89 help/window_users.html:36
+#: help/window_hub.html:67 help/window_search.html:89 help/window_users.html:36
 msgid "CID"
 msgstr "CID"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:63
+#: help/window_hub.html:68
 msgid "The users CID. This is a unique identifier of that person."
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_hub.html:70
+#: help/window_hub.html:75
 msgid "Shortcut to the \"Get file list\" command: Alt+G."
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_hub.html:71
+#: help/window_hub.html:76
 msgid "Shortcut to the \"Send private message\" command: Alt+P."
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/window_hub.html:73
+#: help/window_hub.html:79
 msgid "Users list filter (bottom right)"
 msgstr ""
 
 #. type: Content of: <html><body><p><div>
-#: help/window_hub.html:76
+#: help/window_hub.html:82
 msgid ""
 "Here, you can filter the users list so you will only see specific users."
 msgstr ""
 
 #. type: Content of: <html><body><p><div>
-#: help/window_hub.html:80
+#: help/window_hub.html:86
 msgid ""
 "Eg, selecting 'Nick' in the drop down, and writing \"foo\" in the filter, "
 "will only display users that have \"foo\" in their nick."
 msgstr ""
 
 #. type: Content of: <html><body><p><div>
-#: help/window_hub.html:81
+#: help/window_hub.html:87
 msgid ""
 "Note that users will only be visually filtered, not disconnected; also note "
 "that the remaining parts of the filtering control set are visible only when "
@@ -12067,12 +12499,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/window_hub.html:85
+#: help/window_hub.html:91
 msgid "Field to write a message (bottom left)"
 msgstr ""
 
 #. type: Content of: <html><body><p><div>
-#: help/window_hub.html:88
+#: help/window_hub.html:94
 msgid ""
 "Write a message here to chat with other users connected to the hub. You can "
 "press either Enter or Alt+S to send your message. You may also use <a po4a-"
@@ -12080,24 +12512,24 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><p><div>
-#: help/window_hub.html:91 help/window_pm.html:27
+#: help/window_hub.html:97 help/window_pm.html:32
 msgid ""
 "When composing a multiline message, this box resizes itself automatically "
 "according to the <placeholder id=0/> settings."
 msgstr ""
 
 #. type: Content of: <html><body><p><div>
-#: help/window_hub.html:93
+#: help/window_hub.html:99
 msgid "This window can be focused with Alt+M."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:98 help/window_public_hubs.html:71
+#: help/window_hub.html:104 help/window_public_hubs.html:71
 msgid "Messages part (left)"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_hub.html:100
+#: help/window_hub.html:106
 msgid ""
 "You can see here the last status message or a kick message sent by the hub. "
 "To see more from the recent kick/status messages you can move the mouse "
@@ -12106,40 +12538,40 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:101
+#: help/window_hub.html:107
 #, fuzzy
 msgid "Common status messages:"
 msgstr "Protokolliere Statusnachrichten"
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/window_hub.html:103
+#: help/window_hub.html:109
 msgid ""
 "Messages about connecting, disconecting and redirecting to/from hubs and "
 "related problems"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/window_hub.html:104
+#: help/window_hub.html:110
 msgid ""
 "Joins and parts of (favorite) users according to the <a po4a-id=0>Show "
 "joins...</a> settings"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/window_hub.html:105
+#: help/window_hub.html:111
 #, fuzzy
 msgid "Results of <a po4a-id=0>chat commands</a> issued"
 msgstr "<a po4a-id=0>Chat-Befehle</a>"
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/window_hub.html:106
+#: help/window_hub.html:112
 msgid ""
 "Private messages when you set to <a po4a-id=0>display them in the mainchat "
 "window instead of a new window</a>"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/window_hub.html:107
+#: help/window_hub.html:113
 msgid ""
 "<a po4a-id=0>Standard Windows Socket error messages</a> in case of problems "
 "connecting to a hub or eg. when a hub disconnects unexpectedly (note that as "
@@ -12149,58 +12581,79 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: help/window_hub.html:108
+#: help/window_hub.html:114
 msgid ""
 "Everything which comes from the hub and does not start with a valid nick "
 "(NMDC hubs only)"
 msgstr ""
 
+#. type: Attribute 'alt' of: <html><body><dl><dt><img>
+#: help/window_hub.html:117
+msgid "Secure hub status"
+msgstr ""
+
+#. type: Attribute 'alt' of: <html><body><dl><dt><img>
+#: help/window_hub.html:117
+#, fuzzy
+msgid "Trusted secure hub status"
+msgstr "Liste der aktuellen Hublisten"
+
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:111
-msgid "Hub secure status"
+#: help/window_hub.html:117
+msgid "Hub security status indicator"
 msgstr ""
 
-#. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:112
+#. type: Content of: <html><body><dl><dd><div>
+#: help/window_hub.html:119
 msgid ""
-"Shows the hub's secure status. If the hub uses secure hub-client "
-"communications then a padlock icon shown here with the actual trusted status "
-"and cipher shown as a tooltip of the icon. If the hub isn't secure this part "
-"of the status bar is completly missing."
+"Shows the hub's security status. If the hub uses encrypted hub-client "
+"communications then one of these icons are shown indicating the actual "
+"secure / trusted secure status of the hub connection. The cipher used for "
+"encoding is shown in the tooltip text for the icon. A trusted hub connection "
+"means that the hub is protected with either a trusted security certificate "
+"and / or a keyprint and their validity have been successfully verified "
+"before logging on to the hub."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd><div>
+#: help/window_hub.html:120
+msgid ""
+"If the hub connection isn't secure at all then this item is completly "
+"missing from the status bar."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:114
+#: help/window_hub.html:122
 msgid "Shows the number of users connected to the hub."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:115
+#: help/window_hub.html:123
 msgid "Total shared"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:116
+#: help/window_hub.html:124
 msgid "Indicates the total amount of bytes shared by the users."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:117
+#: help/window_hub.html:125
 msgid "Average share"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:118
+#: help/window_hub.html:126
 msgid "Shows the amount of average share in the hub."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_hub.html:119
+#: help/window_hub.html:127
 msgid "Unnamed check-box (right)"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_hub.html:120
+#: help/window_hub.html:128
 msgid "Show or hide the users list using this check-box."
 msgstr ""
 
@@ -12371,19 +12824,19 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:3
+#: C:/DcDev/dcpphg/dcplusplus/help/menu_plugins.inc:3
 msgid "\"Add\" displays a file selection dialog to install a new plugin."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:6
+#: C:/DcDev/dcpphg/dcplusplus/help/menu_plugins.inc:6
 #, fuzzy
 msgid "\"Configure\" opens the <placeholder id=0/> configuration page."
 msgstr ""
 "Entferne den aktuellen Hub von der Liste der <a po4a-id=0>Favorite Hubs</a>."
 
 #. type: Content of: <html><body><dl><dd><ul><li>
-#: C:/dcdev/dcpphg/dcplusplus/help/menu_plugins.inc:9
+#: C:/DcDev/dcpphg/dcplusplus/help/menu_plugins.inc:9
 msgid ""
 "Installed plugins are listed below. They can be selectively enabled or "
 "disabled. A \"Configure\" command is also available for each of them (the "
@@ -13074,116 +13527,139 @@ msgid ""
 "of slots opened."
 msgstr ""
 
-#. type: Attribute 'alt' of: <html><body><dl><dt><img>
+#. type: Content of: <html><body><dl><dt>
 #: help/window_main.html:367
+#, fuzzy
+msgid "Share size"
+msgstr "Dateien"
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_main.html:368
+#, fuzzy
+msgid "Shows the size of all files shared."
+msgstr "Die Größe der hochgeladenen Datei."
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_main.html:370
+#, fuzzy
+msgid "Total number of files shared"
+msgstr "Die Dateigröße."
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_main.html:371
+msgid "Shows the total number of files in the share."
+msgstr ""
+
+#. type: Attribute 'alt' of: <html><body><dl><dt><img>
+#: help/window_main.html:373
 #, fuzzy
 msgid "Downloaded bytes"
 msgstr "Heruntergeladen"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:367
+#: help/window_main.html:373
 msgid "Total downloaded bytes"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:368
+#: help/window_main.html:374
 msgid ""
 "Shows the total number of bytes received in the current session, including "
 "file transfers, hub-client communication and hublists."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:369 help/window_main.html:373
-#: help/window_main.html:377 help/window_main.html:381
+#: help/window_main.html:375 help/window_main.html:379
+#: help/window_main.html:383 help/window_main.html:387
 msgid "Double-click to open the <placeholder id=0/> window."
 msgstr ""
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:371
+#: help/window_main.html:377
 #, fuzzy
 msgid "Uploaded bytes"
 msgstr "Upload Slots"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:371
+#: help/window_main.html:377
 msgid "Total uploaded bytes"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:372
+#: help/window_main.html:378
 msgid ""
 "Shows the total number of bytes sent in the current session, including file "
 "transfers and hub-client communication."
 msgstr ""
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:375
+#: help/window_main.html:381
 #, fuzzy
 msgid "Download speed"
 msgstr "Heruntergeladen"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:375
+#: help/window_main.html:381
 msgid "Current download speed"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:376
+#: help/window_main.html:382
 msgid ""
 "Shows the current overall download speed and the number of current download "
 "connections in parentheses (updated in every second)."
 msgstr ""
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:379
+#: help/window_main.html:385
 #, fuzzy
 msgid "Upload speed"
 msgstr "Uploads"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:379
+#: help/window_main.html:385
 msgid "Current upload speed"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd><div>
-#: help/window_main.html:380
+#: help/window_main.html:386
 msgid ""
 "Shows the current overall upload speed and the number of current upload "
 "connections in parentheses (updated in every second)."
 msgstr ""
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:383
+#: help/window_main.html:389
 #, fuzzy
 msgid "Download speed limit"
 msgstr "Heruntergeladen"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:383
+#: help/window_main.html:389
 #, fuzzy
 msgid "Current download limit"
 msgstr "Die aktuelle Downloadgeschwindigkeit"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:384
+#: help/window_main.html:390
 msgid ""
 "Shows the current maximum download rate. Zero speed value means that "
 "download limiting is disabled."
 msgstr ""
 
 #. type: Attribute 'alt' of: <html><body><dl><dt><img>
-#: help/window_main.html:386
+#: help/window_main.html:392
 #, fuzzy
 msgid "Upload speed limit"
 msgstr "Uploads"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_main.html:386
+#: help/window_main.html:392
 msgid "Current upload limit"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_main.html:387
+#: help/window_main.html:393
 msgid ""
 "Shows the current maximum upload rate. Zero speed value means that upload "
 "limiting is disabled."
@@ -13210,6 +13686,13 @@ msgid ""
 "stored in the \"Notepad.txt\" file, in the root folder of DC++."
 msgstr ""
 
+#. type: Content of: <html><body><p>
+#: help/window_notepad.html:17
+msgid ""
+"Above the basic text selection and manipulation commands the following "
+"search related commands will appear in the menu:"
+msgstr ""
+
 #. type: Content of: <html><body><h2>
 #: help/window_pm.html:14
 msgid "Private chat window (top)"
@@ -13227,12 +13710,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/window_pm.html:21
+#: help/window_pm.html:26
 msgid "Field to write a message (bottom)"
 msgstr ""
 
 #. type: Content of: <html><body><p><div>
-#: help/window_pm.html:24
+#: help/window_pm.html:29
 msgid ""
 "Write a message here to chat with the user you are currently in private "
 "conversation with (to know which one, take a look at the title bar of the "
@@ -13242,17 +13725,17 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><h3>
-#: help/window_pm.html:33
+#: help/window_pm.html:38
 msgid "Message part (left)"
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_pm.html:35
+#: help/window_pm.html:40
 msgid "Shows the most recent status message."
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_pm.html:36
+#: help/window_pm.html:41
 msgid ""
 "To see more from the recent status messages you can move the mouse pointer "
 "above the status bar - the last few messages will be shown as a tooltip "
@@ -13260,17 +13743,17 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><h3>
-#: help/window_pm.html:39
+#: help/window_pm.html:44
 msgid "Communication channel"
 msgstr ""
 
 #. type: Content of: <html><body><p><placeholder>
-#: help/window_pm.html:42
+#: help/window_pm.html:47
 msgid "Direct encrypted channel"
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_pm.html:41
+#: help/window_pm.html:46
 msgid ""
 "Private messages are usually sent through a hub, the name of which is "
 "indicated here. This part can also show \"<placeholder id=0/>\" when private "
@@ -13279,17 +13762,17 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_pm.html:44
+#: help/window_pm.html:49
 msgid "Click this part to select the desired communication channel."
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/window_pm.html:47
+#: help/window_pm.html:52
 msgid "Information on direct encrypted private message channels"
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_pm.html:49
+#: help/window_pm.html:54
 msgid ""
 "Hubs can spy upon any private message they may be involved in routing from "
 "one user to another. In order to avoid such spying, one can initiate a peer-"
@@ -13297,7 +13780,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_pm.html:52
+#: help/window_pm.html:57
 msgid ""
 "The hub used to establish the initial peer-to-peer connection must be an ADC "
 "hub and the connection between the user and the hub must be encrypted (\"adcs"
@@ -13306,56 +13789,56 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_pm.html:55
+#: help/window_pm.html:60
 msgid "Ways to attempt a direct encrypted channel:"
 msgstr ""
 
 #. type: Content of: <html><body><p><ul><li><placeholder>
-#: help/window_pm.html:58
+#: help/window_pm.html:63
 msgid "Start a direct encrypted channel"
 msgstr ""
 
 #. type: Content of: <html><body><p><ul><li>
-#: help/window_pm.html:57 help/window_pm.html:64
+#: help/window_pm.html:62 help/window_pm.html:69
 msgid ""
 "Click the \"Communication channel\" part of the status bar and select the "
 "\"<placeholder id=0/>\" menu command."
 msgstr ""
 
 #. type: Content of: <html><body><p><ul><li>
-#: help/window_pm.html:59
+#: help/window_pm.html:64
 msgid "Send the \"/direct\" chat command."
 msgstr ""
 
 #. type: Content of: <html><body><p><ul><li>
-#: help/window_pm.html:60
+#: help/window_pm.html:65
 msgid "Send the \"/encrypted\" chat command."
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_pm.html:62
+#: help/window_pm.html:67
 msgid "Ways to disconnect the direct encrypted channel:"
 msgstr ""
 
 #. type: Content of: <html><body><p><ul><li><placeholder>
-#: help/window_pm.html:65
+#: help/window_pm.html:70
 msgid "Disconnect the direct encrypted channel"
 msgstr ""
 
 #. type: Content of: <html><body><p><ul><li>
-#: help/window_pm.html:66
+#: help/window_pm.html:71
 msgid ""
 "Click the \"Communication channel\" part of the status bar and select a hub."
 msgstr ""
 
 #. type: Content of: <html><body><p><ul><li>
-#: help/window_pm.html:67
+#: help/window_pm.html:72
 #, fuzzy
 msgid "Close the private message window."
 msgstr "Schliesst das aktuelle Fenster oder Hub."
 
 #. type: Content of: <html><body><p><ul><li>
-#: help/window_pm.html:68
+#: help/window_pm.html:73
 #, fuzzy
 msgid "Disconnect the transfer from the <placeholder id=0/> list."
 msgstr ""
@@ -13960,18 +14443,26 @@ msgid ""
 "menu with possibility to open/check the particular file in Windows Explorer."
 msgstr ""
 
-#. type: Content of: <html><body><h2>
+#. type: Content of: <html><body><p>
 #: help/window_system_log.html:19
+msgid ""
+"If the current selection is not a path to a file then above basic text "
+"selection and copy to clipboard commands the following search related "
+"commands will appear in the menu:"
+msgstr ""
+
+#. type: Content of: <html><body><h2>
+#: help/window_system_log.html:23
 msgid "Event messages"
 msgstr "Private Nachricht"
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:21
+#: help/window_system_log.html:25
 msgid "File list refresh initiated"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:22
+#: help/window_system_log.html:26
 msgid ""
 "This message means that shared folders has been started to check for new or "
 "changed files. The process can be initiated automatically (once at startup "
@@ -13982,12 +14473,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:24
+#: help/window_system_log.html:28
 msgid "File list refresh finished"
 msgstr "Dateiliste Menu"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:25
+#: help/window_system_log.html:29
 msgid ""
 "This indicates an end of the current hashing procedure. As long as your "
 "shared files remain unchaged the filelist reflects the current state of your "
@@ -13995,50 +14486,50 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:26
+#: help/window_system_log.html:30
 #, fuzzy
 msgid "File list [path] generated"
 msgstr "Dateiliste Menu"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:27
+#: help/window_system_log.html:31
 msgid ""
 "A new file containing your own file list has just been generated. Own file "
 "lists are created before the first upload request."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:28
+#: help/window_system_log.html:32
 msgid "Finished hashing: [path] ([size] at [speed])"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:29
+#: help/window_system_log.html:33
 msgid ""
 "Shown for each successfully hashed file including the full path, filesize "
 "and hashing speed. Speed value may won't be added for small files."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:30
+#: help/window_system_log.html:34
 msgid "[Nick]: matched [x] files"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:31
+#: help/window_system_log.html:35
 msgid ""
 "This message is shown when someone's filelist has just matched to your "
 "queue. [x] shows the number of found matches."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:32
+#: help/window_system_log.html:36
 msgid ""
 "The queued file %1% already exists in your share, removing from the queue"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:33
+#: help/window_system_log.html:37
 msgid ""
 "You have the <a po4a-id=0>Don't download files already in share</a> setting "
 "enabled and tried to download an already shared file. The operation was "
@@ -14046,14 +14537,14 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:34
+#: help/window_system_log.html:38
 msgid ""
 "Duplicate file will not be shared: [path1] (Size: [size]) Dupe matched "
 "against: [path2]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:35
+#: help/window_system_log.html:39
 msgid ""
 "This means that since you have <a po4a-id=0>Keep duplicate files in your "
 "file list</a> setting disabled, a file ([path1]) beeing indexed and already "
@@ -14061,46 +14552,46 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:37
+#: help/window_system_log.html:41
 msgid "Hash database rebuilt"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:38
+#: help/window_system_log.html:42
 msgid ""
 "Informs you about the finish of a full hash database rebuilding process "
 "which can be initiated by the <a po4a-id=0>/rebuild</a> chat command"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:39
+#: help/window_system_log.html:43
 msgid "Disconnected user leaving the hub: [nick]"
 msgstr "Automatisch Benutzer trennen, die den Hub verlassen"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:40
+#: help/window_system_log.html:44
 msgid ""
 "You have <a po4a-id=0>Automatically disconnect users who leave the hub</a> "
 "setting enabled and this message informs you about its effect."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:41
+#: help/window_system_log.html:45
 msgid "MAGNET Link detected: [link]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:42
+#: help/window_system_log.html:46
 msgid "The client received a <a po4a-id=0>magnet link</a> handle request."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:43
+#: help/window_system_log.html:47
 msgid "Generated new TLS certificate"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:44
+#: help/window_system_log.html:48
 msgid ""
 "As <a po4a-id=0>Security certificates</a> enabled but no existing TLS "
 "certificate files found (or they are invalid), new certificate files "
@@ -14109,7 +14600,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:45
+#: help/window_system_log.html:49
 msgid ""
 "Port mapping: Successfully created port mappings (Transfers: [port1], "
 "Searches: [port2], Encrypted transfers: [port3]) on the [router name] device "
@@ -14117,47 +14608,47 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:46
+#: help/window_system_log.html:50
 msgid ""
 "DC++ has managed to automatically create port forwarding rules on the router "
 "using <a po4a-id=0>NAT-PMP or UPnP</a>."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:47
+#: help/window_system_log.html:51
 msgid ""
 "Port mapping: Successfully removed port mappings from the [router name] "
 "device with the [interface identification] interface"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:48
+#: help/window_system_log.html:52
 msgid ""
 "DC++ has managed to remove the existing port forwarding rules from the "
 "router made by <a po4a-id=0>NAT-PMP or UPnP</a>."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:49
+#: help/window_system_log.html:53
 msgid "Connectivity: Determining the best connectivity settings..."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:50
+#: help/window_system_log.html:54
 msgid ""
 "This message signals that <a po4a-id=0>Automatic connectivity setup</a> has "
 "started."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:51
+#: help/window_system_log.html:55
 msgid ""
 "Connectivity: Public IP address detected, selecting active mode with direct "
 "connection"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:52
+#: help/window_system_log.html:56
 msgid ""
 "It means that <a po4a-id=0>Automatic connectivity setup</a> determined that "
 "you have a public IP address so it assumed that you are directly connected "
@@ -14165,14 +14656,14 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:53
+#: help/window_system_log.html:57
 msgid ""
 "Connectivity: Local network with possible NAT detected, trying to map the "
 "ports..."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:54
+#: help/window_system_log.html:58
 msgid ""
 "<a po4a-id=0>Automatic connectivity setup</a> determined that you have a <a "
 "po4a-id=1>private</a> IP address and it started to discover for a possible "
@@ -14180,14 +14671,14 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:55
+#: help/window_system_log.html:59
 msgid ""
 "Connectivity: Active mode could not be achieved; a manual configuration is "
 "recommended for better connectivity"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:56
+#: help/window_system_log.html:60
 msgid ""
 "<a po4a-id=0>Automatic connectivity setup</a> did not find any way to "
 "configure any kind of active connection so as a last resort it selected "
@@ -14195,12 +14686,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/window_system_log.html:59
+#: help/window_system_log.html:63
 msgid "Error messages"
 msgstr "Private Nachricht"
 
 #. type: Content of: <html><body><p>
-#: help/window_system_log.html:60
+#: help/window_system_log.html:64
 msgid ""
 "Some errors shown in the log contain additional system messages provided by "
 "the operating system. These messages usually tell you more about the exact "
@@ -14211,22 +14702,22 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:62
+#: help/window_system_log.html:66
 msgid "Error registering dchub:// link handler"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:63
+#: help/window_system_log.html:67
 msgid "Error registering adc(s):// link handler"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:64
+#: help/window_system_log.html:68
 msgid "Error registering Magnet link handler"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:65
+#: help/window_system_log.html:69
 msgid ""
 "These errors mean that DC++ was unable to register the appropriate link "
 "handler(s) in Windows, per the <a po4a-id=0>Register with Windows to handle "
@@ -14238,12 +14729,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:66
+#: help/window_system_log.html:70
 msgid "Port mapping: Failed to get external IP"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:67
+#: help/window_system_log.html:71
 msgid ""
 "This error message can appear when DC++ tries to map ports for incoming "
 "connections via NAT-PMP / UPnP and means that although port mappings were "
@@ -14255,12 +14746,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:68
+#: help/window_system_log.html:72
 msgid "Port mapping: Another port mapping attempt is in progress..."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:69
+#: help/window_system_log.html:73
 msgid ""
 "This means that an <a po4a-id=0>Automatic connectivity setup</a> attempt was "
 "started too soon (the previous operation has not been finished). Try "
@@ -14270,27 +14761,27 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:70
+#: help/window_system_log.html:74
 msgid ""
 "Port mapping: Failed to initalize the [interface identification] interface"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:71
+#: help/window_system_log.html:75
 msgid ""
 "DC++ failed to initalize one of its NAT-PMP or UPnP interfaces and will try "
 "to use the next one in the row."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:72
+#: help/window_system_log.html:76
 msgid ""
 "Port mapping: Failed to map the [Transfer/Encrypted transfer/Search] port "
 "([port number] [TCP/UDP]) with the [interface identification] interface"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:73
+#: help/window_system_log.html:77
 msgid ""
 "The currently used port mapping interface failed to map the shown port. This "
 "error message can appear when DC++ tries to map ports for incoming "
@@ -14306,14 +14797,14 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:74
+#: help/window_system_log.html:78
 msgid ""
 "Port mapping: Failed to remove port mappings from the [router name] device "
 "with the [interface identification] interface"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:75
+#: help/window_system_log.html:79
 msgid ""
 "DC++ has failed to remove the existing port forwarding rules from the router "
 "made by <a po4a-id=0>NAT-PMP or UPnP</a>. This message can appear at "
@@ -14324,14 +14815,14 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:76
+#: help/window_system_log.html:80
 msgid ""
 "Connectivity: Unable to open TCP/UDP/TLS port(s); connectivity settings must "
 "be configured manually"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:77
+#: help/window_system_log.html:81
 msgid ""
 "You can get this message only when <a po4a-id=0>Automatic connectivity "
 "setup</a> is enabled and DC++ failed to open port(s) before trying to "
@@ -14341,14 +14832,14 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:78
+#: help/window_system_log.html:82
 msgid ""
 "The encrypted transfer port cannot be the same as the transfer port, "
 "encrypted transfers will be disabled"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:79
+#: help/window_system_log.html:83
 msgid ""
 "The two kind of transfers cannot use the same port therfore the secure one "
 "had to be disabled. You have to specify different TCP port for the different "
@@ -14357,29 +14848,29 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:80
+#: help/window_system_log.html:84
 msgid "Not listening for connections - please restart DC++"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:81
+#: help/window_system_log.html:85
 msgid ""
 "An unrecoverable low level networking error keeps DC++ from listening for "
 "connections. Search and download won't work until you restart DC++."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:82
+#: help/window_system_log.html:86
 msgid "Connectivity error: [error message]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:83
+#: help/window_system_log.html:87
 msgid "Connectivity restored"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:84
+#: help/window_system_log.html:88
 msgid ""
 "Because of a low level networking error DC++ does not listen for file "
 "transfer connections. The problem lasts until the next 'Connectivity "
@@ -14387,66 +14878,66 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:85
+#: help/window_system_log.html:89
 msgid "Search disabled: [error message]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:86
+#: help/window_system_log.html:90
 msgid "Search enabled again"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:87
+#: help/window_system_log.html:91
 msgid ""
 "Because of a low level networking error DC++ does not listen for search "
 "results. The problem lasts until the next 'Search enabled again' message."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:88
+#: help/window_system_log.html:92
 msgid "Failed to load certificate file"
 msgstr "Eigenes Zertifikat"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:89
+#: help/window_system_log.html:93
 msgid ""
 "There was a problem loading your own certificate file, its contents are "
 "damaged or invalid."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:90
+#: help/window_system_log.html:94
 msgid "Failed to load private key"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:91
+#: help/window_system_log.html:95
 msgid ""
 "There was a problem loading your own private key file, its contents are "
 "damaged or invalid."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:92
+#: help/window_system_log.html:96
 #, fuzzy
 msgid "Failed to load trusted certificate from [path]"
 msgstr "Eigenes Zertifikat"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:93
+#: help/window_system_log.html:97
 msgid ""
 "There was a problem loading one of the trusted certificate files, its "
 "contents are damaged or invalid."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:94
+#: help/window_system_log.html:98
 msgid "TLS disabled, failed to generate certificate: [error message]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:95
+#: help/window_system_log.html:99
 msgid ""
 "TLS certificate files are missing or could not be opened. DC++ tried to "
 "regenrerate them but it wasn't successful, either. Make sure you have write "
@@ -14455,12 +14946,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:96
+#: help/window_system_log.html:100
 msgid "TLS disabled, no certificate file set"
 msgstr "Eigenes Zertifikat"
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:97
+#: help/window_system_log.html:101
 msgid ""
 "TLS can't be used because no certificate files set. You should set or "
 "generate them properly in the <a po4a-id=0>Security &amp; certificates</a> "
@@ -14468,101 +14959,101 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:98
+#: help/window_system_log.html:102
 msgid ""
 "Certificate verification for [CA name] failed with error: [error message] "
 "(certificate KeyPrint: [keyprint])"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:99
+#: help/window_system_log.html:103
 msgid ""
 "The security certificate verification of user or hub with keyprint "
 "[keyprint] has failed because of [error message]."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:100
+#: help/window_system_log.html:104
 msgid "CRC32 inconsistency (SFV-Check) : [path]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:101
+#: help/window_system_log.html:105
 msgid ""
 "You have <a po4a-id=0>automatic SFV checking enabled</a> and a downloaded "
 "file is not passed the SFV-check. The file will be downloaded again."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:102
+#: help/window_system_log.html:106
 msgid ""
 "File list refresh in progress, please wait for it to finish before trying to "
 "refresh again"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:103
+#: help/window_system_log.html:107
 msgid "Only one file list refreshing operation can be run at the same time."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:104
+#: help/window_system_log.html:108
 msgid "File list refresh failed: [error message]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:105
+#: help/window_system_log.html:109
 msgid "The background process for refreshing file list is failed to start."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:106
-msgid "Hashing failed: [error message]"
-msgstr ""
-
-#. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:107
-msgid "Error occured during indexing or share rebuilding."
-msgstr ""
-
-#. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:108
-msgid "Error hashing [path]: [error message]"
-msgstr ""
-
-#. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:109
-msgid "Error when hashing the file specified in [path]."
-msgstr ""
-
-#. type: Content of: <html><body><dl><dt>
 #: help/window_system_log.html:110
-msgid "Error saving hash data: [error message]"
+msgid "Hashing failed / Hash data rebuilding failed: [error message]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
 #: help/window_system_log.html:111
-msgid "Error when creating or updating hash index file (HashIndex.xml)."
+msgid "Error occured during indexing or share rebuilding."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
 #: help/window_system_log.html:112
-msgid "Error creating hash data file: [error message]"
+msgid "Error hashing [path]: [error message]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
 #: help/window_system_log.html:113
-msgid "Error when creating hash data file (HashData.dat)."
+msgid "Error when hashing the file specified in [path]."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
 #: help/window_system_log.html:114
+msgid "Error saving hash data: [error message]"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_system_log.html:115
+msgid "Error when creating or updating hash index file (HashIndex.xml)."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_system_log.html:116
+msgid "Error creating hash data file: [error message]"
+msgstr ""
+
+#. type: Content of: <html><body><dl><dd>
+#: help/window_system_log.html:117
+msgid "Error when creating hash data file (HashData.dat)."
+msgstr ""
+
+#. type: Content of: <html><body><dl><dt>
+#: help/window_system_log.html:118
 msgid ""
 "[path] not shared; calculated CRC32 does not match the one found in SFV file."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:115
+#: help/window_system_log.html:119
 msgid ""
 "Before sharing files DC++ will automatically check them against an .SFV file "
 "(if one exists in the same directory) to make sure that no corrupted files "
@@ -14571,12 +15062,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:116
+#: help/window_system_log.html:120
 msgid "Unable to move [path1] to [path2] ([error message]); renamed to [path3]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:117
+#: help/window_system_log.html:121
 msgid ""
 "Moving a finished download [path1] from the unfinished downloads folder to "
 "its target place [path2] wasn't successful because of [error message] so the "
@@ -14585,14 +15076,14 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:118
+#: help/window_system_log.html:122
 msgid ""
 "Unable to move [path1] to [path2] ([error message1]) nor to rename to "
 "[path3] ([error message2])"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:119
+#: help/window_system_log.html:123
 msgid ""
 "Moving a finished download [path1] from the unfinished downloads folder to "
 "its target place [path2] wasn't successful because of [error message1] so "
@@ -14602,48 +15093,48 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:120
+#: help/window_system_log.html:124
 msgid "Unable to open filelist: [filename]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:121
+#: help/window_system_log.html:125
 msgid ""
 "There were problems opening a downloaded filelist, its corrupted or its size "
 "is <a po4a-id=0>bigger than the maximum size allowed to open</a>."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:122
+#: help/window_system_log.html:126
 msgid "Unable to send file [path]: [error message]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:123
+#: help/window_system_log.html:127
 msgid ""
 "There was a problem preparing file [path] upon an upload request by a peer."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:124
+#: help/window_system_log.html:128
 msgid "Invalid regular expression: [regex]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:125
+#: help/window_system_log.html:129
 msgid ""
 "There was a problem applying a regular experssion [regex] specified in one "
 "of the filter functions."
 msgstr ""
 
 #. type: Content of: <html><body><dl><dt>
-#: help/window_system_log.html:126
+#: help/window_system_log.html:130
 msgid ""
 "HTTP file download failed to create file [filename], error: [error message]"
 msgstr ""
 
 #. type: Content of: <html><body><dl><dd>
-#: help/window_system_log.html:127
+#: help/window_system_log.html:131
 msgid ""
 "The built-in HTTP downloader couldn't save the file it has downloaded "
 "because of [error message]."
@@ -14658,12 +15149,12 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <html><body><h2>
-#: help/window_text_viewer.html:17
+#: help/window_text_viewer.html:20
 msgid "Change the text viewer font"
 msgstr ""
 
 #. type: Content of: <html><body><p>
-#: help/window_text_viewer.html:19
+#: help/window_text_viewer.html:22
 msgid ""
 "Press this button to change the font used by text viewers. A monospace font "
 "such as <b>Courier New</b> or <b>Lucida Console</b> is commonly required to "

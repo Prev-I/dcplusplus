@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: win32\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2023-10-16 14:01+0200\n"
+"POT-Creation-Date: 2024-10-14 13:33+0200\n"
 "PO-Revision-Date: 2012-05-16 01:15+0000\n"
 "Last-Translator: Launchpad Translations Administrators <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,12 +17,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n"
 "%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2023-11-04 11:16+0000\n"
-"X-Generator: Launchpad (build 9412a8042fac354f9c42815196ef31c1d9358917)\n"
-
-#: build\debug-mingw\win32\DCPlusPlus.o:2818
-msgid "<b*{6w/w/{7a)W#:"
-msgstr ""
+"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
+"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -37,7 +33,7 @@ msgstr "Nustatymai"
 msgid "% transferred"
 msgstr "% perduota"
 
-#: win32\MainWindow.cpp:1521
+#: win32\MainWindow.cpp:1548
 #, boost-format
 msgid ""
 "%1%\n"
@@ -56,19 +52,19 @@ msgstr "%1%/s, %2% liko"
 msgid "%1% (%2$0.2f)"
 msgstr "%1% (%2$0.2f)"
 
-#: win32\SearchFrame.cpp:546
+#: win32\SearchFrame.cpp:545
 #, fuzzy, boost-format
 msgid "%1% (%2%)"
 msgstr "%1% (%2$0.2f)"
 
-#: win32\SearchFrame.cpp:1127
+#: win32\SearchFrame.cpp:1124
 #, boost-format
 msgid "%1% / %2% item"
 msgid_plural "%1% / %2% items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: win32\SearchFrame.cpp:1158
+#: win32\SearchFrame.cpp:1155
 #, boost-format
 msgid "%1% / %2% sources ignored: %3%"
 msgstr "%1% / %2% ignoruojami šaltiniai: %3%"
@@ -78,13 +74,13 @@ msgstr "%1% / %2% ignoruojami šaltiniai: %3%"
 msgid "%1% doesn't need any additional configuration"
 msgstr ""
 
-#: win32\SearchFrame.cpp:1133
+#: win32\SearchFrame.cpp:1130
 #, fuzzy, boost-format
 msgid "%1% dropped"
 msgstr "%1% filtruota"
 
 #: win32\PluginApiWin.cpp:70 win32\PluginApiWin.cpp:71 win32\QueueFrame.cpp:948
-#: win32\WinUtil.cpp:852 win32\FinishedFrameBase.h:460
+#: win32\WinUtil.cpp:853 win32\FinishedFrameBase.h:460
 #, boost-format
 msgid "%1% files"
 msgstr "%1% bylos(-ų)"
@@ -94,7 +90,7 @@ msgstr "%1% bylos(-ų)"
 msgid "%1% files/h, %2% files left"
 msgstr "%1% bylų/h, %2% bylos liko"
 
-#: win32\MainWindow.cpp:1202
+#: win32\MainWindow.cpp:1218
 #, boost-format
 msgid "%1% free slots of %2% total upload slots - Click to adjust"
 msgstr ""
@@ -104,7 +100,7 @@ msgstr ""
 msgid "%1% hubs"
 msgstr "%1% vartotojas"
 
-#: win32\SearchFrame.cpp:1125 win32\FinishedFrameBase.h:571
+#: win32\SearchFrame.cpp:1122 win32\FinishedFrameBase.h:571
 #, boost-format
 msgid "%1% item"
 msgid_plural "%1% items"
@@ -133,17 +129,17 @@ msgstr "%1% liko"
 msgid "%1% port cannot be the same as the %2% port"
 msgstr ""
 
-#: win32\MainWindow.cpp:882
+#: win32\MainWindow.cpp:897
 #, boost-format
 msgid "%1% recent items will be saved from now on."
 msgstr ""
 
-#: win32\SearchFrame.cpp:868
+#: win32\SearchFrame.cpp:867
 #, fuzzy, boost-format
 msgid "%1% results"
 msgstr "%1% liko"
 
-#: win32\SearchFrame.cpp:1159
+#: win32\SearchFrame.cpp:1156
 #, boost-format
 msgid "%1% sources added"
 msgstr "%1% šaltiniai pridėti"
@@ -156,24 +152,24 @@ msgstr[0] "%1% vartotojas"
 msgstr[1] "%1% vartotojų"
 msgstr[2] "%1% naudotojų"
 
-#: win32\HubFrame.cpp:1287 win32\TransferView.cpp:354 win32\UsersFrame.cpp:506
+#: win32\HubFrame.cpp:1296 win32\TransferView.cpp:354 win32\UsersFrame.cpp:508
 #: win32\FinishedFrameBase.h:489
 #, fuzzy, boost-format
 msgid "%1% users"
 msgstr "%1% vartotojas"
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 #, fuzzy, boost-format
 msgid "%1%-level %2%"
 msgstr "%1%/s, %2% liko"
 
-#: win32\MainWindow.cpp:1201 win32\UserInfoBase.cpp:139
+#: win32\MainWindow.cpp:1217 win32\UserInfoBase.cpp:140
 #, fuzzy, boost-format
 msgid "%1%/%2%"
 msgstr "%1%/s"
 
-#: win32\MainWindow.cpp:927 win32\MainWindow.cpp:1217 win32\MainWindow.cpp:1221
-#: win32\MainWindow.cpp:1225 win32\MainWindow.cpp:1229
+#: win32\MainWindow.cpp:942 win32\MainWindow.cpp:1244 win32\MainWindow.cpp:1248
+#: win32\MainWindow.cpp:1252 win32\MainWindow.cpp:1256
 #: win32\TransferView.cpp:226 win32\TransferView.cpp:366
 #: win32\TransferView.cpp:451 win32\UsersFrame.cpp:75
 #: win32\FinishedFrameBase.h:573
@@ -186,8 +182,8 @@ msgstr "%1%/s"
 msgid "%1%/s, %2% left"
 msgstr "%1%/s, %2% liko"
 
-#: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:115
-#: win32\UserInfoBase.cpp:140 win32\WinUtil.cpp:1710
+#: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
 #, fuzzy, boost-format
 msgid "%1%: %2%"
 msgstr "%1%/s, %2% liko"
@@ -202,13 +198,13 @@ msgstr "&Pridėti"
 msgid "&Add folder"
 msgstr "&Pridėti katalogą"
 
-#: win32\WinUtil.cpp:1642 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "&Naršyti bylų sąrašą"
 
 #: win32\DirectoryListingFrame.cpp:931 win32\LogPage.cpp:79
-#: win32\NotificationsPage.cpp:111 win32\SearchFrame.cpp:907
-#: win32\SearchFrame.cpp:935
+#: win32\NotificationsPage.cpp:111 win32\SearchFrame.cpp:906
+#: win32\SearchFrame.cpp:934
 msgid "&Browse..."
 msgstr "&Naršyti..."
 
@@ -225,7 +221,7 @@ msgstr "&Uždaryti"
 msgid "&Configure"
 msgstr "&Konfigūruoti"
 
-#: win32\MainWindow.cpp:836
+#: win32\MainWindow.cpp:851
 msgid "&Configure..."
 msgstr "&Derinti..."
 
@@ -242,7 +238,7 @@ msgstr "&Kopijuoti"
 msgid "&Copy\tCtrl+C"
 msgstr "Kopijuoti\tCtrl+C"
 
-#: win32\MainWindow.cpp:1820
+#: win32\MainWindow.cpp:1860
 msgid "&Customize\tDouble-click"
 msgstr ""
 
@@ -255,20 +251,20 @@ msgstr "Numatytasis"
 msgid "&Delete\tDel"
 msgstr ""
 
-#: win32\UsersFrame.cpp:509
+#: win32\UsersFrame.cpp:511
 msgid "&Description"
 msgstr "&Aprašymas"
 
-#: win32\HubFrame.cpp:1313 win32\TransferView.cpp:563
+#: win32\HubFrame.cpp:1322 win32\TransferView.cpp:563
 msgid "&Disconnect"
 msgstr "&Atsijungti"
 
 #: win32\DirectoryListingFrame.cpp:851 win32\DirectoryListingFrame.cpp:878
-#: win32\DirectoryListingFrame.cpp:891 win32\SearchFrame.cpp:871
+#: win32\DirectoryListingFrame.cpp:891 win32\SearchFrame.cpp:870
 msgid "&Download"
 msgstr "&Atsisiųsti"
 
-#: win32\MainWindow.cpp:352
+#: win32\MainWindow.cpp:357
 msgid "&Download Queue\tCtrl+D"
 msgstr "&Siuntimų eilė\tCtrl+D"
 
@@ -276,12 +272,12 @@ msgstr "&Siuntimų eilė\tCtrl+D"
 msgid "&Edit"
 msgstr "&Keisti"
 
-#: win32\MainWindow.cpp:347
+#: win32\MainWindow.cpp:352
 #, fuzzy
 msgid "&Favorite Hubs\tCtrl+H"
 msgstr "&Mėgstami hub'ai\tCtrl+F"
 
-#: win32\MainWindow.cpp:310
+#: win32\MainWindow.cpp:315
 msgid "&File"
 msgstr "&Byla"
 
@@ -294,7 +290,7 @@ msgstr "&Ieškoti...\tF3"
 msgid "&Force attempt"
 msgstr "&Bandyti priverstinai"
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1639 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "&Gauti bylų sąrašą"
 
@@ -302,16 +298,16 @@ msgstr "&Gauti bylų sąrašą"
 msgid "&Go to directory"
 msgstr "&Eiti į katalogą"
 
-#: win32\MainWindow.cpp:405
+#: win32\MainWindow.cpp:410
 msgid "&Help"
 msgstr "&Pagalba"
 
-#: win32\MainWindow.cpp:1836
+#: win32\MainWindow.cpp:1876
 #, fuzzy
 msgid "&Hide\tCtrl+1"
 msgstr "&Ieškoti\tCtrl+S"
 
-#: win32\WinUtil.cpp:1645 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr "&Sutikti su eile"
 
@@ -333,11 +329,11 @@ msgstr "&Perkelti/Pervadinti"
 msgid "&New..."
 msgstr "&Naujas..."
 
-#: win32\MainWindow.cpp:363
+#: win32\MainWindow.cpp:368
 msgid "&Notepad\tCtrl+N"
 msgstr "&Užrašinė\tCtrl+N"
 
-#: win32\RichTextBox.cpp:103 win32\SystemFrame.cpp:125
+#: win32\RichTextBox.cpp:103 win32\SystemFrame.cpp:131
 #: win32\FinishedFrameBase.h:463
 msgid "&Open"
 msgstr "&Atidaryti"
@@ -351,15 +347,15 @@ msgstr "Įdėti\tCtrl+V"
 msgid "&Properties"
 msgstr "&Ypatybės"
 
-#: win32\MainWindow.cpp:345
+#: win32\MainWindow.cpp:350
 msgid "&Public Hubs\tCtrl+P"
 msgstr "&Vieši hub'ai\tCtrl+P"
 
-#: win32\MainWindow.cpp:312
+#: win32\MainWindow.cpp:317
 msgid "&Quick connect...\tCtrl+Q"
 msgstr "&Greitas prisijungti...\tCtrl+Q"
 
-#: win32\HubFrame.cpp:1308 win32\MainWindow.cpp:316
+#: win32\HubFrame.cpp:1317 win32\MainWindow.cpp:321
 msgid "&Reconnect\tCtrl+R"
 msgstr "&Jungtis iš naujo\tCtrl+R"
 
@@ -371,9 +367,9 @@ msgstr "&Atnaujinti"
 #: win32\FavHubGroupsDlg.cpp:107 win32\FavHubsFrame.cpp:139
 #: win32\FavHubsFrame.cpp:370 win32\FavoriteDirsPage.cpp:77
 #: win32\PluginPage.cpp:119 win32\PluginPage.cpp:262 win32\QueueFrame.cpp:940
-#: win32\QueueFrame.cpp:954 win32\QueueFrame.cpp:968 win32\SearchFrame.cpp:887
+#: win32\QueueFrame.cpp:954 win32\QueueFrame.cpp:968 win32\SearchFrame.cpp:886
 #: win32\SearchTypesPage.cpp:93 win32\StringListDlg.cpp:159 win32\UCPage.cpp:75
-#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:510
+#: win32\UploadPage.cpp:89 win32\UserMatchPage.cpp:97 win32\UsersFrame.cpp:512
 #: win32\FinishedFrameBase.h:466 win32\FinishedFrameBase.h:491
 msgid "&Remove"
 msgstr "&Pašalinti"
@@ -383,16 +379,16 @@ msgstr "&Pašalinti"
 msgid "&Remove file from queue"
 msgstr "Pašalinti naudotoją iš eilės"
 
-#: win32\MainWindow.cpp:359
+#: win32\MainWindow.cpp:364
 msgid "&Search\tCtrl+S"
 msgstr "&Ieškoti\tCtrl+S"
 
-#: win32\HubFrame.cpp:1312
+#: win32\HubFrame.cpp:1321
 #, fuzzy
 msgid "&Search hub"
 msgstr "Paieškos meniu"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1648 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "&Siųsti asmeninę žinutę"
 
@@ -412,21 +408,21 @@ msgstr "&Atgal\tCtrl+Z"
 msgid "&Update"
 msgstr "&Atnaujinti"
 
-#: win32\MainWindow.cpp:349
+#: win32\MainWindow.cpp:354
 #, fuzzy
 msgid "&Users\tCtrl+U"
 msgstr "Mėgstami &Vartotojai \t Ctrl+U"
 
-#: win32\MainWindow.cpp:343
+#: win32\MainWindow.cpp:348
 msgid "&View"
 msgstr "&Peržiūrėti"
 
-#: win32\DirectoryListingFrame.cpp:855 win32\SearchFrame.cpp:875
+#: win32\DirectoryListingFrame.cpp:855 win32\SearchFrame.cpp:874
 #: win32\FinishedFrameBase.h:462
 msgid "&View as text"
 msgstr "&Rodyti kaip tekstą"
 
-#: win32\MainWindow.cpp:383
+#: win32\MainWindow.cpp:388
 msgid "&Window"
 msgstr "&Langas"
 
@@ -435,11 +431,11 @@ msgstr "&Langas"
 msgid "(%1%)"
 msgstr ""
 
-#: win32\MainWindow.cpp:843
+#: win32\MainWindow.cpp:858
 msgid "(No recent item found)"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:495
+#: win32\PrivateFrame.cpp:500
 #, fuzzy
 msgid "(User offline)"
 msgstr "Naudotojas atsijungęs"
@@ -470,7 +466,7 @@ msgstr "-:--:-- liko"
 msgid "<Information unavailable>"
 msgstr "Byla neprieinama"
 
-#: win32\WinUtil.cpp:1543
+#: win32\WinUtil.cpp:1544
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -478,7 +474,7 @@ msgstr ""
 "DC++ gavo MAGNET nuorodą, tačiau joje nebuvo tinkamos bylos žymės. Nebus "
 "atliktas joks veiksmas."
 
-#: win32\PrivateFrame.cpp:559
+#: win32\PrivateFrame.cpp:564
 msgid "A direct encrypted channel has been established"
 msgstr ""
 
@@ -491,7 +487,7 @@ msgid ""
 "A secure ADC hub is required; this feature is not supported on NMDC hubs"
 msgstr ""
 
-#: win32\UploadPage.cpp:301
+#: win32\UploadPage.cpp:283
 #, boost-format
 msgid ""
 "A virtual directory named %1% already exists, do you wish to merge the "
@@ -500,11 +496,11 @@ msgstr ""
 "Virtualus katalogas pavadinimu %1% jau egzistuoja, ar jūs norite sujungti "
 "turinius?"
 
-#: win32\UsersFrame.cpp:329
+#: win32\UsersFrame.cpp:331
 msgid "ADC"
 msgstr ""
 
-#: win32\MainWindow.cpp:360 win32\MainWindow.cpp:470
+#: win32\MainWindow.cpp:365 win32\MainWindow.cpp:475
 msgid "ADL Search"
 msgstr "ADL paieška"
 
@@ -512,15 +508,15 @@ msgstr "ADL paieška"
 msgid "ADLSearch Properties"
 msgstr "ADL paieškos savybės"
 
-#: win32\AboutDlg.cpp:173 win32\MainWindow.cpp:411
+#: win32\AboutDlg.cpp:173 win32\MainWindow.cpp:416
 msgid "About DC++"
 msgstr "Apie DC++"
 
-#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:370
+#: win32\ACFrame.cpp:58 win32\MainWindow.cpp:375
 msgid "About:config"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:75
+#: win32\UploadFilteringPage.cpp:77
 msgid "Above (minimum size)"
 msgstr ""
 
@@ -536,12 +532,12 @@ msgstr ""
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr ""
 
-#: win32\MainWindow.cpp:724
+#: win32\MainWindow.cpp:739
 #, fuzzy
 msgid "Add"
 msgstr "&Pridėti"
 
-#: win32\HubFrame.cpp:1305 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1651
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr "Pridėti Į &mėgstamus"
@@ -618,7 +614,7 @@ msgstr ""
 msgid "Advanced"
 msgstr "Išsamiau"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1606
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
 msgid "All"
 msgstr "Visi"
 
@@ -627,12 +623,12 @@ msgstr "Visi"
 msgid "All %1% users offline"
 msgstr "Visi %1% vartotojai atsijungę"
 
-#: win32\WinUtil.cpp:1704
+#: win32\WinUtil.cpp:1705
 #, fuzzy
 msgid "All columns"
 msgstr "Visos bylos"
 
-#: win32\WinUtil.cpp:855 win32\WinUtil.cpp:862
+#: win32\WinUtil.cpp:856 win32\WinUtil.cpp:863
 msgid "All files"
 msgstr "Visos bylos"
 
@@ -669,7 +665,7 @@ msgstr "Katalogas jau egzistuoja"
 msgid "Any"
 msgstr "Bet kuris"
 
-#: win32\WinUtil.cpp:1567
+#: win32\WinUtil.cpp:1568
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr ""
 
@@ -686,11 +682,11 @@ msgstr ""
 msgid "Application version"
 msgstr "Patvirtink išjungimą"
 
-#: win32\SearchFrame.cpp:192
+#: win32\SearchFrame.cpp:191
 msgid "At least"
 msgstr "Bent"
 
-#: win32\SearchFrame.cpp:193
+#: win32\SearchFrame.cpp:192
 msgid "At most"
 msgstr "Ne daugiau"
 
@@ -774,7 +770,7 @@ msgstr "Atverti papildomą vietą, jei sparta mažesnė nei (0 = išjungta)"
 msgid "Automatically search for alternative download locations"
 msgstr "Automatiškai ieškoti alternatyvių atsisiuntimų vietų"
 
-#: win32\HubFrame.cpp:1136
+#: win32\HubFrame.cpp:1137
 #, boost-format
 msgid "Average: %1%"
 msgstr "Vidutiniškai: %1%"
@@ -791,18 +787,18 @@ msgstr ""
 msgid "Away mode"
 msgstr ""
 
-#: win32\WinUtil.cpp:638 win32\WinUtil.cpp:647
+#: win32\WinUtil.cpp:639 win32\WinUtil.cpp:648
 msgid "Away mode off"
 msgstr "NĖRA išjungtas:"
 
-#: win32\WinUtil.cpp:643
+#: win32\WinUtil.cpp:644
 #, boost-format
 msgid "Away mode on: %1%"
 msgstr "NĖRA išjungtas: %1%"
 
 #: win32\ADLSProperties.cpp:99 win32\ExpertsPage.cpp:53
-#: win32\ExpertsPage.cpp:54 win32\ExpertsPage.cpp:56 win32\SearchFrame.cpp:203
-#: win32\UploadFilteringPage.cpp:75 win32\UploadFilteringPage.cpp:80
+#: win32\ExpertsPage.cpp:54 win32\ExpertsPage.cpp:56 win32\SearchFrame.cpp:202
+#: win32\UploadFilteringPage.cpp:77 win32\UploadFilteringPage.cpp:82
 msgid "B"
 msgstr "B"
 
@@ -836,7 +832,7 @@ msgstr "Tinklo srauto limitavimas"
 msgid "Beep"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:80
+#: win32\UploadFilteringPage.cpp:82
 msgid "Below (maximum size)"
 msgstr ""
 
@@ -845,11 +841,11 @@ msgstr ""
 msgid "Bind Address"
 msgstr "Susieti adresą"
 
-#: win32\MainWindow.cpp:424
+#: win32\MainWindow.cpp:429
 msgid "Blog"
 msgstr ""
 
-#: win32\UserInfoBase.cpp:121 win32\UsersFrame.cpp:327 win32\UsersFrame.cpp:328
+#: win32\UserInfoBase.cpp:122 win32\UsersFrame.cpp:329 win32\UsersFrame.cpp:330
 msgid "Bot"
 msgstr ""
 
@@ -869,7 +865,7 @@ msgstr ""
 msgid "Button style"
 msgstr ""
 
-#: win32\HubFrame.cpp:66 win32\SearchFrame.cpp:61 win32\UserInfoBase.cpp:143
+#: win32\HubFrame.cpp:66 win32\SearchFrame.cpp:60 win32\UserInfoBase.cpp:144
 #: win32\UserMatchDlg.cpp:222 win32\UserMatchPage.cpp:215
 #: win32\UsersFrame.cpp:61 win32\UsersFrame.cpp:100
 msgid "CID"
@@ -887,7 +883,7 @@ msgstr "CRC32 neatitikimas (SFV patikra)"
 msgid "Cached hub list is corrupted or unsupported"
 msgstr ""
 
-#: win32\WinUtil.cpp:1127
+#: win32\WinUtil.cpp:1128
 msgid "Cancel"
 msgstr "Atšaukti"
 
@@ -904,16 +900,22 @@ msgstr ""
 msgid "Cannot start the direct encrypted channel: %1%"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:123
+#: win32\CertificatesPage.cpp:124
 msgid "Certificate generation"
 msgstr ""
 
-#: win32\MainWindow.cpp:410
+#: win32\MainWindow.cpp:415
 msgid "Change Log"
 msgstr "Pakeitimai"
 
-#: win32\TextFrame.cpp:90
+#: win32\TextFrame.cpp:92
 msgid "Change the text viewer font"
+msgstr ""
+
+#: win32\UploadFilteringPage.cpp:140
+msgid ""
+"Changes to your shared files will be applied when you close the Settings "
+"dialog."
 msgstr ""
 
 #: win32\CommandDlg.cpp:90 win32\StylesPage.cpp:148
@@ -940,7 +942,7 @@ msgstr ""
 msgid "Clear search box after each search"
 msgstr "Išvalyk paieškos langelį"
 
-#: win32\WinUtil.cpp:549
+#: win32\WinUtil.cpp:550
 msgid ""
 "Clears the current window of all text. Optionally, you can specify how many "
 "of the latest (most recent) lines should be kept."
@@ -968,41 +970,41 @@ msgstr "Bylos tipas"
 msgid "Close"
 msgstr "&Uždaryti"
 
-#: win32\MainWindow.cpp:394
+#: win32\MainWindow.cpp:399
 msgid "Close all PM windows"
 msgstr "Uždaryti visus privačių žinučių langus"
 
-#: win32\MainWindow.cpp:398
+#: win32\MainWindow.cpp:403
 msgid "Close all file list windows"
 msgstr "Uždaryti visus failo sąrašo langus"
 
-#: win32\MainWindow.cpp:388
+#: win32\MainWindow.cpp:393
 #, fuzzy
 msgid "Close all hubs"
 msgstr "Uždaryti visus privačių žinučių langus"
 
-#: win32\MainWindow.cpp:390 win32\MainWindow.cpp:1786
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
 msgid "Close all hubs of a favorite group"
 msgstr ""
 
-#: win32\MainWindow.cpp:395
+#: win32\MainWindow.cpp:400
 msgid "Close all offline PM windows"
 msgstr "Uždaryti visus privačių žinučių langus"
 
-#: win32\MainWindow.cpp:401
+#: win32\MainWindow.cpp:406
 msgid "Close all search windows"
 msgstr "Uždaryti visus paieškos langus"
 
-#: win32\MainWindow.cpp:389
+#: win32\MainWindow.cpp:394
 #, fuzzy
 msgid "Close disconnected hubs"
 msgstr "Uždaryk atjungtus"
 
-#: win32\MainWindow.cpp:391 win32\MainWindow.cpp:1786
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
 msgid "Close hubs not in a favorite group"
 msgstr ""
 
-#: win32\WinUtil.cpp:563
+#: win32\WinUtil.cpp:564
 #, fuzzy
 msgid "Closes the current window."
 msgstr "Uždaryti visus privačių žinučių langus"
@@ -1015,7 +1017,7 @@ msgstr "Komanda"
 msgid "Command Type"
 msgstr "Komandos tipas"
 
-#: win32\PrivateFrame.cpp:490
+#: win32\PrivateFrame.cpp:495
 msgid "Communication channel"
 msgstr ""
 
@@ -1023,7 +1025,7 @@ msgstr ""
 msgid "Compiler"
 msgstr ""
 
-#: win32\MainWindow.cpp:725 win32\MainWindow.cpp:743
+#: win32\MainWindow.cpp:740 win32\MainWindow.cpp:758
 #, fuzzy
 msgid "Configure"
 msgstr "&Konfigūruoti"
@@ -1072,16 +1074,16 @@ msgstr "Patvirtinkite hub'o uždarymą"
 msgid "Confirm item removal in download queue"
 msgstr "Patvirtink siuntimo pašalinimą iš eilės"
 
-#: win32\MainWindow.cpp:313
+#: win32\MainWindow.cpp:318
 msgid "Connect to a favorite hub &group...\tCtrl+G"
 msgstr ""
 
-#: win32\MainWindow.cpp:981
+#: win32\MainWindow.cpp:997
 #, fuzzy
 msgid "Connect to a favorite hub group"
 msgstr "Patvirtink mėgstamo hub'o pašalinimą"
 
-#: win32\MainWindow.cpp:815
+#: win32\MainWindow.cpp:830
 msgid "Connect to all hubs in this group"
 msgstr ""
 
@@ -1089,7 +1091,7 @@ msgstr ""
 msgid "Connect to hub"
 msgstr "Prisijungti prie hub'o"
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1772
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
 msgid "Connected"
 msgstr "Prisijungta"
 
@@ -1097,12 +1099,12 @@ msgstr "Prisijungta"
 msgid "Connecting"
 msgstr "Jungiamasi"
 
-#: win32\HubFrame.cpp:952
+#: win32\HubFrame.cpp:953
 #, boost-format
 msgid "Connecting to %1%..."
 msgstr "Jungiamasi į %1%..."
 
-#: win32\HubFrame.cpp:62 win32\SearchFrame.cpp:56 win32\UserInfoBase.cpp:130
+#: win32\HubFrame.cpp:62 win32\SearchFrame.cpp:55 win32\UserInfoBase.cpp:131
 #: win32\UsersFrame.cpp:102
 msgid "Connection"
 msgstr "Sujungimas"
@@ -1116,11 +1118,11 @@ msgstr "Prisijungti"
 msgid "Context"
 msgstr "Kontekstas"
 
-#: win32\MainWindow.cpp:423
+#: win32\MainWindow.cpp:428
 msgid "Contribute"
 msgstr ""
 
-#: win32\WinUtil.cpp:1686
+#: win32\WinUtil.cpp:1687
 #, fuzzy
 msgid "Copy"
 msgstr "&Kopijuoti"
@@ -1133,16 +1135,16 @@ msgstr ""
 msgid "Copy &Value"
 msgstr ""
 
-#: win32\HubFrame.cpp:1309
+#: win32\HubFrame.cpp:1318
 msgid "Copy &address to clipboard"
 msgstr "Kopijuoti &adresą į iškarpinę"
 
-#: win32\HubFrame.cpp:1311
+#: win32\HubFrame.cpp:1320
 #, fuzzy
 msgid "Copy address with &keyprint to clipboard"
 msgstr "Kopijuoti &adresą į iškarpinę"
 
-#: win32\WinUtil.cpp:805
+#: win32\WinUtil.cpp:806
 msgid "Copy magnet link to clipboard"
 msgstr "Kopijuok magnet sąsają"
 
@@ -1152,11 +1154,11 @@ msgid "Copy user information"
 msgstr "Asmeninė informacija"
 
 #: win32\HubFrame.cpp:64 win32\PublicHubsFrame.cpp:48 win32\TransferView.cpp:58
-#: win32\UserInfoBase.cpp:132
+#: win32\UserInfoBase.cpp:133
 msgid "Country"
 msgstr "Šalis"
 
-#: win32\AppearancePage.cpp:74
+#: win32\AppearancePage.cpp:75
 #, fuzzy
 msgid "Country format"
 msgstr "Šalis"
@@ -1200,32 +1202,32 @@ msgstr ""
 msgid "Custom text color"
 msgstr ""
 
-#: win32\MainWindow.cpp:936
+#: win32\MainWindow.cpp:951
 msgid "Custom..."
 msgstr ""
 
-#: win32\MainWindow.cpp:1210
+#: win32\MainWindow.cpp:1237
 #, boost-format
 msgid "D: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:1218
+#: win32\MainWindow.cpp:1245
 #, boost-format
 msgid "D: %1%/s (%2%)"
 msgstr ""
 
-#: win32\MainWindow.cpp:1983
+#: win32\MainWindow.cpp:2023
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
 "U: %3%/s (%4%)"
 msgstr ""
 
-#: win32\MainWindow.cpp:425
+#: win32\MainWindow.cpp:430
 msgid "DC Network Foundation community"
 msgstr ""
 
-#: win32\MainWindow.cpp:762
+#: win32\MainWindow.cpp:777
 #, boost-format
 msgid "DC++ - %1%"
 msgstr ""
@@ -1241,9 +1243,9 @@ msgstr ""
 msgid "Decrease priority"
 msgstr "Nustatyk svarbą"
 
-#: win32\AppearancePage.cpp:141 win32\AppearancePage.cpp:174
+#: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
 #: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
-#: win32\WinUtil.cpp:1171 win32\ACFrame.h:140
+#: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr "Numatytasis"
 
@@ -1264,8 +1266,8 @@ msgstr "Numatytasis"
 #: win32\FavHubGroupsDlg.cpp:140 win32\FavHubProperties.cpp:95
 #: win32\FavHubProperties.cpp:131 win32\FavHubsFrame.cpp:50
 #: win32\GeneralPage.cpp:59 win32\HubFrame.cpp:60 win32\HubFrame.cpp:440
-#: win32\PublicHubsFrame.cpp:45 win32\UserInfoBase.cpp:128
-#: win32\UsersFrame.cpp:60 win32\UsersFrame.cpp:82 win32\UsersFrame.cpp:472
+#: win32\PublicHubsFrame.cpp:45 win32\UserInfoBase.cpp:129
+#: win32\UsersFrame.cpp:60 win32\UsersFrame.cpp:82 win32\UsersFrame.cpp:474
 msgid "Description"
 msgstr "Aprašymas"
 
@@ -1305,7 +1307,7 @@ msgid "Directories"
 msgstr "Katalogai"
 
 #: win32\ADLSProperties.cpp:76 win32\DirectoryListingFrame.cpp:1572
-#: win32\FavoriteDirsPage.cpp:40 win32\LogPage.cpp:74 win32\SearchFrame.cpp:510
+#: win32\FavoriteDirsPage.cpp:40 win32\LogPage.cpp:74 win32\SearchFrame.cpp:509
 #: win32\UploadPage.cpp:46
 msgid "Directory"
 msgstr "Katalogas"
@@ -1314,7 +1316,7 @@ msgstr "Katalogas"
 msgid "Directory or directory name already exists"
 msgstr "Katalogas jau egzistuoja"
 
-#: win32\MainWindow.cpp:740 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
+#: win32\MainWindow.cpp:755 win32\PluginPage.cpp:105 win32\PluginPage.cpp:257
 #, fuzzy
 msgid "Disable"
 msgstr "Įjungta"
@@ -1324,16 +1326,16 @@ msgstr "Įjungta"
 msgid "Disable connectivity"
 msgstr "Prisijungti"
 
-#: win32\MainWindow.cpp:927
+#: win32\MainWindow.cpp:942
 #, fuzzy
 msgid "Disabled"
 msgstr "Įjungta"
 
-#: win32\PrivateFrame.cpp:514
+#: win32\PrivateFrame.cpp:519
 msgid "Disconnect the direct encrypted channel"
 msgstr ""
 
-#: win32\WinUtil.cpp:1777
+#: win32\WinUtil.cpp:1805
 #, fuzzy
 msgid "Disconnected"
 msgstr "&Atsijungti"
@@ -1342,7 +1344,7 @@ msgstr "&Atsijungti"
 msgid "Disconnecting the direct encrypted channel..."
 msgstr ""
 
-#: win32\MainWindow.cpp:419
+#: win32\MainWindow.cpp:424
 #, fuzzy
 msgid "Discussion forum"
 msgstr "DC++ forumas"
@@ -1355,7 +1357,7 @@ msgstr ""
 msgid "Display the balloon only when DC++ is in the background"
 msgstr ""
 
-#: win32\WinUtil.cpp:558
+#: win32\WinUtil.cpp:559
 msgid ""
 "Displays available commands. (The ones listed on this page.) Optionally, you "
 "can specify \"brief\" to have a brief listing."
@@ -1386,7 +1388,7 @@ msgstr "Ar tikrai norite pašalinti šį paieškos tipą?"
 msgid "Do you really want to delete this search type?"
 msgstr "Ar tikrai norite pašalinti šį paieškos tipą?"
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1570
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 
@@ -1424,7 +1426,7 @@ msgstr ""
 msgid "Don't send the away message to bots"
 msgstr "Nesiųsk NĖRA pranešimo botams"
 
-#: win32\MainWindow.cpp:422
+#: win32\MainWindow.cpp:427
 msgid "Donate (paypal)"
 msgstr "Paaukok Lt (paypal)"
 
@@ -1444,7 +1446,7 @@ msgstr "Parsiųsti &į..."
 msgid "Download Matches"
 msgstr "Tikrink"
 
-#: win32\MainWindow.cpp:462 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
+#: win32\MainWindow.cpp:467 win32\QueueFrame.cpp:66 win32\TabsPage.cpp:41
 msgid "Download Queue"
 msgstr "Siuntimų eilė"
 
@@ -1457,7 +1459,7 @@ msgstr ""
 msgid "Download failed: %1%"
 msgstr "Siuntimas nutrūko: %1%"
 
-#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:92
+#: win32\TransferView.cpp:1134 win32\WinUtil.cpp:93
 #, fuzzy
 msgid "Download finished"
 msgstr "Atsiųsta"
@@ -1466,27 +1468,27 @@ msgstr "Atsiųsta"
 msgid "Download full list"
 msgstr ""
 
-#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1964
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
 #, fuzzy
 msgid "Download limit"
 msgstr "Siuntimai"
 
-#: win32\WinUtil.cpp:686
+#: win32\WinUtil.cpp:687
 #, fuzzy
 msgid "Download limit disabled"
 msgstr "Siuntimai"
 
-#: win32\WinUtil.cpp:686
+#: win32\WinUtil.cpp:687
 #, fuzzy, boost-format
 msgid "Download limit set to %1% KiB/s"
 msgstr "Siuntimai"
 
-#: win32\MainWindow.cpp:1226
+#: win32\MainWindow.cpp:1253
 #, fuzzy, boost-format
 msgid "Download limit: %1%/s - Click to adjust"
 msgstr "Siuntimai"
 
-#: win32\WinUtil.cpp:623
+#: win32\WinUtil.cpp:624
 #, fuzzy
 msgid "Download slots set"
 msgstr "Siuntimai"
@@ -1496,15 +1498,15 @@ msgstr "Siuntimai"
 msgid "Download speed"
 msgstr "Atsiųsta"
 
-#: win32\SearchFrame.cpp:897
+#: win32\SearchFrame.cpp:896
 msgid "Download to..."
 msgstr "Siųsk į..."
 
-#: win32\SearchFrame.cpp:873
+#: win32\SearchFrame.cpp:872
 msgid "Download whole directory"
 msgstr "Siųsk visą katalogą"
 
-#: win32\SearchFrame.cpp:925
+#: win32\SearchFrame.cpp:924
 msgid "Download whole directory to..."
 msgstr "Siųsk visą katalogą į..."
 
@@ -1549,7 +1551,7 @@ msgstr "Siunčiamas hub'ų sąrašas..."
 msgid "Downloading..."
 msgstr "Siunčiama..."
 
-#: win32\MainWindow.cpp:416 win32\SettingsDialog.cpp:166
+#: win32\MainWindow.cpp:421 win32\SettingsDialog.cpp:166
 #: win32\StylesPage.cpp:164
 msgid "Downloads"
 msgstr "Siuntimai"
@@ -1562,7 +1564,7 @@ msgstr ""
 msgid "Drop sources below"
 msgstr ""
 
-#: win32\MainWindow.cpp:339
+#: win32\MainWindow.cpp:344
 msgid "E&xit\tAlt+F4"
 msgstr ""
 
@@ -1570,7 +1572,7 @@ msgstr ""
 msgid "E-Mail"
 msgstr "El. paštas"
 
-#: win32\UserInfoBase.cpp:133
+#: win32\UserInfoBase.cpp:134
 #, fuzzy
 msgid "E-mail"
 msgstr "El. paštas"
@@ -1594,7 +1596,7 @@ msgstr "El. paštas"
 msgid "Empty hub address specified"
 msgstr ""
 
-#: win32\MainWindow.cpp:739 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
+#: win32\MainWindow.cpp:754 win32\PluginPage.cpp:101 win32\PluginPage.cpp:256
 #, fuzzy
 msgid "Enable"
 msgstr "Įjungta"
@@ -1615,12 +1617,20 @@ msgstr ""
 msgid "Enable away mode when the Windows session is locked"
 msgstr ""
 
+#: win32\CertificatesPage.cpp:41
+msgid "Enable encrypted active search results in ADCS hubs"
+msgstr ""
+
 #: win32\AdvancedPage.cpp:42
 msgid "Enable safe and compressed transfers"
 msgstr "Leisk saugius ir suglaudintus perdavimus"
 
 #: win32\AdvancedPage.cpp:51
 msgid "Enable segmented downloads"
+msgstr ""
+
+#: win32\AppearancePage.cpp:49
+msgid "Enable window previews in the taskbar (requires restart)"
 msgstr ""
 
 #: win32\ADLSProperties.cpp:113
@@ -1645,7 +1655,7 @@ msgstr " Šifruotų siuntimų jungtis (%1% TCP)"
 msgid "Enter a new value"
 msgstr ""
 
-#: win32\SearchFrame.cpp:161
+#: win32\SearchFrame.cpp:160
 #, fuzzy
 msgid "Enter search here"
 msgstr "Įvesk paieškos eilutę"
@@ -1654,11 +1664,11 @@ msgstr "Įvesk paieškos eilutę"
 msgid "Enter your external address here"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:125
+#: win32\CertificatesPage.cpp:126
 msgid "Error generating certificate"
 msgstr ""
 
-#: win32\NotepadFrame.cpp:51
+#: win32\NotepadFrame.cpp:52
 #, boost-format
 msgid "Error loading the notepad file: %1%"
 msgstr ""
@@ -1668,21 +1678,21 @@ msgstr ""
 msgid "Error processing version information"
 msgstr "Asmeninė informacija"
 
-#: win32\WinUtil.cpp:1450
+#: win32\WinUtil.cpp:1451
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1460
+#: win32\WinUtil.cpp:1461
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1392
+#: win32\WinUtil.cpp:1393
 #, boost-format
 msgid "Error registering the %1% handler"
 msgstr ""
 
-#: win32\WinUtil.cpp:1495
+#: win32\WinUtil.cpp:1496
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1709,12 +1719,12 @@ msgid ""
 "DC++ is licenced under GPL."
 msgstr ""
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Exact match"
 msgstr ""
 
 #: win32\DirectoryListingFrame.cpp:66 win32\QueueFrame.cpp:58
-#: win32\SearchFrame.cpp:58
+#: win32\SearchFrame.cpp:57
 msgid "Exact size"
 msgstr "Tikslus dydis"
 
@@ -1722,7 +1732,7 @@ msgstr "Tikslus dydis"
 msgid "Example hub tab"
 msgstr ""
 
-#: win32\MainWindow.cpp:1967
+#: win32\MainWindow.cpp:2007
 msgid "Exit"
 msgstr ""
 
@@ -1760,7 +1770,7 @@ msgstr ""
 msgid "External / WAN IP address"
 msgstr ""
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1571
 msgid "External protocol request"
 msgstr ""
 
@@ -1775,7 +1785,7 @@ msgid ""
 "Settings > Experts only"
 msgstr ""
 
-#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:202
+#: win32\UsersFrame.cpp:52 win32\UsersFrame.cpp:204
 #, fuzzy
 msgid "Favorite"
 msgstr "Mėgstami hub'ai"
@@ -1784,7 +1794,7 @@ msgstr "Mėgstami hub'ai"
 msgid "Favorite Hub Properties"
 msgstr "Mėgstamų hub'ų savybės"
 
-#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:457
+#: win32\FavHubsFrame.cpp:59 win32\MainWindow.cpp:462
 msgid "Favorite Hubs"
 msgstr "Mėgstami hub'ai"
 
@@ -1792,7 +1802,7 @@ msgstr "Mėgstami hub'ai"
 msgid "Favorite download directories"
 msgstr "Mėgstami siuntimų katalogai"
 
-#: win32\HubFrame.cpp:1164
+#: win32\HubFrame.cpp:1165
 msgid "Favorite hub added"
 msgstr "Pridėtas mėgstamas hub'as"
 
@@ -1801,7 +1811,7 @@ msgstr "Pridėtas mėgstamas hub'as"
 msgid "Favorite hub groups"
 msgstr "Pridėtas mėgstamas hub'as"
 
-#: win32\HubFrame.cpp:1174
+#: win32\HubFrame.cpp:1175
 #, fuzzy
 msgid "Favorite hub removed"
 msgstr "Pridėtas mėgstamas hub'as"
@@ -1815,7 +1825,7 @@ msgstr "Pavadinimas"
 msgid "Favorite user added"
 msgstr "Pridėtas mėgstamas naudotojas"
 
-#: win32\WinUtil.cpp:450
+#: win32\WinUtil.cpp:451
 #, boost-format
 msgid "Favorite users (added by %1%)"
 msgstr ""
@@ -1829,12 +1839,12 @@ msgstr "Mėgstami hub'ai"
 msgid "Features"
 msgstr ""
 
-#: win32\MainWindow.cpp:1536 win32\MainWindow.cpp:1547
+#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 
 #: win32\DirectoryListingFrame.cpp:63 win32\DirectoryListingFrame.cpp:1565
-#: win32\SearchFrame.cpp:49 win32\TransferView.cpp:47
+#: win32\SearchFrame.cpp:48 win32\TransferView.cpp:47
 msgid "File"
 msgstr "Pavadinimas"
 
@@ -1847,16 +1857,16 @@ msgstr ""
 msgid "File List"
 msgstr "Sąrašo meniu"
 
-#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:862
+#: win32\QueueFrame.cpp:506 win32\WinUtil.cpp:863
 #, fuzzy
 msgid "File Lists"
 msgstr "Sąrašo meniu"
 
-#: win32\UploadFilteringPage.cpp:102
+#: win32\UploadFilteringPage.cpp:104
 msgid "File extension filtering"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:112
+#: win32\UploadFilteringPage.cpp:114
 msgid "File extensions"
 msgstr ""
 
@@ -1865,12 +1875,12 @@ msgstr ""
 msgid "File is already finished"
 msgstr "Nesiųsk failų, jau esančių sąraše"
 
-#: win32\WinUtil.cpp:93
+#: win32\WinUtil.cpp:94
 #, fuzzy
 msgid "File list downloaded"
 msgstr "Baigti siuntimai"
 
-#: win32\UploadFilteringPage.cpp:86
+#: win32\UploadFilteringPage.cpp:88
 msgid "File name filtering with regular expressions"
 msgstr ""
 
@@ -1888,7 +1898,7 @@ msgstr "Byla neprieinama"
 msgid "File size"
 msgstr "Pavadinimas"
 
-#: win32\SearchFrame.cpp:209
+#: win32\SearchFrame.cpp:208
 msgid "File type"
 msgstr "Bylos tipas"
 
@@ -1901,7 +1911,7 @@ msgstr "Sąrašo meniu"
 msgid "Filename"
 msgstr "Pavad."
 
-#: win32\MagnetDlg.cpp:91 win32\UsersFrame.cpp:461
+#: win32\MagnetDlg.cpp:91 win32\UsersFrame.cpp:463
 msgid "Filename:"
 msgstr "Pavadinimas:"
 
@@ -1915,6 +1925,11 @@ msgstr "Pavadinimas"
 msgid "Files (total): %1%"
 msgstr ""
 
+#: win32\MainWindow.cpp:1233
+#, fuzzy, boost-format
+msgid "Files shared: %1%"
+msgstr "Pavadinimas:"
+
 #: win32\DirectoryListingFrame.cpp:1233 win32\QueueFrame.cpp:270
 #, boost-format
 msgid "Files: %1%"
@@ -1925,12 +1940,12 @@ msgstr ""
 msgid "Filter hubs"
 msgstr "Pavadinimas"
 
-#: win32\SearchFrame.cpp:285
+#: win32\SearchFrame.cpp:284
 #, fuzzy
 msgid "Filter search results"
 msgstr "Įvesk paieškos eilutę"
 
-#: win32\SearchFrame.cpp:281
+#: win32\SearchFrame.cpp:280
 #, fuzzy
 msgid "Filter search results:"
 msgstr "Įvesk paieškos eilutę"
@@ -1945,12 +1960,12 @@ msgstr "Pavadinimas"
 msgid "Filter spam messages"
 msgstr "Registruok būsenos pranešimus"
 
-#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:178
+#: win32\HubFrame.cpp:223 win32\UsersFrame.cpp:180
 #, fuzzy
 msgid "Filter users"
 msgstr "Mėgstami naudotojai"
 
-#: win32\UsersFrame.cpp:173
+#: win32\UsersFrame.cpp:175
 #, fuzzy
 msgid "Filter:"
 msgstr "Pavadinimas"
@@ -1987,13 +2002,13 @@ msgstr ""
 msgid "Finished"
 msgstr "Rask"
 
-#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:354
-#: win32\MainWindow.cpp:464 win32\TabsPage.cpp:42
+#: win32\FinishedDLFrame.cpp:27 win32\MainWindow.cpp:359
+#: win32\MainWindow.cpp:469 win32\TabsPage.cpp:42
 msgid "Finished Downloads"
 msgstr "Baigti siuntimai"
 
-#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:356
-#: win32\MainWindow.cpp:466 win32\TabsPage.cpp:43
+#: win32\FinishedULFrame.cpp:27 win32\MainWindow.cpp:361
+#: win32\MainWindow.cpp:471 win32\TabsPage.cpp:43
 msgid "Finished Uploads"
 msgstr "Baigti išsiuntimai"
 
@@ -2015,7 +2030,7 @@ msgstr "Formatas"
 msgid "Free slots"
 msgstr "Mažiausia vietų"
 
-#: win32\MainWindow.cpp:417
+#: win32\MainWindow.cpp:422
 msgid "Frequently asked questions"
 msgstr "Dažniau užduodami klausimai"
 
@@ -2036,7 +2051,7 @@ msgstr "GiB"
 msgid "General"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:97
+#: win32\CertificatesPage.cpp:98
 msgid "Generate certificates"
 msgstr ""
 
@@ -2045,16 +2060,16 @@ msgstr ""
 msgid "Generated by %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:332
+#: win32\MainWindow.cpp:337
 msgid "GeoIP database update"
 msgstr "GeoIP duomenų bazės atnaujinimai"
 
-#: win32\MainWindow.cpp:408
+#: win32\MainWindow.cpp:413
 msgid "Get started"
 msgstr ""
 
 #: win32\ADLSProperties.cpp:102 win32\ListFilter.cpp:154
-#: win32\SearchFrame.cpp:206
+#: win32\SearchFrame.cpp:205
 msgid "GiB"
 msgstr "GiB"
 
@@ -2063,7 +2078,7 @@ msgstr "GiB"
 msgid "Global application style"
 msgstr "Patvirtink išjungimą"
 
-#: win32\WinUtil.cpp:1654 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr ""
 
@@ -2107,28 +2122,28 @@ msgstr "Rodyti naudotojo šalį pagal IP adresą"
 msgid "HTTP Proxy (for hublist only)"
 msgstr "HTTP Proxy (tik hub'ų sąrašui)"
 
-#: win32\AppearancePage.cpp:81
+#: win32\AppearancePage.cpp:82
 msgid "Height of the message editing box"
 msgstr ""
 
-#: win32\WinUtil.cpp:1139
+#: win32\WinUtil.cpp:1140
 msgid "Help"
 msgstr ""
 
-#: win32\MainWindow.cpp:407
+#: win32\MainWindow.cpp:412
 msgid "Help &Contents\tF1"
 msgstr ""
 
-#: win32\MainWindow.cpp:418
+#: win32\MainWindow.cpp:423
 msgid "Help center"
 msgstr ""
 
-#: win32\UserInfoBase.cpp:119
+#: win32\UserInfoBase.cpp:120
 #, fuzzy
 msgid "Hidden user"
 msgstr "Pasyvus naudotojas"
 
-#: win32\SearchFrame.cpp:232
+#: win32\SearchFrame.cpp:231
 #, fuzzy
 msgid "Hide files already in share"
 msgstr "Nesiųsk failų, jau esančių sąraše"
@@ -2153,7 +2168,7 @@ msgstr "Svarbiausia dydis"
 msgid "Highlighted tab"
 msgstr ""
 
-#: win32\WinUtil.cpp:560
+#: win32\WinUtil.cpp:561
 msgid ""
 "Highlights the last occourrence of the specified search string in the chat "
 "window."
@@ -2164,16 +2179,16 @@ msgstr ""
 msgid "History"
 msgstr "AŽ praeitis"
 
-#: win32\SearchFrame.cpp:50
+#: win32\SearchFrame.cpp:49
 msgid "Hits"
 msgstr ""
 
-#: win32\MainWindow.cpp:415
+#: win32\MainWindow.cpp:420
 #, fuzzy
 msgid "Homepage"
 msgstr "DC++ svetainė"
 
-#: win32\FavHubProperties.cpp:73 win32\SearchFrame.cpp:57 win32\TabsPage.cpp:36
+#: win32\FavHubProperties.cpp:73 win32\SearchFrame.cpp:56 win32\TabsPage.cpp:36
 #: win32\TransferView.cpp:51 win32\UCPage.cpp:38 win32\FinishedFrameBase.h:742
 msgid "Hub"
 msgstr "Hub'as"
@@ -2200,11 +2215,11 @@ msgstr ""
 msgid "Hub address cannot be empty"
 msgstr ""
 
-#: win32\MainWindow.cpp:970
+#: win32\MainWindow.cpp:986
 msgid "Hub address or Magnet link"
 msgstr ""
 
-#: win32\FavHubsFrame.cpp:232 win32\HubFrame.cpp:1166
+#: win32\FavHubsFrame.cpp:232 win32\HubFrame.cpp:1167
 msgid "Hub already exists as a favorite"
 msgstr ""
 
@@ -2218,7 +2233,7 @@ msgstr "Baigti siuntimai"
 msgid "Hub offline"
 msgstr "Naudotojas atsijungęs"
 
-#: win32\UserInfoBase.cpp:123
+#: win32\UserInfoBase.cpp:124
 msgid "Hub operator"
 msgstr ""
 
@@ -2231,7 +2246,7 @@ msgstr ""
 msgid "Hublist"
 msgstr "Hub'ų"
 
-#: win32\HistoryPage.cpp:80 win32\SearchFrame.cpp:238
+#: win32\HistoryPage.cpp:80 win32\SearchFrame.cpp:237
 msgid "Hubs"
 msgstr "Hub'ų"
 
@@ -2248,17 +2263,17 @@ msgstr "Hub'ų"
 msgid "Hubs (registered)"
 msgstr ""
 
-#: win32\SearchFrame.cpp:252
+#: win32\SearchFrame.cpp:251
 #, fuzzy
 msgid "Hubs where I'm op"
 msgstr "Tik kur aš OP"
 
-#: win32\SearchFrame.cpp:254
+#: win32\SearchFrame.cpp:253
 msgid "Hubs with secure transfers"
 msgstr ""
 
-#: win32\MainWindow.cpp:1197 win32\PublicHubsFrame.cpp:260
-#: win32\UserInfoBase.cpp:105
+#: win32\MainWindow.cpp:1213 win32\PublicHubsFrame.cpp:260
+#: win32\UserInfoBase.cpp:106
 #, fuzzy, boost-format
 msgid "Hubs: %1%"
 msgstr "Hub'ų"
@@ -2268,8 +2283,8 @@ msgstr "Hub'ų"
 msgid "Hubs: %1% / %2%"
 msgstr "Hub'ų"
 
-#: win32\HubFrame.cpp:63 win32\ProxyPage.cpp:79 win32\SearchFrame.cpp:59
-#: win32\TransferView.cpp:57 win32\UserInfoBase.cpp:131
+#: win32\HubFrame.cpp:63 win32\ProxyPage.cpp:79 win32\SearchFrame.cpp:58
+#: win32\TransferView.cpp:57 win32\UserInfoBase.cpp:132
 #: win32\UserMatchDlg.cpp:222 win32\UserMatchPage.cpp:215
 msgid "IP"
 msgstr "IP"
@@ -2282,7 +2297,7 @@ msgstr ""
 msgid "IP (v6)"
 msgstr ""
 
-#: win32\MainWindow.cpp:1664
+#: win32\MainWindow.cpp:1691
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2317,7 +2332,7 @@ msgstr ""
 msgid "Idle"
 msgstr ""
 
-#: win32\WinUtil.cpp:557
+#: win32\WinUtil.cpp:558
 msgid ""
 "If no parameter is specified, it launches the log for the hub or private "
 "chat with the associated application in Windows. If one of the parameters is "
@@ -2350,7 +2365,7 @@ msgstr "Atverk nuosavus AŽ langus"
 msgid "Ignored message: %1%"
 msgstr ""
 
-#: win32\UserInfoBase.cpp:125
+#: win32\UserInfoBase.cpp:126
 #, fuzzy
 msgid "In away mode"
 msgstr "NĖRA išjungtas:"
@@ -2360,7 +2375,7 @@ msgstr "NĖRA išjungtas:"
 msgid "Increase priority"
 msgstr "Nustatyk svarbą"
 
-#: win32\MainWindow.cpp:374
+#: win32\MainWindow.cpp:379
 msgid "Indexing progress"
 msgstr "Indeksavimo eiga"
 
@@ -2386,19 +2401,19 @@ msgstr ""
 msgid "Invalid extension: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:1408
+#: win32\MainWindow.cpp:1435
 msgid "Invalid file list name"
 msgstr ""
 
-#: win32\SearchFrame.cpp:1020
+#: win32\SearchFrame.cpp:1018
 msgid "Invalid input value for TTH search"
 msgstr ""
 
-#: win32\WinUtil.cpp:617 win32\WinUtil.cpp:625
+#: win32\WinUtil.cpp:618 win32\WinUtil.cpp:626
 msgid "Invalid number of slots"
 msgstr "Netinkamas vietų skaičius"
 
-#: win32\WinUtil.cpp:680 win32\WinUtil.cpp:688
+#: win32\WinUtil.cpp:681 win32\WinUtil.cpp:689
 msgid "Invalid speed value"
 msgstr ""
 
@@ -2436,7 +2451,7 @@ msgstr "įėjo / išėjo rodomi"
 msgid "Joins <hub-ip>. See also Open new window when using /join."
 msgstr "Atverk naują langą su /join"
 
-#: win32\HubFrame.cpp:978
+#: win32\HubFrame.cpp:979
 #, boost-format
 msgid "Joins: %1%"
 msgstr ""
@@ -2455,7 +2470,7 @@ msgstr "Įtrauk į sąrašą pasikartojančias bylas"
 msgid "Keep finished files in the queue"
 msgstr "Nesiųsk failų, jau esančių sąraše"
 
-#: win32\AppearancePage.cpp:90
+#: win32\AppearancePage.cpp:91
 msgid "Keep it between"
 msgstr ""
 
@@ -2467,7 +2482,7 @@ msgstr "Ieškok"
 #: win32\ADLSProperties.cpp:100 win32\ExpertsPage.cpp:45
 #: win32\ExpertsPage.cpp:48 win32\ListFilter.cpp:158 win32\QueuePage.cpp:72
 #: win32\QueuePage.cpp:78 win32\QueuePage.cpp:84 win32\QueuePage.cpp:90
-#: win32\QueuePage.cpp:138 win32\SearchFrame.cpp:204
+#: win32\QueuePage.cpp:138 win32\SearchFrame.cpp:203
 msgid "KiB"
 msgstr "KiB"
 
@@ -2475,7 +2490,7 @@ msgstr "KiB"
 msgid "KiB/s"
 msgstr "KiB/s"
 
-#: win32\AppearancePage.cpp:108
+#: win32\AppearancePage.cpp:109
 #, fuzzy
 msgid "Language"
 msgstr "Kalba"
@@ -2489,25 +2504,25 @@ msgstr ""
 msgid "Latest stable version"
 msgstr ""
 
-#: win32\WinUtil.cpp:553
+#: win32\WinUtil.cpp:554
 msgid ""
 "Launches your default web browser to the DuckDuckGo search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:554
+#: win32\WinUtil.cpp:555
 msgid ""
 "Launches your default web browser to the Google search engine with the "
 "specified search."
 msgstr ""
 
-#: win32\WinUtil.cpp:555
+#: win32\WinUtil.cpp:556
 msgid ""
 "Launches your default web browser to the Internet Movie Database (imdb) with "
 "the specified query."
 msgstr ""
 
-#: win32\WinUtil.cpp:559
+#: win32\WinUtil.cpp:560
 msgid "Launches your default web browser with the given URL."
 msgstr ""
 
@@ -2529,7 +2544,7 @@ msgstr "Ribojimai"
 msgid "Line speed (upload)"
 msgstr "Baigti išsiuntimai"
 
-#: win32\MainWindow.cpp:414 win32\StylesPage.cpp:167
+#: win32\MainWindow.cpp:419 win32\StylesPage.cpp:167
 #, fuzzy
 msgid "Links"
 msgstr "Vardas"
@@ -2623,12 +2638,12 @@ msgid "Lowest"
 msgstr "Visai nesvarbu"
 
 #: win32\ExpertsPage.cpp:110 win32\SearchTypesPage.cpp:85
-#: win32\UploadFilteringPage.cpp:95 win32\UploadFilteringPage.cpp:111
-#: win32\UploadFilteringPage.cpp:127
+#: win32\UploadFilteringPage.cpp:97 win32\UploadFilteringPage.cpp:113
+#: win32\UploadFilteringPage.cpp:129
 msgid "M&odify"
 msgstr ""
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1544
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
 msgid "MAGNET Link detected"
 msgstr "Aptikta MAGNET sąsaja"
 
@@ -2637,7 +2652,7 @@ msgstr "Aptikta MAGNET sąsaja"
 msgid "MB"
 msgstr "MiB"
 
-#: win32\WinUtil.cpp:94
+#: win32\WinUtil.cpp:95
 #, fuzzy
 msgid "Main chat message received"
 msgstr "Suzyzk gavęs asmeninę žinutę"
@@ -2652,7 +2667,7 @@ msgstr ""
 msgid "Manual configuration"
 msgstr "Asmeninė informacija"
 
-#: win32\WinUtil.cpp:544
+#: win32\WinUtil.cpp:545
 msgid ""
 "Manually refreshes DC++'s share list by going through the shared directories "
 "and adding new folders and files. DC++ automatically refreshes once an hour "
@@ -2664,7 +2679,7 @@ msgstr ""
 msgid "Match bots"
 msgstr ""
 
-#: win32\MainWindow.cpp:321
+#: win32\MainWindow.cpp:326
 msgid "Match downloaded lists"
 msgstr ""
 
@@ -2748,7 +2763,7 @@ msgstr "Daugiausia vienalaikių siuntimų (0 = neribota)"
 msgid "Maximum Upload Rate (KiB/s) (0 = infinite)"
 msgstr "Daugiausia vienalaikių siuntimų (0 = neribota)"
 
-#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:878
+#: win32\HistoryPage.cpp:85 win32\MainWindow.cpp:893
 msgid "Maximum number of recent items to save"
 msgstr ""
 
@@ -2756,7 +2771,7 @@ msgstr ""
 msgid "Maximum simultaneous downloads (0 = infinite)"
 msgstr "Daugiausia vienalaikių siuntimų (0 = neribota)"
 
-#: win32\MainWindow.cpp:376
+#: win32\MainWindow.cpp:381
 #, fuzzy
 msgid "Menu bar\tCtrl+0"
 msgstr "&Ieškoti\tCtrl+S"
@@ -2767,7 +2782,7 @@ msgid "Message through hub: %1%"
 msgstr ""
 
 #: win32\ADLSProperties.cpp:101 win32\ExpertsPage.cpp:49
-#: win32\ListFilter.cpp:156 win32\SearchFrame.cpp:205
+#: win32\ListFilter.cpp:156 win32\SearchFrame.cpp:204
 msgid "MiB"
 msgstr "MiB"
 
@@ -2830,7 +2845,7 @@ msgstr "Sumažink į Win dėklą"
 msgid "Modify value"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:105
+#: win32\CertificatesPage.cpp:106
 #, fuzzy
 msgid "Most of these options require that you restart DC++."
 msgstr "Pastaba: šie pakeitimai įsigalioja perkrovus DC++"
@@ -2847,7 +2862,7 @@ msgstr ""
 msgid "Move &Up"
 msgstr ""
 
-#: win32\UsersFrame.cpp:329
+#: win32\UsersFrame.cpp:331
 msgid "NMDC"
 msgstr ""
 
@@ -2869,7 +2884,7 @@ msgstr ""
 msgid "Name of the new search type"
 msgstr ""
 
-#: win32\UploadPage.cpp:239 win32\UploadPage.cpp:296
+#: win32\UploadPage.cpp:221 win32\UploadPage.cpp:278
 msgid "Name under which the others see the directory"
 msgstr "Vardas, kuriuo kiti matys katalogą"
 
@@ -2883,15 +2898,15 @@ msgstr "Vidutiniškai: %1%"
 msgid "Name: %1%"
 msgstr "Vidutiniškai: %1%"
 
-#: win32\MainWindow.cpp:367 win32\MainWindow.cpp:472 win32\StatsFrame.cpp:31
+#: win32\MainWindow.cpp:372 win32\MainWindow.cpp:477 win32\StatsFrame.cpp:31
 msgid "Network Statistics"
 msgstr "Tinklo statistika"
 
-#: win32\CertificatesPage.cpp:123
+#: win32\CertificatesPage.cpp:124
 msgid "New certificates are successfully generated."
 msgstr ""
 
-#: win32\MainWindow.cpp:938
+#: win32\MainWindow.cpp:953
 #, fuzzy
 msgid "New limit (KiB/s) (0 = infinite)"
 msgstr "Daugiausia vienalaikių siuntimų (0 = neribota)"
@@ -2905,7 +2920,7 @@ msgstr "Vardas"
 msgid "New search type"
 msgstr ""
 
-#: win32\UploadPage.cpp:248
+#: win32\UploadPage.cpp:230
 msgid "New virtual name matches old name, skipping..."
 msgstr "Naujas virtualus vardas atitinka seną, praleidžiama..."
 
@@ -2923,12 +2938,12 @@ msgid "Nicks"
 msgstr "Vardas"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:280
-#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1173
+#: win32\NotificationsPage.cpp:286 win32\WinUtil.cpp:1174
 #: win32\FinishedFrameBase.h:262
 msgid "No"
 msgstr ""
 
-#: win32\WinUtil.cpp:643
+#: win32\WinUtil.cpp:644
 msgid "No away message"
 msgstr ""
 
@@ -2940,7 +2955,7 @@ msgstr ""
 msgid "No errors"
 msgstr "Klaidų nėra"
 
-#: win32\MainWindow.cpp:1037
+#: win32\MainWindow.cpp:1053
 #, fuzzy
 msgid "No favorite hub group found"
 msgstr "Pridėtas mėgstamas hub'as"
@@ -2954,12 +2969,12 @@ msgstr ""
 msgid "No full tree available"
 msgstr "Byla neprieinama"
 
-#: win32\WinUtil.cpp:1104
+#: win32\WinUtil.cpp:1105
 #, fuzzy
 msgid "No help information available"
 msgstr "Byla neprieinama"
 
-#: win32\UsersFrame.cpp:414
+#: win32\UsersFrame.cpp:416
 msgid "No information available"
 msgstr ""
 
@@ -2992,7 +3007,7 @@ msgstr "Nėra iš ko siųsti"
 msgid "Noon"
 msgstr ""
 
-#: win32\QueueFrame.cpp:406 win32\QueueFrame.cpp:995 win32\SearchFrame.cpp:191
+#: win32\QueueFrame.cpp:406 win32\QueueFrame.cpp:995 win32\SearchFrame.cpp:190
 #: win32\TransferView.cpp:551
 msgid "Normal"
 msgstr "Normalu"
@@ -3001,11 +3016,11 @@ msgstr "Normalu"
 msgid "Normal prio max size"
 msgstr "Normalu dydis"
 
-#: win32\CertificatesPage.cpp:106
+#: win32\CertificatesPage.cpp:107
 msgid "Note: TLS might not protect search results and non-keyprinted hubs."
 msgstr ""
 
-#: win32\AppearancePage.cpp:115
+#: win32\AppearancePage.cpp:116
 #, fuzzy
 msgid "Note: some of these options require that you restart DC++"
 msgstr "Pastaba: šie pakeitimai įsigalioja perkrovus DC++"
@@ -3023,7 +3038,7 @@ msgstr "Pastaba: į sąrašą bus įtrauktos tik sužymėtos bylos!"
 msgid "Note; because of changing download speeds, this is not 100% accurate..."
 msgstr "Pastaba: kadangi siuntimo greičiai keičiasi, tikslumas nėra 100%..."
 
-#: win32\MainWindow.cpp:484 win32\NotepadFrame.cpp:32
+#: win32\MainWindow.cpp:489 win32\NotepadFrame.cpp:33
 msgid "Notepad"
 msgstr "Notepad"
 
@@ -3031,15 +3046,15 @@ msgstr "Notepad"
 msgid "Notifications"
 msgstr ""
 
-#: win32\WinUtil.cpp:1119
+#: win32\WinUtil.cpp:1120
 msgid "OK"
 msgstr ""
 
-#: win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:357 win32\WinUtil.cpp:741
+#: win32\UsersFrame.cpp:344 win32\UsersFrame.cpp:359 win32\WinUtil.cpp:742
 msgid "Offline"
 msgstr "Atsijungęs"
 
-#: win32\UsersFrame.cpp:201 win32\UsersFrame.cpp:342 win32\UsersFrame.cpp:354
+#: win32\UsersFrame.cpp:203 win32\UsersFrame.cpp:344 win32\UsersFrame.cpp:356
 msgid "Online"
 msgstr "Prisijungęs"
 
@@ -3048,7 +3063,7 @@ msgstr "Prisijungęs"
 msgid "Online users"
 msgstr "Mėgstami naudotojai"
 
-#: win32\UploadFilteringPage.cpp:67
+#: win32\UploadFilteringPage.cpp:69
 msgid "Only share files whose file size is above/below"
 msgstr ""
 
@@ -3062,28 +3077,28 @@ msgstr "Nėra iš ko siųsti"
 msgid "Only show joins / parts for favorite users"
 msgstr "Rodyk atėjo / išėjo tik mėgstamiems vartotojams"
 
-#: win32\SearchFrame.cpp:226
+#: win32\SearchFrame.cpp:225
 msgid "Only users with free slots"
 msgstr "Tik laisvas vietas"
 
-#: win32\SystemFrame.cpp:126 win32\FinishedFrameBase.h:464
+#: win32\SystemFrame.cpp:132 win32\FinishedFrameBase.h:464
 msgid "Open &folder"
 msgstr ""
 
-#: win32\MainWindow.cpp:326
+#: win32\MainWindow.cpp:331
 msgid "Open crash log"
 msgstr ""
 
-#: win32\MainWindow.cpp:325 win32\MainWindow.cpp:474 win32\MainWindow.cpp:1961
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
 msgid "Open downloads directory"
 msgstr "Atverk siuntimų katalogą"
 
-#: win32\MainWindow.cpp:476
+#: win32\MainWindow.cpp:481
 #, fuzzy
 msgid "Open file list..."
 msgstr "Atverk savo sąrašą"
 
-#: win32\MainWindow.cpp:319
+#: win32\MainWindow.cpp:324
 msgid "Open file list...\tCtrl+L"
 msgstr ""
 
@@ -3099,7 +3114,7 @@ msgstr "Atverk AŽ langus fone"
 msgid "Open new window when using /join"
 msgstr "Atverk naują langą su /join"
 
-#: win32\MainWindow.cpp:320 win32\MainWindow.cpp:478
+#: win32\MainWindow.cpp:325 win32\MainWindow.cpp:483
 msgid "Open own list"
 msgstr "Atverk savo sąrašą"
 
@@ -3121,7 +3136,7 @@ msgstr "Atverk nuosavus AŽ langus"
 msgid "OpenSSL version"
 msgstr ""
 
-#: win32\WinUtil.cpp:548
+#: win32\WinUtil.cpp:549
 msgid ""
 "Opens a new search window with the specified search string. It does not "
 "automatically send the search."
@@ -3133,17 +3148,17 @@ msgid ""
 "message, if one was specified."
 msgstr ""
 
-#: win32\WinUtil.cpp:564
+#: win32\WinUtil.cpp:565
 msgid "Opens the internal settings list debugging tool window."
 msgstr ""
 
-#: win32\WinUtil.cpp:461
+#: win32\WinUtil.cpp:462
 #, boost-format
 msgid "Operators (added by %1%)"
 msgstr ""
 
-#: win32\ACFrame.cpp:142 win32\AppearancePage.cpp:63
-#: win32\UploadFilteringPage.cpp:58
+#: win32\ACFrame.cpp:142 win32\AppearancePage.cpp:64
+#: win32\UploadFilteringPage.cpp:60
 msgid "Options"
 msgstr "Nuostatos"
 
@@ -3152,7 +3167,7 @@ msgstr "Nuostatos"
 msgid "Other queue options"
 msgstr "Paieškos nuostatos"
 
-#: win32\CertificatesPage.cpp:77
+#: win32\CertificatesPage.cpp:78
 msgid "Own certificate file"
 msgstr ""
 
@@ -3172,11 +3187,11 @@ msgstr ""
 msgid "Partial file list loaded"
 msgstr ""
 
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Partial match"
 msgstr ""
 
-#: win32\HubFrame.cpp:1007
+#: win32\HubFrame.cpp:1008
 #, boost-format
 msgid "Parts: %1%"
 msgstr ""
@@ -3194,16 +3209,16 @@ msgstr "Pasyvus naudotojas"
 msgid "Password"
 msgstr "Slaptažodis"
 
-#: win32\QueueFrame.cpp:57 win32\SearchFrame.cpp:54 win32\TransferView.cpp:48
+#: win32\QueueFrame.cpp:57 win32\SearchFrame.cpp:53 win32\TransferView.cpp:48
 #: win32\FinishedFrameBase.h:728
 msgid "Path"
 msgstr "Kelias"
 
-#: win32\UploadFilteringPage.cpp:118
+#: win32\UploadFilteringPage.cpp:120
 msgid "Path filtering"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:128
+#: win32\UploadFilteringPage.cpp:130
 #, fuzzy
 msgid "Paths"
 msgstr "Kelias"
@@ -3222,21 +3237,21 @@ msgstr ""
 msgid "Paused"
 msgstr "Sustabdyta"
 
-#: win32\UsersFrame.cpp:203
+#: win32\UsersFrame.cpp:205
 #, fuzzy
 msgid "Pending download"
 msgstr "Registruok siuntimus"
 
-#: win32\UsersFrame.cpp:452
+#: win32\UsersFrame.cpp:454
 msgid "Pending downloads"
 msgstr ""
 
-#: win32\UsersFrame.cpp:204
+#: win32\UsersFrame.cpp:206
 #, fuzzy
 msgid "Pending upload"
 msgstr "Registruok išsiuntimus"
 
-#: win32\UsersFrame.cpp:459
+#: win32\UsersFrame.cpp:461
 msgid "Pending uploads"
 msgstr ""
 
@@ -3253,7 +3268,7 @@ msgstr ""
 msgid "Play a sound"
 msgstr "Spalvos ir garsai"
 
-#: win32\WinUtil.cpp:505
+#: win32\WinUtil.cpp:506
 msgid "Please enter a nickname in the settings dialog!"
 msgstr "Įrašyk vardą nustatymuose!"
 
@@ -3272,11 +3287,11 @@ msgstr ""
 msgid "Plugin information"
 msgstr "Asmeninė informacija"
 
-#: win32\MainWindow.cpp:426
+#: win32\MainWindow.cpp:431
 msgid "Plugin repository"
 msgstr ""
 
-#: win32\MainWindow.cpp:335 win32\MainWindow.cpp:488 win32\MainWindow.cpp:891
+#: win32\MainWindow.cpp:340 win32\MainWindow.cpp:493 win32\MainWindow.cpp:906
 #: win32\PluginPage.cpp:252 win32\PluginPage.cpp:337
 #: win32\SettingsDialog.cpp:199
 msgid "Plugins"
@@ -3313,7 +3328,7 @@ msgstr ""
 msgid "Priority"
 msgstr "Svarba"
 
-#: win32\CertificatesPage.cpp:69
+#: win32\CertificatesPage.cpp:70
 msgid "Private key file"
 msgstr ""
 
@@ -3326,12 +3341,12 @@ msgstr ""
 msgid "Private message from %1%: %2%"
 msgstr ""
 
-#: win32\WinUtil.cpp:95
+#: win32\WinUtil.cpp:96
 #, fuzzy
 msgid "Private message received"
 msgstr "&Siųsti privačią žinutę"
 
-#: win32\WinUtil.cpp:96
+#: win32\WinUtil.cpp:97
 #, fuzzy
 msgid "Private message window opened"
 msgstr "Suzyzk atsidarius AŽ langui"
@@ -3353,7 +3368,7 @@ msgstr ""
 msgid "Proxy settings for outgoing connections"
 msgstr ""
 
-#: win32\MainWindow.cpp:453 win32\PublicHubsFrame.cpp:88
+#: win32\MainWindow.cpp:458 win32\PublicHubsFrame.cpp:88
 msgid "Public Hubs"
 msgstr "Hub'ai"
 
@@ -3365,7 +3380,7 @@ msgstr "Hub'ų sąrašas"
 msgid "Public Hubs list URL"
 msgstr "Hubų sąrašo URL"
 
-#: win32\SearchFrame.cpp:170
+#: win32\SearchFrame.cpp:169
 msgid "Purge"
 msgstr "Išvalyk"
 
@@ -3373,17 +3388,17 @@ msgstr "Išvalyk"
 msgid "Queue"
 msgstr ""
 
-#: win32\UsersFrame.cpp:454
+#: win32\UsersFrame.cpp:456
 #, boost-format
 msgid "Queued bytes: %1%"
 msgstr ""
 
-#: win32\UsersFrame.cpp:453
+#: win32\UsersFrame.cpp:455
 #, boost-format
 msgid "Queued files: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:970
+#: win32\MainWindow.cpp:986
 msgid "Quick Connect"
 msgstr "Greitas sujungimas"
 
@@ -3419,7 +3434,7 @@ msgstr "Pridėk šaltinį iš naujo"
 msgid "Reached the %1% of the file list, continuing from the %2%"
 msgstr ""
 
-#: win32\SearchFrame.cpp:1149
+#: win32\SearchFrame.cpp:1146
 msgid "Ready to search..."
 msgstr "Paieškai pasirengta..."
 
@@ -3433,17 +3448,17 @@ msgstr "Tikrai pašalinti?"
 msgid "Really close?"
 msgstr "Tikrai pašalinti?"
 
-#: win32\MainWindow.cpp:1098
+#: win32\MainWindow.cpp:1114
 msgid "Really exit?"
 msgstr "Tikrai nori išeiti?"
 
 #: win32\ADLSearchFrame.cpp:249 win32\FavHubsFrame.cpp:302
 #: win32\PluginPage.cpp:337 win32\QueueFrame.cpp:666 win32\QueueFrame.cpp:671
-#: win32\UsersFrame.cpp:482
+#: win32\UsersFrame.cpp:484
 msgid "Really remove?"
 msgstr "Tikrai pašalinti?"
 
-#: win32\WinUtil.cpp:556
+#: win32\WinUtil.cpp:557
 msgid ""
 "Rebuilds the HashIndex.xml and HashData.dat files, removing entries to files "
 "that are no longer shared, or old hashes for files that have since changed. "
@@ -3451,52 +3466,52 @@ msgid ""
 "rebuild is finished."
 msgstr ""
 
-#: win32\HubFrame.cpp:1024
+#: win32\HubFrame.cpp:1025
 #, boost-format
 msgid "Received a redirect request to %1%, click here to follow it"
 msgstr ""
 
-#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:870
+#: win32\HistoryPage.cpp:91 win32\MainWindow.cpp:885
 msgid "Recent PMs"
 msgstr ""
 
-#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:871
+#: win32\HistoryPage.cpp:94 win32\MainWindow.cpp:886
 #, fuzzy
 msgid "Recent file lists"
 msgstr "&Gauti failų sąrašą"
 
-#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:869
+#: win32\HistoryPage.cpp:88 win32\MainWindow.cpp:884
 msgid "Recent hubs"
 msgstr ""
 
-#: win32\MainWindow.cpp:480
+#: win32\MainWindow.cpp:485
 msgid "Recent windows"
 msgstr ""
 
-#: win32\MainWindow.cpp:455
+#: win32\MainWindow.cpp:460
 #, fuzzy
 msgid "Reconnect"
 msgstr "Prisijungta"
 
-#: win32\MainWindow.cpp:385
+#: win32\MainWindow.cpp:390
 #, fuzzy
 msgid "Reconnect disconnected hubs"
 msgstr "Uždaryk atjungtus"
 
-#: win32\HubFrame.cpp:1016 win32\HubFrame.cpp:1514
+#: win32\HubFrame.cpp:1017 win32\HubFrame.cpp:1523
 msgid "Redirect request received to a hub that's already connected"
 msgstr "Nukreipta į jau prijungtą hub'ą"
 
-#: win32\HubFrame.cpp:1509
+#: win32\HubFrame.cpp:1518
 msgid "Redirect request to an empty hub address"
 msgstr ""
 
-#: win32\MainWindow.cpp:486
+#: win32\MainWindow.cpp:491
 #, fuzzy
 msgid "Refresh file list"
 msgstr "&Naršyti failų sąrašą"
 
-#: win32\MainWindow.cpp:322
+#: win32\MainWindow.cpp:327
 #, fuzzy
 msgid "Refresh file list\tF5"
 msgstr "&Naršyti failų sąrašą"
@@ -3525,11 +3540,11 @@ msgid "Register with Windows to handle magnet: URI links"
 msgstr "Valdyk magnet: URI"
 
 #: win32\ADLSearchFrame.cpp:44 win32\ADLSProperties.cpp:67
-#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1166
+#: win32\UserMatchPage.cpp:216 win32\WinUtil.cpp:1167
 msgid "Regular Expression"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:96
+#: win32\UploadFilteringPage.cpp:98
 msgid "Regular expressions"
 msgstr ""
 
@@ -3562,7 +3577,7 @@ msgstr ""
 msgid "Remove source"
 msgstr "Pašalink šaltinį"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1657 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "Pašalinti naudotoją iš eilės"
 
@@ -3574,11 +3589,11 @@ msgstr ""
 msgid "Rename a search type"
 msgstr ""
 
-#: win32\MainWindow.cpp:421
+#: win32\MainWindow.cpp:426
 msgid "Report a bug"
 msgstr "Pranešk apie klaidą"
 
-#: win32\MainWindow.cpp:420
+#: win32\MainWindow.cpp:425
 msgid "Request a feature"
 msgstr "Pasiūlyk naujovę"
 
@@ -3617,22 +3632,27 @@ msgstr "SOCKS5"
 msgid "Save settings now"
 msgstr "Nustatymai"
 
-#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:468
-#: win32\NotepadFrame.cpp:108 win32\RichTextBox.cpp:111
-#: win32\SearchFrame.cpp:124 win32\SearchFrame.cpp:176 win32\TabsPage.cpp:39
+#: win32\ConnectivityManualPage.cpp:81 win32\MainWindow.cpp:473
+#: win32\RichTextBox.cpp:111 win32\SearchFrame.cpp:123
+#: win32\SearchFrame.cpp:175 win32\TabsPage.cpp:39
 msgid "Search"
 msgstr "Ieškok"
 
-#: win32\SearchFrame.cpp:1022 win32\SearchFrame.cpp:1103
-#: win32\SearchFrame.cpp:1115 win32\SearchFrame.cpp:1145
+#: win32\SearchFrame.cpp:1020 win32\SearchFrame.cpp:1100
+#: win32\SearchFrame.cpp:1112 win32\SearchFrame.cpp:1142
 #, fuzzy, boost-format
 msgid "Search - %1%"
 msgstr "Ieškok"
 
-#: win32\SearchFrame.cpp:1150
+#: win32\SearchFrame.cpp:1147
 #, fuzzy
 msgid "Search - Ready to search..."
 msgstr "Paieškai pasirengta..."
+
+#: win32\WinUtil.cpp:1729
+#, fuzzy, boost-format
+msgid "Search Hubs for \"%1%\""
+msgstr "Ieškok..."
 
 #: win32\CommandDlg.cpp:115
 msgid "Search Menu"
@@ -3642,16 +3662,16 @@ msgstr "Paieškos meniu"
 msgid "Search String"
 msgstr "Paieškos eilutė"
 
-#: win32\NotepadFrame.cpp:109
+#: win32\WinUtil.cpp:1735
 #, fuzzy
 msgid "Search by TTH"
 msgstr "Paieškos meniu"
 
-#: win32\SearchFrame.cpp:151
+#: win32\SearchFrame.cpp:150
 msgid "Search for"
 msgstr "Ieškok..."
 
-#: win32\WinUtil.cpp:804
+#: win32\WinUtil.cpp:805
 msgid "Search for alternates"
 msgstr "Ieškok alternatyvų"
 
@@ -3659,7 +3679,7 @@ msgstr "Ieškok alternatyvų"
 msgid "Search history"
 msgstr "Paieškų:"
 
-#: win32\SearchFrame.cpp:221
+#: win32\SearchFrame.cpp:220
 msgid "Search options"
 msgstr "Paieškos nuostatos"
 
@@ -3673,7 +3693,7 @@ msgstr "Ieškok..."
 msgid "Search port (v6)"
 msgstr "Ieškok..."
 
-#: win32\HubFrame.cpp:1082
+#: win32\HubFrame.cpp:1083
 #, boost-format
 msgid "Search spam detected from %1%"
 msgstr ""
@@ -3688,7 +3708,7 @@ msgstr "Seklys"
 msgid "Search types"
 msgstr "Seklys"
 
-#: win32\SearchFrame.cpp:1097
+#: win32\SearchFrame.cpp:1094
 #, fuzzy, boost-format
 msgid "Searching for %1%..."
 msgstr "Ieškok..."
@@ -3698,7 +3718,7 @@ msgstr "Ieškok..."
 msgid "Searching for: %1%"
 msgstr "Ieškok..."
 
-#: win32\SearchFrame.cpp:1113 win32\SearchFrame.cpp:1143
+#: win32\SearchFrame.cpp:1110 win32\SearchFrame.cpp:1140
 #, boost-format
 msgid "Searching too soon, next search in %1% second"
 msgid_plural "Searching too soon, next search in %1% seconds"
@@ -3713,7 +3733,7 @@ msgstr ""
 msgid "Secondary Transfer Rate Limiting Settings"
 msgstr ""
 
-#: win32\CertificatesPage.cpp:103
+#: win32\CertificatesPage.cpp:104
 #, fuzzy
 msgid "Secure connection settings"
 msgstr "Tiesioginis ryšys"
@@ -3723,7 +3743,7 @@ msgstr "Tiesioginis ryšys"
 msgid "Security & certificates"
 msgstr "Naudotojo sertifikatas nepatikimas"
 
-#: win32\CertificatesPage.cpp:55
+#: win32\CertificatesPage.cpp:56
 #, fuzzy
 msgid "Security certificates"
 msgstr "Naudotojo sertifikatas nepatikimas"
@@ -3732,7 +3752,7 @@ msgstr "Naudotojo sertifikatas nepatikimas"
 msgid "Select &All\tCtrl+A"
 msgstr ""
 
-#: win32\MainWindow.cpp:1045
+#: win32\MainWindow.cpp:1061
 msgid "Select a favorite hub group"
 msgstr ""
 
@@ -3756,7 +3776,7 @@ msgstr "Vienam vardui vienąkart"
 msgid "Send unknown /commands to the hub"
 msgstr "Siųsk nežinomas /commands į hub'ą"
 
-#: win32\WinUtil.cpp:550
+#: win32\WinUtil.cpp:551
 msgid ""
 "Sends a random DC++ advertising message to the chat, including a link to the "
 "DC++ homepage and the version number."
@@ -3782,31 +3802,31 @@ msgstr "Visai nesvarbu"
 msgid "Set priority"
 msgstr "Nustatyk svarbą"
 
-#: win32\WinUtil.cpp:561
+#: win32\WinUtil.cpp:562
 msgid ""
 "Set the download speed limit in KiBs. Zero or omitted value disables the "
 "limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:562
+#: win32\WinUtil.cpp:563
 msgid ""
 "Set the upload speed limit in KiBs. Zero or omitted value disables the limit."
 msgstr ""
 
-#: win32\WinUtil.cpp:551
+#: win32\WinUtil.cpp:552
 msgid ""
 "Sets Away status. New private message windows will be responded to, once, "
 "with the message you specified, or the default away message configured in "
 "the Personal information settings page."
 msgstr ""
 
-#: win32\WinUtil.cpp:547
+#: win32\WinUtil.cpp:548
 msgid ""
 "Sets the current number of download slots to the number you specify. If this "
 "is less than the current number of slots, no downloads are cancelled."
 msgstr ""
 
-#: win32\WinUtil.cpp:546
+#: win32\WinUtil.cpp:547
 msgid ""
 "Sets the current number of upload slots to the number you specify. If this "
 "is less than the current number of slots, no uploads are cancelled."
@@ -3817,12 +3837,12 @@ msgstr ""
 msgid "Setting name"
 msgstr "Nustatymai"
 
-#: win32\MainWindow.cpp:482 win32\MainWindow.cpp:1963
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "Nustatymai"
 
-#: win32\MainWindow.cpp:329
+#: win32\MainWindow.cpp:334
 #, fuzzy
 msgid "Settings\tCtrl+F3"
 msgstr "Nustatymai"
@@ -3840,12 +3860,17 @@ msgstr "Nustatymai"
 msgid "Settings were exported to: "
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:61
+#: win32\UploadFilteringPage.cpp:63
 msgid "Share hidden files"
 msgstr "Pridėk slepiamas"
 
+#: win32\MainWindow.cpp:1228
+#, fuzzy, boost-format
+msgid "Share size: %1%"
+msgstr "Dydis"
+
 #: win32\HubFrame.cpp:59 win32\HubFrame.cpp:438 win32\PublicHubsFrame.cpp:49
-#: win32\UserInfoBase.cpp:127
+#: win32\UserInfoBase.cpp:128
 msgid "Shared"
 msgstr "Sąraše"
 
@@ -3875,7 +3900,7 @@ msgstr ""
 msgid "Shell menus"
 msgstr ""
 
-#: win32\MainWindow.cpp:1960
+#: win32\MainWindow.cpp:2000
 msgid "Show"
 msgstr "Rodyk"
 
@@ -3896,8 +3921,8 @@ msgstr ""
 msgid "Show timestamps in chat by default"
 msgstr "Rodyk laiką PK"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1824
-#: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:53 win32\SearchFrame.cpp:181
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
 msgstr "Dydis"
@@ -3925,11 +3950,11 @@ msgstr "Praleisk tuščias bylas"
 msgid "Slot granted"
 msgstr "Vieta suteikta"
 
-#: win32\SearchFrame.cpp:55 win32\UserInfoBase.cpp:140
+#: win32\SearchFrame.cpp:54 win32\UserInfoBase.cpp:141
 msgid "Slots"
 msgstr "Vietos"
 
-#: win32\WinUtil.cpp:615
+#: win32\WinUtil.cpp:616
 msgid "Slots set"
 msgstr "Vietos nustatytos"
 
@@ -3968,11 +3993,11 @@ msgstr ""
 msgid "Source too slow"
 msgstr ""
 
-#: win32\WinUtil.cpp:545
+#: win32\WinUtil.cpp:546
 msgid "Speak as a third person."
 msgstr ""
 
-#: win32\WinUtil.cpp:668
+#: win32\WinUtil.cpp:669
 msgid "Specify a URL"
 msgstr ""
 
@@ -3980,8 +4005,8 @@ msgstr ""
 msgid "Specify a name for this user matching definition"
 msgstr ""
 
-#: win32\WinUtil.cpp:631 win32\WinUtil.cpp:650 win32\WinUtil.cpp:656
-#: win32\WinUtil.cpp:662
+#: win32\WinUtil.cpp:632 win32\WinUtil.cpp:651 win32\WinUtil.cpp:657
+#: win32\WinUtil.cpp:663
 msgid "Specify a search string"
 msgstr "Įvesk paieškos eilutę"
 
@@ -4013,7 +4038,7 @@ msgstr "Sąraše"
 msgid "Start DC++ when Windows starts"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:516
+#: win32\PrivateFrame.cpp:521
 msgid "Start a direct encrypted channel"
 msgstr ""
 
@@ -4046,15 +4071,15 @@ msgstr "Būsena"
 msgid "Status / Time last seen"
 msgstr "Paskutinįkart matytas"
 
-#: win32\MainWindow.cpp:379
+#: win32\MainWindow.cpp:384
 msgid "Status bar\tCtrl+3"
 msgstr ""
 
-#: win32\MainWindow.cpp:1236
+#: win32\MainWindow.cpp:1263
 msgid "Status: Available - Double-click to switch to Away"
 msgstr ""
 
-#: win32\MainWindow.cpp:1235
+#: win32\MainWindow.cpp:1262
 msgid "Status: Away - Double-click to switch to Available"
 msgstr ""
 
@@ -4074,9 +4099,14 @@ msgstr ""
 msgid "Support direct encrypted private message channels"
 msgstr ""
 
-#: win32\MainWindow.cpp:365 win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
+#: win32\SystemFrame.cpp:36 win32\TabsPage.cpp:40
 msgid "System Log"
 msgstr ""
+
+#: win32\MainWindow.cpp:370
+#, fuzzy
+msgid "System Log\tCtrl+O"
+msgstr "Įdėti\tCtrl+V"
 
 #: win32\ListFilter.cpp:160
 #, fuzzy
@@ -4088,7 +4118,7 @@ msgid "TLS Keyprint"
 msgstr ""
 
 #: win32\AboutDlg.cpp:114 win32\DirectoryListingFrame.cpp:67
-#: win32\QueueFrame.cpp:61 win32\SearchFrame.cpp:60 win32\TransferView.cpp:1003
+#: win32\QueueFrame.cpp:61 win32\SearchFrame.cpp:59 win32\TransferView.cpp:1003
 msgid "TTH"
 msgstr ""
 
@@ -4108,34 +4138,34 @@ msgstr ""
 msgid "Tabs"
 msgstr ""
 
-#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:129 win32\UsersFrame.cpp:104
+#: win32\HubFrame.cpp:61 win32\UserInfoBase.cpp:130 win32\UsersFrame.cpp:104
 msgid "Tag"
 msgstr "Žyma"
 
-#: win32\MainWindow.cpp:1538
+#: win32\MainWindow.cpp:1565
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 
-#: win32\MainWindow.cpp:1534
+#: win32\MainWindow.cpp:1561
 msgid "Testing version of DC++"
 msgstr ""
 
-#: win32\MainWindow.cpp:1535 win32\MainWindow.cpp:1546
+#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
 msgid "Thank you for using a testing version of DC++!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1682 win32\MainWindow.cpp:1752
+#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
 #, fuzzy, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "GeoIP duomenų bazės atnaujinimai"
 
-#: win32\MainWindow.cpp:1711 win32\MainWindow.cpp:1713
-#: win32\MainWindow.cpp:1741
+#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
+#: win32\MainWindow.cpp:1768
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr ""
 
-#: win32\PrivateFrame.cpp:572
+#: win32\PrivateFrame.cpp:577
 msgid "The direct encrypted channel has been disconnected"
 msgstr ""
 
@@ -4150,7 +4180,7 @@ msgid ""
 "group."
 msgstr ""
 
-#: win32\MainWindow.cpp:1855
+#: win32\MainWindow.cpp:1895
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4164,7 +4194,7 @@ msgstr ""
 msgid "The message cannot be delivered because the user is offline."
 msgstr ""
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1569
 msgid "The requested link is "
 msgstr ""
 
@@ -4176,7 +4206,7 @@ msgstr ""
 msgid "The user does not support the CCPM ADC extension"
 msgstr ""
 
-#: win32\HubFrame.cpp:1176
+#: win32\HubFrame.cpp:1177
 msgid "This hub is not a favorite hub"
 msgstr ""
 
@@ -4184,7 +4214,7 @@ msgstr ""
 msgid "This is an example of a balloon popup notification!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1537
+#: win32\MainWindow.cpp:1564
 msgid "This message will show up in the status bar in the future."
 msgstr ""
 
@@ -4212,7 +4242,7 @@ msgstr "Laikas"
 msgid "Time left"
 msgstr "Liko:"
 
-#: win32\AppearancePage.cpp:69
+#: win32\AppearancePage.cpp:70
 #, fuzzy
 msgid "Timestamp format"
 msgstr "Laiko ženklinimas išjungtas"
@@ -4241,11 +4271,11 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr ""
 
-#: win32\MainWindow.cpp:1818
+#: win32\MainWindow.cpp:1858
 msgid "Toolbar"
 msgstr ""
 
-#: win32\MainWindow.cpp:377
+#: win32\MainWindow.cpp:382
 msgid "Toolbar\tCtrl+1"
 msgstr ""
 
@@ -4271,7 +4301,7 @@ msgstr "% perduota"
 msgid "Transfer Rate Limiting"
 msgstr ""
 
-#: win32\MainWindow.cpp:378
+#: win32\MainWindow.cpp:383
 msgid "Transfer view\tCtrl+2"
 msgstr ""
 
@@ -4288,21 +4318,21 @@ msgstr ""
 msgid "Transfers"
 msgstr "% perduota"
 
-#: win32\CertificatesPage.cpp:85
+#: win32\CertificatesPage.cpp:86
 msgid "Trusted certificates path"
 msgstr ""
 
 #: win32\ACFrame.cpp:39 win32\DirectoryListingFrame.cpp:64
-#: win32\QueueFrame.cpp:62 win32\SearchFrame.cpp:52
+#: win32\QueueFrame.cpp:62 win32\SearchFrame.cpp:51
 msgid "Type"
 msgstr "Tipas"
 
-#: win32\MainWindow.cpp:1214
+#: win32\MainWindow.cpp:1241
 #, boost-format
 msgid "U: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:1222
+#: win32\MainWindow.cpp:1249
 #, boost-format
 msgid "U: %1%/s (%2%)"
 msgstr ""
@@ -4311,11 +4341,11 @@ msgstr ""
 msgid "Un-ignore chat"
 msgstr ""
 
-#: win32\WinUtil.cpp:552
+#: win32\WinUtil.cpp:553
 msgid "Un-sets Away status."
 msgstr ""
 
-#: win32\MainWindow.cpp:1395
+#: win32\MainWindow.cpp:1422
 #, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4339,7 +4369,7 @@ msgstr ""
 msgid "Unfinished file too small"
 msgstr ""
 
-#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393 win32\UsersFrame.cpp:266
+#: win32\QueueFrame.cpp:392 win32\QueueFrame.cpp:393 win32\UsersFrame.cpp:268
 msgid "Unknown"
 msgstr "Nežinoma"
 
@@ -4361,7 +4391,7 @@ msgstr "Pašalink šaltinį"
 msgid "Updating a plugin"
 msgstr ""
 
-#: win32\MainWindow.cpp:1686
+#: win32\MainWindow.cpp:1713
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr ""
@@ -4371,27 +4401,27 @@ msgstr ""
 msgid "Upload Slots"
 msgstr "Vietos"
 
-#: win32\MainWindow.cpp:903 win32\MainWindow.cpp:1965
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
 #, fuzzy
 msgid "Upload limit"
 msgstr "Vietos"
 
-#: win32\WinUtil.cpp:678
+#: win32\WinUtil.cpp:679
 #, fuzzy
 msgid "Upload limit disabled"
 msgstr "Vietos"
 
-#: win32\WinUtil.cpp:678
+#: win32\WinUtil.cpp:679
 #, fuzzy, boost-format
 msgid "Upload limit set to %1% KiB/s"
 msgstr "Siuntimai"
 
-#: win32\MainWindow.cpp:1230
+#: win32\MainWindow.cpp:1257
 #, boost-format
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr ""
 
-#: win32\MainWindow.cpp:1924 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "Vietos"
 
@@ -4435,16 +4465,16 @@ msgstr ""
 msgid "Use second set of bandwidth limits from"
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:114
-msgid "Use semicolon to separate multiple extensions."
+#: win32\UploadFilteringPage.cpp:116
+msgid "Use semicolons to separate multiple extensions."
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:130
-msgid "Use semicolon to separate multiple paths."
+#: win32\UploadFilteringPage.cpp:132
+msgid "Use semicolons to separate multiple paths."
 msgstr ""
 
-#: win32\UploadFilteringPage.cpp:98
-msgid "Use semicolon to separate multiple regular expressions."
+#: win32\UploadFilteringPage.cpp:100
+msgid "Use semicolons to separate multiple regular expressions."
 msgstr ""
 
 #: win32\TabsPage.cpp:73
@@ -4455,7 +4485,7 @@ msgstr ""
 msgid "Use system icons when browsing files (slows browsing down a bit)"
 msgstr "Naršydamas naudok sistemos piktogramas (kiek lėtina darbą)"
 
-#: win32\DirectoryListingFrame.cpp:916 win32\SearchFrame.cpp:51
+#: win32\DirectoryListingFrame.cpp:916 win32\SearchFrame.cpp:50
 #: win32\TransferView.cpp:50
 msgid "User"
 msgstr "Naudotojas"
@@ -4477,7 +4507,7 @@ msgstr "Naudotojo sertifikatas nepatikimas"
 msgid "User commands"
 msgstr "Komanda"
 
-#: win32\UsersFrame.cpp:161
+#: win32\UsersFrame.cpp:163
 msgid "User information"
 msgstr ""
 
@@ -4513,7 +4543,7 @@ msgstr "Naudojas atsijungė"
 msgid "User went online"
 msgstr "Naudojas atsijungė"
 
-#: win32\MainWindow.cpp:460 win32\PublicHubsFrame.cpp:46
+#: win32\MainWindow.cpp:465 win32\PublicHubsFrame.cpp:46
 #: win32\QueueFrame.cpp:56 win32\StylesPage.cpp:149 win32\UsersFrame.cpp:111
 msgid "Users"
 msgstr "Naudotojai"
@@ -4540,12 +4570,12 @@ msgstr ""
 msgid "View status messages in chat"
 msgstr "Rodyk būsenos pranešimus pagrindiniame PK"
 
-#: win32\TextFrame.cpp:98
+#: win32\TextFrame.cpp:100
 #, boost-format
 msgid "Viewing text file: %1%"
 msgstr ""
 
-#: win32\UploadPage.cpp:45 win32\UploadPage.cpp:239 win32\UploadPage.cpp:296
+#: win32\UploadPage.cpp:45 win32\UploadPage.cpp:221 win32\UploadPage.cpp:278
 msgid "Virtual name"
 msgstr "Virtualus vardas"
 
@@ -4575,7 +4605,7 @@ msgid ""
 "Click here to proceed."
 msgstr ""
 
-#: win32\WinUtil.cpp:1565
+#: win32\WinUtil.cpp:1566
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4602,7 +4632,7 @@ msgstr ""
 msgid "Website: "
 msgstr ""
 
-#: win32\MainWindow.cpp:491
+#: win32\MainWindow.cpp:496
 msgid "What's This?"
 msgstr ""
 
@@ -4624,7 +4654,7 @@ msgid "Write buffer size"
 msgstr "Buferio dydis"
 
 #: win32\ADLSearchFrame.cpp:330 win32\NotificationsPage.cpp:287
-#: win32\WinUtil.cpp:1172 win32\FinishedFrameBase.h:262
+#: win32\WinUtil.cpp:1173 win32\FinishedFrameBase.h:262
 msgid "Yes"
 msgstr ""
 
@@ -4640,7 +4670,7 @@ msgstr ""
 msgid "You must enter a name"
 msgstr ""
 
-#: win32\HubFrame.cpp:1078
+#: win32\HubFrame.cpp:1079
 msgid "Your nick was already taken, please change to something else!"
 msgstr "Šis vardas užimtas, pakeisk!"
 
@@ -4648,7 +4678,7 @@ msgstr "Šis vardas užimtas, pakeisk!"
 msgid "[Ignored some incomplete directories]"
 msgstr ""
 
-#: win32\AppearancePage.cpp:97
+#: win32\AppearancePage.cpp:98
 #, fuzzy
 msgid "and"
 msgstr "Komanda"
@@ -4657,11 +4687,11 @@ msgstr "Komanda"
 msgid "beginning"
 msgstr ""
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 msgid "city"
 msgstr ""
 
-#: win32\MainWindow.cpp:1670
+#: win32\MainWindow.cpp:1697
 #, fuzzy
 msgid "country"
 msgstr "Šalis"
@@ -4680,7 +4710,7 @@ msgstr "Komanda"
 msgid "file list"
 msgstr "failų sąrašas"
 
-#: win32\AppearancePage.cpp:104
+#: win32\AppearancePage.cpp:105
 #, fuzzy
 msgid "lines"
 msgstr "Prisijungęs"
