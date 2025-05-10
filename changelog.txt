@@ -1,3 +1,5 @@
+* Update OpenSSL to version 3.2.4
+
 -- 0.882 2024-11-09 --
 * Show share totals information in main window statusbar (iceman50)
 * [L#1828593] Save segment progress info of running downloads upon OS shutdown (emtee)
