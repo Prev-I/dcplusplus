@@ -93,11 +93,9 @@ public:
 	struct HashPauser {
 		HashPauser();
 		~HashPauser();
-
-	private:
-		bool resume;
 	};
 
+	/** Hash pausing & resuming for GUI purposes. No more nr. of resume calls than pause */
 	/// @return whether hashing was already paused
 	bool pauseHashing() noexcept;
 	void resumeHashing() noexcept;
@@ -106,7 +104,7 @@ public:
 private:
 	class Hasher : public Thread {
 	public:
-		Hasher() : stop(false), running(false), paused(0), rebuild(false), currentSize(0) { }
+		Hasher() : stop(false), running(false), idle(true), paused(0), rebuild(false), currentSize(0) { }
 
 		void hashFile(const string& fileName, int64_t size) noexcept;
 
@@ -120,7 +118,7 @@ private:
 		bool fastHash(const string& fname, uint8_t* buf, TigerTree& tth, int64_t size, CRC32Filter* xcrc32);
 		void getStats(string& curFile, uint64_t& bytesLeft, size_t& filesLeft) const;
 		void shutdown() { stop = true; if(paused) s.signal(); s.signal(); }
-		void scheduleRebuild() { rebuild = true; if(paused) s.signal(); s.signal(); }
+		void scheduleRebuild();
 
 	private:
 		// Case-sensitive (faster), it is rather unlikely that case changes, and if it does it's harmless.
@@ -130,7 +128,10 @@ private:
 		Semaphore s;
 
 		bool stop;
+		/** A queue item's currently being processed */ 
 		bool running;
+		/** The queue is empty */ 
+		bool idle;
 		unsigned paused;
 		bool rebuild;
 		string currentFile;

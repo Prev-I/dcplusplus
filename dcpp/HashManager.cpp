@@ -521,11 +521,8 @@ void HashManager::HashStore::createDataFile(const string& name) {
 
 void HashManager::Hasher::hashFile(const string& fileName, int64_t size) noexcept {
 	Lock l(cs);
-	if(w.insert(make_pair(fileName, size)).second) {
-		if(paused > 0)
-			paused++;
-		else
-			s.signal();
+	if(w.insert(make_pair(fileName, size)).second && idle) {
+		s.signal();
 	}
 }
 
@@ -536,7 +533,8 @@ bool HashManager::Hasher::pause() noexcept {
 
 void HashManager::Hasher::resume() noexcept {
 	Lock l(cs);
-	while(--paused > 0)
+	dcassert(paused > 0);
+	if(--paused == 0)
 		s.signal();
 }
 
@@ -573,13 +571,21 @@ void HashManager::Hasher::instantPause() {
 	bool wait = false;
 	{
 		Lock l(cs);
-		if(paused > 0) {
-			paused++;
+		if(paused > 0 && !stop) {
 			wait = true;
 		}
 	}
 	if(wait)
 		s.wait();
+}
+
+void HashManager::Hasher::scheduleRebuild() {
+	rebuild = true; 
+	if(idle) {
+		s.signal();
+	} else {
+		LogManager::getInstance()->message(_("Hash database rebuild has been scheduled"));
+	}
 }
 
 int HashManager::Hasher::run() {
@@ -595,6 +601,7 @@ int HashManager::Hasher::run() {
 			HashManager::getInstance()->doRebuild();
 			rebuild = false;
 			LogManager::getInstance()->message(_("Hash database rebuilt"));
+			s.signal();
 			continue;
 		}
 		{
@@ -603,12 +610,15 @@ int HashManager::Hasher::run() {
 				currentFile = fname = w.begin()->first;
 				currentSize = w.begin()->second;
 				w.erase(w.begin());
+				idle = false;
 			} else {
 				fname.clear();
+				idle = true;
+				continue;
 			}
 		}
-		running = true;
 
+		running = true;
 		if(!fname.empty()) {
 			try {
 				auto start = GET_TICK();
@@ -683,17 +693,17 @@ int HashManager::Hasher::run() {
 			currentSize = 0;
 		}
 		running = false;
+		s.signal();
 	}
 	return 0;
 }
 
 HashManager::HashPauser::HashPauser() {
-	resume = !HashManager::getInstance()->pauseHashing();
+	HashManager::getInstance()->pauseHashing();
 }
 
 HashManager::HashPauser::~HashPauser() {
-	if(resume)
-		HashManager::getInstance()->resumeHashing();
+	HashManager::getInstance()->resumeHashing();
 }
 
 bool HashManager::pauseHashing() noexcept {
