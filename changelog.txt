@@ -1,3 +1,4 @@
+* Ensure that files are always instantly searchable by name after they have been hashed (emtee)
 * [L#2111115] Fix hash pausing so it always works instantly (emtee)
 * Update OpenSSL to version 3.2.4
 

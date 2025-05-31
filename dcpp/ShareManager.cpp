@@ -1453,6 +1453,8 @@ void ShareManager::on(HashManagerListener::TTHDone, const string& realPath, cons
 
 		setDirty();
 		forceXmlRefresh = true;
+
+		bloom.add(Text::toLower(Util::getFileName(realPath)));
 	}
 }
 
