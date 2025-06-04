@@ -26,6 +26,7 @@
 #include <unordered_map>
 #include <unordered_set>
 #include <vector>
+#include <memory>
 
 #include <boost/variant.hpp>
 
@@ -89,6 +90,7 @@ typedef vector<UserConnectionPtr> UserConnectionList;
 
 typedef unordered_map<string, boost::variant<string, std::function<string ()>>> ParamMap;
 
+typedef std::shared_ptr<void> Holder;
 }
 
 #endif /* TYPEDEFS_H_ */

@@ -476,10 +476,10 @@ void ClientManager::sendUDP(const string& ip, const string& port, const string& 
 	}
 }
 
-void ClientManager::infoUpdated() {
+void ClientManager::infoUpdated(Holder h) {
 	Lock l(cs);
 	for(auto client: clients) {
-		client->info();
+		client->info(h && dynamic_cast<AdcHub*>(client) ? h : nullptr);
 	}
 }
 

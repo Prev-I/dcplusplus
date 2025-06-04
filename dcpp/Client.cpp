@@ -147,9 +147,9 @@ void Client::connect() {
 	updateActivity();
 }
 
-void Client::info() {
+void Client::info(Holder h) {
 	if(isConnected()) {
-		sock->callAsync([this] { infoImpl(); });
+		sock->callAsync([this, h = std::move(h)] { infoImpl(); });
 	}
 }
 
