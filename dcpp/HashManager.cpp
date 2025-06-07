@@ -120,7 +120,7 @@ int64_t HashManager::HashStore::saveTree(File& f, const TigerTree& tt) {
 	int64_t pos = 0;
 	size_t n = sizeof(pos);
 	if (f.read(&pos, n) != sizeof(pos))
-		throw HashException(_("Unable to read hash data file"));
+		throw FileException(_("Unable to read hash data file"));
 
 	// Check if we should grow the file, we grow by a meg at a time...
 	int64_t datsz = f.getSize();

@@ -159,9 +159,9 @@ void UploadFilteringPage::write()
 		ShareManager::getInstance()->updateFilterCache();
 
 		ShareManager::getInstance()->setDirty();
-	}
 
-	ShareManager::getInstance()->refresh(isModified());
+		ShareManager::getInstance()->refresh(true);
+	}
 }
 
 void UploadFilteringPage::addItem(dwt::Grid* parent, dwt::Control*& control, const tstring& text, int setting, PropPage::Type t, unsigned helpId, const tstring& text2) {
