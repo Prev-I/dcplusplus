@@ -70,7 +70,7 @@ public:
 	/** Return block size of the tree associated with root, or 0 if no such tree is in the store */
 	int64_t getBlockSize(const TTHValue& root);
 
-	void addTree(const TigerTree& tree) { Lock l(cs); store.addTree(tree); }
+	bool addTree(const TigerTree& tree) { Lock l(cs); return store.addTree(tree); }
 
 	void getStats(string& curFile, uint64_t& bytesLeft, size_t& filesLeft) const {
 		hasher.getStats(curFile, bytesLeft, filesLeft);
@@ -154,7 +154,7 @@ private:
 
 		optional<TTHValue> getTTH(const string& aFileName, int64_t aSize, uint32_t aTimeStamp) noexcept;
 
-		void addTree(const TigerTree& tt) noexcept;
+		bool addTree(const TigerTree& tt) noexcept;
 		bool getTree(const TTHValue& root, TigerTree& tth);
 		int64_t getBlockSize(const TTHValue& root) const;
 		bool isDirty() { return dirty; }

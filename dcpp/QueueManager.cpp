@@ -1030,7 +1030,11 @@ void QueueManager::putDownload(Download* aDownload, bool finished) noexcept {
 			} else if(d->getType() == Transfer::TYPE_TREE) {
 				// Got a full tree, now add it to the HashManager
 				dcassert(d->getTreeValid());
-				HashManager::getInstance()->addTree(d->getTigerTree());
+
+				if(!HashManager::getInstance()->addTree(d->getTigerTree())) {
+					// Huh? Hash data corruption or access problems. Avoid flooding with infinite retries if the problem persists...
+					q->getSource(d->getUser())->setFlag(QueueItem::Source::FLAG_NO_TREE);
+				}
 
 				userQueue.removeDownload(q, d->getUser());
 				fire(QueueManagerListener::StatusUpdated(), q);

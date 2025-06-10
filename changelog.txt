@@ -1,3 +1,4 @@
+* [L#1194085] Avoid flooding with infinite full tree requests (emtee)
 * Fix a possible crash when saving hash data (emtee)
 * [L#2110291] [ADC] Fix a possible latency in the availability of TTH search results for updated files on hubs with BLOM support (emtee)
 * Ensure that files are always instantly searchable by name after they have been hashed (emtee)

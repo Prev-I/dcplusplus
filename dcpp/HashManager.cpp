@@ -99,7 +99,7 @@ void HashManager::HashStore::addFile(const string& aFileName, uint32_t aTimeStam
 	dirty = true;
 }
 
-void HashManager::HashStore::addTree(const TigerTree& tt) noexcept {
+bool HashManager::HashStore::addTree(const TigerTree& tt) noexcept {
 	if (treeIndex.find(tt.getRoot()) == treeIndex.end()) {
 		try {
 			File f(getDataFile(), File::READ | File::WRITE, File::OPEN);
@@ -108,8 +108,11 @@ void HashManager::HashStore::addTree(const TigerTree& tt) noexcept {
 			dirty = true;
 		} catch (const FileException& e) {
 			LogManager::getInstance()->message(str(F_("Error saving hash data: %1%") % e.getError()));
+			return false;
 		}
 	}
+
+	return true;
 }
 
 int64_t HashManager::HashStore::saveTree(File& f, const TigerTree& tt) {
