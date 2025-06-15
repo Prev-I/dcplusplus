@@ -127,7 +127,9 @@ bool Mapper_NATPMP::remove(const string& port, const Protocol protocol) {
 	auto port_ = Util::toInt(port);
 	if(sendRequest(port_, protocol, 0)) {
 		natpmpresp_t response;
-		return read(response) && response.type == respType(protocol) && response.pnu.newportmapping.mappedpublicport == port_;
+		// https://datatracker.ietf.org/doc/html/rfc6886#section-3.4
+		return read(response) && response.type == respType(protocol) && response.pnu.newportmapping.privateport == port_ &&
+				response.pnu.newportmapping.lifetime == 0;
 	}
 	return false;
 }
