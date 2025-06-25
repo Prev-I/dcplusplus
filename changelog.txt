@@ -1,3 +1,4 @@
+* Meaningful TLS error messages (code adapted from AirDC++) (emtee)
 * [L#2078913] Fix NAT-PNP mapping removal (maksis)
 * [L#1194085] Avoid flooding with infinite full tree requests (emtee)
 * Fix a possible crash when saving hash data (emtee)
