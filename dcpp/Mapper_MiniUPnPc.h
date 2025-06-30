@@ -20,6 +20,10 @@
 
 #include "Mapper.h"
 
+extern "C" {
+    struct IGDdatas; 
+}
+
 namespace dcpp {
 
 class Mapper_MiniUPnPc : public Mapper
@@ -40,6 +44,8 @@ private:
 
 	string getDeviceName();
 	string getExternalIP();
+
+	string formatDeviceName(const IGDdatas* igdData, bool specific = false) const;
 
 	const string& getName() const { return name; }
 

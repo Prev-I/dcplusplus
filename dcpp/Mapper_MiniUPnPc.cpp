@@ -52,12 +52,12 @@ bool Mapper_MiniUPnPc::init() {
 	if(ok) {
 		url = urls.controlURL;
 		service = data.first.servicetype;
-		device = data.CIF.friendlyName;
+		device = formatDeviceName(&data);
 	}
 
+	freeUPNPDevlist(devices);
 	if(ret > 0) {
 		FreeUPNPUrls(&urls);
-		freeUPNPDevlist(devices);
 	}
 
 	return ok;
@@ -86,4 +86,17 @@ string Mapper_MiniUPnPc::getExternalIP() {
 	return string();
 }
 
+string Mapper_MiniUPnPc::formatDeviceName(const IGDdatas* igdData, bool specific) const {
+	bool anyExtended = igdData->CIF.manufacturer[0] || igdData->CIF.modelName[0];
+	string ret = igdData->CIF.friendlyName;
+	
+	if (anyExtended) {
+		ret += string(" - ") + igdData->CIF.manufacturer + " " + igdData->CIF.modelName;
+		if (specific) {
+			ret += string(" ") + igdData->CIF.modelNumber;
+		}
+	}
+
+	return ret;
+}
 } // dcpp namespace

@@ -19,6 +19,9 @@ struct IGDdatas_service {
 	char servicetype[MINIUPNPC_URL_MAXSIZE];
 	/*char devicetype[MINIUPNPC_URL_MAXSIZE];*/
 	char friendlyName[MINIUPNPC_URL_MAXSIZE];
+	char manufacturer[MINIUPNPC_URL_MAXSIZE];
+	char modelName[MINIUPNPC_URL_MAXSIZE];
+	char modelNumber[MINIUPNPC_URL_MAXSIZE];
 };
 
 struct IGDdatas {
