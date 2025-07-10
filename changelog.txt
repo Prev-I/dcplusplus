@@ -1,3 +1,5 @@
+* [L#1993817] Add option for a broader port mapping device detection method (currently works with MiniUPnPc only) (emtee)
+* Improve port mapping device indentification in the logs (emtee)
 * [L#1981899] Make self generated certs valid for a year, regenerate them sooner than the expriation time (code adapted from AirDC++) (emtee)
 * Meaningful TLS error messages (code adapted from AirDC++) (emtee)
 * [L#2078913] Fix NAT-PNP mapping removal (maksis)
@@ -7,8 +9,6 @@
 * Ensure that files are always instantly searchable by name after they have been hashed (emtee)
 * [L#2111115] Fix hash pausing so it always works instantly (emtee)
 * Update OpenSSL to version 3.2.4
-
-  (#) denotes code adapted from AirDC++
 
 -- 0.882 2024-11-09 --
 * Show share totals information in main window statusbar (iceman50)

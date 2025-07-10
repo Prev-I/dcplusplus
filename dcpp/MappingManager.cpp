@@ -178,6 +178,9 @@ void MappingManager::runPortMapping(
 		Mapper& mapper = *pMapper;
 
 		ScopedFunctor([&mapper] { mapper.uninit(); });
+
+		mapper.setDetectionMode(v6 ? CONNSETTING(BROAD_DETECTION6) : CONNSETTING(BROAD_DETECTION));
+
 		if(!mapper.init()) {
 			log(str(F_("Failed to initialize the %1% interface") % mapper.getName()), v6);
 			continue;

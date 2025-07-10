@@ -21,7 +21,7 @@
 #include "Mapper.h"
 
 extern "C" {
-    struct IGDdatas; 
+	struct IGDdatas;
 }
 
 namespace dcpp {
@@ -45,13 +45,16 @@ private:
 	string getDeviceName();
 	string getExternalIP();
 
-	string formatDeviceName(const IGDdatas* igdData, bool specific = false) const;
+	void formatDeviceName(const IGDdatas* igdData);
 
 	const string& getName() const { return name; }
+
+	void setDetectionMode(bool isBroad) { broadDetection = isBroad; }
 
 	string url;
 	string service;
 	string device;
+	bool broadDetection;
 };
 
 } // dcpp namespace

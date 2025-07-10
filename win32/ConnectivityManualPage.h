@@ -41,6 +41,7 @@ protected:
 	SettingsManager::BoolSetting settingNoIPOverride;
 	SettingsManager::StrSetting settingBindAddress;
 	SettingsManager::StrSetting settingMapper;
+	SettingsManager::BoolSetting settingIsBroad;
 
 	bool isV6;
 
@@ -51,6 +52,7 @@ private:
 	RadioButtonPtr inactive;
 
 	ComboBoxPtr mapper;
+	CheckBoxPtr isBroad;
 	ComboBoxPtr bind;
 
 	PropPage::ItemList items;

@@ -31,7 +31,7 @@ namespace dcpp {
 const string Mapper_MiniUPnPc::name = "MiniUPnP";
 
 Mapper_MiniUPnPc::Mapper_MiniUPnPc(string&& localIp, bool v6) :
-Mapper(move(localIp), v6)
+Mapper(move(localIp), v6), broadDetection(false)
 {
 }
 
@@ -48,11 +48,11 @@ bool Mapper_MiniUPnPc::init() {
 
 	auto ret = UPNP_GetValidIGD(devices, &urls, &data, 0, 0, 0, 0);
 
-	bool ok = ret == 1;
+	bool ok = broadDetection ? ret > 0 && ret < 4 : ret == 1;
 	if(ok) {
 		url = urls.controlURL;
 		service = data.first.servicetype;
-		device = formatDeviceName(&data);
+		formatDeviceName(&data);
 	}
 
 	freeUPNPDevlist(devices);
@@ -86,17 +86,15 @@ string Mapper_MiniUPnPc::getExternalIP() {
 	return string();
 }
 
-string Mapper_MiniUPnPc::formatDeviceName(const IGDdatas* igdData, bool specific) const {
-	bool anyExtended = igdData->CIF.manufacturer[0] || igdData->CIF.modelName[0];
-	string ret = igdData->CIF.friendlyName;
-	
-	if (anyExtended) {
-		ret += string(" - ") + igdData->CIF.manufacturer + " " + igdData->CIF.modelName;
-		if (specific) {
-			ret += string(" ") + igdData->CIF.modelNumber;
+void Mapper_MiniUPnPc::formatDeviceName(const IGDdatas* igdData) {
+	device = igdData->CIF.friendlyName;
+
+	if (igdData->CIF.manufacturer[0] || igdData->CIF.modelName[0]) {
+		device += string(" - ") + igdData->CIF.manufacturer + " " + igdData->CIF.modelName;
+		if (igdData->CIF.modelNumber[0]) {
+			device += string(" ") + igdData->CIF.modelNumber;
 		}
 	}
-
-	return ret;
 }
+
 } // dcpp namespace

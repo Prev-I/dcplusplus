@@ -65,6 +65,9 @@ public:
 	/** user-friendly name for this implementation. */
 	virtual const string& getName() const = 0;
 
+	/** Implement when multiple methods of device detection are possible */
+	virtual void setDetectionMode(bool isBroad) { }
+
 protected:
 	string localIp;
 	const bool v6;
