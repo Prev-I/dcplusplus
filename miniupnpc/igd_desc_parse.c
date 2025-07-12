@@ -89,6 +89,7 @@ void IGDdata(void * d, const char * data, int l)
 		dstmember = datas->tmp.modelName;
 	else if( !strcmp(datas->cureltname, "modelNumber") )
 		dstmember = datas->tmp.modelNumber;
+
 	if(dstmember)
 	{
 		if(l>=MINIUPNPC_URL_MAXSIZE)

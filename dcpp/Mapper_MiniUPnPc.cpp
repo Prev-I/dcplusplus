@@ -48,7 +48,7 @@ bool Mapper_MiniUPnPc::init() {
 
 	auto ret = UPNP_GetValidIGD(devices, &urls, &data, 0, 0, 0, 0);
 
-	bool ok = broadDetection ? ret > 0 && ret < 4 : ret == 1;
+	bool ok = broadDetection ? ret > UPNP_NO_IGD && ret < UPNP_UNKNOWN_DEVICE : ret == UPNP_CONNECTED_IGD;
 	if(ok) {
 		url = urls.controlURL;
 		service = data.first.servicetype;
@@ -56,7 +56,7 @@ bool Mapper_MiniUPnPc::init() {
 	}
 
 	freeUPNPDevlist(devices);
-	if(ret > 0) {
+	if(ret > UPNP_NO_IGD) {
 		FreeUPNPUrls(&urls);
 	}
 
