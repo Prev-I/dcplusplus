@@ -1,7 +1,7 @@
-diff -ruN a\/igd_desc_parse.c b\/igd_desc_parse.c
---- a\/igd_desc_parse.c	2015-09-17 15:05:25.000000000 +0200
-+++ b\/igd_desc_parse.c	2025-06-28 15:23:24.356353600 +0200
-@@ -81,6 +81,14 @@
+diff -r 380d72f0911d miniupnpc/igd_desc_parse.c
+--- a/miniupnpc/igd_desc_parse.c	Sat Jul 12 10:46:06 2025 +0200
++++ b/miniupnpc/igd_desc_parse.c	Sat Jul 12 10:46:38 2025 +0200
+@@ -81,6 +81,15 @@
  		dstmember = datas->tmp.scpdurl;
  /*	else if( !strcmp(datas->cureltname, "deviceType") )
  		dstmember = datas->devicetype_tmp;*/
@@ -13,14 +13,15 @@ diff -ruN a\/igd_desc_parse.c b\/igd_desc_parse.c
 +		dstmember = datas->tmp.modelName;
 +	else if( !strcmp(datas->cureltname, "modelNumber") )
 +		dstmember = datas->tmp.modelNumber;
++
  	if(dstmember)
  	{
  		if(l>=MINIUPNPC_URL_MAXSIZE)
-diff -ruN a\/igd_desc_parse.h b\/igd_desc_parse.h
---- a\/igd_desc_parse.h	2014-11-26 10:42:59.000000000 +0100
-+++ b\/igd_desc_parse.h	2025-06-28 15:22:42.220679600 +0200
-@@ -18,6 +18,10 @@
- 	char scpdurl[MINIUPNPC_URL_MAXSIZE];
+diff -r 380d72f0911d miniupnpc/igd_desc_parse.h
+--- a/miniupnpc/igd_desc_parse.h	Sat Jul 12 10:46:06 2025 +0200
++++ b/miniupnpc/igd_desc_parse.h	Sat Jul 12 10:46:38 2025 +0200
+@@ -29,6 +29,10 @@
+ 	/*! \brief serviceType */
  	char servicetype[MINIUPNPC_URL_MAXSIZE];
  	/*char devicetype[MINIUPNPC_URL_MAXSIZE];*/
 +	char friendlyName[MINIUPNPC_URL_MAXSIZE];
@@ -29,4 +30,4 @@ diff -ruN a\/igd_desc_parse.h b\/igd_desc_parse.h
 +	char modelNumber[MINIUPNPC_URL_MAXSIZE];
  };
  
- struct IGDdatas {
+ /*! \brief Structure to store the result of the parsing of UPnP
