@@ -87,13 +87,24 @@ string Mapper_MiniUPnPc::getExternalIP() {
 }
 
 void Mapper_MiniUPnPc::formatDeviceName(const IGDdatas* igdData) {
-	device = igdData->CIF.friendlyName;
+	/* In theory the 'CIF' struct contains the "common" device info and 'first' has the current
+	   connection related info. In the real world it's all over the place - various manufacturers
+	   can omit or add any info to any field, almost arbitarily to their liking. 
+	   Let's try to dig out as much useful info as possible for the user to be able to identify
+	   the device but without becoming repetitive...
+	*/
+	device = igdData->CIF.friendlyName[0] ? igdData->CIF.friendlyName : igdData->first.friendlyName;
 
-	if (igdData->CIF.manufacturer[0] || igdData->CIF.modelName[0]) {
-		device += string(" - ") + igdData->CIF.manufacturer + " " + igdData->CIF.modelName;
-		if (igdData->CIF.modelNumber[0]) {
-			device += string(" ") + igdData->CIF.modelNumber;
-		}
+	if (igdData->first.manufacturer[0] && device.find(igdData->first.manufacturer) == string::npos) {
+		device.append(" - ").append(igdData->first.manufacturer);
+	} else if (igdData->CIF.manufacturer[0] && device.find(igdData->CIF.manufacturer) == string::npos) {
+		device.append(" - ").append(igdData->CIF.manufacturer);
+	}
+
+	if (igdData->first.modelName[0] && device.find(igdData->first.modelName) == string::npos) {
+		device.append(" (").append(igdData->first.modelName).append(")");
+	} else if (igdData->CIF.modelName[0] && device.find(igdData->CIF.modelName) == string::npos) {
+		device.append(" (").append(igdData->CIF.modelName).append(")");
 	}
 }
 
