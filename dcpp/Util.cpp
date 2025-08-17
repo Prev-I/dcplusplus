@@ -463,7 +463,7 @@ void Util::decodeUrl(const string& url, string& protocol, string& host, string& 
 				port = "80";
 			} else if(protocol == "https") {
 				port = "443";
-			} else if(protocol == "dchub"  || protocol.empty()) {
+			} else if(protocol == "dchub"  || protocol == "nmdcs" || protocol.empty()) {
 				port = "411";
 			}
 		} else {
