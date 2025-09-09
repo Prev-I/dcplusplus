@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: win32\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2024-10-14 13:33+0200\n"
+"POT-Creation-Date: 2025-08-17 13:46+0200\n"
 "PO-Revision-Date: 2014-05-18 08:00+0000\n"
 "Last-Translator: DIMITRIOS VLASTARAS <dimitriosvlastaras@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
-"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
+"X-Launchpad-Export-Date: 2025-09-09 10:36+0000\n"
+"X-Generator: Launchpad (build 3db21b43f675a56d404bb64e0fe1fcfc5dc01a90)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -32,7 +32,7 @@ msgstr "Ρυθμίσεις"
 msgid "% transferred"
 msgstr "% μεταφέρθηκαν"
 
-#: win32\MainWindow.cpp:1548
+#: win32\MainWindow.cpp:1552
 #, boost-format
 msgid ""
 "%1%\n"
@@ -155,7 +155,7 @@ msgstr[1] "%1% χρήστες"
 msgid "%1% users"
 msgstr "%1% χρήστες"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 #, boost-format
 msgid "%1%-level %2%"
 msgstr "%1%-επίπεδο %2%"
@@ -180,7 +180,7 @@ msgid "%1%/s, %2% left"
 msgstr "%1%/δευτ, %2% απέμειναν"
 
 #: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
-#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1714
 #, fuzzy, boost-format
 msgid "%1%: %2%"
 msgstr "D: %1%/δευτ. (%2%)"
@@ -195,7 +195,7 @@ msgstr "&Προσθήκη"
 msgid "&Add folder"
 msgstr "&Προσθήκη φακέλου"
 
-#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "&Περιήγηση λίστας αρχείων"
 
@@ -235,7 +235,7 @@ msgstr "&Αντιγραφή"
 msgid "&Copy\tCtrl+C"
 msgstr "&Αντιγραφή\tCtrl+C"
 
-#: win32\MainWindow.cpp:1860
+#: win32\MainWindow.cpp:1865
 msgid "&Customize\tDouble-click"
 msgstr "&Παραμετροποίηση\tDouble-click"
 
@@ -286,7 +286,7 @@ msgstr "&Αναζήτηση...\tF3"
 msgid "&Force attempt"
 msgstr "&Προσπάθεια εξαναγκασμού"
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1643 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "&Λήψη λίστας αρχείων"
 
@@ -298,11 +298,11 @@ msgstr "&Μετάβαση στον κατάλογο"
 msgid "&Help"
 msgstr "&Βοήθεια"
 
-#: win32\MainWindow.cpp:1876
+#: win32\MainWindow.cpp:1881
 msgid "&Hide\tCtrl+1"
 msgstr "Απ&όκρυψη\tCtrl+1"
 
-#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1649 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr "&Συνταίριασμα με την σειρά αναμονής"
 
@@ -383,7 +383,7 @@ msgstr "&Αναζήτηση\tCtrl+S"
 msgid "&Search hub"
 msgstr "Μενού Αναζήτησης"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1652 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "&Αποστολή προσωπικού μηνύματος"
 
@@ -462,7 +462,7 @@ msgstr "-:--:-- απέμειναν"
 msgid "<Information unavailable>"
 msgstr "Το αρχείο δεν είναι διαθέσιμο"
 
-#: win32\WinUtil.cpp:1544
+#: win32\WinUtil.cpp:1547
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -522,11 +522,11 @@ msgstr ""
 msgid "Accept custom user commands from hub"
 msgstr "Αποδοχή προσαρμοσμένων εντολών χρήστη από την κυψέλη"
 
-#: win32\ConnectivityManualPage.cpp:185
+#: win32\ConnectivityManualPage.cpp:186
 msgid "Active mode (I have no router / I have configured my router)"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:188
+#: win32\ConnectivityManualPage.cpp:189
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr ""
 "Ενεργός κατάσταση (αφήστε το DC++ να ρυθμίσει το ρούτερ με NAT-PMP / UPnP)"
@@ -536,7 +536,7 @@ msgstr ""
 msgid "Add"
 msgstr "&Προσθήκη"
 
-#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1655
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr "Προσθήκη στα &Αγαπημένα"
@@ -620,7 +620,7 @@ msgstr ""
 msgid "Advanced"
 msgstr "Για προχωρημένους"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1610
 msgid "All"
 msgstr "Όλα"
 
@@ -629,7 +629,7 @@ msgstr "Όλα"
 msgid "All %1% users offline"
 msgstr "Και οι %1% χρήστες εκτός σύνδεσης"
 
-#: win32\WinUtil.cpp:1705
+#: win32\WinUtil.cpp:1708
 #, fuzzy
 msgid "All columns"
 msgstr "Όλα τα αρχεία"
@@ -671,7 +671,7 @@ msgstr "Υπάρχει ήδη μια ομάδα με το όνομα \"%1%\""
 msgid "Any"
 msgstr "Οτιδήποτε"
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1571
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr ""
 
@@ -842,7 +842,7 @@ msgstr ""
 msgid "Below (maximum size)"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:226
+#: win32\ConnectivityManualPage.cpp:234
 #, fuzzy
 msgid "Bind Address"
 msgstr "Δέσμευση διεύθυνσης"
@@ -993,7 +993,7 @@ msgstr "Κλείσιμο λιστών αρχείων"
 msgid "Close all hubs"
 msgstr "Κλείσιμο παραθύρων προσωπικών συνομιλιών"
 
-#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1818
 msgid "Close all hubs of a favorite group"
 msgstr "Κλείσιμο όλων των hubs απο μια ομάδα αγαπημένων"
 
@@ -1009,7 +1009,7 @@ msgstr "Κλείσιμο αναζητήσεων"
 msgid "Close disconnected hubs"
 msgstr "Κλείσιμο αποσυνδεδεμένων hubs"
 
-#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1818
 msgid "Close hubs not in a favorite group"
 msgstr "Κλείσιμο των hubs που δεν είναι σε ομάδα αγαπημένων"
 
@@ -1099,7 +1099,7 @@ msgstr "Σύνδεση σε όλα τα hubs σε αυτήν την ομάδα"
 msgid "Connect to hub"
 msgstr "Σύνδεση στην κυψέλη"
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1803
 msgid "Connected"
 msgstr "Συνδέθηκε"
 
@@ -1129,7 +1129,7 @@ msgstr "Περιεχόμενο"
 msgid "Contribute"
 msgstr ""
 
-#: win32\WinUtil.cpp:1687
+#: win32\WinUtil.cpp:1690
 #, fuzzy
 msgid "Copy"
 msgstr "&Αντιγραφή"
@@ -1222,7 +1222,7 @@ msgstr "D: %1%"
 msgid "D: %1%/s (%2%)"
 msgstr "D: %1%/δευτ. (%2%)"
 
-#: win32\MainWindow.cpp:2023
+#: win32\MainWindow.cpp:2028
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
@@ -1254,7 +1254,7 @@ msgid "Decrease priority"
 msgstr "Ορισμός Προτεραιότητας"
 
 #: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
-#: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
+#: win32\ConnectivityManualPage.cpp:268 win32\FavHubProperties.cpp:268
 #: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr "Προεπιλογή"
@@ -1330,7 +1330,7 @@ msgstr "Ο κατάλογος ή το όνομα του καταλόγου υπ�
 msgid "Disable"
 msgstr "Ενεργό"
 
-#: win32\ConnectivityManualPage.cpp:194
+#: win32\ConnectivityManualPage.cpp:195
 #, fuzzy
 msgid "Disable connectivity"
 msgstr "Συνδεσιμότητα"
@@ -1344,7 +1344,7 @@ msgstr "Ενεργό"
 msgid "Disconnect the direct encrypted channel"
 msgstr ""
 
-#: win32\WinUtil.cpp:1805
+#: win32\WinUtil.cpp:1808
 #, fuzzy
 msgid "Disconnected"
 msgstr "&Αποσύνδεση"
@@ -1400,11 +1400,11 @@ msgstr ""
 msgid "Do you really want to delete this search type?"
 msgstr ""
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1573
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:211
+#: win32\ConnectivityManualPage.cpp:212
 #, fuzzy
 msgid "Don't allow hubs/NAT-PMP/UPnP to override"
 msgstr "Μην επιτρέπεις στο hub/UPnP να παρακάμπτεται"
@@ -1481,7 +1481,7 @@ msgstr "Κατέβηκε"
 msgid "Download full list"
 msgstr ""
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2009
 #, fuzzy
 msgid "Download limit"
 msgstr "Το όριο ταχύτητας κατεβάσματος έχει απενεργοποιηθεί"
@@ -1628,6 +1628,10 @@ msgstr ""
 msgid "Enable away mode when the Windows session is locked"
 msgstr ""
 
+#: win32\ConnectivityManualPage.cpp:229
+msgid "Enable broad device detection"
+msgstr ""
+
 #: win32\CertificatesPage.cpp:41
 msgid "Enable encrypted active search results in ADCS hubs"
 msgstr ""
@@ -1671,7 +1675,7 @@ msgstr ""
 msgid "Enter search here"
 msgstr "Εισάγετε όρο προς αναζήτηση"
 
-#: win32\ConnectivityManualPage.cpp:207
+#: win32\ConnectivityManualPage.cpp:208
 msgid "Enter your external address here"
 msgstr ""
 
@@ -1688,12 +1692,12 @@ msgstr "Σφάλμα κατά το άνοιγμα του αρχείου σημε
 msgid "Error processing version information"
 msgstr "Σφάλμα επεξεργασίας των πληροφοριών έκδοσης"
 
-#: win32\WinUtil.cpp:1451
+#: win32\WinUtil.cpp:1453
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1461
+#: win32\WinUtil.cpp:1463
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 
@@ -1702,7 +1706,7 @@ msgstr ""
 msgid "Error registering the %1% handler"
 msgstr "Σφάλμα κατά την εγγραφή του %1%:// link handler"
 
-#: win32\WinUtil.cpp:1496
+#: win32\WinUtil.cpp:1498
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1742,7 +1746,7 @@ msgstr "Ακριβές μέγεθος"
 msgid "Example hub tab"
 msgstr ""
 
-#: win32\MainWindow.cpp:2007
+#: win32\MainWindow.cpp:2012
 msgid "Exit"
 msgstr "Έξοδος"
 
@@ -1776,12 +1780,12 @@ msgstr ""
 msgid "External / WAN IP"
 msgstr "Εξωτερική / WAN IP"
 
-#: win32\ConnectivityManualPage.cpp:200
+#: win32\ConnectivityManualPage.cpp:201
 #, fuzzy
 msgid "External / WAN IP address"
 msgstr "Εξωτερική / WAN IP"
 
-#: win32\WinUtil.cpp:1571
+#: win32\WinUtil.cpp:1574
 msgid "External protocol request"
 msgstr ""
 
@@ -1846,7 +1850,7 @@ msgstr "Αγαπημένα"
 msgid "Features"
 msgstr ""
 
-#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
+#: win32\MainWindow.cpp:1567 win32\MainWindow.cpp:1578
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 
@@ -2079,7 +2083,7 @@ msgstr "Gb"
 msgid "Global application style"
 msgstr "Επιβεβαίωση τερματισμού του προγράμματος"
 
-#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1658 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr "Παραχώρηση επιπλέον θέσης"
 
@@ -2294,7 +2298,7 @@ msgstr ""
 msgid "IP (v6)"
 msgstr ""
 
-#: win32\MainWindow.cpp:1691
+#: win32\MainWindow.cpp:1695
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2396,7 +2400,7 @@ msgstr "Έλεγχος ακεραιότητας: %1% (%2%)"
 msgid "Invalid extension: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:1435
+#: win32\MainWindow.cpp:1439
 msgid "Invalid file list name"
 msgstr "Άκυρο όνομα λίστας αρχείων"
 
@@ -2634,7 +2638,7 @@ msgstr "Χαμηλότατη"
 msgid "M&odify"
 msgstr ""
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1548
 msgid "MAGNET Link detected"
 msgstr "Ανιχνεύτηκε σύνδεσμος MAGNET"
 
@@ -3066,7 +3070,7 @@ msgstr "Άνοιγμα &φακέλου"
 msgid "Open crash log"
 msgstr ""
 
-#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2006
 msgid "Open downloads directory"
 msgstr "Άνοιγμα φακέλου ληφθέντων αρχείων"
 
@@ -3169,7 +3173,7 @@ msgstr ""
 msgid "Parts: %1%"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:191
+#: win32\ConnectivityManualPage.cpp:192
 msgid "Passive mode (last resort - has serious limitations)"
 msgstr "Παθητικά (τελευταία επιλογή - έχει σοβαρούς περιορισμούς)"
 
@@ -3285,7 +3289,7 @@ msgstr "Θύρα"
 msgid "Predefined"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:221
+#: win32\ConnectivityManualPage.cpp:222
 msgid "Preferred port mapper"
 msgstr ""
 
@@ -3500,7 +3504,10 @@ msgid "Register with Windows to handle .dcext files"
 msgstr "Εγγραφή στο μητρώο των Windows για χειρισμό των magnet: URI συνδέσμων"
 
 #: win32\AdvancedPage.cpp:34
-msgid "Register with Windows to handle dchub://, adc:// and adcs:// URL links"
+#, fuzzy
+msgid ""
+"Register with Windows to handle adc://, adcs://, dchub:// and nmdcs:// URL "
+"links"
 msgstr ""
 "Εγγραφή για διαχείριση των συνδέσμων dchub://, adc:// and adcs:// με τα "
 "Windows"
@@ -3548,7 +3555,7 @@ msgstr "Αφαίρεση αργών λιστών αρχείων"
 msgid "Remove source"
 msgstr "Αφαίρεση πηγής"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1661 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "Αφαίρεση χρήστη από την σειρά αναμονής"
 
@@ -3619,7 +3626,7 @@ msgstr "Αναζήτηση - %1%"
 msgid "Search - Ready to search..."
 msgstr "Αναζήτηση - Έτοιμο προς αναζήτηση..."
 
-#: win32\WinUtil.cpp:1729
+#: win32\WinUtil.cpp:1732
 #, fuzzy, boost-format
 msgid "Search Hubs for \"%1%\""
 msgstr "Αναζήτηση για %1%..."
@@ -3632,7 +3639,7 @@ msgstr "Μενού Αναζήτησης"
 msgid "Search String"
 msgstr "Καταχώρηση προς αναζήτηση"
 
-#: win32\WinUtil.cpp:1735
+#: win32\WinUtil.cpp:1738
 #, fuzzy
 msgid "Search by TTH"
 msgstr "Μενού Αναζήτησης"
@@ -3814,7 +3821,7 @@ msgstr ""
 msgid "Setting name"
 msgstr "Ρυθμίσεις"
 
-#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2008
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "Ρυθμίσεις"
@@ -3876,7 +3883,7 @@ msgstr "Μενού εμφάνισης"
 msgid "Shell menus"
 msgstr "Μενού εμφανίσεων"
 
-#: win32\MainWindow.cpp:2000
+#: win32\MainWindow.cpp:2005
 msgid "Show"
 msgstr "Εμφάνιση"
 
@@ -3897,7 +3904,7 @@ msgstr ""
 msgid "Show timestamps in chat by default"
 msgstr "Εξ'ορισμού εμφάνιση της ώρας στη συνομιλία"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1869
 #: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
@@ -4061,6 +4068,10 @@ msgstr ""
 msgid "Stored password sent..."
 msgstr "Στάλθηκε ο αποθηκευμένος κωδικός πρόσβασης..."
 
+#: win32\AspectChat.h:56
+msgid "String not found : "
+msgstr ""
+
 #: win32\SettingsDialog.cpp:178 win32\StylesPage.cpp:67
 msgid "Styles"
 msgstr ""
@@ -4117,25 +4128,25 @@ msgstr "Καρτέλες"
 msgid "Tag"
 msgstr "Ετικέτα"
 
-#: win32\MainWindow.cpp:1565
+#: win32\MainWindow.cpp:1569
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 
-#: win32\MainWindow.cpp:1561
+#: win32\MainWindow.cpp:1565
 msgid "Testing version of DC++"
 msgstr ""
 
-#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
+#: win32\MainWindow.cpp:1566 win32\MainWindow.cpp:1577
 msgid "Thank you for using a testing version of DC++!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
+#: win32\MainWindow.cpp:1713 win32\MainWindow.cpp:1783
 #, fuzzy, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "Ενημέρωση Βάσης Δεδομένων GeoIP"
 
-#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
-#: win32\MainWindow.cpp:1768
+#: win32\MainWindow.cpp:1742 win32\MainWindow.cpp:1744
+#: win32\MainWindow.cpp:1772
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr ""
@@ -4160,7 +4171,7 @@ msgstr ""
 "\n"
 "Αν επιλέξετε 'Όχι', αυτά τα hubs θα μεταφερθούν στη γενική ομάδα."
 
-#: win32\MainWindow.cpp:1895
+#: win32\MainWindow.cpp:1900
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4174,7 +4185,7 @@ msgstr ""
 msgid "The message cannot be delivered because the user is offline."
 msgstr ""
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1572
 msgid "The requested link is "
 msgstr ""
 
@@ -4194,7 +4205,7 @@ msgstr "Αυτή η κυψέλη δεν υπάρχει στις αγαπημέν
 msgid "This is an example of a balloon popup notification!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1564
+#: win32\MainWindow.cpp:1568
 msgid "This message will show up in the status bar in the future."
 msgstr ""
 
@@ -4251,7 +4262,7 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr ""
 
-#: win32\MainWindow.cpp:1858
+#: win32\MainWindow.cpp:1863
 msgid "Toolbar"
 msgstr "Γραμμή εργαλείων"
 
@@ -4325,7 +4336,7 @@ msgstr ""
 msgid "Un-sets Away status."
 msgstr ""
 
-#: win32\MainWindow.cpp:1422
+#: win32\MainWindow.cpp:1426
 #, fuzzy, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4374,7 +4385,7 @@ msgstr "Αφαίρεση &όλων"
 msgid "Updating a plugin"
 msgstr ""
 
-#: win32\MainWindow.cpp:1713
+#: win32\MainWindow.cpp:1717
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr ""
@@ -4383,7 +4394,7 @@ msgstr ""
 msgid "Upload Slots"
 msgstr "Θέσεις ανεβάσματος"
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2010
 #, fuzzy
 msgid "Upload limit"
 msgstr "Θέσεις ανεβάσματος"
@@ -4402,7 +4413,7 @@ msgstr "Το όριο ανεβάσματος είναι %d KiB/s"
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr "Το όριο ανεβάσματος είναι %d KiB/s"
 
-#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1969 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "Θέσεις ανεβάσματος"
 
@@ -4589,7 +4600,7 @@ msgid ""
 "Click here to proceed."
 msgstr ""
 
-#: win32\WinUtil.cpp:1566
+#: win32\WinUtil.cpp:1569
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4669,11 +4680,11 @@ msgstr "και"
 msgid "beginning"
 msgstr ""
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 msgid "city"
 msgstr ""
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 #, fuzzy
 msgid "country"
 msgstr "Χώρα"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcpp\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2024-11-05 14:26+0100\n"
+"POT-Creation-Date: 2025-08-17 13:46+0200\n"
 "PO-Revision-Date: 2014-10-27 11:18+0000\n"
 "Last-Translator: Hafo <hafo@abv.bg>\n"
 "Language-Team: Bulgarian <bg@li.org>\n"
@@ -16,8 +16,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
-"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
+"X-Launchpad-Export-Date: 2025-09-09 10:37+0000\n"
+"X-Generator: Launchpad (build 3db21b43f675a56d404bb64e0fe1fcfc5dc01a90)\n"
 "X-Poedit-Country: BULGARIA\n"
 "X-Poedit-Language: Bulgarian\n"
 
@@ -61,7 +61,7 @@ msgstr "%.02f TiB"
 msgid "%1% %2% (added by %3%)"
 msgstr "%1% %2% (добавено от %3%)"
 
-#: dcpp\MappingManager.cpp:136 dcpp\MappingManager.cpp:187
+#: dcpp\MappingManager.cpp:136 dcpp\MappingManager.cpp:190
 #, boost-format
 msgid "%1% %2% port (%3% %4%)"
 msgstr "%1% %2% порт (%3% %4%)"
@@ -99,7 +99,7 @@ msgstr "%1% не е валидна приставка"
 msgid "%1% is not compatible with %2%"
 msgstr "%1% е несъвместим с %2%"
 
-#: dcpp\HashManager.cpp:670
+#: dcpp\HashManager.cpp:687
 #, boost-format
 msgid ""
 "%1% not shared; calculated CRC32 does not match the one found in SFV file."
@@ -107,7 +107,7 @@ msgstr ""
 "%1% не е споделен; изчислената CRC32 сума не съвпада с намерената в SFV "
 "файла."
 
-#: dcpp\HashManager.cpp:672
+#: dcpp\HashManager.cpp:689
 #, boost-format
 msgid "%1% not shared; hashing did not complete."
 msgstr ""
@@ -127,7 +127,7 @@ msgstr "%1% бе изгонен: %2%"
 msgid "%1%/s"
 msgstr "%1%/s"
 
-#: dcpp\ConnectivityManager.cpp:322
+#: dcpp\ConnectivityManager.cpp:324
 #, boost-format
 msgid "%1%: %2%"
 msgstr ""
@@ -163,11 +163,11 @@ msgstr "Файл с различна големина вече съществу�
 msgid "A file with the same hash already exists in your share"
 msgstr "Файл със същия хеш вече съществува в споделеното от вас"
 
-#: dcpp\ConnectivityManager.cpp:258
+#: dcpp\ConnectivityManager.cpp:260
 msgid "Active mode"
 msgstr "Активен режим"
 
-#: dcpp\ConnectivityManager.cpp:260
+#: dcpp\ConnectivityManager.cpp:262
 #, boost-format
 msgid ""
 "Active mode behind a router that %1% can configure; port mapping status: %2%"
@@ -175,7 +175,7 @@ msgstr ""
 "Активен режим зад рутер, който %1% може да конфигурира; статус на "
 "пренасочването на портовете: %2%"
 
-#: dcpp\ConnectivityManager.cpp:309
+#: dcpp\ConnectivityManager.cpp:311
 msgid ""
 "Active mode could not be achieved; a manual configuration is recommended for "
 "better connectivity"
@@ -183,7 +183,7 @@ msgstr ""
 "Активният режим не може да бъде осъществен. Препоръчва се ръчна настройка за "
 "по-добра връзка."
 
-#: dcpp\ConnectivityManager.cpp:186
+#: dcpp\ConnectivityManager.cpp:188
 msgid "All IPv6 addresses found are local; disabling connectivity"
 msgstr ""
 
@@ -213,16 +213,16 @@ msgstr ""
 msgid "Blocking '%1%', potential DDoS detected (originating hub '%2%')"
 msgstr ""
 
-#: dcpp\QueueManager.cpp:1668
+#: dcpp\QueueManager.cpp:1672
 msgid "CRC32 inconsistency (SFV-Check)"
 msgstr "CRC32 несъвпадение (SFV-проверка)"
 
-#: dcpp\QueueManager.cpp:1659
+#: dcpp\QueueManager.cpp:1663
 #, boost-format
 msgid "CRC32 inconsistency (SFV-Check): %1%"
 msgstr "CRC32 несъответствие (SFV-Проверка): %1%"
 
-#: dcpp\CryptoManager.cpp:372
+#: dcpp\CryptoManager.cpp:374
 #, boost-format
 msgid "Certificate verification for %1% failed with error: %2%"
 msgstr ""
@@ -232,6 +232,7 @@ msgid "Compressed"
 msgstr "Компресиран"
 
 #: dcpp\BufferedSocket.cpp:202 dcpp\SSLSocket.cpp:179 dcpp\SSLSocket.cpp:186
+#: dcpp\SSLSocket.cpp:196 dcpp\SSLSocket.cpp:208
 msgid "Connection closed"
 msgstr "Връзката е прекъсната"
 
@@ -240,7 +241,7 @@ msgstr "Връзката е прекъсната"
 msgid "Connection timeout"
 msgstr "Времето за свързване изтече"
 
-#: dcpp\ConnectivityManager.cpp:321
+#: dcpp\ConnectivityManager.cpp:323
 #, fuzzy, boost-format
 msgid "Connectivity (%1%): %2%"
 msgstr "Свързване: "
@@ -250,7 +251,7 @@ msgstr "Свързване: "
 msgid "Connectivity error: %1%"
 msgstr "Грешка при свързване: %1%"
 
-#: dcpp\ConnectivityManager.cpp:270
+#: dcpp\ConnectivityManager.cpp:272
 #, fuzzy, boost-format
 msgid ""
 "Connectivity information:\n"
@@ -284,7 +285,7 @@ msgstr ""
 msgid "Connectivity restored"
 msgstr "Връзката е възстановена"
 
-#: dcpp\ConnectivityManager.cpp:248
+#: dcpp\ConnectivityManager.cpp:250
 msgid "Connectivity settings are being configured; try again later"
 msgstr "Настройките за сързване се конфигурират; опитайте отново по-късно"
 
@@ -301,7 +302,7 @@ msgstr "Грешка при отваряне на избрания файл: %1%
 msgid "Country information"
 msgstr "Информация за страната"
 
-#: dcpp\ConnectivityManager.cpp:150
+#: dcpp\ConnectivityManager.cpp:152
 msgid "Determining the best connectivity settings..."
 msgstr "Определяне на най-добрите настройки за свързване ..."
 
@@ -309,11 +310,11 @@ msgstr "Определяне на най-добрите настройки за 
 msgid "Directory"
 msgstr "Директория"
 
-#: dcpp\ShareManager.cpp:408
+#: dcpp\ShareManager.cpp:409
 msgid "Directory already shared"
 msgstr "Директорията вече е споделена"
 
-#: dcpp\ShareManager.cpp:395
+#: dcpp\ShareManager.cpp:396
 msgid "Directory is hidden"
 msgstr "Директорията е скрита"
 
@@ -321,7 +322,7 @@ msgstr "Директорията е скрита"
 msgid "Directory missing name attribute"
 msgstr "Липсва атрибут за име на директорията"
 
-#: dcpp\ConnectivityManager.cpp:263
+#: dcpp\ConnectivityManager.cpp:265
 #, fuzzy
 msgid "Disabled"
 msgstr "деактивирано"
@@ -347,7 +348,7 @@ msgstr "Документ"
 msgid "Download Queue"
 msgstr "Опашка за сваляне"
 
-#: dcpp\ShareManager.cpp:830
+#: dcpp\ShareManager.cpp:831
 #, boost-format
 msgid ""
 "Duplicate file will not be shared: %1% (Size: %2% B) Dupe matched against: "
@@ -365,7 +366,7 @@ msgstr "Дублиращ се запис в списъка с файлове"
 msgid "Duplicate source: %1%"
 msgstr "Повтарящ се източник: %1%"
 
-#: dcpp\MappingManager.cpp:142 dcpp\MappingManager.cpp:199
+#: dcpp\MappingManager.cpp:142 dcpp\MappingManager.cpp:202
 msgid "Encrypted transfer"
 msgstr "Криптиран трансфер"
 
@@ -374,7 +375,7 @@ msgstr "Криптиран трансфер"
 msgid "Endless redirection loop (%1%)"
 msgstr "Безкрайно циклично пренасочване (%1%)"
 
-#: dcpp\HashManager.cpp:518
+#: dcpp\HashManager.cpp:521
 #, boost-format
 msgid "Error creating hash data file: %1%"
 msgstr "Грешка при създаване на хеш файл: %1%"
@@ -385,8 +386,8 @@ msgid "Error during compression"
 msgstr "Грешка при компресиране"
 
 #: dcpp\BZUtils.cpp:75 dcpp\BZUtils.cpp:97 dcpp\BZUtils.cpp:100
-#: dcpp\CryptoManager.cpp:523 dcpp\CryptoManager.cpp:542
-#: dcpp\CryptoManager.cpp:556 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
+#: dcpp\CryptoManager.cpp:525 dcpp\CryptoManager.cpp:544
+#: dcpp\CryptoManager.cpp:558 dcpp\ZUtils.cpp:117 dcpp\ZUtils.cpp:142
 #: dcpp\ZUtils.cpp:156
 msgid "Error during decompression"
 msgstr "Грешка при декомпресиране"
@@ -395,7 +396,7 @@ msgstr "Грешка при декомпресиране"
 msgid "Error generating certificate"
 msgstr "Грешка при генериране на сертификат"
 
-#: dcpp\HashManager.cpp:677
+#: dcpp\HashManager.cpp:694
 #, boost-format
 msgid "Error hashing %1%: %2%"
 msgstr "Грешка при хеширане %1%: %2%"
@@ -410,7 +411,7 @@ msgstr "Грешка при зареждане на %1%: %2%"
 msgid "Error loading %1%: %2%"
 msgstr "Грешка при зареждане на %1%: %2%"
 
-#: dcpp\HashManager.cpp:110 dcpp\HashManager.cpp:312
+#: dcpp\HashManager.cpp:110 dcpp\HashManager.cpp:315
 #, boost-format
 msgid "Error saving hash data: %1%"
 msgstr "Грешка при запазване на хеш данни: %1%"
@@ -419,33 +420,33 @@ msgstr "Грешка при запазване на хеш данни: %1%"
 msgid "Executable"
 msgstr "Изпълним"
 
-#: dcpp\MappingManager.cpp:109 dcpp\MappingManager.cpp:226
+#: dcpp\MappingManager.cpp:109 dcpp\MappingManager.cpp:229
 msgid "Failed to create port mappings"
 msgstr "Грешка при пренасочването на портовете"
 
-#: dcpp\MappingManager.cpp:215
+#: dcpp\MappingManager.cpp:218
 msgid "Failed to get external IP"
 msgstr "Грешка при взимане на външен IP адрес"
 
-#: dcpp\MappingManager.cpp:182
+#: dcpp\MappingManager.cpp:185
 #, boost-format
 msgid "Failed to initialize the %1% interface"
 msgstr "Не може да се инициализира %1% интерфейсът"
 
-#: dcpp\CryptoManager.cpp:267
+#: dcpp\CryptoManager.cpp:268
 msgid "Failed to load certificate file"
 msgstr "Неуспешно зареждане на файла със сертификат"
 
-#: dcpp\CryptoManager.cpp:275
+#: dcpp\CryptoManager.cpp:276
 msgid "Failed to load private key"
 msgstr "Неуспешно зареждане на личния ключ"
 
-#: dcpp\CryptoManager.cpp:288
+#: dcpp\CryptoManager.cpp:289
 #, boost-format
 msgid "Failed to load trusted certificate from %1%"
 msgstr "Неуспех при зареждане на доверен сертификат от %1%"
 
-#: dcpp\MappingManager.cpp:190
+#: dcpp\MappingManager.cpp:193
 #, boost-format
 msgid "Failed to map the %1% port (%2% %3%) with the %4% interface"
 msgstr "Неуспешно пренасочване на порта за %1%  (%2% %3%) с %4% интерфейса"
@@ -454,7 +455,7 @@ msgstr "Неуспешно пренасочване на порта за %1%  (%
 msgid "Failed to negotiate base protocol"
 msgstr "Грешка при преговаряне за базов протокол"
 
-#: dcpp\MappingManager.cpp:237
+#: dcpp\MappingManager.cpp:240
 #, boost-format
 msgid ""
 "Failed to remove port mappings from the %1% device with the %2% interface"
@@ -474,21 +475,21 @@ msgstr ""
 msgid "File already exists at the target location"
 msgstr "Файлът вече съществува на това място"
 
-#: dcpp\ShareManager.cpp:996
+#: dcpp\ShareManager.cpp:1001
 #, boost-format
 msgid "File list %1% generated"
 msgstr "Създаден е файлов списък %1%"
 
-#: dcpp\ShareManager.cpp:862
+#: dcpp\ShareManager.cpp:863
 #, boost-format
 msgid "File list refresh failed: %1%"
 msgstr "Грешка при обновяване на списъка с файлове: %1%"
 
-#: dcpp\ShareManager.cpp:925
+#: dcpp\ShareManager.cpp:928
 msgid "File list refresh finished"
 msgstr "Обновяването на списъка с файлове завърши"
 
-#: dcpp\ShareManager.cpp:845
+#: dcpp\ShareManager.cpp:846
 msgid ""
 "File list refresh in progress, please wait for it to finish before trying to "
 "refresh again"
@@ -496,7 +497,7 @@ msgstr ""
 "В момента тече обновяване на списъка с файловете, моля изчакайте преди да "
 "опитате да обновите отново"
 
-#: dcpp\ShareManager.cpp:890
+#: dcpp\ShareManager.cpp:893
 msgid "File list refresh initiated"
 msgstr "Започва обновяване на списъка с файлове"
 
@@ -519,11 +520,11 @@ msgstr "Завършено хеширане: %1% (%2%)"
 msgid "Full tree does not match TTH root"
 msgstr "Списъка не съответства на TTH-хеша"
 
-#: dcpp\CryptoManager.cpp:256
+#: dcpp\CryptoManager.cpp:257
 msgid "Generated new TLS certificate"
 msgstr "Генерира се нов TLS сертификат"
 
-#: dcpp\MappingManager.cpp:248
+#: dcpp\MappingManager.cpp:251
 msgid "Generic"
 msgstr "Генеричен"
 
@@ -532,7 +533,7 @@ msgstr "Генеричен"
 msgid "HTTP file download failed to create file %1%, error: %2%"
 msgstr ""
 
-#: dcpp\HashManager.cpp:257
+#: dcpp\HashManager.cpp:260
 #, fuzzy, boost-format
 msgid "Hash data rebuilding failed: %1%"
 msgstr "Неуспешно хеширане: %1%"
@@ -541,7 +542,12 @@ msgstr "Неуспешно хеширане: %1%"
 msgid "Hash database"
 msgstr "База-данни с хешове"
 
-#: dcpp\HashManager.cpp:597
+#: dcpp\HashManager.cpp:595
+#, fuzzy
+msgid "Hash database rebuild has been scheduled"
+msgstr "Базата данни с хешове е построена отново"
+
+#: dcpp\HashManager.cpp:610
 msgid "Hash database rebuilt"
 msgstr "Базата данни с хешове е построена отново"
 
@@ -562,7 +568,7 @@ msgstr ""
 msgid "Ignore"
 msgstr "Игнорирай"
 
-#: dcpp\FavoriteManager.cpp:734
+#: dcpp\FavoriteManager.cpp:735
 #, boost-format
 msgid "Invalid URL: %1%"
 msgstr "Невалиден URL адрес: %1%"
@@ -581,7 +587,7 @@ msgid "Invalid file list extension (must be .xml or .bz2)"
 msgstr ""
 "Невалидно разширение на списъка с файлове (трябва да бъде .xml или .bz2)"
 
-#: dcpp\ShareManager.cpp:615
+#: dcpp\ShareManager.cpp:616
 #, boost-format
 msgid "Invalid file name found while hashing folder %1%"
 msgstr "Невалидно име на файл, намерен при хеширане на папка %1%"
@@ -591,7 +597,7 @@ msgstr "Невалидно име на файл, намерен при хеши�
 msgid "Invalid regular expression: %1%"
 msgstr "Невалиден регулярен израз: %1%"
 
-#: dcpp\SettingsManager.cpp:712
+#: dcpp\SettingsManager.cpp:714
 msgid "Invalid search type name"
 msgstr "Невалидно име за типа търсене"
 
@@ -607,11 +613,15 @@ msgstr ""
 "Невалиден целеви файл (липсваща папка - проверете папката за сваляне по "
 "подразбиране)"
 
-#: dcpp\FavoriteManager.cpp:476
+#: dcpp\SSLSocket.cpp:214
+msgid "Keyprint mismatch"
+msgstr ""
+
+#: dcpp\FavoriteManager.cpp:477
 msgid "Kick user(s)"
 msgstr "Изгони потребителя(ите)"
 
-#: dcpp\ConnectivityManager.cpp:194
+#: dcpp\ConnectivityManager.cpp:196
 msgid "Local network with possible NAT detected, trying to map the ports..."
 msgstr ""
 "Открита е локална мрежа с възможност за преобразуване на мрежовите адреси и "
@@ -634,7 +644,7 @@ msgstr "Записани са повече байтове от заявения 
 msgid "No certificate file chosen"
 msgstr "Няма избран файл със сертификат"
 
-#: dcpp\ShareManager.cpp:391
+#: dcpp\ShareManager.cpp:392
 msgid "No directory specified"
 msgstr "Не е определена папка"
 
@@ -646,7 +656,7 @@ msgstr "Няма избран файл с личен ключ"
 msgid "No slots available"
 msgstr "Няма налични слотове"
 
-#: dcpp\SettingsManager.cpp:770
+#: dcpp\SettingsManager.cpp:772
 msgid "No such search type"
 msgstr "Няма такъв тип търсене"
 
@@ -659,7 +669,7 @@ msgstr "Не-UTF-8 данни в ADC връзка"
 msgid "Not listening for connections - please restart %1%"
 msgstr "Не се следи за връзки - моля, рестартирайте %1%"
 
-#: dcpp\ClientManager.cpp:148 dcpp\ClientManager.cpp:179
+#: dcpp\ClientManager.cpp:150 dcpp\ClientManager.cpp:181
 #: dcpp\FinishedManager.cpp:130 dcpp\FinishedManager.cpp:136
 #: dcpp\FinishedManager.cpp:142 dcpp\SearchManager.cpp:337
 #: dcpp\SearchManager.cpp:398 dcpp\Transfer.cpp:80 dcpp\Transfer.cpp:84
@@ -670,7 +680,7 @@ msgstr "Извън линия"
 msgid "Partial file list"
 msgstr "Непълен файлов списък"
 
-#: dcpp\ConnectivityManager.cpp:262
+#: dcpp\ConnectivityManager.cpp:264
 msgid "Passive mode"
 msgstr "Пасивен режим"
 
@@ -678,21 +688,21 @@ msgstr "Пасивен режим"
 msgid "Picture"
 msgstr "Изображение"
 
-#: dcpp\MappingManager.cpp:242
+#: dcpp\MappingManager.cpp:245
 #, boost-format
 msgid "Port mapping: %1%"
 msgstr "Пренасочване на портове: %1%"
 
-#: dcpp\ConnectivityManager.cpp:176
+#: dcpp\ConnectivityManager.cpp:178
 msgid ""
 "Public IP address detected, selecting active mode with direct connection"
 msgstr "Открит е публичен IP адрес. Изберете активен режим с директна връзка."
 
-#: dcpp\FavoriteManager.cpp:480
+#: dcpp\FavoriteManager.cpp:481
 msgid "Redirect user(s)"
 msgstr "Пренасочване на потребителя(ите)"
 
-#: dcpp\ShareManager.cpp:411
+#: dcpp\ShareManager.cpp:412
 msgid "Remove all subdirectories before adding this one"
 msgstr "Премахване на всички подпапки преди да се добави тази"
 
@@ -700,11 +710,11 @@ msgstr "Премахване на всички подпапки преди да 
 msgid "Response does not match request"
 msgstr "Отговора не съвпада с искането"
 
-#: dcpp\MappingManager.cpp:143 dcpp\MappingManager.cpp:200
+#: dcpp\MappingManager.cpp:143 dcpp\MappingManager.cpp:203
 msgid "Search"
 msgstr "Търсене"
 
-#: dcpp\ConnectivityManager.cpp:360
+#: dcpp\ConnectivityManager.cpp:362
 msgid "Search (UDP)"
 msgstr "Търсене (UDP)"
 
@@ -734,7 +744,7 @@ msgstr "Споделени файлове"
 msgid "Socks server authentication failed (bad login / password?)"
 msgstr "Грешка при свързването със Socks сървъра. (грешно име / парола?)"
 
-#: dcpp\MappingManager.cpp:203
+#: dcpp\MappingManager.cpp:206
 #, boost-format
 msgid ""
 "Successfully created port mappings (Transfers: %1%, Encrypted transfers: "
@@ -749,7 +759,7 @@ msgid ""
 "Successfully created port mappings on the %1% device with the %2% interface"
 msgstr "Успешно пренасочване на портовете на устройството %1% с %2% интерфейса"
 
-#: dcpp\MappingManager.cpp:236
+#: dcpp\MappingManager.cpp:239
 #, boost-format
 msgid ""
 "Successfully removed port mappings from the %1% device with the %2% interface"
@@ -757,16 +767,16 @@ msgstr ""
 "Успешно премахнато пренасочване на портове на устройството %1% с %2% "
 "интерфейса"
 
-#: dcpp\CryptoManager.cpp:471
+#: dcpp\CryptoManager.cpp:473
 #, boost-format
 msgid "Supplied KeyPrint %1% did not match %2%."
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:469
+#: dcpp\CryptoManager.cpp:471
 msgid "Supplied KeyPrint did not match any certificate."
 msgstr ""
 
-#: dcpp\CryptoManager.cpp:258
+#: dcpp\CryptoManager.cpp:259
 #, boost-format
 msgid "TLS disabled, failed to generate certificate: %1%"
 msgstr "TLS е изключен, неуспех при генериране на сертификат: %1%"
@@ -775,8 +785,9 @@ msgstr "TLS е изключен, неуспех при генериране на
 msgid "TLS disabled, no certificate file set"
 msgstr "TLS е изключен, няма дефиниран файл със сертификат"
 
-#: dcpp\SSLSocket.cpp:197
-msgid "TLS error"
+#: dcpp\SSLSocket.cpp:223
+#, fuzzy, boost-format
+msgid "TLS error : %1%"
 msgstr "TLS грешка"
 
 #: dcpp\SearchManager.cpp:47
@@ -803,7 +814,7 @@ msgstr ""
 "Портът за криптиран трансфер не може да бъде същият като порта за трансфер, "
 "криптираните трансфери ще бъдат изключени"
 
-#: dcpp\QueueManager.cpp:1502
+#: dcpp\QueueManager.cpp:1506
 #, boost-format
 msgid ""
 "The queued file %1% already exists in your share, removing from the queue"
@@ -822,7 +833,7 @@ msgstr "Socks сървъра не можа да установи връзка"
 msgid "The socks server requires authentication"
 msgstr "Socks сървъра изисква идентификация (име и парола)"
 
-#: dcpp\ShareManager.cpp:399
+#: dcpp\ShareManager.cpp:400
 msgid "The temporary download directory cannot be shared"
 msgstr "Временната директория не може да бъде споделяна"
 
@@ -843,7 +854,7 @@ msgstr ""
 "Този хъб се опитва да използва клиента за спам %1%, помолете собственика на "
 "хъба да го поправи"
 
-#: dcpp\SettingsManager.cpp:716 dcpp\SettingsManager.cpp:738
+#: dcpp\SettingsManager.cpp:718 dcpp\SettingsManager.cpp:740
 msgid "This search type already exists"
 msgstr "Този тип на търсене вече съществува"
 
@@ -852,11 +863,11 @@ msgstr "Този тип на търсене вече съществува"
 msgid "Too much data in response body (%1%)"
 msgstr ""
 
-#: dcpp\MappingManager.cpp:141 dcpp\MappingManager.cpp:198
+#: dcpp\MappingManager.cpp:141 dcpp\MappingManager.cpp:201
 msgid "Transfer"
 msgstr "Трансфер"
 
-#: dcpp\ConnectivityManager.cpp:354
+#: dcpp\ConnectivityManager.cpp:356
 msgid "Transfer (TCP)"
 msgstr "Трансфер (TCP)"
 
@@ -884,7 +895,7 @@ msgstr ""
 msgid "Unable to move %1% to %2% (%3%); renamed to %4%"
 msgstr "Неуспешно преместване на %1% към %2% (%3%); преименуван в %4%"
 
-#: dcpp\ConnectivityManager.cpp:164
+#: dcpp\ConnectivityManager.cpp:166
 #, boost-format
 msgid ""
 "Unable to open %1% port(s); connectivity settings must be configured manually"
@@ -892,12 +903,12 @@ msgstr ""
 "Не може да се отвори(ят) %1% порт(ове); Настройките за свързване трябва да "
 "се конфигурират ръчно"
 
-#: dcpp\QueueManager.cpp:1112
+#: dcpp\QueueManager.cpp:1116
 #, boost-format
 msgid "Unable to open filelist: %1%"
 msgstr "Грешка при отваряне на списъка с файлове: %1%"
 
-#: dcpp\HashManager.cpp:123
+#: dcpp\HashManager.cpp:126
 msgid "Unable to read hash data file"
 msgstr "Грешка при четене на хеш файла"
 
@@ -933,15 +944,15 @@ msgstr "Видео"
 msgid "You're trying to download from yourself!"
 msgstr "Опитвате се да сваляте файлове от себе си!"
 
-#: dcpp\ConnectivityManager.cpp:254
+#: dcpp\ConnectivityManager.cpp:256
 msgid "disabled"
 msgstr "деактивирано"
 
-#: dcpp\SettingsManager.cpp:213 dcpp\SettingsManager.cpp:214
+#: dcpp\SettingsManager.cpp:215 dcpp\SettingsManager.cpp:216
 msgid "downloaded from"
 msgstr "свален от"
 
-#: dcpp\ConnectivityManager.cpp:252
+#: dcpp\ConnectivityManager.cpp:254
 #, boost-format
 msgid ""
 "enabled\n"
@@ -949,10 +960,10 @@ msgid ""
 "\tIPv6 detection: %2%"
 msgstr ""
 
-#: dcpp\ConnectivityManager.cpp:267
+#: dcpp\ConnectivityManager.cpp:269
 msgid "undefined"
 msgstr "неопределен"
 
-#: dcpp\SettingsManager.cpp:215
+#: dcpp\SettingsManager.cpp:217
 msgid "uploaded to"
 msgstr "качен на"

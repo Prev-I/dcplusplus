@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2024-10-14 13:33+0200\n"
+"POT-Creation-Date: 2025-08-17 13:46+0200\n"
 "PO-Revision-Date: 2012-05-16 01:15+0000\n"
 "Last-Translator: Launchpad Translations Administrators <Unknown>\n"
 "Language-Team: Malayalam <ml@li.org>\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
-"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
+"X-Launchpad-Export-Date: 2025-09-09 10:36+0000\n"
+"X-Generator: Launchpad (build 3db21b43f675a56d404bb64e0fe1fcfc5dc01a90)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -32,7 +32,7 @@ msgstr "സജ്ജീകരണങ്ങള്‍"
 msgid "% transferred"
 msgstr "% കൈമാറിയിരിക്കുന്നു"
 
-#: win32\MainWindow.cpp:1548
+#: win32\MainWindow.cpp:1552
 #, boost-format
 msgid ""
 "%1%\n"
@@ -155,7 +155,7 @@ msgstr[1] "%1% ഉപയോക്താക്കള്‍"
 msgid "%1% users"
 msgstr "%1% ഉപയോക്താവ്"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 #, fuzzy, boost-format
 msgid "%1%-level %2%"
 msgstr "D: %1%/s (%2%)"
@@ -180,7 +180,7 @@ msgid "%1%/s, %2% left"
 msgstr "%1%/s, %2% ബാക്കി"
 
 #: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
-#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1714
 #, fuzzy, boost-format
 msgid "%1%: %2%"
 msgstr "D: %1%/s (%2%)"
@@ -195,7 +195,7 @@ msgstr "ചേര്‍ക്കുക"
 msgid "&Add folder"
 msgstr "&തട്ട് ചേര്‍ക്കുക"
 
-#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "&ഫയല്‍ പട്ടിക കാണുക"
 
@@ -237,7 +237,7 @@ msgstr "&പകര്‍ത്തുക"
 msgid "&Copy\tCtrl+C"
 msgstr "&നോട്ട്‌പാഡ്tab]Ctrl+N"
 
-#: win32\MainWindow.cpp:1860
+#: win32\MainWindow.cpp:1865
 msgid "&Customize\tDouble-click"
 msgstr ""
 
@@ -289,7 +289,7 @@ msgstr "&തിരയുക\tCtrl+S"
 msgid "&Force attempt"
 msgstr ""
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1643 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "&ഫയല്‍ പട്ടിക ലഭ്യമാക്കുക"
 
@@ -301,12 +301,12 @@ msgstr "&കൂടയിലേക്ക് പോകുക"
 msgid "&Help"
 msgstr "&സഹായം"
 
-#: win32\MainWindow.cpp:1876
+#: win32\MainWindow.cpp:1881
 #, fuzzy
 msgid "&Hide\tCtrl+1"
 msgstr "&തിരയുക\tCtrl+S"
 
-#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1649 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr ""
 
@@ -387,7 +387,7 @@ msgstr "&തിരയുക\tCtrl+S"
 msgid "&Search hub"
 msgstr "തിരച്ചില്‍"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1652 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "&സ്വകാര്യ സന്ദേശം അയയ്ക്കുക"
 
@@ -466,7 +466,7 @@ msgstr "-:--:-- ബാക്കി"
 msgid "<Information unavailable>"
 msgstr "ഫയല്‍ ലഭ്യമല്ല"
 
-#: win32\WinUtil.cpp:1544
+#: win32\WinUtil.cpp:1547
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -520,11 +520,11 @@ msgstr ""
 msgid "Accept custom user commands from hub"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:185
+#: win32\ConnectivityManualPage.cpp:186
 msgid "Active mode (I have no router / I have configured my router)"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:188
+#: win32\ConnectivityManualPage.cpp:189
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr ""
 
@@ -533,7 +533,7 @@ msgstr ""
 msgid "Add"
 msgstr "ചേര്‍ക്കുക"
 
-#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1655
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr ""
@@ -609,7 +609,7 @@ msgstr ""
 msgid "Advanced"
 msgstr "സങ്കീര്‍ണ്ണമായ"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1610
 msgid "All"
 msgstr "എല്ലാം"
 
@@ -618,7 +618,7 @@ msgstr "എല്ലാം"
 msgid "All %1% users offline"
 msgstr "എല്ലാ %1% ഉപയോക്താക്കളും ഓഫ്‌ലൈനിലാണ്"
 
-#: win32\WinUtil.cpp:1705
+#: win32\WinUtil.cpp:1708
 #, fuzzy
 msgid "All columns"
 msgstr "എല്ലാ ഫയലുകളും"
@@ -660,7 +660,7 @@ msgstr ""
 msgid "Any"
 msgstr "ഏതെങ്കിലും"
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1571
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr ""
 
@@ -826,7 +826,7 @@ msgstr ""
 msgid "Below (maximum size)"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:226
+#: win32\ConnectivityManualPage.cpp:234
 #, fuzzy
 msgid "Bind Address"
 msgstr "വിലാസം"
@@ -973,7 +973,7 @@ msgstr ""
 msgid "Close all hubs"
 msgstr "എല്ലാ തിരച്ചില്‍ വിന്‍ഡോകളും അടയ്ക്കുക"
 
-#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1818
 msgid "Close all hubs of a favorite group"
 msgstr ""
 
@@ -989,7 +989,7 @@ msgstr "എല്ലാ തിരച്ചില്‍ വിന്‍ഡോക�
 msgid "Close disconnected hubs"
 msgstr ""
 
-#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1818
 msgid "Close hubs not in a favorite group"
 msgstr ""
 
@@ -1079,7 +1079,7 @@ msgstr ""
 msgid "Connect to hub"
 msgstr ""
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1803
 msgid "Connected"
 msgstr "ബന്ധിച്ചു"
 
@@ -1110,7 +1110,7 @@ msgstr "സന്ദര്‍ഭം"
 msgid "Contribute"
 msgstr ""
 
-#: win32\WinUtil.cpp:1687
+#: win32\WinUtil.cpp:1690
 #, fuzzy
 msgid "Copy"
 msgstr "&പകര്‍ത്തുക"
@@ -1203,7 +1203,7 @@ msgstr "D: %1%"
 msgid "D: %1%/s (%2%)"
 msgstr "D: %1%/s (%2%)"
 
-#: win32\MainWindow.cpp:2023
+#: win32\MainWindow.cpp:2028
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
@@ -1233,7 +1233,7 @@ msgid "Decrease priority"
 msgstr "മുന്‍ഗണന നിശ്ചയിക്കുക"
 
 #: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
-#: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
+#: win32\ConnectivityManualPage.cpp:268 win32\FavHubProperties.cpp:268
 #: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr "ഡീഫോള്‍ട്ട്"
@@ -1309,7 +1309,7 @@ msgstr ""
 msgid "Disable"
 msgstr "പ്രവര്‍ത്തന സജ്ജമാക്കുക"
 
-#: win32\ConnectivityManualPage.cpp:194
+#: win32\ConnectivityManualPage.cpp:195
 #, fuzzy
 msgid "Disable connectivity"
 msgstr "&ബന്ധപ്പെടുക"
@@ -1323,7 +1323,7 @@ msgstr "പ്രവര്‍ത്തന സജ്ജമാക്കുക"
 msgid "Disconnect the direct encrypted channel"
 msgstr ""
 
-#: win32\WinUtil.cpp:1805
+#: win32\WinUtil.cpp:1808
 #, fuzzy
 msgid "Disconnected"
 msgstr "ബന്ധം വിച്ഛേദിക്കുക"
@@ -1374,11 +1374,11 @@ msgstr ""
 msgid "Do you really want to delete this search type?"
 msgstr ""
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1573
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:211
+#: win32\ConnectivityManualPage.cpp:212
 msgid "Don't allow hubs/NAT-PMP/UPnP to override"
 msgstr ""
 
@@ -1453,7 +1453,7 @@ msgstr "ഡൗണ്‍ലോഡ് ചെയ്തു കഴിഞ്ഞു"
 msgid "Download full list"
 msgstr ""
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2009
 #, fuzzy
 msgid "Download limit"
 msgstr "ഡൗണ്‍ലോഡുകള്‍"
@@ -1602,6 +1602,10 @@ msgstr ""
 msgid "Enable away mode when the Windows session is locked"
 msgstr ""
 
+#: win32\ConnectivityManualPage.cpp:229
+msgid "Enable broad device detection"
+msgstr ""
+
 #: win32\CertificatesPage.cpp:41
 msgid "Enable encrypted active search results in ADCS hubs"
 msgstr ""
@@ -1643,7 +1647,7 @@ msgstr ""
 msgid "Enter search here"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:207
+#: win32\ConnectivityManualPage.cpp:208
 msgid "Enter your external address here"
 msgstr ""
 
@@ -1660,12 +1664,12 @@ msgstr ""
 msgid "Error processing version information"
 msgstr ""
 
-#: win32\WinUtil.cpp:1451
+#: win32\WinUtil.cpp:1453
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1461
+#: win32\WinUtil.cpp:1463
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 
@@ -1674,7 +1678,7 @@ msgstr ""
 msgid "Error registering the %1% handler"
 msgstr ""
 
-#: win32\WinUtil.cpp:1496
+#: win32\WinUtil.cpp:1498
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1714,7 +1718,7 @@ msgstr ""
 msgid "Example hub tab"
 msgstr ""
 
-#: win32\MainWindow.cpp:2007
+#: win32\MainWindow.cpp:2012
 msgid "Exit"
 msgstr "പുറത്ത് കടക്കുക"
 
@@ -1748,11 +1752,11 @@ msgstr ""
 msgid "External / WAN IP"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:200
+#: win32\ConnectivityManualPage.cpp:201
 msgid "External / WAN IP address"
 msgstr ""
 
-#: win32\WinUtil.cpp:1571
+#: win32\WinUtil.cpp:1574
 msgid "External protocol request"
 msgstr ""
 
@@ -1818,7 +1822,7 @@ msgstr "പ്രിയപ്പെട്ടവ"
 msgid "Features"
 msgstr ""
 
-#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
+#: win32\MainWindow.cpp:1567 win32\MainWindow.cpp:1578
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 
@@ -2049,7 +2053,7 @@ msgstr "GiB"
 msgid "Global application style"
 msgstr ""
 
-#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1658 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr ""
 
@@ -2263,7 +2267,7 @@ msgstr ""
 msgid "IP (v6)"
 msgstr ""
 
-#: win32\MainWindow.cpp:1691
+#: win32\MainWindow.cpp:1695
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2363,7 +2367,7 @@ msgstr ""
 msgid "Invalid extension: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:1435
+#: win32\MainWindow.cpp:1439
 msgid "Invalid file list name"
 msgstr ""
 
@@ -2597,7 +2601,7 @@ msgstr "ഏറ്റവും കുറഞ്ഞ"
 msgid "M&odify"
 msgstr ""
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1548
 msgid "MAGNET Link detected"
 msgstr ""
 
@@ -3023,7 +3027,7 @@ msgstr ""
 msgid "Open crash log"
 msgstr ""
 
-#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2006
 msgid "Open downloads directory"
 msgstr ""
 
@@ -3126,7 +3130,7 @@ msgstr ""
 msgid "Parts: %1%"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:191
+#: win32\ConnectivityManualPage.cpp:192
 msgid "Passive mode (last resort - has serious limitations)"
 msgstr ""
 
@@ -3238,7 +3242,7 @@ msgstr "പോര്‍ട്ട്"
 msgid "Predefined"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:221
+#: win32\ConnectivityManualPage.cpp:222
 msgid "Preferred port mapper"
 msgstr ""
 
@@ -3456,7 +3460,9 @@ msgid "Register with Windows to handle .dcext files"
 msgstr ""
 
 #: win32\AdvancedPage.cpp:34
-msgid "Register with Windows to handle dchub://, adc:// and adcs:// URL links"
+msgid ""
+"Register with Windows to handle adc://, adcs://, dchub:// and nmdcs:// URL "
+"links"
 msgstr ""
 
 #: win32\AdvancedPage.cpp:35
@@ -3501,7 +3507,7 @@ msgstr ""
 msgid "Remove source"
 msgstr ""
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1661 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr ""
 
@@ -3571,7 +3577,7 @@ msgstr "തിരയുന്നു - %1%"
 msgid "Search - Ready to search..."
 msgstr "തിരച്ചില്‍ - തിരയുവാന്‍ തയ്യാര്‍..."
 
-#: win32\WinUtil.cpp:1729
+#: win32\WinUtil.cpp:1732
 #, fuzzy, boost-format
 msgid "Search Hubs for \"%1%\""
 msgstr "%1% വേണ്ടി തിരയുന്നു..."
@@ -3584,7 +3590,7 @@ msgstr ""
 msgid "Search String"
 msgstr ""
 
-#: win32\WinUtil.cpp:1735
+#: win32\WinUtil.cpp:1738
 #, fuzzy
 msgid "Search by TTH"
 msgstr "തിരച്ചില്‍"
@@ -3757,7 +3763,7 @@ msgstr ""
 msgid "Setting name"
 msgstr "സജ്ജീകരണങ്ങള്‍"
 
-#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2008
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "സജ്ജീകരണങ്ങള്‍"
@@ -3818,7 +3824,7 @@ msgstr ""
 msgid "Shell menus"
 msgstr ""
 
-#: win32\MainWindow.cpp:2000
+#: win32\MainWindow.cpp:2005
 msgid "Show"
 msgstr ""
 
@@ -3839,7 +3845,7 @@ msgstr ""
 msgid "Show timestamps in chat by default"
 msgstr ""
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1869
 #: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
@@ -4001,6 +4007,10 @@ msgstr ""
 msgid "Stored password sent..."
 msgstr ""
 
+#: win32\AspectChat.h:56
+msgid "String not found : "
+msgstr ""
+
 #: win32\SettingsDialog.cpp:178 win32\StylesPage.cpp:67
 msgid "Styles"
 msgstr ""
@@ -4056,25 +4066,25 @@ msgstr ""
 msgid "Tag"
 msgstr ""
 
-#: win32\MainWindow.cpp:1565
+#: win32\MainWindow.cpp:1569
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 
-#: win32\MainWindow.cpp:1561
+#: win32\MainWindow.cpp:1565
 msgid "Testing version of DC++"
 msgstr ""
 
-#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
+#: win32\MainWindow.cpp:1566 win32\MainWindow.cpp:1577
 msgid "Thank you for using a testing version of DC++!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
+#: win32\MainWindow.cpp:1713 win32\MainWindow.cpp:1783
 #, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr ""
 
-#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
-#: win32\MainWindow.cpp:1768
+#: win32\MainWindow.cpp:1742 win32\MainWindow.cpp:1744
+#: win32\MainWindow.cpp:1772
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr ""
@@ -4094,7 +4104,7 @@ msgid ""
 "group."
 msgstr ""
 
-#: win32\MainWindow.cpp:1895
+#: win32\MainWindow.cpp:1900
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4108,7 +4118,7 @@ msgstr ""
 msgid "The message cannot be delivered because the user is offline."
 msgstr ""
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1572
 msgid "The requested link is "
 msgstr ""
 
@@ -4128,7 +4138,7 @@ msgstr ""
 msgid "This is an example of a balloon popup notification!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1564
+#: win32\MainWindow.cpp:1568
 msgid "This message will show up in the status bar in the future."
 msgstr ""
 
@@ -4184,7 +4194,7 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr ""
 
-#: win32\MainWindow.cpp:1858
+#: win32\MainWindow.cpp:1863
 msgid "Toolbar"
 msgstr ""
 
@@ -4258,7 +4268,7 @@ msgstr ""
 msgid "Un-sets Away status."
 msgstr ""
 
-#: win32\MainWindow.cpp:1422
+#: win32\MainWindow.cpp:1426
 #, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4304,7 +4314,7 @@ msgstr "&നീക്കം ചെയ്യുക"
 msgid "Updating a plugin"
 msgstr ""
 
-#: win32\MainWindow.cpp:1713
+#: win32\MainWindow.cpp:1717
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr ""
@@ -4314,7 +4324,7 @@ msgstr ""
 msgid "Upload Slots"
 msgstr "ഡൗണ്‍ലോഡുകള്‍"
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2010
 #, fuzzy
 msgid "Upload limit"
 msgstr "ഡൗണ്‍ലോഡുകള്‍"
@@ -4333,7 +4343,7 @@ msgstr "ഡൗണ്‍ലോഡുകള്‍"
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr ""
 
-#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1969 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr ""
 
@@ -4513,7 +4523,7 @@ msgid ""
 "Click here to proceed."
 msgstr ""
 
-#: win32\WinUtil.cpp:1566
+#: win32\WinUtil.cpp:1569
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4594,11 +4604,11 @@ msgstr "നിര്‍ദ്ദേശം"
 msgid "beginning"
 msgstr ""
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 msgid "city"
 msgstr ""
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 #, fuzzy
 msgid "country"
 msgstr "രാജ്യം"

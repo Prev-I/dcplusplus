@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2024-10-14 13:33+0200\n"
-"PO-Revision-Date: 2024-10-14 19:41+0000\n"
+"POT-Creation-Date: 2025-08-17 13:46+0200\n"
+"PO-Revision-Date: 2025-08-22 19:16+0000\n"
 "Last-Translator: Sopor <Unknown>\n"
 "Language-Team: Swedish <sv@li.org>\n"
 "Language: sv\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
-"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
+"X-Launchpad-Export-Date: 2025-09-09 10:36+0000\n"
+"X-Generator: Launchpad (build 3db21b43f675a56d404bb64e0fe1fcfc5dc01a90)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -31,7 +31,7 @@ msgstr " inställningar laddade"
 msgid "% transferred"
 msgstr "% överfört"
 
-#: win32\MainWindow.cpp:1548
+#: win32\MainWindow.cpp:1552
 #, boost-format
 msgid ""
 "%1%\n"
@@ -155,7 +155,7 @@ msgstr[1] "%1% användare"
 msgid "%1% users"
 msgstr "%1% användare"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 #, boost-format
 msgid "%1%-level %2%"
 msgstr "%1%-nivå %2%"
@@ -180,7 +180,7 @@ msgid "%1%/s, %2% left"
 msgstr "%1%/s, %2% kvar"
 
 #: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
-#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1714
 #, boost-format
 msgid "%1%: %2%"
 msgstr "%1%: %2%"
@@ -195,7 +195,7 @@ msgstr "&Lägg till"
 msgid "&Add folder"
 msgstr "&Lägg till mapp"
 
-#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "&Bläddra i fillistan"
 
@@ -235,7 +235,7 @@ msgstr "&Kopiera"
 msgid "&Copy\tCtrl+C"
 msgstr "&Kopiera\tCtrl+C"
 
-#: win32\MainWindow.cpp:1860
+#: win32\MainWindow.cpp:1865
 msgid "&Customize\tDouble-click"
 msgstr "&Anpassa\tDubbelklicka"
 
@@ -284,7 +284,7 @@ msgstr "&Sök...\tCtrl+F"
 msgid "&Force attempt"
 msgstr "&Tvinga försök"
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1643 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "&Hämta fillista"
 
@@ -296,11 +296,11 @@ msgstr "&Gå till mapp"
 msgid "&Help"
 msgstr "&Hjälp"
 
-#: win32\MainWindow.cpp:1876
+#: win32\MainWindow.cpp:1881
 msgid "&Hide\tCtrl+1"
 msgstr "&Dölj\tCtrl+1"
 
-#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1649 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr "&Matcha kö"
 
@@ -379,7 +379,7 @@ msgstr "&Sök\tCtrl+S"
 msgid "&Search hub"
 msgstr "&Sök i hubb"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1652 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "&Skicka privat meddelande"
 
@@ -452,7 +452,7 @@ msgstr "-:--:--"
 msgid "<Information unavailable>"
 msgstr "<Information ej tillgänglig>"
 
-#: win32\WinUtil.cpp:1544
+#: win32\WinUtil.cpp:1547
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -509,11 +509,11 @@ msgstr "Över (minimum storlek)"
 msgid "Accept custom user commands from hub"
 msgstr "Acceptera anpassade användarkommandon från hubben"
 
-#: win32\ConnectivityManualPage.cpp:185
+#: win32\ConnectivityManualPage.cpp:186
 msgid "Active mode (I have no router / I have configured my router)"
 msgstr "Aktivt läge (Jag har ingen router / Jag har konfigurerat min router)"
 
-#: win32\ConnectivityManualPage.cpp:188
+#: win32\ConnectivityManualPage.cpp:189
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr "Aktivt läge (låt DC++ konfigurera min router med NAT-PMP / UPnP)"
 
@@ -521,7 +521,7 @@ msgstr "Aktivt läge (låt DC++ konfigurera min router med NAT-PMP / UPnP)"
 msgid "Add"
 msgstr "Lägg till"
 
-#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1655
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr "Lägg till i &Favoriter"
@@ -608,7 +608,7 @@ msgstr "Lägger till användarens fillista till nedladdningskön."
 msgid "Advanced"
 msgstr "Avancerat"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1610
 msgid "All"
 msgstr "Alla"
 
@@ -617,7 +617,7 @@ msgstr "Alla"
 msgid "All %1% users offline"
 msgstr "Alla %1% användare offline"
 
-#: win32\WinUtil.cpp:1705
+#: win32\WinUtil.cpp:1708
 msgid "All columns"
 msgstr "Alla kolumner"
 
@@ -658,7 +658,7 @@ msgstr "Det finns redan en grupp som heter \"%1%\""
 msgid "Any"
 msgstr "Alla"
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1571
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr "Alla program som öppnas kommer att ha samma rättigheter som DC++."
 
@@ -829,7 +829,7 @@ msgstr "Pip"
 msgid "Below (maximum size)"
 msgstr "Under (maximum storlek)"
 
-#: win32\ConnectivityManualPage.cpp:226
+#: win32\ConnectivityManualPage.cpp:234
 msgid "Bind Address"
 msgstr "Bindningsadress"
 
@@ -976,7 +976,7 @@ msgstr "Stäng alla fillistfönster"
 msgid "Close all hubs"
 msgstr "Stäng alla hubbar"
 
-#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1818
 msgid "Close all hubs of a favorite group"
 msgstr "Stäng alla hubbar i en favoritgrupp"
 
@@ -992,7 +992,7 @@ msgstr "Stäng alla sökfönster"
 msgid "Close disconnected hubs"
 msgstr "Stäng frånkopplade hubbar"
 
-#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1818
 msgid "Close hubs not in a favorite group"
 msgstr "Stäng hubbar som inte tillhör en favoritgrupp"
 
@@ -1082,7 +1082,7 @@ msgstr "Anslut till alla hubbar i den här gruppen"
 msgid "Connect to hub"
 msgstr "Anslut till hubb"
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1803
 msgid "Connected"
 msgstr "Ansluten"
 
@@ -1112,7 +1112,7 @@ msgstr "Snabbvalsmeny"
 msgid "Contribute"
 msgstr "Bidra"
 
-#: win32\WinUtil.cpp:1687
+#: win32\WinUtil.cpp:1690
 msgid "Copy"
 msgstr "Kopiera"
 
@@ -1200,7 +1200,7 @@ msgstr "D: %1%"
 msgid "D: %1%/s (%2%)"
 msgstr "D: %1%/s (%2%)"
 
-#: win32\MainWindow.cpp:2023
+#: win32\MainWindow.cpp:2028
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
@@ -1231,7 +1231,7 @@ msgid "Decrease priority"
 msgstr "Sänk prioritet"
 
 #: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
-#: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
+#: win32\ConnectivityManualPage.cpp:268 win32\FavHubProperties.cpp:268
 #: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr "Standard"
@@ -1302,7 +1302,7 @@ msgstr "Mappen eller mappnamnet finns redan"
 msgid "Disable"
 msgstr "Avaktivera"
 
-#: win32\ConnectivityManualPage.cpp:194
+#: win32\ConnectivityManualPage.cpp:195
 msgid "Disable connectivity"
 msgstr "Stäng av anslutning"
 
@@ -1314,7 +1314,7 @@ msgstr "Inaktiverad"
 msgid "Disconnect the direct encrypted channel"
 msgstr "Koppla från den krypterade förbindelsen"
 
-#: win32\WinUtil.cpp:1805
+#: win32\WinUtil.cpp:1808
 msgid "Disconnected"
 msgstr "Frånkopplad"
 
@@ -1367,11 +1367,11 @@ msgstr "Vill du verkligen ta bort valda användarmatchande definitioner?"
 msgid "Do you really want to delete this search type?"
 msgstr "Vill du verkligen ta bort den här söktypen?"
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1573
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr "Vill du fortfarande tillåta att öppna ett program på din dator?"
 
-#: win32\ConnectivityManualPage.cpp:211
+#: win32\ConnectivityManualPage.cpp:212
 msgid "Don't allow hubs/NAT-PMP/UPnP to override"
 msgstr "Tillåt inte att hubbar/NAT-PMP/UPnP to ändrar"
 
@@ -1444,7 +1444,7 @@ msgstr "Nedladdning klar"
 msgid "Download full list"
 msgstr "Ladde ner hel lista"
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2009
 msgid "Download limit"
 msgstr "Nedladdningsbegränsning"
 
@@ -1585,6 +1585,10 @@ msgstr "Aktivera bortaläge när DC++ minimeras"
 msgid "Enable away mode when the Windows session is locked"
 msgstr "Aktivera bortaläge när Windowssessionen låses"
 
+#: win32\ConnectivityManualPage.cpp:229
+msgid "Enable broad device detection"
+msgstr "Aktivera bred enhetsidentifiering"
+
 #: win32\CertificatesPage.cpp:41
 msgid "Enable encrypted active search results in ADCS hubs"
 msgstr "Aktivera krypterade aktiva sökresultat i ADCS-hubbar"
@@ -1625,7 +1629,7 @@ msgstr "Ange ett nytt värde"
 msgid "Enter search here"
 msgstr "Sök här"
 
-#: win32\ConnectivityManualPage.cpp:207
+#: win32\ConnectivityManualPage.cpp:208
 msgid "Enter your external address here"
 msgstr "Skriv in din externa adress här"
 
@@ -1642,14 +1646,14 @@ msgstr "Fel när anteckningsfilen skulle öppnas: %1%"
 msgid "Error processing version information"
 msgstr "Fel när versionsinformationen processades"
 
-#: win32\WinUtil.cpp:1451
+#: win32\WinUtil.cpp:1453
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 "Fel vid registrering av automatisk uppstart (kunde inte hitta eller skapa "
 "nyckel)"
 
-#: win32\WinUtil.cpp:1461
+#: win32\WinUtil.cpp:1463
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 "Fel vid registrering av automatisk start (kunde inte sätta nyckelvärde)"
@@ -1659,7 +1663,7 @@ msgstr ""
 msgid "Error registering the %1% handler"
 msgstr "Fel vid registrering av hanteraren för %1%"
 
-#: win32\WinUtil.cpp:1496
+#: win32\WinUtil.cpp:1498
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1706,7 +1710,7 @@ msgstr "Exakt storlek"
 msgid "Example hub tab"
 msgstr "Exempel på hubflik"
 
-#: win32\MainWindow.cpp:2007
+#: win32\MainWindow.cpp:2012
 msgid "Exit"
 msgstr "Avsluta"
 
@@ -1739,11 +1743,11 @@ msgstr "Filändelser för söktypen %1%"
 msgid "External / WAN IP"
 msgstr "Extern / WAN IP"
 
-#: win32\ConnectivityManualPage.cpp:200
+#: win32\ConnectivityManualPage.cpp:201
 msgid "External / WAN IP address"
 msgstr "Extern / WAN IP adress"
 
-#: win32\WinUtil.cpp:1571
+#: win32\WinUtil.cpp:1574
 msgid "External protocol request"
 msgstr "Extern protokollförfrågan"
 
@@ -1809,7 +1813,7 @@ msgstr "Favoriter"
 msgid "Features"
 msgstr "Funktioner"
 
-#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
+#: win32\MainWindow.cpp:1567 win32\MainWindow.cpp:1578
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 "Rapportera gärna buggar  du hittar via Hjälp > Länkar > Rapportera ett fel."
@@ -2027,7 +2031,7 @@ msgstr "GiB"
 msgid "Global application style"
 msgstr "Global programstil"
 
-#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1658 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr "Bevilja &extra slot"
 
@@ -2237,7 +2241,7 @@ msgstr "IP (v4)"
 msgid "IP (v6)"
 msgstr "IP (v6)"
 
-#: win32\MainWindow.cpp:1691
+#: win32\MainWindow.cpp:1695
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2339,7 +2343,7 @@ msgstr "Integritetskontroll: %1% (%2%)"
 msgid "Invalid extension: %1%"
 msgstr "Ogiltig filändelse: %1%"
 
-#: win32\MainWindow.cpp:1435
+#: win32\MainWindow.cpp:1439
 msgid "Invalid file list name"
 msgstr "Ogiltigt namn på fillista"
 
@@ -2578,7 +2582,7 @@ msgstr "Lägsta"
 msgid "M&odify"
 msgstr "&Ändra"
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1548
 msgid "MAGNET Link detected"
 msgstr "Magnetlänk upptäck"
 
@@ -3001,7 +3005,7 @@ msgstr "Öppna &mapp"
 msgid "Open crash log"
 msgstr "Öppna kraschlogg"
 
-#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2006
 msgid "Open downloads directory"
 msgstr "Öppna nedladdningskatalogen"
 
@@ -3108,7 +3112,7 @@ msgstr "Delmatchning"
 msgid "Parts: %1%"
 msgstr "Delar: %1%"
 
-#: win32\ConnectivityManualPage.cpp:191
+#: win32\ConnectivityManualPage.cpp:192
 msgid "Passive mode (last resort - has serious limitations)"
 msgstr "Passivt läge (Sista utvägen - har allvarliga begränsningar)"
 
@@ -3218,7 +3222,7 @@ msgstr "Port"
 msgid "Predefined"
 msgstr "Fördefinierad"
 
-#: win32\ConnectivityManualPage.cpp:221
+#: win32\ConnectivityManualPage.cpp:222
 msgid "Preferred port mapper"
 msgstr "Föredragen portmappare"
 
@@ -3432,9 +3436,12 @@ msgid "Register with Windows to handle .dcext files"
 msgstr "Registrera med Windows för att hantera .dcext-filer"
 
 #: win32\AdvancedPage.cpp:34
-msgid "Register with Windows to handle dchub://, adc:// and adcs:// URL links"
+msgid ""
+"Register with Windows to handle adc://, adcs://, dchub:// and nmdcs:// URL "
+"links"
 msgstr ""
-"Registrera med Windows för att hantera dchub://, adc:// och adcs:// länkar"
+"Registrera sig i Windows för att hantera webbadresslänkarna adc://, adcs://, "
+"dchub:// och nmdcs://"
 
 #: win32\AdvancedPage.cpp:35
 msgid "Register with Windows to handle magnet: URI links"
@@ -3478,7 +3485,7 @@ msgstr "Ta bort långsamma fillistor ur kön"
 msgid "Remove source"
 msgstr "Ta bort källa"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1661 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "Ta bort användare från kön"
 
@@ -3547,7 +3554,7 @@ msgstr "Sök - %1%"
 msgid "Search - Ready to search..."
 msgstr "Sök - Färdig att söka..."
 
-#: win32\WinUtil.cpp:1729
+#: win32\WinUtil.cpp:1732
 #, boost-format
 msgid "Search Hubs for \"%1%\""
 msgstr "Sök i hubbar efter \"%1%\""
@@ -3560,7 +3567,7 @@ msgstr "Sökmeny"
 msgid "Search String"
 msgstr "Söksträng"
 
-#: win32\WinUtil.cpp:1735
+#: win32\WinUtil.cpp:1738
 msgid "Search by TTH"
 msgstr "Sök med TTH"
 
@@ -3743,7 +3750,7 @@ msgstr ""
 msgid "Setting name"
 msgstr "Inställningsnamn"
 
-#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2008
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "Inställningar"
@@ -3802,7 +3809,7 @@ msgstr "Shellmeny"
 msgid "Shell menus"
 msgstr "Systemmenyer"
 
-#: win32\MainWindow.cpp:2000
+#: win32\MainWindow.cpp:2005
 msgid "Show"
 msgstr "Visa"
 
@@ -3823,7 +3830,7 @@ msgstr "Visar de som är skapade av DC++"
 msgid "Show timestamps in chat by default"
 msgstr "Visa tid i chatten"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1869
 #: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
@@ -3985,6 +3992,10 @@ msgstr "Status: Bortaläge - Dubbelklicka för att byta till Tillgänglig"
 msgid "Stored password sent..."
 msgstr "Lagrat lösenord sänt..."
 
+#: win32\AspectChat.h:56
+msgid "String not found : "
+msgstr "Strängen hittades inte "
+
 #: win32\SettingsDialog.cpp:178 win32\StylesPage.cpp:67
 msgid "Styles"
 msgstr "Stilar"
@@ -4038,26 +4049,26 @@ msgstr "Flikar"
 msgid "Tag"
 msgstr "Tagg"
 
-#: win32\MainWindow.cpp:1565
+#: win32\MainWindow.cpp:1569
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 "Testversionspåminnelsen kan inaktiveras helt via Inställningar > Avancerat."
 
-#: win32\MainWindow.cpp:1561
+#: win32\MainWindow.cpp:1565
 msgid "Testing version of DC++"
 msgstr "Testversion av DC++"
 
-#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
+#: win32\MainWindow.cpp:1566 win32\MainWindow.cpp:1577
 msgid "Thank you for using a testing version of DC++!"
 msgstr "Tack för att du använder en testversion av DC++!"
 
-#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
+#: win32\MainWindow.cpp:1713 win32\MainWindow.cpp:1783
 #, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "Lokaliseringsdatabasen %1% kunde inte uppdateras"
 
-#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
-#: win32\MainWindow.cpp:1768
+#: win32\MainWindow.cpp:1742 win32\MainWindow.cpp:1744
+#: win32\MainWindow.cpp:1772
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr "Lokaliseringsdatabasen %1% har blivit uppdaterad"
@@ -4080,7 +4091,7 @@ msgstr ""
 "Om du väljer \"Ja\" kommer alla hubbar att raderas!\n"
 "Om du väljer \"Nej\" kommer hubbar att flyttas till huvudgruppen."
 
-#: win32\MainWindow.cpp:1895
+#: win32\MainWindow.cpp:1900
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4097,7 +4108,7 @@ msgid "The message cannot be delivered because the user is offline."
 msgstr ""
 "Meddelandet kunde inte skickas för att användaren är inte längre tillgänglig."
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1572
 msgid "The requested link is "
 msgstr "Den begärda länken är "
 
@@ -4117,7 +4128,7 @@ msgstr "Denna hubb är inte din föredragna hubb"
 msgid "This is an example of a balloon popup notification!"
 msgstr "Detta är ett exempel på en balongnotifiering!"
 
-#: win32\MainWindow.cpp:1564
+#: win32\MainWindow.cpp:1568
 msgid "This message will show up in the status bar in the future."
 msgstr "Detta meddelande kommer hädanefter att dyka upp i statusfältet."
 
@@ -4181,7 +4192,7 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr "Växlar synligheten av listan över användare för den aktuella hubben."
 
-#: win32\MainWindow.cpp:1858
+#: win32\MainWindow.cpp:1863
 msgid "Toolbar"
 msgstr "Verktygsfält"
 
@@ -4252,7 +4263,7 @@ msgstr "Ej ignorera chatten"
 msgid "Un-sets Away status."
 msgstr "Avmarkerar Ivägstatus"
 
-#: win32\MainWindow.cpp:1422
+#: win32\MainWindow.cpp:1426
 #, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4300,7 +4311,7 @@ msgstr "Uppdatera insticksmodul"
 msgid "Updating a plugin"
 msgstr "Uppdaterar insticksmodul"
 
-#: win32\MainWindow.cpp:1713
+#: win32\MainWindow.cpp:1717
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr "Uppdaterar lokaliseringsdatabasen %1%"
@@ -4309,7 +4320,7 @@ msgstr "Uppdaterar lokaliseringsdatabasen %1%"
 msgid "Upload Slots"
 msgstr "Uppladdningsplatser"
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2010
 msgid "Upload limit"
 msgstr "Uppladdningsbegränsning"
 
@@ -4327,7 +4338,7 @@ msgstr "Uppladdningsbegränsning är %1% KiB/s"
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr "Uppladdningsbegränsning: %1%/s - Klicka för att ändra"
 
-#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1969 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "Ladda upp plats"
 
@@ -4512,7 +4523,7 @@ msgstr ""
 "Fortsätt endast om du vet vad du gör!\r\n"
 "Klicka här för att fortsätta."
 
-#: win32\WinUtil.cpp:1566
+#: win32\WinUtil.cpp:1569
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4606,11 +4617,11 @@ msgstr "och"
 msgid "beginning"
 msgstr "Start"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 msgid "city"
 msgstr "stad"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 msgid "country"
 msgstr "land"
 

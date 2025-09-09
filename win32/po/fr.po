@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: win32\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2024-10-14 13:33+0200\n"
-"PO-Revision-Date: 2024-11-01 09:42+0000\n"
+"POT-Creation-Date: 2025-08-17 13:46+0200\n"
+"PO-Revision-Date: 2025-08-22 11:25+0000\n"
 "Last-Translator: Kcchouette <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
-"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
+"X-Launchpad-Export-Date: 2025-09-09 10:36+0000\n"
+"X-Generator: Launchpad (build 3db21b43f675a56d404bb64e0fe1fcfc5dc01a90)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -31,7 +31,7 @@ msgstr " paramètres chargés"
 msgid "% transferred"
 msgstr "% transféré"
 
-#: win32\MainWindow.cpp:1548
+#: win32\MainWindow.cpp:1552
 #, boost-format
 msgid ""
 "%1%\n"
@@ -59,8 +59,8 @@ msgstr "%1% (%2%)"
 #, boost-format
 msgid "%1% / %2% item"
 msgid_plural "%1% / %2% items"
-msgstr[0] "%1% / %2% item"
-msgstr[1] "%1% / %2% items"
+msgstr[0] "%1% / %2% élément"
+msgstr[1] "%1% / %2% éléments"
 
 #: win32\SearchFrame.cpp:1155
 #, boost-format
@@ -154,7 +154,7 @@ msgstr[1] "%1% utilisateurs"
 msgid "%1% users"
 msgstr "%1% utilisateurs"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 #, boost-format
 msgid "%1%-level %2%"
 msgstr "[%1% - %2%]"
@@ -179,7 +179,7 @@ msgid "%1%/s, %2% left"
 msgstr "%1%/s, %2% restants"
 
 #: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
-#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1714
 #, boost-format
 msgid "%1%: %2%"
 msgstr "%1% : %2%"
@@ -194,7 +194,7 @@ msgstr "&Ajouter"
 msgid "&Add folder"
 msgstr "&Ajouter un dossier"
 
-#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "&Naviguer dans la liste de fichiers"
 
@@ -234,7 +234,7 @@ msgstr "&Copier"
 msgid "&Copy\tCtrl+C"
 msgstr "&Copier\tCtrl+C"
 
-#: win32\MainWindow.cpp:1860
+#: win32\MainWindow.cpp:1865
 msgid "&Customize\tDouble-click"
 msgstr "&Personnaliser\tDouble-clic"
 
@@ -283,7 +283,7 @@ msgstr "&Rechercher...\tCtrl+F"
 msgid "&Force attempt"
 msgstr "&Forcer la connexion"
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1643 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "&Télécharger la liste de fichiers"
 
@@ -295,11 +295,11 @@ msgstr "&Aller au dossier"
 msgid "&Help"
 msgstr "&Aide"
 
-#: win32\MainWindow.cpp:1876
+#: win32\MainWindow.cpp:1881
 msgid "&Hide\tCtrl+1"
 msgstr "&Cacher\tCtrl+1"
 
-#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1649 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr "&Correspondances"
 
@@ -378,7 +378,7 @@ msgstr "&Recherche\tCtrl+S"
 msgid "&Search hub"
 msgstr "Recherche dans ce hub"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1652 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "&Message privé"
 
@@ -451,7 +451,7 @@ msgstr "-:--:--"
 msgid "<Information unavailable>"
 msgstr "<Information indisponible>"
 
-#: win32\WinUtil.cpp:1544
+#: win32\WinUtil.cpp:1547
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -512,11 +512,11 @@ msgstr "Supérieure à (taille minimale)"
 msgid "Accept custom user commands from hub"
 msgstr "Accepter les commandes utilisateur personnalisées du hub"
 
-#: win32\ConnectivityManualPage.cpp:185
+#: win32\ConnectivityManualPage.cpp:186
 msgid "Active mode (I have no router / I have configured my router)"
 msgstr "Mode actif (pas de routeur / j'ai configuré mon routeur)"
 
-#: win32\ConnectivityManualPage.cpp:188
+#: win32\ConnectivityManualPage.cpp:189
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr "Mode actif (laisser DC++ configurer mon routeur avec NAT-PMP / UPnP)"
 
@@ -524,7 +524,7 @@ msgstr "Mode actif (laisser DC++ configurer mon routeur avec NAT-PMP / UPnP)"
 msgid "Add"
 msgstr "Ajouter"
 
-#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1655
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr "Ajouter aux &Favoris"
@@ -612,7 +612,7 @@ msgstr "Ajoute la liste de l'utilisateur à la Liste de Téléchargement."
 msgid "Advanced"
 msgstr "Avancé"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1610
 msgid "All"
 msgstr "Tous"
 
@@ -621,7 +621,7 @@ msgstr "Tous"
 msgid "All %1% users offline"
 msgstr "Les %1% utilisateurs sont déconnectés"
 
-#: win32\WinUtil.cpp:1705
+#: win32\WinUtil.cpp:1708
 msgid "All columns"
 msgstr "Toutes les colonnes"
 
@@ -666,7 +666,7 @@ msgstr "Un autre group avec pour nom \"%1%\" existe déjà"
 msgid "Any"
 msgstr "Tous"
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1571
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr "Tout programme démarré aura les mêmes droits d'accès que DC++."
 
@@ -696,7 +696,7 @@ msgstr "Auteur : "
 
 #: win32\UsersFrame.cpp:53
 msgid "Auto grant slot"
-msgstr "Slot auto"
+msgstr "Attribution automatique de slot"
 
 #: win32\QueuePage.cpp:58
 msgid "Auto priority settings"
@@ -838,7 +838,7 @@ msgstr "Bip"
 msgid "Below (maximum size)"
 msgstr "Inférieure à (taille maximale)"
 
-#: win32\ConnectivityManualPage.cpp:226
+#: win32\ConnectivityManualPage.cpp:234
 msgid "Bind Address"
 msgstr "Interface réseau"
 
@@ -988,7 +988,7 @@ msgstr "Fermer toutes les fenêtres de listes de fichiers"
 msgid "Close all hubs"
 msgstr "Fermer tous les hubs"
 
-#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1818
 msgid "Close all hubs of a favorite group"
 msgstr "Fermer tous les hubs d'un groupe favori"
 
@@ -1004,7 +1004,7 @@ msgstr "Fermer toutes les fenêtres de recherches"
 msgid "Close disconnected hubs"
 msgstr "Fermer les hubs déconnectés"
 
-#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1818
 msgid "Close hubs not in a favorite group"
 msgstr "Fermer les hubs qui ne sont pas dans un groupe favori"
 
@@ -1094,7 +1094,7 @@ msgstr "Connexion à tous les hubs de ce groupe"
 msgid "Connect to hub"
 msgstr "Connexion au hub"
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1803
 msgid "Connected"
 msgstr "Connecté"
 
@@ -1124,7 +1124,7 @@ msgstr "Contexte"
 msgid "Contribute"
 msgstr "Contribuer"
 
-#: win32\WinUtil.cpp:1687
+#: win32\WinUtil.cpp:1690
 msgid "Copy"
 msgstr "Copier"
 
@@ -1212,7 +1212,7 @@ msgstr "T : %1%"
 msgid "D: %1%/s (%2%)"
 msgstr "T : %1%/s (%2%)"
 
-#: win32\MainWindow.cpp:2023
+#: win32\MainWindow.cpp:2028
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
@@ -1243,7 +1243,7 @@ msgid "Decrease priority"
 msgstr "Diminuer la priorité"
 
 #: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
-#: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
+#: win32\ConnectivityManualPage.cpp:268 win32\FavHubProperties.cpp:268
 #: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr "Par défaut"
@@ -1314,7 +1314,7 @@ msgstr "Repertoire ou nom de repertoire déjà existant"
 msgid "Disable"
 msgstr "Désactiver"
 
-#: win32\ConnectivityManualPage.cpp:194
+#: win32\ConnectivityManualPage.cpp:195
 msgid "Disable connectivity"
 msgstr "Désactiver la connectivité"
 
@@ -1326,7 +1326,7 @@ msgstr "Désactivé"
 msgid "Disconnect the direct encrypted channel"
 msgstr "Déconnecter le canal direct crypté"
 
-#: win32\WinUtil.cpp:1805
+#: win32\WinUtil.cpp:1808
 msgid "Disconnected"
 msgstr "Déconnecté"
 
@@ -1383,13 +1383,13 @@ msgstr ""
 msgid "Do you really want to delete this search type?"
 msgstr "Voulez-vous vraiment supprimer cette catégorie de recherche?"
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1573
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 "Êtes-vous bien sûr d'autoriser le lancement d'un programme sur votre "
 "ordinateur ?"
 
-#: win32\ConnectivityManualPage.cpp:211
+#: win32\ConnectivityManualPage.cpp:212
 msgid "Don't allow hubs/NAT-PMP/UPnP to override"
 msgstr "Empêcher Hub/NAT-PMP/UPnP de mettre à jour l'IP"
 
@@ -1464,7 +1464,7 @@ msgstr "Téléchargement terminé"
 msgid "Download full list"
 msgstr "Télécharger la liste complète"
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2009
 msgid "Download limit"
 msgstr "Limite de téléchargement"
 
@@ -1604,6 +1604,10 @@ msgstr "Activer le mode absence quand DC++ est réduit"
 msgid "Enable away mode when the Windows session is locked"
 msgstr "Activer le mode absence quand la session Windows est bloquée"
 
+#: win32\ConnectivityManualPage.cpp:229
+msgid "Enable broad device detection"
+msgstr "Activer la détection large des appareils"
+
 #: win32\CertificatesPage.cpp:41
 msgid "Enable encrypted active search results in ADCS hubs"
 msgstr "Activer les résultats chiffrés de la recherche active des hubs ADCS"
@@ -1646,7 +1650,7 @@ msgstr "Entrer une nouvelle valeur"
 msgid "Enter search here"
 msgstr "Entrer la recherche ici"
 
-#: win32\ConnectivityManualPage.cpp:207
+#: win32\ConnectivityManualPage.cpp:208
 msgid "Enter your external address here"
 msgstr "Entrez votre adresse externe ici"
 
@@ -1663,14 +1667,14 @@ msgstr "Erreur lors du chargement du fichier du bloc-notes : %1%"
 msgid "Error processing version information"
 msgstr "Erreur lors du traitement des informations de version"
 
-#: win32\WinUtil.cpp:1451
+#: win32\WinUtil.cpp:1453
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 "Erreur lors de l'enregistrement de DC++ pour démarrage automatique (clé "
 "introuvable ou impossible à créer)"
 
-#: win32\WinUtil.cpp:1461
+#: win32\WinUtil.cpp:1463
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 "Erreur lors de l'enregistrement de DC++ pour démarrage automatique (valeur "
@@ -1681,7 +1685,7 @@ msgstr ""
 msgid "Error registering the %1% handler"
 msgstr "Erreur lors de la création de la clé de registre %1%"
 
-#: win32\WinUtil.cpp:1496
+#: win32\WinUtil.cpp:1498
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1729,7 +1733,7 @@ msgstr "Taille exacte"
 msgid "Example hub tab"
 msgstr "Exemple d'un onglet de hub"
 
-#: win32\MainWindow.cpp:2007
+#: win32\MainWindow.cpp:2012
 msgid "Exit"
 msgstr "Quitter"
 
@@ -1762,11 +1766,11 @@ msgstr "Extensions pour la catégorie de recherche %1%"
 msgid "External / WAN IP"
 msgstr "IP Externe / WAN"
 
-#: win32\ConnectivityManualPage.cpp:200
+#: win32\ConnectivityManualPage.cpp:201
 msgid "External / WAN IP address"
 msgstr "Adresse IP externe / WAN"
 
-#: win32\WinUtil.cpp:1571
+#: win32\WinUtil.cpp:1574
 msgid "External protocol request"
 msgstr "Requête de protocole externe"
 
@@ -1832,7 +1836,7 @@ msgstr "Favoris"
 msgid "Features"
 msgstr "Fonctionnalités"
 
-#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
+#: win32\MainWindow.cpp:1567 win32\MainWindow.cpp:1578
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 "N'hésitez pas à remonter tout bug rencontré via Aide > Liens > Signaler un "
@@ -2051,7 +2055,7 @@ msgstr "Gio"
 msgid "Global application style"
 msgstr "Style global de l'application"
 
-#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1658 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr "Accorder un &extra slot"
 
@@ -2263,7 +2267,7 @@ msgstr "IP (v4)"
 msgid "IP (v6)"
 msgstr "IP (v6)"
 
-#: win32\MainWindow.cpp:1691
+#: win32\MainWindow.cpp:1695
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2368,7 +2372,7 @@ msgstr "Vérification de l'intégrité : %1% (%2%)"
 msgid "Invalid extension: %1%"
 msgstr "Extension invalide : %1%"
 
-#: win32\MainWindow.cpp:1435
+#: win32\MainWindow.cpp:1439
 msgid "Invalid file list name"
 msgstr "Nom de liste de fichiers invalide"
 
@@ -2607,7 +2611,7 @@ msgstr "La plus Basse"
 msgid "M&odify"
 msgstr "M&odifier"
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1548
 msgid "MAGNET Link detected"
 msgstr "Lien MAGNET détecté"
 
@@ -3032,7 +3036,7 @@ msgstr "Ouvrir le &dossier"
 msgid "Open crash log"
 msgstr "Ouvrir le journal de crash"
 
-#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2006
 msgid "Open downloads directory"
 msgstr "Ouvrir le dossier des téléchargements"
 
@@ -3140,7 +3144,7 @@ msgstr "Correspondance partielle"
 msgid "Parts: %1%"
 msgstr "Sort : %1%"
 
-#: win32\ConnectivityManualPage.cpp:191
+#: win32\ConnectivityManualPage.cpp:192
 msgid "Passive mode (last resort - has serious limitations)"
 msgstr "Mode passif (dernier recours - a de sérieuses limitations)"
 
@@ -3250,7 +3254,7 @@ msgstr "Port"
 msgid "Predefined"
 msgstr "Prédéfini"
 
-#: win32\ConnectivityManualPage.cpp:221
+#: win32\ConnectivityManualPage.cpp:222
 msgid "Preferred port mapper"
 msgstr "Interface préférée pour ouvrir les ports"
 
@@ -3469,10 +3473,12 @@ msgid "Register with Windows to handle .dcext files"
 msgstr "S'enregistrer dans Windows pour la gestion des fichiers .dcext"
 
 #: win32\AdvancedPage.cpp:34
-msgid "Register with Windows to handle dchub://, adc:// and adcs:// URL links"
+msgid ""
+"Register with Windows to handle adc://, adcs://, dchub:// and nmdcs:// URL "
+"links"
 msgstr ""
-"S'enregistrer dans Windows pour la gestion des liens URL dchub://, adc:// et "
-"adcs://"
+"S’enregistrer auprès de Windows pour gérer les liens URL adc://, adcs://, "
+"dchub:// et nmdcs://"
 
 #: win32\AdvancedPage.cpp:35
 msgid "Register with Windows to handle magnet: URI links"
@@ -3517,7 +3523,7 @@ msgstr "Enlever les listes de fichier lentes"
 msgid "Remove source"
 msgstr "Enlever la source"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1661 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "Enlever l'utilisateur des téléchargements"
 
@@ -3586,10 +3592,10 @@ msgstr "Recherche - %1%"
 msgid "Search - Ready to search..."
 msgstr "Recherche - Prêt à rechercher..."
 
-#: win32\WinUtil.cpp:1729
-#, fuzzy, boost-format
+#: win32\WinUtil.cpp:1732
+#, boost-format
 msgid "Search Hubs for \"%1%\""
-msgstr "Recherche de : %1%"
+msgstr "Rechercher « %1% » dans les hubs"
 
 #: win32\CommandDlg.cpp:115
 msgid "Search Menu"
@@ -3599,7 +3605,7 @@ msgstr "Menu Recherche"
 msgid "Search String"
 msgstr "Chaîne de Recherche"
 
-#: win32\WinUtil.cpp:1735
+#: win32\WinUtil.cpp:1738
 msgid "Search by TTH"
 msgstr "Recherche par TTH"
 
@@ -3782,7 +3788,7 @@ msgstr ""
 msgid "Setting name"
 msgstr "Nom du paramètre"
 
-#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2008
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "Options"
@@ -3841,7 +3847,7 @@ msgstr "Menu du Shell"
 msgid "Shell menus"
 msgstr "Menus du Shell"
 
-#: win32\MainWindow.cpp:2000
+#: win32\MainWindow.cpp:2005
 msgid "Show"
 msgstr "Restaurer"
 
@@ -3862,7 +3868,7 @@ msgstr "Afficher celles générées par DC++"
 msgid "Show timestamps in chat by default"
 msgstr "Montrer l'heure dans les chats par défaut"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1869
 #: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
@@ -4024,6 +4030,10 @@ msgstr "Statut : Absent - Double-clic pour passer en Disponible"
 msgid "Stored password sent..."
 msgstr "Le mot de passe enregistré a été envoyé..."
 
+#: win32\AspectChat.h:56
+msgid "String not found : "
+msgstr "Chaîne non trouvée : "
+
 #: win32\SettingsDialog.cpp:178 win32\StylesPage.cpp:67
 msgid "Styles"
 msgstr "Styles"
@@ -4077,27 +4087,27 @@ msgstr "Onglets"
 msgid "Tag"
 msgstr "Tag"
 
-#: win32\MainWindow.cpp:1565
+#: win32\MainWindow.cpp:1569
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 "Ces infos de versions en cours de test peuvent être entièrement désactivées "
 "via Options > Avancé."
 
-#: win32\MainWindow.cpp:1561
+#: win32\MainWindow.cpp:1565
 msgid "Testing version of DC++"
 msgstr "Version de DC++ en cours de test"
 
-#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
+#: win32\MainWindow.cpp:1566 win32\MainWindow.cpp:1577
 msgid "Thank you for using a testing version of DC++!"
 msgstr "Merci de contribuer aux tests de cette version de DC++ !"
 
-#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
+#: win32\MainWindow.cpp:1713 win32\MainWindow.cpp:1783
 #, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "La base GeoIP %1% n'a pas pu être mise à jour"
 
-#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
-#: win32\MainWindow.cpp:1768
+#: win32\MainWindow.cpp:1742 win32\MainWindow.cpp:1744
+#: win32\MainWindow.cpp:1772
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr "La base GeoIP %1% a été mise à jour avec succès"
@@ -4121,7 +4131,7 @@ msgstr ""
 "Si vous choisissez 'Non', ces hubs seront simplement déplacés dans le groupe "
 "principal par défaut."
 
-#: win32\MainWindow.cpp:1895
+#: win32\MainWindow.cpp:1900
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4137,7 +4147,7 @@ msgstr "Le message ne peut pas être envoyé car le hub est déconnecté."
 msgid "The message cannot be delivered because the user is offline."
 msgstr "Le message ne peut pas être envoyé car l'utilisateur est déconnecté."
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1572
 msgid "The requested link is "
 msgstr "Le lien demandé est "
 
@@ -4158,7 +4168,7 @@ msgstr "Ce hub n'est pas un hub favori"
 msgid "This is an example of a balloon popup notification!"
 msgstr "Ceci est un exemple d'une notification par bulle popup !"
 
-#: win32\MainWindow.cpp:1564
+#: win32\MainWindow.cpp:1568
 msgid "This message will show up in the status bar in the future."
 msgstr "Ce message s'affichera dans la barre d'état à l'avenir."
 
@@ -4223,7 +4233,7 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr "Montre ou cache la liste des utilisateurs du hub actuel."
 
-#: win32\MainWindow.cpp:1858
+#: win32\MainWindow.cpp:1863
 msgid "Toolbar"
 msgstr "Barre d'outils"
 
@@ -4294,7 +4304,7 @@ msgstr "Désignorer (chat)"
 msgid "Un-sets Away status."
 msgstr "Désactive le mode absence."
 
-#: win32\MainWindow.cpp:1422
+#: win32\MainWindow.cpp:1426
 #, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4343,7 +4353,7 @@ msgstr "Mettre à jour le plugin"
 msgid "Updating a plugin"
 msgstr "Mise à jour d'un plugin"
 
-#: win32\MainWindow.cpp:1713
+#: win32\MainWindow.cpp:1717
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr "Mise à jour de la base GeoIP %1%..."
@@ -4352,7 +4362,7 @@ msgstr "Mise à jour de la base GeoIP %1%..."
 msgid "Upload Slots"
 msgstr "Slots d'Envoi"
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2010
 msgid "Upload limit"
 msgstr "Limite d'envoi"
 
@@ -4370,7 +4380,7 @@ msgstr "Limite d'envoi : %1% Kio/s"
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr "Limite d'envoi : %1%/s - Clic pour ajuster"
 
-#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1969 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "Slots d'envoi"
 
@@ -4556,7 +4566,7 @@ msgstr ""
 "Vous ne devez continuer que si vous savez ce que vous faites !\r\n"
 "Cliquez ici pour continuer."
 
-#: win32\WinUtil.cpp:1566
+#: win32\WinUtil.cpp:1569
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4651,17 +4661,17 @@ msgstr "et"
 msgid "beginning"
 msgstr "début"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 msgid "city"
 msgstr "ville"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 msgid "country"
 msgstr "pays"
 
 #: win32\ConnectivityManualPage.cpp:140
 msgid "encrypted transfer"
-msgstr "transfert crypté"
+msgstr "transfert chiffré"
 
 #: win32\DirectoryListingFrame.cpp:1524
 msgid "end"
@@ -4681,7 +4691,7 @@ msgstr "minutes"
 
 #: win32\GeneralPage.cpp:126
 msgid "minutes of inactivity (0 = disabled)"
-msgstr "minutes d'inactivité (0 = désactivé)"
+msgstr "minutes d’inactivité (0 = désactivé)"
 
 #: win32\QueuePage.cpp:114 win32\QueuePage.cpp:120 win32\QueuePage.cpp:126
 msgid "s"

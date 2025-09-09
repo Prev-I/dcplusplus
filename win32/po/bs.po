@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2024-10-14 13:33+0200\n"
+"POT-Creation-Date: 2025-08-17 13:46+0200\n"
 "PO-Revision-Date: 2012-05-16 01:15+0000\n"
 "Last-Translator: Launchpad Translations Administrators <Unknown>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -17,8 +17,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
-"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
+"X-Launchpad-Export-Date: 2025-09-09 10:36+0000\n"
+"X-Generator: Launchpad (build 3db21b43f675a56d404bb64e0fe1fcfc5dc01a90)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -33,7 +33,7 @@ msgstr "Postavke"
 msgid "% transferred"
 msgstr "% preneseno"
 
-#: win32\MainWindow.cpp:1548
+#: win32\MainWindow.cpp:1552
 #, boost-format
 msgid ""
 "%1%\n"
@@ -158,7 +158,7 @@ msgstr[2] "%1% korisnici"
 msgid "%1% users"
 msgstr "%1% korisnik"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 #, fuzzy, boost-format
 msgid "%1%-level %2%"
 msgstr "D: %1%/s (%2%)"
@@ -183,7 +183,7 @@ msgid "%1%/s, %2% left"
 msgstr "%1%/s, %2% preostalo"
 
 #: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
-#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1714
 #, fuzzy, boost-format
 msgid "%1%: %2%"
 msgstr "D: %1%/s (%2%)"
@@ -198,7 +198,7 @@ msgstr "&Dodaj"
 msgid "&Add folder"
 msgstr "&Dodaj folder"
 
-#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "&Pretraži listu datoteka"
 
@@ -238,7 +238,7 @@ msgstr "&Kopiraj"
 msgid "&Copy\tCtrl+C"
 msgstr "&Kopiraj\tCtrl+C"
 
-#: win32\MainWindow.cpp:1860
+#: win32\MainWindow.cpp:1865
 msgid "&Customize\tDouble-click"
 msgstr "&Uredi\tDvostruki klik"
 
@@ -290,7 +290,7 @@ msgstr "&Traži...\tF3"
 msgid "&Force attempt"
 msgstr "Pokušaj ponovo (insistiraj)"
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1643 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "&Traži listu datoteka"
 
@@ -302,11 +302,11 @@ msgstr "&Idi u direktorij"
 msgid "&Help"
 msgstr "&Pomoć"
 
-#: win32\MainWindow.cpp:1876
+#: win32\MainWindow.cpp:1881
 msgid "&Hide\tCtrl+1"
 msgstr "&Sakrij\tCtrl+1"
 
-#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1649 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr "&Match datoteke u redu za skidanje"
 
@@ -388,7 +388,7 @@ msgstr "&Traži\tCtrl+S"
 msgid "&Search hub"
 msgstr "Meni pretraga"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1652 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "&Pošalji privatnu poruku"
 
@@ -467,7 +467,7 @@ msgstr "-:--:-- ostalo"
 msgid "<Information unavailable>"
 msgstr "Dokument nedostupan"
 
-#: win32\WinUtil.cpp:1544
+#: win32\WinUtil.cpp:1547
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -525,11 +525,11 @@ msgstr ""
 msgid "Accept custom user commands from hub"
 msgstr "Prihvati izmijenjene komande korisnika sa hub-a"
 
-#: win32\ConnectivityManualPage.cpp:185
+#: win32\ConnectivityManualPage.cpp:186
 msgid "Active mode (I have no router / I have configured my router)"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:188
+#: win32\ConnectivityManualPage.cpp:189
 #, fuzzy
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr "Koristi UPnP da DC++ podesi moj ruter"
@@ -539,7 +539,7 @@ msgstr "Koristi UPnP da DC++ podesi moj ruter"
 msgid "Add"
 msgstr "&Dodaj"
 
-#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1655
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr "Dodaj u &Favoriti"
@@ -615,7 +615,7 @@ msgstr ""
 msgid "Advanced"
 msgstr "Napredno"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1610
 msgid "All"
 msgstr "Svi"
 
@@ -624,7 +624,7 @@ msgstr "Svi"
 msgid "All %1% users offline"
 msgstr "Svi %1% korisnici nisu prisutni"
 
-#: win32\WinUtil.cpp:1705
+#: win32\WinUtil.cpp:1708
 #, fuzzy
 msgid "All columns"
 msgstr "Sve datoteke"
@@ -666,7 +666,7 @@ msgstr "Već postoji grupa s imenom \"%1%\""
 msgid "Any"
 msgstr "Bilo koji"
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1571
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr ""
 
@@ -838,7 +838,7 @@ msgstr ""
 msgid "Below (maximum size)"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:226
+#: win32\ConnectivityManualPage.cpp:234
 #, fuzzy
 msgid "Bind Address"
 msgstr "Uvezati adresu"
@@ -985,7 +985,7 @@ msgstr "Zatvori sve prozore sa listama datoteka"
 msgid "Close all hubs"
 msgstr "Zatvori sve prozore privatnih poruka"
 
-#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1818
 msgid "Close all hubs of a favorite group"
 msgstr "Zatvori sve hubove iz omiljene grupe"
 
@@ -1001,7 +1001,7 @@ msgstr "Zatvori sve prozore pretrage"
 msgid "Close disconnected hubs"
 msgstr "Zatvori isključene hubove"
 
-#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1818
 msgid "Close hubs not in a favorite group"
 msgstr "Zatvori hubove koji nisu u favoritima"
 
@@ -1091,7 +1091,7 @@ msgstr "Poveži se sa svim hubovima iz ove grupe"
 msgid "Connect to hub"
 msgstr "Poveži se na hub"
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1803
 msgid "Connected"
 msgstr "Spojen"
 
@@ -1122,7 +1122,7 @@ msgstr "Kontekst"
 msgid "Contribute"
 msgstr ""
 
-#: win32\WinUtil.cpp:1687
+#: win32\WinUtil.cpp:1690
 #, fuzzy
 msgid "Copy"
 msgstr "&Kopiraj"
@@ -1216,7 +1216,7 @@ msgstr "D: %1%"
 msgid "D: %1%/s (%2%)"
 msgstr "D: %1%/s (%2%)"
 
-#: win32\MainWindow.cpp:2023
+#: win32\MainWindow.cpp:2028
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
@@ -1248,7 +1248,7 @@ msgid "Decrease priority"
 msgstr "Postavi prioritet"
 
 #: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
-#: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
+#: win32\ConnectivityManualPage.cpp:268 win32\FavHubProperties.cpp:268
 #: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr "Uobičajeno"
@@ -1325,7 +1325,7 @@ msgstr "Direktorij ili ime direktorija već postoji"
 msgid "Disable"
 msgstr "Omogućeno"
 
-#: win32\ConnectivityManualPage.cpp:194
+#: win32\ConnectivityManualPage.cpp:195
 #, fuzzy
 msgid "Disable connectivity"
 msgstr "Poveži"
@@ -1339,7 +1339,7 @@ msgstr "Omogućeno"
 msgid "Disconnect the direct encrypted channel"
 msgstr ""
 
-#: win32\WinUtil.cpp:1805
+#: win32\WinUtil.cpp:1808
 #, fuzzy
 msgid "Disconnected"
 msgstr "&Prekini vezu"
@@ -1391,11 +1391,11 @@ msgstr ""
 msgid "Do you really want to delete this search type?"
 msgstr ""
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1573
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:211
+#: win32\ConnectivityManualPage.cpp:212
 #, fuzzy
 msgid "Don't allow hubs/NAT-PMP/UPnP to override"
 msgstr "Ne dozvoli hub/UPnP da premosti"
@@ -1470,7 +1470,7 @@ msgstr "Preuzeto"
 msgid "Download full list"
 msgstr ""
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2009
 #, fuzzy
 msgid "Download limit"
 msgstr "Limitiranje skidanja je isključeno"
@@ -1617,6 +1617,10 @@ msgstr ""
 msgid "Enable away mode when the Windows session is locked"
 msgstr ""
 
+#: win32\ConnectivityManualPage.cpp:229
+msgid "Enable broad device detection"
+msgstr ""
+
 #: win32\CertificatesPage.cpp:41
 msgid "Enable encrypted active search results in ADCS hubs"
 msgstr ""
@@ -1660,7 +1664,7 @@ msgstr ""
 msgid "Enter search here"
 msgstr "Unesite riječ za pretragu"
 
-#: win32\ConnectivityManualPage.cpp:207
+#: win32\ConnectivityManualPage.cpp:208
 msgid "Enter your external address here"
 msgstr ""
 
@@ -1677,12 +1681,12 @@ msgstr "Greška pri učitavanju notepad fajla: %1%"
 msgid "Error processing version information"
 msgstr "Greška u procesiranju informacije o veziji"
 
-#: win32\WinUtil.cpp:1451
+#: win32\WinUtil.cpp:1453
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 
-#: win32\WinUtil.cpp:1461
+#: win32\WinUtil.cpp:1463
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 
@@ -1691,7 +1695,7 @@ msgstr ""
 msgid "Error registering the %1% handler"
 msgstr "Greška pri registraciji %1%:// link handlera"
 
-#: win32\WinUtil.cpp:1496
+#: win32\WinUtil.cpp:1498
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1731,7 +1735,7 @@ msgstr "Tačna veličina"
 msgid "Example hub tab"
 msgstr ""
 
-#: win32\MainWindow.cpp:2007
+#: win32\MainWindow.cpp:2012
 msgid "Exit"
 msgstr "Izađi"
 
@@ -1765,12 +1769,12 @@ msgstr ""
 msgid "External / WAN IP"
 msgstr "Vanjski / WAN IP"
 
-#: win32\ConnectivityManualPage.cpp:200
+#: win32\ConnectivityManualPage.cpp:201
 #, fuzzy
 msgid "External / WAN IP address"
 msgstr "Vanjski / WAN IP"
 
-#: win32\WinUtil.cpp:1571
+#: win32\WinUtil.cpp:1574
 msgid "External protocol request"
 msgstr ""
 
@@ -1835,7 +1839,7 @@ msgstr "Omiljeno"
 msgid "Features"
 msgstr ""
 
-#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
+#: win32\MainWindow.cpp:1567 win32\MainWindow.cpp:1578
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 
@@ -2068,7 +2072,7 @@ msgstr "GIB"
 msgid "Global application style"
 msgstr "Potvrdi izlaznu aplikaciju"
 
-#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1658 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr "Dodijeli &dodatni slot"
 
@@ -2283,7 +2287,7 @@ msgstr ""
 msgid "IP (v6)"
 msgstr ""
 
-#: win32\MainWindow.cpp:1691
+#: win32\MainWindow.cpp:1695
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2385,7 +2389,7 @@ msgstr "Provjera integriteta: %1% (%2%)"
 msgid "Invalid extension: %1%"
 msgstr ""
 
-#: win32\MainWindow.cpp:1435
+#: win32\MainWindow.cpp:1439
 msgid "Invalid file list name"
 msgstr "Ime liste datoteka neispravno"
 
@@ -2623,7 +2627,7 @@ msgstr "Najniži"
 msgid "M&odify"
 msgstr ""
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1548
 msgid "MAGNET Link detected"
 msgstr "Pronađen MAGNET Link"
 
@@ -3054,7 +3058,7 @@ msgstr "Otvori &direktorij"
 msgid "Open crash log"
 msgstr ""
 
-#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2006
 msgid "Open downloads directory"
 msgstr "Otvori direktorij za skidanje"
 
@@ -3157,7 +3161,7 @@ msgstr ""
 msgid "Parts: %1%"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:191
+#: win32\ConnectivityManualPage.cpp:192
 msgid "Passive mode (last resort - has serious limitations)"
 msgstr "Passive mode (zadnja opcija - velika ograničenja)"
 
@@ -3273,7 +3277,7 @@ msgstr "Port"
 msgid "Predefined"
 msgstr ""
 
-#: win32\ConnectivityManualPage.cpp:221
+#: win32\ConnectivityManualPage.cpp:222
 msgid "Preferred port mapper"
 msgstr ""
 
@@ -3488,7 +3492,10 @@ msgid "Register with Windows to handle .dcext files"
 msgstr "Registruj u Windowsu podršku za magnetne URL linkove"
 
 #: win32\AdvancedPage.cpp:34
-msgid "Register with Windows to handle dchub://, adc:// and adcs:// URL links"
+#, fuzzy
+msgid ""
+"Register with Windows to handle adc://, adcs://, dchub:// and nmdcs:// URL "
+"links"
 msgstr ""
 "Registriraj s Windowsima za rukovanje dchub://, adc:// i adcs:// linkovima"
 
@@ -3535,7 +3542,7 @@ msgstr "Obriši spore liste datoteka"
 msgid "Remove source"
 msgstr "Ukloni izvor"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1661 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "Ukloni korisnika iz reda za čekanje"
 
@@ -3606,7 +3613,7 @@ msgstr "Pretraga - %1%"
 msgid "Search - Ready to search..."
 msgstr "Pretraga - spreman za pretragu..."
 
-#: win32\WinUtil.cpp:1729
+#: win32\WinUtil.cpp:1732
 #, fuzzy, boost-format
 msgid "Search Hubs for \"%1%\""
 msgstr "U potrazi za %1%..."
@@ -3619,7 +3626,7 @@ msgstr "Meni pretraga"
 msgid "Search String"
 msgstr "Pretraga za stringom"
 
-#: win32\WinUtil.cpp:1735
+#: win32\WinUtil.cpp:1738
 #, fuzzy
 msgid "Search by TTH"
 msgstr "Meni pretraga"
@@ -3800,7 +3807,7 @@ msgstr ""
 msgid "Setting name"
 msgstr "Postavke"
 
-#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2008
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "Postavke"
@@ -3862,7 +3869,7 @@ msgstr "Shell meni"
 msgid "Shell menus"
 msgstr "Meniji okruženja"
 
-#: win32\MainWindow.cpp:2000
+#: win32\MainWindow.cpp:2005
 msgid "Show"
 msgstr "Prikaži"
 
@@ -3883,7 +3890,7 @@ msgstr ""
 msgid "Show timestamps in chat by default"
 msgstr "Standardno prikazuj casovne oznake u chat prozoru"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1869
 #: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
@@ -4047,6 +4054,10 @@ msgstr ""
 msgid "Stored password sent..."
 msgstr "Zapamćena šifra je poslana..."
 
+#: win32\AspectChat.h:56
+msgid "String not found : "
+msgstr ""
+
 #: win32\SettingsDialog.cpp:178 win32\StylesPage.cpp:67
 msgid "Styles"
 msgstr ""
@@ -4103,25 +4114,25 @@ msgstr "Tabulatori"
 msgid "Tag"
 msgstr "Tag"
 
-#: win32\MainWindow.cpp:1565
+#: win32\MainWindow.cpp:1569
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 
-#: win32\MainWindow.cpp:1561
+#: win32\MainWindow.cpp:1565
 msgid "Testing version of DC++"
 msgstr ""
 
-#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
+#: win32\MainWindow.cpp:1566 win32\MainWindow.cpp:1577
 msgid "Thank you for using a testing version of DC++!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
+#: win32\MainWindow.cpp:1713 win32\MainWindow.cpp:1783
 #, fuzzy, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "Osvježavanje GeoIP baze podataka"
 
-#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
-#: win32\MainWindow.cpp:1768
+#: win32\MainWindow.cpp:1742 win32\MainWindow.cpp:1744
+#: win32\MainWindow.cpp:1772
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr ""
@@ -4146,7 +4157,7 @@ msgstr ""
 "\n"
 "Ako odaberete \"Ne\", ovi hubovi će biti prebačeni u glavnu grupu."
 
-#: win32\MainWindow.cpp:1895
+#: win32\MainWindow.cpp:1900
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4160,7 +4171,7 @@ msgstr ""
 msgid "The message cannot be delivered because the user is offline."
 msgstr ""
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1572
 msgid "The requested link is "
 msgstr ""
 
@@ -4180,7 +4191,7 @@ msgstr "Ovaj hub nije omiljeni"
 msgid "This is an example of a balloon popup notification!"
 msgstr ""
 
-#: win32\MainWindow.cpp:1564
+#: win32\MainWindow.cpp:1568
 msgid "This message will show up in the status bar in the future."
 msgstr ""
 
@@ -4237,7 +4248,7 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr ""
 
-#: win32\MainWindow.cpp:1858
+#: win32\MainWindow.cpp:1863
 msgid "Toolbar"
 msgstr "Alatna traka"
 
@@ -4311,7 +4322,7 @@ msgstr ""
 msgid "Un-sets Away status."
 msgstr ""
 
-#: win32\MainWindow.cpp:1422
+#: win32\MainWindow.cpp:1426
 #, fuzzy, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4359,7 +4370,7 @@ msgstr "Obriši &sve"
 msgid "Updating a plugin"
 msgstr ""
 
-#: win32\MainWindow.cpp:1713
+#: win32\MainWindow.cpp:1717
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr ""
@@ -4368,7 +4379,7 @@ msgstr ""
 msgid "Upload Slots"
 msgstr "Upload Slotovi"
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2010
 #, fuzzy
 msgid "Upload limit"
 msgstr "Upload Slotovi"
@@ -4387,7 +4398,7 @@ msgstr "Upload limit je podešen na %d KiB/s"
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr "Upload limit je podešen na %d KiB/s"
 
-#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1969 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "Slotovi za slanje"
 
@@ -4571,7 +4582,7 @@ msgid ""
 "Click here to proceed."
 msgstr ""
 
-#: win32\WinUtil.cpp:1566
+#: win32\WinUtil.cpp:1569
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4651,11 +4662,11 @@ msgstr "i"
 msgid "beginning"
 msgstr ""
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 msgid "city"
 msgstr ""
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 #, fuzzy
 msgid "country"
 msgstr "Država"

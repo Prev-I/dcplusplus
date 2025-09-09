@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dcplusplus\n"
 "Report-Msgid-Bugs-To: dcplusplus-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2024-10-14 13:33+0200\n"
-"PO-Revision-Date: 2024-10-16 11:23+0000\n"
+"POT-Creation-Date: 2025-08-17 13:46+0200\n"
+"PO-Revision-Date: 2025-08-19 11:29+0000\n"
 "Last-Translator: eMTee <Unknown>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
 "Language: hu\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2024-11-05 13:12+0000\n"
-"X-Generator: Launchpad (build 22ade00ab50b929fac63b8ee7252243aceda294a)\n"
+"X-Launchpad-Export-Date: 2025-09-09 10:36+0000\n"
+"X-Generator: Launchpad (build 3db21b43f675a56d404bb64e0fe1fcfc5dc01a90)\n"
 
 #: win32\ACFrame.cpp:226
 msgid " Matched setting(s) found"
@@ -31,7 +31,7 @@ msgstr " beállítás betöltve"
 msgid "% transferred"
 msgstr "% átvíve"
 
-#: win32\MainWindow.cpp:1548
+#: win32\MainWindow.cpp:1552
 #, boost-format
 msgid ""
 "%1%\n"
@@ -155,7 +155,7 @@ msgstr[1] "%1% felhasználó"
 msgid "%1% users"
 msgstr "%1% felhasználó"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 #, boost-format
 msgid "%1%-level %2%"
 msgstr "%1%-szintű %2%"
@@ -180,7 +180,7 @@ msgid "%1%/s, %2% left"
 msgstr "%1%/s, %2% van hátra"
 
 #: win32\DirectoryListingFrame.cpp:832 win32\UserInfoBase.cpp:116
-#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1711
+#: win32\UserInfoBase.cpp:141 win32\WinUtil.cpp:1714
 #, boost-format
 msgid "%1%: %2%"
 msgstr "%1%: %2%"
@@ -196,7 +196,7 @@ msgstr "Hozzá&adás"
 msgid "&Add folder"
 msgstr "Hozzá&adás"
 
-#: win32\WinUtil.cpp:1643 win32\UserInfoBase.h:155
+#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:155
 msgid "&Browse file list"
 msgstr "&Fájl-lista böngészése"
 
@@ -236,7 +236,7 @@ msgstr "&Másolás"
 msgid "&Copy\tCtrl+C"
 msgstr "Má&solás\tCtrl+C"
 
-#: win32\MainWindow.cpp:1860
+#: win32\MainWindow.cpp:1865
 msgid "&Customize\tDouble-click"
 msgstr "&Testreszabás\tDupla kattintás"
 
@@ -285,7 +285,7 @@ msgstr "&Keresés...\tCtrl+F"
 msgid "&Force attempt"
 msgstr "&Kényszerített próbálkozás"
 
-#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1640 win32\UserInfoBase.h:154
+#: win32\QueueFrame.cpp:1002 win32\WinUtil.cpp:1643 win32\UserInfoBase.h:154
 msgid "&Get file list"
 msgstr "&Fájl-lista letöltése"
 
@@ -297,11 +297,11 @@ msgstr "&Könyvtárhoz ugrás"
 msgid "&Help"
 msgstr "&Segítség"
 
-#: win32\MainWindow.cpp:1876
+#: win32\MainWindow.cpp:1881
 msgid "&Hide\tCtrl+1"
 msgstr "El&rejtés\tCtrl+1"
 
-#: win32\WinUtil.cpp:1646 win32\UserInfoBase.h:156
+#: win32\WinUtil.cpp:1649 win32\UserInfoBase.h:156
 msgid "&Match queue"
 msgstr "&Egyeztetés a letöltésekkel"
 
@@ -380,7 +380,7 @@ msgstr "&Keresés\tCtrl+S"
 msgid "&Search hub"
 msgstr "&Keresés a hubon"
 
-#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1649 win32\UserInfoBase.h:158
+#: win32\QueueFrame.cpp:1009 win32\WinUtil.cpp:1652 win32\UserInfoBase.h:158
 msgid "&Send private message"
 msgstr "&Privát üzenet küldése"
 
@@ -453,7 +453,7 @@ msgstr "-:--:--"
 msgid "<Information unavailable>"
 msgstr "<nincs elérhető információ>"
 
-#: win32\WinUtil.cpp:1544
+#: win32\WinUtil.cpp:1547
 msgid ""
 "A MAGNET link was given to DC++, but it didn't contain a valid file hash for "
 "use on the Direct Connect network.  No action will be taken."
@@ -513,11 +513,11 @@ msgstr "Minimális fájlméret"
 msgid "Accept custom user commands from hub"
 msgstr "Felhasználói parancsok elfogadása a hubtól"
 
-#: win32\ConnectivityManualPage.cpp:185
+#: win32\ConnectivityManualPage.cpp:186
 msgid "Active mode (I have no router / I have configured my router)"
 msgstr "Aktív mód (Nincs routerem / magam állítom be a routerem)"
 
-#: win32\ConnectivityManualPage.cpp:188
+#: win32\ConnectivityManualPage.cpp:189
 msgid "Active mode (let DC++ configure my router with NAT-PMP / UPnP)"
 msgstr ""
 "Aktív mód (a router automatikus beállítása NAT-PMP v. UPnP használatával)"
@@ -526,7 +526,7 @@ msgstr ""
 msgid "Add"
 msgstr "Hozzáadás"
 
-#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1652
+#: win32\HubFrame.cpp:1314 win32\PublicHubsFrame.cpp:402 win32\WinUtil.cpp:1655
 #: win32\UserInfoBase.h:160
 msgid "Add To &Favorites"
 msgstr "&Kedvencekhez Ad"
@@ -613,7 +613,7 @@ msgstr "A megadott felhasználó fájl listáját a Letöltési sorhoz adja"
 msgid "Advanced"
 msgstr "Haladó"
 
-#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1607
+#: win32\QueueFrame.cpp:1017 win32\QueueFrame.cpp:1026 win32\WinUtil.cpp:1610
 msgid "All"
 msgstr "Mind"
 
@@ -622,7 +622,7 @@ msgstr "Mind"
 msgid "All %1% users offline"
 msgstr "Mind a(z) %1% felhasználó offline"
 
-#: win32\WinUtil.cpp:1705
+#: win32\WinUtil.cpp:1708
 msgid "All columns"
 msgstr "Összes oszlop"
 
@@ -668,7 +668,7 @@ msgstr "\"%1%\" nevű csoport már létezik"
 msgid "Any"
 msgstr "Bármely"
 
-#: win32\WinUtil.cpp:1568
+#: win32\WinUtil.cpp:1571
 msgid "Any program that is launched will have the same access rights as DC++."
 msgstr ""
 "Minden elindított program a DC++-al megegyező elérési jogokkal fog "
@@ -844,7 +844,7 @@ msgstr "Hangjelzés"
 msgid "Below (maximum size)"
 msgstr "Maximális fájlméret"
 
-#: win32\ConnectivityManualPage.cpp:226
+#: win32\ConnectivityManualPage.cpp:234
 msgid "Bind Address"
 msgstr "Kötési cím"
 
@@ -992,7 +992,7 @@ msgstr "Minden fájl-lista ablak bezárása"
 msgid "Close all hubs"
 msgstr "Az összes hub bezárása"
 
-#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:395 win32\MainWindow.cpp:1818
 msgid "Close all hubs of a favorite group"
 msgstr "Egy kedvenc csoport összes hubjának bezárása"
 
@@ -1008,7 +1008,7 @@ msgstr "Minden kereső-ablak bezárása"
 msgid "Close disconnected hubs"
 msgstr "Szétkapcsolódott hubok bezárása"
 
-#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1813
+#: win32\MainWindow.cpp:396 win32\MainWindow.cpp:1818
 msgid "Close hubs not in a favorite group"
 msgstr "Egy kedvenc csoporton kívüli összes hub bezárása"
 
@@ -1097,7 +1097,7 @@ msgstr "Kapcsolódás a csoportban lévő hubokhoz"
 msgid "Connect to hub"
 msgstr "Kapcsolódás a hubhoz"
 
-#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1800
+#: win32\HubFrame.cpp:680 win32\WinUtil.cpp:1803
 msgid "Connected"
 msgstr "Kapcsolódva"
 
@@ -1127,7 +1127,7 @@ msgstr "Összefüggés"
 msgid "Contribute"
 msgstr "Hozzájárulás"
 
-#: win32\WinUtil.cpp:1687
+#: win32\WinUtil.cpp:1690
 msgid "Copy"
 msgstr "Másolás"
 
@@ -1215,7 +1215,7 @@ msgstr "L: %1%"
 msgid "D: %1%/s (%2%)"
 msgstr "L: %1%/s (%2%)"
 
-#: win32\MainWindow.cpp:2023
+#: win32\MainWindow.cpp:2028
 #, boost-format
 msgid ""
 "D: %1%/s (%2%)\r\n"
@@ -1246,7 +1246,7 @@ msgid "Decrease priority"
 msgstr "Prioritás csökkentése"
 
 #: win32\AppearancePage.cpp:142 win32\AppearancePage.cpp:175
-#: win32\ConnectivityManualPage.cpp:260 win32\FavHubProperties.cpp:268
+#: win32\ConnectivityManualPage.cpp:268 win32\FavHubProperties.cpp:268
 #: win32\WinUtil.cpp:1172 win32\ACFrame.h:140
 msgid "Default"
 msgstr "Alapértelmezett"
@@ -1317,7 +1317,7 @@ msgstr "A könyvtár vagy könyvtárnév már létezik"
 msgid "Disable"
 msgstr "Tiltás"
 
-#: win32\ConnectivityManualPage.cpp:194
+#: win32\ConnectivityManualPage.cpp:195
 msgid "Disable connectivity"
 msgstr "Kapcsolódás tiltása"
 
@@ -1329,7 +1329,7 @@ msgstr "Tiltva"
 msgid "Disconnect the direct encrypted channel"
 msgstr "Közvetlen titkosított csatorna szétkapcsolása"
 
-#: win32\WinUtil.cpp:1805
+#: win32\WinUtil.cpp:1808
 msgid "Disconnected"
 msgstr "Szétkapcsolódott"
 
@@ -1383,12 +1383,12 @@ msgstr "Tényleg törlöd a kiválasztott felhasználó-megfeletetéseket?"
 msgid "Do you really want to delete this search type?"
 msgstr "Biztosan törölni szeretnéd ezt a keresés típust?"
 
-#: win32\WinUtil.cpp:1570
+#: win32\WinUtil.cpp:1573
 msgid "Do you still want to allow to open a program on your computer?"
 msgstr ""
 "Biztosan szeretnéd engedélyezni a program megnyitását ezen a számítógépen?"
 
-#: win32\ConnectivityManualPage.cpp:211
+#: win32\ConnectivityManualPage.cpp:212
 msgid "Don't allow hubs/NAT-PMP/UPnP to override"
 msgstr "Ne engedje a hubnak/NAT-PMP-nek/UPnP-nek felülírni"
 
@@ -1463,7 +1463,7 @@ msgstr "Letöltés befejeződött"
 msgid "Download full list"
 msgstr "Teljes lista letöltése"
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2004
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2009
 msgid "Download limit"
 msgstr "Letöltési korlát"
 
@@ -1603,6 +1603,10 @@ msgstr "Távollét mód engedélyezése ha a DC++ ablak minimalizálva van"
 msgid "Enable away mode when the Windows session is locked"
 msgstr "Távollét mód engedélyezése ha a Windows zárolva van"
 
+#: win32\ConnectivityManualPage.cpp:229
+msgid "Enable broad device detection"
+msgstr "Teljes körű eszközfelismerés engedélyezése"
+
 #: win32\CertificatesPage.cpp:41
 msgid "Enable encrypted active search results in ADCS hubs"
 msgstr "Titkosított aktív keresési eredmények engedélyezése ADCS hubokon"
@@ -1643,7 +1647,7 @@ msgstr "Adj meg egy új értéket"
 msgid "Enter search here"
 msgstr "Itt kereshetsz..."
 
-#: win32\ConnectivityManualPage.cpp:207
+#: win32\ConnectivityManualPage.cpp:208
 msgid "Enter your external address here"
 msgstr "Itt add meg a küldső IP címed"
 
@@ -1660,14 +1664,14 @@ msgstr "Hiba a Jegyzettömb fájl betöltésekor: %1%"
 msgid "Error processing version information"
 msgstr "Hiba a verzió információ feldolgozása közben"
 
-#: win32\WinUtil.cpp:1451
+#: win32\WinUtil.cpp:1453
 msgid ""
 "Error registering DC++ for automatic startup (could not find or create key)"
 msgstr ""
 "Hiba a DC++ automatikus indításának bejegyzésekor (a kulcs nem hozható létre "
 "vagy nem található)"
 
-#: win32\WinUtil.cpp:1461
+#: win32\WinUtil.cpp:1463
 msgid "Error registering DC++ for automatic startup (could not set key value)"
 msgstr ""
 "Hiba a DC++ automatikus indításának bejegyzésekor (a kulcs érték nem írható)"
@@ -1677,7 +1681,7 @@ msgstr ""
 msgid "Error registering the %1% handler"
 msgstr "Hiba a %1% kezelő regisztrálásakor"
 
-#: win32\WinUtil.cpp:1496
+#: win32\WinUtil.cpp:1498
 msgid ""
 "Error unregistering DC++ for automatic startup (could not delete key value)"
 msgstr ""
@@ -1724,7 +1728,7 @@ msgstr "Pontos méret"
 msgid "Example hub tab"
 msgstr "Hub fül példa"
 
-#: win32\MainWindow.cpp:2007
+#: win32\MainWindow.cpp:2012
 msgid "Exit"
 msgstr "Kilépés"
 
@@ -1757,11 +1761,11 @@ msgstr "A(z) %1% keresés típus kiterjesztései"
 msgid "External / WAN IP"
 msgstr "Külső / WAN IP"
 
-#: win32\ConnectivityManualPage.cpp:200
+#: win32\ConnectivityManualPage.cpp:201
 msgid "External / WAN IP address"
 msgstr "Külső / WAN IP cím"
 
-#: win32\WinUtil.cpp:1571
+#: win32\WinUtil.cpp:1574
 msgid "External protocol request"
 msgstr "Külső protokoll kérés"
 
@@ -1827,7 +1831,7 @@ msgstr "Kedvenc helyek"
 msgid "Features"
 msgstr "Jellemzők"
 
-#: win32\MainWindow.cpp:1563 win32\MainWindow.cpp:1574
+#: win32\MainWindow.cpp:1567 win32\MainWindow.cpp:1578
 msgid "Feel free to report any bug via Help > Links > Report a bug."
 msgstr ""
 "Az esetleges problémák jelentése a Segítség > Hívatkozások > Hibajelentés "
@@ -2046,7 +2050,7 @@ msgstr "GiB"
 msgid "Global application style"
 msgstr "Általános alkalmazás stílus"
 
-#: win32\WinUtil.cpp:1655 win32\UserInfoBase.h:161
+#: win32\WinUtil.cpp:1658 win32\UserInfoBase.h:161
 msgid "Grant &extra slot"
 msgstr "&Extra slot biztosítása"
 
@@ -2258,7 +2262,7 @@ msgstr "IP (v4)"
 msgid "IP (v6)"
 msgstr "IP (v6)"
 
-#: win32\MainWindow.cpp:1691
+#: win32\MainWindow.cpp:1695
 msgid ""
 "IP -> country mappings are disabled. Turn them back on via Settings > "
 "Appearance."
@@ -2363,7 +2367,7 @@ msgstr "Sértetlenség-ellenőrzés: %1% (%2%)"
 msgid "Invalid extension: %1%"
 msgstr "Érvénytelen kiterjesztés: %1%"
 
-#: win32\MainWindow.cpp:1435
+#: win32\MainWindow.cpp:1439
 msgid "Invalid file list name"
 msgstr "Érvénytelen fájl-ista név"
 
@@ -2602,7 +2606,7 @@ msgstr "Legalacsonyabb"
 msgid "M&odify"
 msgstr "Mó&dosítás"
 
-#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1545
+#: win32\MagnetDlg.cpp:121 win32\WinUtil.cpp:1548
 msgid "MAGNET Link detected"
 msgstr "MAGNET link felismerve"
 
@@ -3029,7 +3033,7 @@ msgstr "&Mappa megnyitása"
 msgid "Open crash log"
 msgstr "Összeomlás-napló megnyitása"
 
-#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2001
+#: win32\MainWindow.cpp:330 win32\MainWindow.cpp:479 win32\MainWindow.cpp:2006
 msgid "Open downloads directory"
 msgstr "Letöltési könyvtár megnyitása"
 
@@ -3136,7 +3140,7 @@ msgstr "Részleges egyezés"
 msgid "Parts: %1%"
 msgstr "Kilép: %1%"
 
-#: win32\ConnectivityManualPage.cpp:191
+#: win32\ConnectivityManualPage.cpp:192
 msgid "Passive mode (last resort - has serious limitations)"
 msgstr "Passzív mód (végső lehetőség, komoly korlátai vannak)"
 
@@ -3246,7 +3250,7 @@ msgstr "Port"
 msgid "Predefined"
 msgstr "Előre def."
 
-#: win32\ConnectivityManualPage.cpp:221
+#: win32\ConnectivityManualPage.cpp:222
 msgid "Preferred port mapper"
 msgstr "Előnyben részesített port-továbbító"
 
@@ -3463,8 +3467,12 @@ msgid "Register with Windows to handle .dcext files"
 msgstr "A .dcext fájlok kezelésének DC++-hoz regisztrálása"
 
 #: win32\AdvancedPage.cpp:34
-msgid "Register with Windows to handle dchub://, adc:// and adcs:// URL links"
-msgstr "A dchub://, adc:// és adcs:// URL hivatkozások DC++-hoz regisztrálása"
+msgid ""
+"Register with Windows to handle adc://, adcs://, dchub:// and nmdcs:// URL "
+"links"
+msgstr ""
+"Az adc://, adcs://, dchub:// és nmdcs:// URL hivatkozások DC++-hoz "
+"regisztrálása"
 
 #: win32\AdvancedPage.cpp:35
 msgid "Register with Windows to handle magnet: URI links"
@@ -3509,7 +3517,7 @@ msgstr "Lassú fájl-listák eltávolítása"
 msgid "Remove source"
 msgstr "Forrás eltávolítása"
 
-#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1658 win32\UserInfoBase.h:165
+#: win32\QueueFrame.cpp:1034 win32\WinUtil.cpp:1661 win32\UserInfoBase.h:165
 msgid "Remove user from queue"
 msgstr "Felhasználó eltávolítása a sorból"
 
@@ -3578,7 +3586,7 @@ msgstr "Keresés - %1%"
 msgid "Search - Ready to search..."
 msgstr "Keresés - Keresésre kész..."
 
-#: win32\WinUtil.cpp:1729
+#: win32\WinUtil.cpp:1732
 #, boost-format
 msgid "Search Hubs for \"%1%\""
 msgstr "\"%1%\" keresése a hubokon"
@@ -3591,7 +3599,7 @@ msgstr "Kereső Menü"
 msgid "Search String"
 msgstr "Keresett szöveg"
 
-#: win32\WinUtil.cpp:1735
+#: win32\WinUtil.cpp:1738
 msgid "Search by TTH"
 msgstr "Keresés TTH alapján"
 
@@ -3777,7 +3785,7 @@ msgstr ""
 msgid "Setting name"
 msgstr "Beállítás neve"
 
-#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2003
+#: win32\MainWindow.cpp:487 win32\MainWindow.cpp:2008
 #: win32\SettingsDialog.cpp:372
 msgid "Settings"
 msgstr "Beállítások"
@@ -3837,7 +3845,7 @@ msgstr "Rendszermenü"
 msgid "Shell menus"
 msgstr "Rendszermenü"
 
-#: win32\MainWindow.cpp:2000
+#: win32\MainWindow.cpp:2005
 msgid "Show"
 msgstr "Megjelenítés"
 
@@ -3860,7 +3868,7 @@ msgstr "Mutassa a DC++ által létrehozottakat is"
 msgid "Show timestamps in chat by default"
 msgstr "Időbélyegzők megjelenítése a chaten alapértelmezés szerint"
 
-#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1864
+#: win32\DirectoryListingFrame.cpp:65 win32\MainWindow.cpp:1869
 #: win32\QueueFrame.cpp:53 win32\SearchFrame.cpp:52 win32\SearchFrame.cpp:180
 #: win32\TransferView.cpp:55 win32\UploadPage.cpp:47
 msgid "Size"
@@ -4022,6 +4030,10 @@ msgstr "Állapot: Távol - Kattints kétszer az Elérhetővé váláshoz"
 msgid "Stored password sent..."
 msgstr "A tárolt jelszó elküldve..."
 
+#: win32\AspectChat.h:56
+msgid "String not found : "
+msgstr "Nem található : "
+
 #: win32\SettingsDialog.cpp:178 win32\StylesPage.cpp:67
 msgid "Styles"
 msgstr "Stílusok"
@@ -4075,27 +4087,27 @@ msgstr "Fülek"
 msgid "Tag"
 msgstr "Tag"
 
-#: win32\MainWindow.cpp:1565
+#: win32\MainWindow.cpp:1569
 msgid "Testing nags can be fully disabled via Settings > Advanced."
 msgstr ""
 "A teszteléssel kapcsolatos infók megjelenítése teljesen tiltható a "
 "Beállítások > Haladó panelon."
 
-#: win32\MainWindow.cpp:1561
+#: win32\MainWindow.cpp:1565
 msgid "Testing version of DC++"
 msgstr "DC++ teszt verzió"
 
-#: win32\MainWindow.cpp:1562 win32\MainWindow.cpp:1573
+#: win32\MainWindow.cpp:1566 win32\MainWindow.cpp:1577
 msgid "Thank you for using a testing version of DC++!"
 msgstr "Köszönjük, hogy a DC++ teszt verzióját használod!"
 
-#: win32\MainWindow.cpp:1709 win32\MainWindow.cpp:1779
+#: win32\MainWindow.cpp:1713 win32\MainWindow.cpp:1783
 #, boost-format
 msgid "The %1% GeoIP database could not be updated"
 msgstr "A %1% GeoIP adatbázis nem frissíthető"
 
-#: win32\MainWindow.cpp:1738 win32\MainWindow.cpp:1740
-#: win32\MainWindow.cpp:1768
+#: win32\MainWindow.cpp:1742 win32\MainWindow.cpp:1744
+#: win32\MainWindow.cpp:1772
 #, boost-format
 msgid "The %1% GeoIP database has been successfully updated"
 msgstr "A %1% GeoIP adatbázis sikeresen frissítve"
@@ -4122,7 +4134,7 @@ msgstr ""
 "Ha a Nem-et választod, ezek a hubok egyszerűen visszakerülnek az "
 "alapértlemezett csoportba."
 
-#: win32\MainWindow.cpp:1895
+#: win32\MainWindow.cpp:1900
 msgid ""
 "The menu bar is now hidden. Press Alt or F10 to temporarily bring it back "
 "into view."
@@ -4138,7 +4150,7 @@ msgstr "Az üzenet nem továbbítható mivel a hub nincs kapcsolódva."
 msgid "The message cannot be delivered because the user is offline."
 msgstr "Az üzenet nem továbbítható mivel a felhasználó kilépett."
 
-#: win32\WinUtil.cpp:1569
+#: win32\WinUtil.cpp:1572
 msgid "The requested link is "
 msgstr "A kért hívatkozás "
 
@@ -4158,7 +4170,7 @@ msgstr "Ez a hub nincs a kedvencek között"
 msgid "This is an example of a balloon popup notification!"
 msgstr "Ez egy példa a felugró buborék értesítésre!"
 
-#: win32\MainWindow.cpp:1564
+#: win32\MainWindow.cpp:1568
 msgid "This message will show up in the status bar in the future."
 msgstr "Ez az üzenet innentől a státuszsorban jelenik majd meg."
 
@@ -4223,7 +4235,7 @@ msgstr ""
 msgid "Toggles visibility of the list of users for the current hub."
 msgstr "Ki-be kapcsolja a felhasználó lista megjelenítését az aktuális hubon."
 
-#: win32\MainWindow.cpp:1858
+#: win32\MainWindow.cpp:1863
 msgid "Toolbar"
 msgstr "Eszköztár"
 
@@ -4294,7 +4306,7 @@ msgstr "Üzenetek újra engedélyezése"
 msgid "Un-sets Away status."
 msgstr "Kikapcsolja a Távolléti módot"
 
-#: win32\MainWindow.cpp:1422
+#: win32\MainWindow.cpp:1426
 #, boost-format
 msgid ""
 "Unable to open %1% port. Searching or file transfers will not work correctly "
@@ -4342,7 +4354,7 @@ msgstr "A bővitmény frissítése"
 msgid "Updating a plugin"
 msgstr "Bővítmény frissítése"
 
-#: win32\MainWindow.cpp:1713
+#: win32\MainWindow.cpp:1717
 #, boost-format
 msgid "Updating the %1% GeoIP database..."
 msgstr "A %1% GeoIP adatbázis frissítése..."
@@ -4351,7 +4363,7 @@ msgstr "A %1% GeoIP adatbázis frissítése..."
 msgid "Upload Slots"
 msgstr "Feltöltési slotok"
 
-#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2005
+#: win32\MainWindow.cpp:918 win32\MainWindow.cpp:2010
 msgid "Upload limit"
 msgstr "Feltöltési korlát"
 
@@ -4369,7 +4381,7 @@ msgstr "A feltöltési korlát %1% KiB/s-ra lett állítva"
 msgid "Upload limit: %1%/s - Click to adjust"
 msgstr "Feltöltési korlát: %1%/s - Kattints a beállításhoz"
 
-#: win32\MainWindow.cpp:1964 win32\UploadPage.cpp:104
+#: win32\MainWindow.cpp:1969 win32\UploadPage.cpp:104
 msgid "Upload slots"
 msgstr "Feltöltési slotok"
 
@@ -4555,7 +4567,7 @@ msgstr ""
 "Csak akkor folytatsd ha tényleg tudod mit csinálsz!\r\n"
 "Klikkelj a továbblépéshez."
 
-#: win32\WinUtil.cpp:1566
+#: win32\WinUtil.cpp:1569
 msgid ""
 "Warning: Allowing content to open a program can be useful, but it can "
 "potentially harm your computer. Do not allow it unless you trust the source "
@@ -4649,11 +4661,11 @@ msgstr "és"
 msgid "beginning"
 msgstr "elejé"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 msgid "city"
 msgstr "város"
 
-#: win32\MainWindow.cpp:1697
+#: win32\MainWindow.cpp:1701
 msgid "country"
 msgstr "ország"
 
