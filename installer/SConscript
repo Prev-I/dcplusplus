@@ -13,7 +13,7 @@ if not env["i18n"] and not env["distro"]:
 
 if env.WhereIs("perl") is None:
     raise Exception(
-        "Perl is required to run po4a scripts, installer translation " "impossible"
+        "Perl is required to run po4a scripts, installer translation impossible"
     )
 
 nsis = None
@@ -21,7 +21,7 @@ if env["distro"]:
     nsis = env.WhereIs("makensis")
     if nsis is None:
         raise Exception(
-            "makensis.exe not found in PATH - NSIS is required to build the " "distro"
+            "makensis.exe not found in PATH - NSIS is required to build the distro"
         )
     if env.WhereIs("hg") is None:
         raise Exception(

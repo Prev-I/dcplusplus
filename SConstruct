@@ -144,7 +144,7 @@ else:
 opts.AddVariables(
     EnumVariable(
         "tools",
-        "Toolset to compile with, default = platform default (msvc under " "windows)",
+        "Toolset to compile with, default = platform default (msvc under windows)",
         tooldef,
         ["mingw", "default"],
     ),
