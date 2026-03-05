@@ -54,6 +54,9 @@ namespace dcpp
 
 		static void setSetting(SettingsManager::IntSetting setting, int value);
 
+		// @todo if we want to allow higher limit values in the future then the limiter value
+		// settings need to be moved into the int64 settings group so DS and US and various displays
+		// won't overflow
 		static const int MAX_LIMIT = 1024 * 1024; // 1 GiB/s
 
 	private:
@@ -64,11 +67,11 @@ namespace dcpp
 
 		// download limiter
 		CriticalSection	downCS;
-		int64_t			downTokens;
+		int64_t downTokens;
 
 		// upload limiter
 		CriticalSection	upCS;
-		int64_t			upTokens;
+		int64_t upTokens;
 
 		friend class Singleton<ThrottleManager>;
 
