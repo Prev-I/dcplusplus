@@ -221,6 +221,11 @@ void UserConnection::pm(const string& message, bool thirdPerson) {
 }
 
 void UserConnection::handle(AdcCommand::MSG t, const AdcCommand& c) {
+	if (state != UserConnection::STATE_CMD) {
+		disconnect(true);
+		return;
+	}
+
 	handlePM(c, false);
 
 	fire(t, this, c);

@@ -1,3 +1,4 @@
+* [L#2142457] Reject direct private messages that are received before the connection has been fully negotiated (fix adapted from AirDC++) (emtee)
 * Prevent accepting overly high transfer limiter speed values (emtee)
 
 -- 0.883 2025-09-12 --
