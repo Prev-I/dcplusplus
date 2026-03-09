@@ -83,12 +83,7 @@ void ParamDlg::initIntTextBox(const tstring& name, const tstring& value, const i
 
 	cur->setWidget(cur->addChild(Spinner::Seed(min, max, box)));
 
-	valueFs.push_back([min, max, box] { 
-		// Spinners don't check the values that typed or pasted to their buddy controls so we have to...
-		auto n = Util::toInt(Text::fromT(box->getText())); 
-		n = std::max(min, std::min(n, max));
-		return Text::toT(Util::toString(n)); 
-	});
+	valueFs.push_back([box] { return box->getText(); });
 
 	addTooltip(name);
 }

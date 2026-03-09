@@ -54,9 +54,13 @@ namespace dcpp
 
 		static void setSetting(SettingsManager::IntSetting setting, int value);
 
-		// @todo if we want to allow higher limit values in the future then the limiter value
-		// settings need to be moved into the int64 settings group so DS and US and various displays
-		// won't overflow
+		// @todo if we want to allow higher limit values in the future (over ~2 Gib/s)
+		// (means transfer speeds of that magnitude or higher become common) then
+		// lots of code dealing with byte representation of speeds and limits values 
+		// needs to be checked and changed to use int64 types, to make sure that 
+		// formatBytes of actual speeds, DS, US values etc... won't overflow. 
+		// See L#2143720 for a similar issue.
+ 
 		static const int MAX_LIMIT = 1024 * 1024; // 1 GiB/s
 
 	private:
