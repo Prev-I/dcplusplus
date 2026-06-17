@@ -285,9 +285,7 @@ void PrivateFrame::updateOnlineStatus(bool newChannel) {
 		newChannel = true;
 	}
 
-	tstring nickT = WinUtil::getNick(replyTo.getUser());
-	dwt::util::cutStr(nickT, 100);
-	setText(nickT + _T(" - ") + WinUtil::getHubName(replyTo.getUser()));
+	setText(WinUtil::getNick(replyTo.getUser()) + _T(" - ") + WinUtil::getHubName(replyTo.getUser()));
 
 	if(newChannel) {
 		updateChannel();
