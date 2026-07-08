@@ -691,14 +691,6 @@ void ConnectionManager::on(AdcCommand::INF, UserConnection* aSource, const AdcCo
 		return;
 	}
 
-	// Leaks CSUPs, other client's CINF, and ADC connection's presence. Allows removing
-	// user from queue by waiting long enough for aSource->getUser() to function.
-	if(SETTING(REQUIRE_TLS) && !aSource->isSet(UserConnection::FLAG_NMDC) && !aSource->isSecure()) {
-		putConnection(aSource);
-		QueueManager::getInstance()->removeSource(aSource->getUser(), QueueItem::Source::FLAG_UNENCRYPTED);
-		return;
-	}
-
 	string cid;
 	if(!cmd.getParam("ID", 0, cid)) {
 		aSource->send(AdcCommand(AdcCommand::SEV_FATAL, AdcCommand::ERROR_INF_FIELD, "INF ID missing").addParam("FM", "ID"));
@@ -715,6 +707,14 @@ void ConnectionManager::on(AdcCommand::INF, UserConnection* aSource, const AdcCo
 			putConnection(aSource);
 			return;
 		}
+	}
+
+	// Leaks CSUPs, other client's CINF, and ADC connection's presence. Allows removing
+	// user from queue by waiting long enough for aSource->getUser() to function.
+	if(SETTING(REQUIRE_TLS) && !aSource->isSecure()) {
+		putConnection(aSource);
+		QueueManager::getInstance()->removeSource(aSource->getUser(), QueueItem::Source::FLAG_UNENCRYPTED);
+		return;
 	}
 
 	// without a valid KeyPrint this degrades into normal turst check
