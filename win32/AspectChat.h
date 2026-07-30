@@ -23,6 +23,7 @@
 #include <dcpp/SimpleXML.h>
 #include <dcpp/Tagger.h>
 #include <dcpp/PluginManager.h>
+#include <dcpp/SettingsManager.h>
 
 #include <dwt/WidgetCreator.h>
 
@@ -52,7 +53,7 @@ protected:
 			RichTextBox::Seed cs = WinUtil::Seeds::richTextBox;
 			cs.style |= ES_READONLY;
 			chat = dwt::WidgetCreator<RichTextBox>::create(parent, cs);
-			chat->setTextLimit(1024*64*2);
+			chat->setTextLimit(SettingsManager::getInstance()->get(SettingsManager::MAX_CHAT_TEXT_LENGTH));
 			chat->onSearchStrNotFound([this](const tstring& text) { t().addStatus(T_("String not found : ") + text); });
 		}
 

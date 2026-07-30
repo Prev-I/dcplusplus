@@ -86,7 +86,7 @@ const string SettingsManager::settingTags[] =
 	"MaxFilelistSize", "MaxHashSpeed", "MaxMessageLines", "MaxPMWindows", "MinMessageLines",
 	"MinUploadSpeed", "PMLastLogLines", "SearchHistory", "SetMinislotSize",
 	"SettingsSaveInterval", "Slots", "TabStyle", "TabWidth", "ToolbarSize", "AutoSearchInterval",
-	"MaxExtraSlots", "TestingStatus",
+	"MaxExtraSlots", "TestingStatus", "MaxChatTextLength",
 	"SENTRY",
 	// Bools
 	"AddFinishedInstantly", "AdlsBreakOnFirst",
@@ -378,6 +378,7 @@ SettingsManager::SettingsManager() {
 	setDefault(WHITELIST_OPEN_URIS, "http:;https:;www;mailto:");
 	setDefault(ENABLE_SUDP, true);
 	setDefault(AC_DISCLAIM, true);
+	setDefault(MAX_CHAT_TEXT_LENGTH, 1024 * 128);
 
 	setSearchTypeDefaults();
 
@@ -617,7 +618,7 @@ void SettingsManager::load(string const& aFileName)
 
 void SettingsManager::save(string const& aFileName) {
 
-	SimpleXML xml;
+	SimpleXML xml(SimpleXML::FLAG_CHECK_VALUE_SIZE | SimpleXML::FLAG_TRUNCATE_VALUE);
 	xml.addTag("DCPlusPlus");
 	xml.stepIn();
 	xml.addTag("Settings");
@@ -689,7 +690,8 @@ void SettingsManager::save(string const& aFileName) {
 		out.close();
 		File::deleteFile(aFileName);
 		File::renameFile(aFileName + ".tmp", aFileName);
-	} catch(const FileException&) {
+	} catch(const FileException& e) {
+		dcdebug("SettingsManager::save: %s\n", e.getError().c_str());
 		// ...
 	}
 }

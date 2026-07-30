@@ -1,3 +1,5 @@
+* [L#2157005] Ensure that saved XML content is always within the limits (emtee)
+* [L#2071439] Add ability to control the maximum displayable length of chat messages (emtee) 
 * [L#2159636] Fix source removal in case of unexpected insecure client connections (emtee)
 * [L#2156460] Prevent a possible freeze case during timestamp formatting (emtee)
 * [L#2156600] Avoid freezes with overly long hub and nick names (emtee)

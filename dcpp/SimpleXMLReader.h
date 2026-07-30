@@ -56,7 +56,7 @@ public:
 		FLAG_REPLACE_INVALID_UTF8 = 0x01,
 	};
 
-	SimpleXMLReader(CallBack* callback, int aFlags = 0);
+	SimpleXMLReader(CallBack* callback, int aFlags = 0, size_t aMaxValueSize = DEFAULT_MAX_VALUE_SIZE);
 	virtual ~SimpleXMLReader() { }
 
 	void parse(InputStream& is, size_t maxSize = 0);
@@ -64,9 +64,10 @@ public:
 	bool parse(const string& str);
 
 private:
+	friend class SimpleXML;
 
+	static const size_t DEFAULT_MAX_VALUE_SIZE = 64*1024;
 	static const size_t MAX_NAME_SIZE = 256;
-	static const size_t MAX_VALUE_SIZE = 64*1024;
 	static const size_t MAX_NESTING = 32;
 
 	enum ParseState {
@@ -197,6 +198,7 @@ private:
 	void decodeString(string& str_);
 
 	const int flags;
+	const size_t maxValueSize;
 };
 
 

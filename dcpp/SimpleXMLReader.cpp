@@ -66,8 +66,8 @@ static bool isNameChar(int c) {
 		;
 }
 
-SimpleXMLReader::SimpleXMLReader(SimpleXMLReader::CallBack* callback, int aFlags) :
-	bufPos(0), pos(0), cb(callback), state(STATE_START), flags(aFlags)
+SimpleXMLReader::SimpleXMLReader(SimpleXMLReader::CallBack* callback, int aFlags, size_t aMaxValueSize) :
+	bufPos(0), pos(0), cb(callback), state(STATE_START), flags(aFlags), maxValueSize(aMaxValueSize)
 {
 	elements.reserve(64);
 	attribs.reserve(16);
@@ -246,7 +246,7 @@ bool SimpleXMLReader::elementAttrValue() {
 		int c = charAt(i);
 
 		if((state == STATE_ELEMENT_ATTR_VALUE_APOS && c == '\'') || (state == STATE_ELEMENT_ATTR_VALUE_QUOT && c == '"')) {
-			append(attribs.back().second, MAX_VALUE_SIZE, buf.begin() + bufPos, buf.begin() + bufPos + i);
+			append(attribs.back().second, maxValueSize, buf.begin() + bufPos, buf.begin() + bufPos + i);
 
 			decodeString(attribs.back().second);
 
@@ -254,13 +254,13 @@ bool SimpleXMLReader::elementAttrValue() {
 			advancePos(i + 1);
 			return true;
 		} else if(c == '&') {
-			append(attribs.back().second, MAX_VALUE_SIZE, buf.begin() + bufPos, buf.begin() + bufPos + i);
+			append(attribs.back().second, maxValueSize, buf.begin() + bufPos, buf.begin() + bufPos + i);
 			advancePos(i);
 			return entref(attribs.back().second);
 		}
 	}
 
-	append(attribs.back().second, MAX_VALUE_SIZE, buf.begin() + bufPos, buf.begin() + bufPos + i);
+	append(attribs.back().second, maxValueSize, buf.begin() + bufPos, buf.begin() + bufPos + i);
 	advancePos(i);
 
 	return true;
@@ -362,7 +362,7 @@ bool SimpleXMLReader::declEncodingValue() {
 				return false;
 			}
 		} else {
-			append(encoding, MAX_VALUE_SIZE, c);
+			append(encoding, maxValueSize, c);
 			advancePos(1);
 		}
 	}
@@ -407,7 +407,7 @@ bool SimpleXMLReader::cdata() {
 			}
 		}
 
-		append(value, MAX_VALUE_SIZE, c);
+		append(value, maxValueSize, c);
 		advancePos(1);
 	}
 
@@ -415,7 +415,7 @@ bool SimpleXMLReader::cdata() {
 }
 
 bool SimpleXMLReader::entref(string& d) {
-	if(d.size() + 1 >= MAX_VALUE_SIZE) {
+	if(d.size() + 1 >= maxValueSize) {
 		error("Buffer overflow");
 	}
 
@@ -489,7 +489,7 @@ bool SimpleXMLReader::content() {
 		return entref(value);
 	}
 
-	append(value, MAX_VALUE_SIZE, c);
+	append(value, maxValueSize, c);
 
 	advancePos(1);
 
@@ -540,7 +540,7 @@ bool SimpleXMLReader::skipSpace(bool store) {
 	int c;
 	while(needChars(1) && isSpace(c = charAt(0))) {
 		if(store) {
-			append(value, MAX_VALUE_SIZE, c);
+			append(value, maxValueSize, c);
 		}
 		advancePos();
 		skipped = true;

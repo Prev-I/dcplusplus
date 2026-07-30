@@ -28,7 +28,6 @@
 #include <dcpp/Flags.h>
 #include <dcpp/ScopedFunctor.h>
 #include <dcpp/SettingsManager.h>
-#include <dcpp/SimpleXML.h>
 #include <dcpp/StringTokenizer.h>
 #include <dcpp/Text.h>
 
@@ -76,8 +75,8 @@ private:
 
 tstring HtmlToRtf::convert(const string& html, dwt::RichTextBox* box) {
 	Parser parser(box);
-	try { SimpleXMLReader(&parser).parse(html); }
-	catch(const SimpleXMLException& e) { return Text::toT(e.getError()); }
+	try { SimpleXMLReader(&parser, 0, box->getTextLimit()).parse(html); }
+	catch(const SimpleXMLException& e) { return T_("Input is malformed or too long."); }
 	return parser.finalize();
 }
 

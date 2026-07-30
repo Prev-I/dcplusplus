@@ -37,10 +37,17 @@ STANDARD_EXCEPTION(SimpleXMLException);
 class SimpleXML : private boost::noncopyable
 {
 public:
-	SimpleXML() : root("BOGUSROOT", Util::emptyString, NULL), current(&root), found(false) {
+	SimpleXML(int aFlags = 0) : root("BOGUSROOT", Util::emptyString, NULL), current(&root), found(false), flags(aFlags) {
 		resetCurrentChild();
 	}
 	~SimpleXML() { }
+
+	enum Flags {
+		// Check input for value size limits of SimpleXMLReader, throw on oversize
+		FLAG_CHECK_VALUE_SIZE = 0x01,
+		// Truncate too long input values to the safe, readable max size that's defined by SimpleXMLReader
+		FLAG_TRUNCATE_VALUE = FLAG_CHECK_VALUE_SIZE << 1,
+	};
 
 	void addTag(const string& aName, const string& aData = Util::emptyString);
 	void addTag(const string& aName, int aData) {
@@ -238,7 +245,21 @@ private:
 		dcassert(currentChild != current->children.end());
 	}
 
+	string checkData(const string& data) {
+		if (flags & FLAG_CHECK_VALUE_SIZE && data.size() > SimpleXMLReader::DEFAULT_MAX_VALUE_SIZE) {
+			if (flags & FLAG_TRUNCATE_VALUE) {
+				return string(data, 0, SimpleXMLReader::DEFAULT_MAX_VALUE_SIZE);
+			} else {
+				throw SimpleXMLException("Too long data value");
+			}
+		}
+
+		return data;
+	}
+
 	bool found;
+
+	const int flags;
 };
 
 } // namespace dcpp
