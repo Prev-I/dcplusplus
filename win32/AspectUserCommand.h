@@ -41,6 +41,8 @@ public:
 		if(!userCommands.empty()) {
 			menu->appendSeparator();
 			auto cur = menu;
+			size_t menuSize = menu->size();
+
 			for(size_t n = 0; n < userCommands.size(); ++n) {
 				UserCommand* uc = &userCommands[n];
 
@@ -52,6 +54,11 @@ public:
 					}
 
 				} else if(uc->isRaw() || uc->isChat()) {
+					if (uc->getDisplayName().size() > 16) {
+						// Dangerous, see L#2156457
+						continue;
+					}
+
 					cur = menu;
 
 					for(auto i = uc->getDisplayName().begin(), iend = uc->getDisplayName().end(); i != iend; ++i) {
@@ -61,7 +68,7 @@ public:
 						} else {
 							bool found = false;
 							// Let's see if we find an existing item...
-							for(size_t k = 0; k < cur->size(); k++) {
+							for(size_t k = (cur == menu ? menuSize : 0); k < cur->size(); k++) {
 								if(cur->isPopup(k) && Util::stricmp(cur->getText(k), name) == 0) {
 									found = true;
 									cur = cur->getChild(k);
