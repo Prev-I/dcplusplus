@@ -907,7 +907,11 @@ void AdcHub::sendSearch(AdcCommand& c) {
 void AdcHub::password(const string& pwd) {
 	if(state != STATE_VERIFY)
 		return;
-	if(!salt.empty()) {
+
+	// The ADC spec requires the salt size to be at least 24 bytes
+	// One prevailent hub software / version sends only a 6 byte long one
+	// @todo set to 24 when feasible
+	if(salt.size() >= 10 && Encoder::isBase32(salt)) {
 		size_t saltBytes = salt.size() * 5 / 8;
 		boost::scoped_array<uint8_t> buf(new uint8_t[saltBytes]);
 		Encoder::fromBase32(salt.c_str(), &buf[0], saltBytes);

@@ -77,6 +77,7 @@ string& Encoder::toBase32(const uint8_t* src, size_t len, string& dst) {
 }
 
 void Encoder::fromBase32(const char* src, uint8_t* dst, size_t len) {
+	dcassert(len > 0);
 	size_t i, index, offset;
 
 	memset(dst, 0, len);
@@ -123,6 +124,7 @@ uint8_t decode16(char c) {
 }
 
 void Encoder::fromBase16(const char* src, uint8_t* dst, size_t len) {
+	dcassert(len > 0);
 	memset(dst, 0, len);
 	for(size_t i = 0; src[i] && src[i+1] && i < len * 2; i += 2) {
 		// Skip what we don't recognise
