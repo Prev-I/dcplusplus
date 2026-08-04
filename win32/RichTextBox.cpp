@@ -183,6 +183,7 @@ LRESULT RichTextBox::handleLink(ENLINK& link) {
 
 void RichTextBox::handleLinkTip(tstring& text) {
 	text = currentLink;
+	dwt::util::cutStr(text, 2048);
 }
 
 tstring RichTextBox::getLinkText(const ENLINK& link) {
