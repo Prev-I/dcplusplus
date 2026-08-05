@@ -75,7 +75,7 @@ private:
 
 tstring HtmlToRtf::convert(const string& html, dwt::RichTextBox* box) {
 	Parser parser(box);
-	try { SimpleXMLReader(&parser, 0, box->getTextLimit()).parse(html); }
+	try { SimpleXMLReader(&parser, 0, SettingsManager::getInstance()->get(SettingsManager::MAX_CHAT_TEXT_LENGTH)).parse(html); }
 	catch(const SimpleXMLException& e) { return T_("Input is malformed or too long."); }
 	return parser.finalize();
 }

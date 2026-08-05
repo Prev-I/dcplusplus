@@ -16,7 +16,7 @@
 		Have a look at section 2 for additional steps to configure the compiler.
 		Have a look at section 4 for alternative compilers.
 
-		* Python - versions between 3.5 and 3.12
+		* Python - versions 3.5 to 3.12
 		<https://www.python.org>
 
 		On Windows if you are using the traditional executable installer (and not Python Install Manager) then
@@ -34,8 +34,8 @@
 
 		Make sure that SCons is in your PATH environment variable. 
 
-		* Perl - 5.12.0.1 or later (Strawberry or ActivePerl on Windows, MSYS or Cygwin on *nix;
-		only needed to build help files)
+		* Perl - 5.12.0.1 or later (Strawberry or ActivePerl for native Windows, also MSYS or Cygwin if *nix
+		like environment is preferred; only needed to build help files)
 		<https://www.perl.org/get.html>
 
 		Make sure that Perl is in your PATH environment variable.
@@ -77,8 +77,10 @@
 
 	a. HTML Help support (only for MinGW)
 
-		To build a version with HTML Help support, copy the following files from a Windows SDK
-		(Windows SDK path -> DC++ source code path):
+		Many modern toolchains include the required HTMLHelp header file and an import library.
+
+		In case the one you use does not, to build a version with HTML Help support, 
+		copy the following files from a Windows SDK (Windows SDK path -> DC++ source code path):
 		Include/shared/winapifamily.h -> mingw/include/winapifamily.h
 		Include/um/HtmlHelp.h -> mingw/include/htmlhelp.h
 		Lib/win8/um/x86/Htmlhelp.Lib -> mingw/lib/htmlhelp.lib
