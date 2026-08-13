@@ -1,3 +1,4 @@
+* Update various links to point to DCVault.net, the new DC community center
 * [L#2162554] [ADC] Harden password security (emtee)
 * [L#2156457] [L#2156461] Add safety checks when displaying user command menus (emtee)
 * [L#2157005] Ensure that saved XML content is always within the reasonable limits (emtee)

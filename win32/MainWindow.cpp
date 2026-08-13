@@ -130,9 +130,9 @@ fullSlots(false)
 	links.bugs = links.homepage + _T("bugs/");
 	links.donate = links.homepage + _T("donate/");
 	links.blog = _T("https://dcpp.wordpress.com");
-	links.community = _T("https://www.dcbase.org/");
+	links.community = _T("https://dcvault.net/");
 	links.pluginrepo = links.homepage + _T("plugins/");
-	links.contribute = _T("https://www.dcbase.org/contribute/");
+	links.contribute = _T("https://forum.dcvault.net/c/protocols-development/8/");
 
 	initWindow();
 	initTabs();
@@ -427,7 +427,7 @@ void MainWindow::initMenu() {
 		help->appendItem(T_("Donate (paypal)"), [this] { WinUtil::openLink(links.donate); }, WinUtil::menuIcon(IDI_DONATE));
 		help->appendItem(T_("Contribute"), [this] { WinUtil::openLink(links.contribute); });
 		help->appendItem(T_("Blog"), [this] { WinUtil::openLink(links.blog); });
-		help->appendItem(T_("DC Network Foundation community"), [this] { WinUtil::openLink(links.community); });
+		help->appendItem(T_("DCVault.net community"), [this] { WinUtil::openLink(links.community); });
 		help->appendItem(T_("Plugin repository"), [this] { WinUtil::openLink(links.pluginrepo); });
 	}
 
