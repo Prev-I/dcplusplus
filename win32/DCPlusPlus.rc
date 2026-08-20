@@ -127,7 +127,7 @@ BEGIN
             VALUE "FileDescription", "DC++"
             VALUE "FileVersion", "0, 8, 8, 4"
             VALUE "InternalName", "DC++"
-            VALUE "LegalCopyright", "Copyright 2001-2025 Jacek Sieka"
+            VALUE "LegalCopyright", "Copyright 2001-2026 Jacek Sieka"
             VALUE "OriginalFilename", "DCPlusPlus.exe"
             VALUE "ProductName", "DC++"
             VALUE "ProductVersion", "0, 8, 8, 4"
