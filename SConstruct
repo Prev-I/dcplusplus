@@ -17,6 +17,7 @@ from build_util import Dev, gen_po_name
 #   -Wno-missing-field-initializers: Overzealous; makes sense to disable.
 #   -Wno-unknown-pragmas: htmlhelp.h emits these.
 #   -Wno-unused-[parameter / value]: We have a ton of these; maybe one day...
+#   -Wno-overloaded-virtual: Shows for a lot of intentional hides in GCC 13+ 
 gcc_flags = {
     "common": [
         "-gdwarf-4",
@@ -31,7 +32,7 @@ gcc_flags = {
     "release": ["-O3"],
 }
 
-gcc_xxflags = {"common": [], "debug": [], "release": []}
+gcc_xxflags = {"common": ["-Wno-overloaded-virtual",], "debug": [], "release": []}
 
 msvc_flags = {
     # 4100: unreferenced formal parameter
@@ -428,6 +429,20 @@ if dev.is_win32():
         conf.env.Append(CPPDEFINES="HAVE_HTMLHELP_H")
 
 if "mingw" in env["TOOLS"]:
+    # some toolchains come with openssl import libraries
+    ssl_lib = "#/openssl/lib/"
+    if env["arch"] != "x86":
+        ssl_lib += env["arch"] + "/"
+    
+    print("Checking for OpenSSL static libraries in %s... " % ssl_lib)
+    if not (env.File(ssl_lib + "libssl.a").exists() and
+        env.File(ssl_lib + "libcrypto.a").exists()):
+            print("WARNING: OpenSSL static libraries not found in %s; "
+                "OpenSSL may be linked dynamically or not at all." % ssl_lib)
+            if defEnv["distro"]:
+                raise SCons.Errors.StopError(
+                    "Required OpenSSL static libraries not found in %s" % ssl_lib)
+
     # see whether we're compiling with MinGW or MinGW-w64 (2 different projects
     # that can both build a 32-bit program). the only differentiator is
     # __MINGW64_VERSION_MAJOR.
