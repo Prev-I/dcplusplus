@@ -1058,13 +1058,19 @@ uint32_t Util::rand(uint32_t low, uint32_t high) {
 }
 
 string Util::getShortTimeString(time_t t) {
-	char buf[255];
-	tm* _tm = localtime(&t);
-	if(_tm == NULL) {
-		strcpy(buf, "xx:xx");
-	} else {
-		strftime(buf, 254, SETTING(TIME_STAMPS_FORMAT).c_str(), _tm);
+	char buf[255] = "xx:xx";
+	tm _tm;
+
+	if (
+#ifdef _WIN32
+		localtime_s(&_tm, &t) == 0
+#else
+		localtime_r(&t, &_tm) != NULL
+#endif
+	) {
+		strftime(buf, sizeof(buf), SETTING(TIME_STAMPS_FORMAT).c_str(), &_tm);
 	}
+
 	return Text::toUtf8(buf);
 }
 
@@ -1080,13 +1086,19 @@ string Util::getTimeString(time_t _tt) {
 }
 
 string Util::getTimeString(time_t _tt, const string& formatting) {
-	char buf[254];
-	tm* _tm = localtime(&_tt);
-	if(_tm == NULL) {
-		strcpy(buf, "xx:xx:xx");
-	} else {
-		strftime(buf, 254, formatting.c_str(), _tm);
+	char buf[255] = "xx:xx:xx";
+	tm _tm;
+
+	if (
+#ifdef _WIN32
+		localtime_s(&_tm, &_tt) == 0
+#else
+		localtime_r(&_tt, &_tm) != NULL
+#endif
+	) {
+		strftime(buf, sizeof(buf), formatting.c_str(), &_tm);
 	}
+
 	return buf;
 }
 
