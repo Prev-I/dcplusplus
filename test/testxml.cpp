@@ -44,7 +44,7 @@ TEST(testxml, test_simple)
 	Collector collector;
     SimpleXMLReader reader(&collector);
 
-    const char xml[] = "<?xml version='1.0' encoding='utf-8' ?><complex a='1'> data <simple b=\"2\"/><complex2> data </complex2></complex>";
+    const char xml[] = "<?xml version='1.01' encoding='utf-8' ?><complex a='1'> data <simple b=\"2\"/><complex2> data </complex2></complex>";
     for(size_t i = 0, iend = sizeof(xml); i < iend; ++i) {
     	reader.parse(xml + i, 1);
     }
@@ -66,7 +66,7 @@ TEST(testxml, test_entref)
 	Collector collector;
 	SimpleXMLReader reader(&collector);
 
-    const char xml[] = "<root ab='&apos;&amp;&quot;'>&lt;&gt;</root>";
+    const char xml[] = "<root ab='&apos;&amp;&quot;'>&lt;&gt;&#0123459;&#xAFaf09;</root>";
     for(size_t i = 0, iend = sizeof(xml); i < iend; ++i) {
     	reader.parse(xml + i, 1);
     }
@@ -75,7 +75,7 @@ TEST(testxml, test_entref)
     ASSERT_EQ(collector.endTags["root"], 1);
     ASSERT_EQ(collector.attribKeys["ab"], 1);
     ASSERT_EQ(collector.attribValues["'&\""], 1);
-    ASSERT_EQ(collector.dataValues["<>"], 1);
+    ASSERT_EQ(collector.dataValues["<>__"], 1);
 }
 
 TEST(testxml, test_comment)

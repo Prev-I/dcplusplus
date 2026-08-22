@@ -66,6 +66,13 @@ static bool isNameChar(int c) {
 		;
 }
 
+static bool isHexDigit(int c) {
+	return inRange(c, '0', '9')
+		|| inRange(c, 'a', 'f')
+		|| inRange(c, 'A', 'F')
+		;
+}
+
 SimpleXMLReader::SimpleXMLReader(SimpleXMLReader::CallBack* callback, int aFlags, size_t aMaxValueSize) :
 	bufPos(0), pos(0), cb(callback), state(STATE_START), flags(aFlags), maxValueSize(aMaxValueSize)
 {
@@ -337,7 +344,7 @@ bool SimpleXMLReader::declVersionNum() {
 				return true;
 			}
 
-			if(!inRange(c, 0, 9)) {
+			if(!inRange(c, '0', '9')) {
 				return false;
 			}
 		}
@@ -441,35 +448,42 @@ bool SimpleXMLReader::entref(string& d) {
 			advancePos(6);
 			return true;
 
-		// Ignore &#00000 decimal and &#x0000 hex values to avoid error, they wouldn't be parsed anyway
-		} else if(charAt(1) == '#' && isdigit(charAt(2)) && charAt(3) == ';') {
-			advancePos(4);
-			return true;
-		} else if(charAt(1) == '#' && isdigit(charAt(2)) && isdigit(charAt(3)) && charAt(4) == ';') {
-			advancePos(5);
-			return true;
-		} else if(charAt(1) == '#' && isdigit(charAt(2)) && isdigit(charAt(3)) && isdigit(charAt(4)) && charAt(5) == ';') {
-			advancePos(6);
-			return true;
-		} else if(charAt(1) == '#' && isdigit(charAt(2)) && isdigit(charAt(3)) && isdigit(charAt(4)) && isdigit(charAt(5)) && charAt(6) == ';') {
-			advancePos(7);
-			return true;
-		} else if(charAt(1) == '#' && isdigit(charAt(2)) && isdigit(charAt(3)) && isdigit(charAt(4)) && isdigit(charAt(5)) && isdigit(charAt(6)) && charAt(7) == ';') {
-			advancePos(8);
-			return true;
-			
-		} else if(charAt(1) == '#' && (charAt(2) == 'x' ||  charAt(2) == 'X') && isxdigit(charAt(3)) && charAt(4) == ';') {
-			advancePos(5);
-			return true;
-		} else if(charAt(1) == '#' && (charAt(2) == 'x' ||  charAt(2) == 'X') && isxdigit(charAt(3)) && isxdigit(charAt(4)) && charAt(5) == ';') {
-			advancePos(6);
-			return true;
-		} else if(charAt(1) == '#' && (charAt(2) == 'x' ||  charAt(2) == 'X') && isxdigit(charAt(3)) && isxdigit(charAt(4)) && isxdigit(charAt(5)) && charAt(6) == ';') {
-			advancePos(7);
-			return true;
-		} else if(charAt(1) == '#' && (charAt(2) == 'x' ||  charAt(2) == 'X') && isxdigit(charAt(3)) && isxdigit(charAt(4)) && isxdigit(charAt(5)) && isxdigit(charAt(6)) && charAt(7) == ';') {
-			advancePos(8);
-			return true;
+		} else if(charAt(1) == '#') {
+			// Accept any XML charref that's syntactically well-formed and emit a placeholder
+			string::size_type n, nend = bufSize();
+			if(charAt(2) == 'x') {
+				// At least one hex digit
+				if(!isHexDigit(charAt(3))) {
+					return false;
+				}
+				// Now an unknown number of hex digits 
+				for(n = 4; n < nend; ++n) {
+					if(!isHexDigit(charAt(n))) {
+						break;
+					}
+				}
+			} else {
+				// At least one decimal digit
+				if(!inRange(charAt(2), '0', '9')) {
+					return false;
+				}
+				// Now an unknown number of [0-9] 
+				for(n = 3; n < nend; ++n) {
+					if(!inRange(charAt(n), '0', '9')) {
+						break;
+					}
+				}
+			}
+
+			if(n == nend) { 
+				return true;
+			}
+
+			if(charAt(n) == ';') {
+				d.append(1, '_');
+				advancePos(n + 1);
+				return true;
+			}
 		}
 	} else {
 		return true;
