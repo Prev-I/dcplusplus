@@ -20,7 +20,7 @@ from build_util import Dev, gen_po_name
 #   -Wno-overloaded-virtual: Shows for a lot of intentional hides in GCC 13+ 
 gcc_flags = {
     "common": [
-        "-gdwarf-4",
+        "-gdwarf-5",
         "-Wall",
         "-Wextra",
         "-Wno-missing-field-initializers",
@@ -96,7 +96,7 @@ gcc_link_flags = {
     # the Dynamic Base bit in the EXE header which satisfies modern Windows'
     # security so the EXE won't be outright blocked. See L#2039677.
     # @todo remove when we drop support for older mingw-w64 builds / versions
-    "common": ["-gdwarf-4", "-Wl,--no-undefined,--nxcompat,--dynamicbase", "-time"],
+    "common": ["-gdwarf-5", "-Wl,--no-undefined,--nxcompat,--dynamicbase", "-time"],
     "debug": [],
     "release": ["-O3"],
 }

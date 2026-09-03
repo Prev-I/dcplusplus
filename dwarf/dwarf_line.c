@@ -1,118 +1,475 @@
-/*
-   Copyright (C) 2000-2006 Silicon Graphics, Inc.  All Rights Reserved.
-   Portions Copyright (C) 2007-2012 David Anderson. All Rights Reserved.
+/* Copyright (C) 2000-2006 Silicon Graphics, Inc.  All Rights Reserved.
+   Portions Copyright (C) 2007-2020 David Anderson. All Rights Reserved.
    Portions Copyright (C) 2010-2012 SN Systems Ltd. All Rights Reserved.
+   Portions Copyright (C) 2015-2015 Google, Inc. All Rights Reserved.
 
-   This program is free software; you can redistribute it and/or modify it
-   under the terms of version 2.1 of the GNU Lesser General Public License 
-   as published by the Free Software Foundation.
+   This program is free software; you can redistribute it
+   and/or modify it under the terms of version 2.1 of the
+   GNU Lesser General Public License as published by the Free
+   Software Foundation.
 
-   This program is distributed in the hope that it would be useful, but
-   WITHOUT ANY WARRANTY; without even the implied warranty of
-   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+   This program is distributed in the hope that it would be
+   useful, but WITHOUT ANY WARRANTY; without even the implied
+   warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR
+   PURPOSE.
 
-   Further, this software is distributed without any warranty that it is
-   free of the rightful claim of any third person regarding infringement 
-   or the like.  Any license provided herein, whether implied or 
-   otherwise, applies only to this software file.  Patent licenses, if
-   any, provided herein do not apply to combinations of this program with 
-   other software, or any other product whatsoever.  
+   Further, this software is distributed without any warranty
+   that it is free of the rightful claim of any third person
+   regarding infringement or the like.  Any license provided
+   herein, whether implied or otherwise, applies only to this
+   software file.  Patent licenses, if any, provided herein
+   do not apply to combinations of this program with other
+   software, or any other product whatsoever.
 
-   You should have received a copy of the GNU Lesser General Public 
-   License along with this program; if not, write the Free Software 
-   Foundation, Inc., 51 Franklin Street - Fifth Floor, Boston MA 02110-1301,
-   USA.
-
-   Contact information:  Silicon Graphics, Inc., 1500 Crittenden Lane,
-   Mountain View, CA 94043, or:
-
-   http://www.sgi.com
-
-   For further information regarding this notice, see:
-
-   http://oss.sgi.com/projects/GenInfo/NoticeExplan
+   You should have received a copy of the GNU Lesser General
+   Public License along with this program; if not, write
+   the Free Software Foundation, Inc., 51 Franklin Street -
+   Fifth Floor, Boston MA 02110-1301, USA.
 
 */
-/*  The address of the Free Software Foundation is
-    Free Software Foundation, Inc., 51 Franklin St, Fifth Floor, 
-    Boston, MA 02110-1301, USA.
-    SGI has moved from the Crittenden Lane address.
-*/
 
+#include <config.h>
 
+#ifdef HAVE_STDINT_H
+#include <stdint.h> /* uintptr_t */
+#endif /* HAVE_STDINT_H */
+#include <stdlib.h> /* free() malloc() realloc() */
+#include <string.h> /* memset() strlen() */
 
+#if defined(_WIN32) && defined(HAVE_STDAFX_H)
+#include "stdafx.h"
+#endif /* HAVE_STDAFX_H */
 
-#include "config.h"
-#include "dwarf_incl.h"
-#include <stdio.h>
-#include <stdlib.h>
+#include "dwarf.h"
+#include "libdwarf.h"
+#include "dwarf_local_malloc.h"
+#include "libdwarf_private.h"
+#include "dwarf_base_types.h"
+#include "dwarf_safe_strcpy.h"
+#include "dwarf_opaque.h"
+#include "dwarf_alloc.h"
+#include "dwarf_error.h"
+#include "dwarf_util.h"
 #include "dwarf_line.h"
+#include "dwarf_string.h"
+#include "dwarf_debuglink.h"
 
-static int
-is_path_separator(Dwarf_Small s)
+/* Line Register Set initial conditions. */
+static struct Dwarf_Line_Registers_s
+    _dwarf_line_table_regs_default_values = {
+    /* Dwarf_Addr lr_address */ 0,
+    /* Dwarf_Unsigned lr_file */ 1,
+    /* Dwarf_Unsigned lr_line */  1,
+    /* Dwarf_Unsigned lr_column */  0,
+    /* Dwarf_Bool lr_is_stmt */  FALSE,
+    /* Dwarf_Bool lr_basic_block */  FALSE,
+    /* Dwarf_Bool lr_end_sequence */  FALSE,
+    /* Dwarf_Bool lr_prologue_end */  FALSE,
+    /* Dwarf_Bool lr_epilogue_begin */  FALSE,
+    /* Dwarf_Small lr_isa */  0,
+    /* Dwarf_Unsigned lr_op_index  */  0,
+    /* Dwarf_Unsigned lr_discriminator */  0,
+    /* Dwarf_Unsigned lr_call_context */  0,
+    /* Dwarf_Unsigned lr_subprogram */  0,
+};
+
+void
+_dwarf_set_line_table_regs_default_values(Dwarf_Line_Registers regs,
+    unsigned lineversion,
+    Dwarf_Bool is_stmt)
 {
-    if (s == '/') {
-        return 1;
+    (void)lineversion;
+    *regs = _dwarf_line_table_regs_default_values;
+    /*  Remember that 0xf006 is the version of
+        the experimental line table */
+    if (lineversion == DW_LINE_VERSION5) {
+        /*  DWARF5 Section 2.14 says default 0 for line table
+            file numbering..
+            DWARF5 Table 6.4 says the line table file
+            register defaults to 1 (as did DWARF2,3,4).
+
+            gcc 11.2.0 uses line register
+            default 1, while correctly numbering files from 0.
+            it sets file 0 and file 2 to the file of the CU
+            and file 1 applies to an included file
+            so things work when the first line table
+            entries needed come from an included file
+            (such as a static inline function definition).
+            See regressiontests/issue137gh/README
+
+            clang 14 entirely avoids use of the default
+            file register value, it always uses
+            DW_LNS_set_file in the line table. */
+        regs->lr_file = 1;
     }
-#ifdef HAVE_WINDOWS_PATH
-    if (s == '\\') {
-        return 1;
-    }
-#endif
-    return 0;
+    regs->lr_is_stmt = is_stmt;
 }
 
-/*  Return 0 if false, 1 if true. 
-    If HAVE_WINDOWS_PATH is defined we
-    attempt to handle windows full paths:
-    \\something   or  C:cwdpath.c
-*/ 
-static int
-file_name_is_full_path(Dwarf_Small  *fname)
+/*  Detect Windows full paths as well as Unix/Linux.
+    ASSERT: fname != NULL  */
+Dwarf_Bool
+_dwarf_file_name_is_full_path(Dwarf_Small  *fname)
 {
     Dwarf_Small firstc = *fname;
-    if (is_path_separator(firstc)) {
-        /* Full path. */
-        return 1;
-    }
+    /*  Not relative path if
+        - path begins with \\ (UNC path)
+        - path begins with ?:\, with ? being a letter
+        - path bagins with \
+        see
+        https://docs.microsoft.com/en-us/windows/win32/\
+        fileio/naming-a-file#paths */
     if (!firstc) {
-        return 0;
+        return FALSE;
     }
-#ifdef HAVE_WINDOWS_PATH
-    if ((firstc >= 'A' && firstc <= 'Z') ||
-        (firstc >= 'a' && firstc <= 'z')) {
-
-        Dwarf_Small secondc = fname[1];
-        if (secondc == ':') {
-            return 1;
+    if (firstc == '/') {
+        return TRUE;
+    }
+    if (firstc == '\\') {
+        return TRUE;
+    }
+    /*  We assume anything starting with c: (etc)
+        is a genuine Windows name. That turns out
+        to be important as we dump PE objects on
+        linux! It's safe too, as a specially crafted
+        file might have add path output, but would
+        not break anything.  */
+    if (((firstc >= 'a') && (firstc <= 'z')) ||
+        ((firstc >= 'A') && (firstc <= 'Z'))) {
+        if (fname[1] == ':') {
+            /*  Some test cases use /, some \\ */
+            if (fname[2] == '\\') {
+                return TRUE;
+            }
+            if (fname[2] == '/') {
+                return TRUE;
+            }
+            /*  This is a relative path to the current
+                directory on the drive named.
+                Windows has a 'current directory'
+                with each drive letter in use.  */
         }
     }
-#endif
-    return 0;
+    return FALSE;
+}
+#include "dwarf_line_table_reader_common.h"
+
+/*  Used for a short time in the next two functions.
+    Not saved.  If multithreading ever allowed this
+    will have to change to be function local
+    non-static buffers. */
+static char targbuf[300];
+static char nbuf[300];
+
+static int
+ret_simple_full_path(Dwarf_Debug dbg,
+    char *file_name,
+    char ** name_ptr_out,
+    Dwarf_Error *error)
+{
+    char *tmp = 0;
+    char * mstr = 0;
+    size_t mlen = 0;
+    dwarfstring targ;
+    dwarfstring nxt;
+
+    dwarfstring_constructor_static(&targ,
+        targbuf,sizeof(targbuf));
+    dwarfstring_constructor_static(&nxt,
+        nbuf,sizeof(nbuf));
+
+    dwarfstring_append(&nxt,file_name);
+    _dwarf_pathjoinl(&targ,&nxt);
+    mstr= dwarfstring_string(&targ);
+    mlen = dwarfstring_strlen(&targ) +1;
+    tmp = (char *) _dwarf_get_alloc(dbg, DW_DLA_STRING,
+        (Dwarf_Unsigned)mlen);
+    if (tmp) {
+        _dwarf_safe_strcpy(tmp,mlen, mstr,mlen-1);
+        *name_ptr_out = tmp;
+        dwarfstring_destructor(&targ);
+        dwarfstring_destructor(&nxt);
+        return DW_DLV_OK;
+    }
+    dwarfstring_destructor(&targ);
+    dwarfstring_destructor(&nxt);
+    _dwarf_error_string(dbg,error,DW_DLE_ALLOC_FAIL,
+        "DW_DLE_ALLOC_FAIL: "
+        "Allocation of space for a simple full path "
+        "from line table header data fails." );
+    return DW_DLV_ERROR;
+}
+
+static void
+_dwarf_dirno_string(Dwarf_Line_Context line_context,
+    Dwarf_Unsigned dirno,
+    unsigned include_dir_offset,
+    dwarfstring *dwstr_out)
+{
+    if ((dirno - include_dir_offset) >=
+        line_context->lc_include_directories_count) {
+
+        /*  Corrupted data. We try to continue.
+            Make the text look like a full-path */
+        dwarfstring_append_printf_u(dwstr_out,
+            "/ERROR<corrupt include directory index %u"
+            " unusable,",
+            dirno);
+        dwarfstring_append_printf_u(dwstr_out,
+            " only %u directories present>",
+            line_context->lc_include_directories_count);
+        return;
+    }
+    {
+        char *inc_dir_name =
+            (char *)line_context->lc_include_directories[
+            dirno - include_dir_offset];
+        if (!inc_dir_name) {
+            /*  This should never ever happen except in case
+                of a corrupted object file.
+                Make the text look like a full-path */
+            inc_dir_name =
+                "/ERROR<erroneous NULL include dir pointer>";
+        }
+        dwarfstring_append(dwstr_out,inc_dir_name);
+    }
+    return;
+}
+
+/*  With this routine we ensure the file full path
+    is calculated identically for
+    dwarf_srcfiles() and _dwarf_filename()
+
+    As of March 14 2020 this *always*
+    does an allocation for the string. dwarf_dealloc
+    is crucial to do no matter what.
+    So we have consistency.
+
+    dwarf_finish() will do the dealloc if nothing else does.
+    Unless the calling application did the call
+    dwarf_set_de_alloc_flag(0).
+
+    The treatment of DWARF5 differs from DWARF < 5
+    as the line table header in DW5 lists the
+    compilation directory directly. 10 August 2023.
+
+    _dwarf_pathjoinl() takes care of / and Windows \
+*/
+static int
+create_fullest_file_path(Dwarf_Debug dbg,
+    Dwarf_File_Entry fe,
+    Dwarf_Line_Context line_context,
+    char ** name_ptr_out,
+    Dwarf_Error *error)
+{
+    Dwarf_Unsigned dirno = 0;
+    char *full_name = 0;
+    char *file_name = 0;
+    /*  Large enough that almost never will any malloc
+        be needed by dwarfstring.  Arbitrary size. */
+    dwarfstring targ;
+    unsigned linetab_version = line_context->lc_version_number;
+
+    file_name = (char *) fe->fi_file_name;
+    if (!file_name) {
+        _dwarf_error(dbg, error, DW_DLE_NO_FILE_NAME);
+        return DW_DLV_ERROR;
+    }
+    if (_dwarf_file_name_is_full_path((Dwarf_Small *)file_name)) {
+        int res = 0;
+
+        res = ret_simple_full_path(dbg,
+            file_name,
+            name_ptr_out,
+            error);
+        return res;
+    }
+    {
+        int need_dir = FALSE;
+        unsigned include_dir_offset = 1;
+        static char compdirbuf[300];
+        static char filenamebuf[300];
+        dwarfstring compdir;
+        dwarfstring incdir;
+        dwarfstring filename;
+
+        dwarfstring_constructor_static(&targ,
+            targbuf,sizeof(targbuf));
+        dwarfstring_constructor_static(&compdir,
+            compdirbuf,sizeof(compdirbuf));
+        dwarfstring_constructor_fixed(&incdir,300);
+        dwarfstring_constructor_static(&filename,
+            filenamebuf,sizeof(filenamebuf));
+        if (line_context->lc_compilation_directory) {
+            char * comp_dir_name =
+                (char *)line_context->lc_compilation_directory;
+            dwarfstring_append(&compdir,comp_dir_name);
+        }
+        need_dir = FALSE;
+        dirno = fe->fi_dir_index;
+        include_dir_offset = 0;
+        /*  Remember that 0xf006 is the version of
+            the experimental line table */
+        if (linetab_version == DW_LINE_VERSION5) {
+            /* DWARF5 */
+            need_dir = TRUE;
+            include_dir_offset = 0;
+        } else {
+            /* EXPERIMENTAL_LINE_TABLES_VERSION or 2,3, or 4 */
+            if (dirno) {
+                need_dir = TRUE;
+                include_dir_offset = 1;
+            }/* else, no dirno, need_dir = FALSE
+                Take directory from DW_AT_comp_dir */
+        }
+
+        if (dirno > line_context->lc_include_directories_count) {
+            /*  This is quite corrupted. */
+            dwarfstring_destructor(&targ);
+            dwarfstring_destructor(&compdir);
+            dwarfstring_destructor(&filename);
+            dwarfstring_reset(&incdir);
+            dwarfstring_append_printf_u(&incdir,
+                "DW_DLE_INCL_DIR_NUM_BAD: "
+                "corrupt include directory index %u"
+                " unusable,", dirno);
+            dwarfstring_append_printf_u(&incdir,
+                " only %u directories present.",
+                line_context->lc_include_directories_count);
+            _dwarf_error_string(dbg, error, DW_DLE_INCL_DIR_NUM_BAD,
+                dwarfstring_string(&incdir));
+            dwarfstring_destructor(&incdir);
+            return DW_DLV_ERROR;
+        }
+        if (need_dir ) {
+            _dwarf_dirno_string(line_context,dirno,
+                include_dir_offset,&incdir);
+        }
+        dwarfstring_append(&filename,file_name);
+        if (dwarfstring_strlen(&incdir) > 0 &&
+            _dwarf_file_name_is_full_path(
+            (Dwarf_Small*)dwarfstring_string(&incdir))) {
+
+            /* incdir is full path,Ignore DW_AT_comp_dir
+                and (for DWARF5 include_dir[0]) */
+            _dwarf_pathjoinl(&targ,&incdir);
+            _dwarf_pathjoinl(&targ,&filename);
+        } else {
+            /* Join two or all three strings,
+                ignoring empty/irrelevant ones. */
+            /*  Remember that 0xf006 is the version of
+                the experimental line table */
+            if (linetab_version != DW_LINE_VERSION5) {
+                if (dwarfstring_strlen(&compdir) > 0) {
+                    _dwarf_pathjoinl(&targ,&compdir);
+                }
+            } else if (!include_dir_offset && dirno)  {
+                /*  Don't do this if DW5 and dirno
+                    was zero, doing 0 here will
+                    duplicate the comp dir */
+                dwarfstring_reset(&compdir);
+                _dwarf_dirno_string(line_context,0,
+                    include_dir_offset,&compdir);
+                if (dwarfstring_strlen(&compdir) > 0) {
+                    _dwarf_pathjoinl(&targ,&compdir);
+                }
+            }
+            if (dwarfstring_strlen(&incdir) > 0) {
+                _dwarf_pathjoinl(&targ,&incdir);
+            }
+            _dwarf_pathjoinl(&targ,&filename);
+        }
+        {
+            char *mname = dwarfstring_string(&targ);
+            size_t mlen = dwarfstring_strlen(&targ)+1;
+            full_name = (char *) _dwarf_get_alloc(dbg, DW_DLA_STRING,
+                (Dwarf_Unsigned)mlen);
+            if (!full_name) {
+                dwarfstring_destructor(&targ);
+                dwarfstring_destructor(&incdir);
+                dwarfstring_destructor(&compdir);
+                dwarfstring_destructor(&filename);
+                _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
+                return DW_DLV_ERROR;
+            }
+            _dwarf_safe_strcpy(full_name,mlen,mname,mlen-1);
+        }
+        *name_ptr_out = full_name;
+        dwarfstring_destructor(&targ);
+        dwarfstring_destructor(&incdir);
+        dwarfstring_destructor(&compdir);
+        dwarfstring_destructor(&filename);
+    }
+    return DW_DLV_OK;
+}
+
+static void
+report_bogus_stmt_list_form(Dwarf_Debug dbg,
+    Dwarf_Half attrform, Dwarf_Error *error)
+{
+    dwarfstring m; /* OK constructor_fixed  */
+    dwarfstring f; /* Ok constructor_static */
+    char buf[32];
+    const char *formname = 0;
+
+    buf[0] = 0;
+    dwarfstring_constructor_static(&f,buf,sizeof(buf));
+    dwarf_get_FORM_name(attrform,&formname);
+    if (!formname) {
+        dwarfstring_append_printf_u(&f,"Invalid Form Code "
+            " 0x" DW_PR_DUx,attrform);
+    } else {
+        dwarfstring_append(&f,(char *)formname);
+    }
+    dwarfstring_constructor_fixed(&m,200);
+    dwarfstring_append_printf_s(&m,
+        "DW_DLE_LINE_OFFSET_WRONG_FORM: form %s "
+        "instead of an allowed section offset form.",
+        dwarfstring_string(&f));
+    _dwarf_error_string(dbg, error, DW_DLE_LINE_OFFSET_WRONG_FORM,
+        dwarfstring_string(&m));
+    dwarfstring_destructor(&m);
+    dwarfstring_destructor(&f);
 }
 
 /*  Although source files is supposed to return the
     source files in the compilation-unit, it does
     not look for any in the statement program.  In
     other words, it ignores those defined using the
-    extended opcode DW_LNE_define_file.  */
+    extended opcode DW_LNE_define_file.
+    We do not know of a producer that uses DW_LNE_define_file.
+
+    In DWARF2,3,4 the array of sourcefiles is represented
+    differently than DWARF5.
+    DWARF 2,3,4, and experimental line table:
+        Subtract 1 from the DW_AT_decl_file etc
+        to index into the array of names.
+        zero means there is no file.
+    DWARF 5:
+        DW_AT_decl_file etc numbers should be directly
+        used to index into the array of names.
+        Do not subtract anything.
+    For further information
+    see the discussion of dwarf_srcfiles() in
+    libdwarf2.1.pdf version 3.16 and later, Section
+    6.14 around page 117.
+*/
 int
 dwarf_srcfiles(Dwarf_Die die,
     char ***srcfiles,
-    Dwarf_Signed * srcfilecount, Dwarf_Error * error)
+    Dwarf_Signed * srcfilecount,
+    Dwarf_Error * error)
 {
     /*  This pointer is used to scan the portion of the .debug_line
         section for the current cu. */
-    Dwarf_Small *line_ptr;
+    Dwarf_Small *line_ptr = 0;
 
-    /*  Pointer to a DW_AT_stmt_list attribute in case it exists in the
-        die. */
-    Dwarf_Attribute stmt_list_attr;
+    /*  Pointer to a DW_AT_stmt_list attribute
+        in case it exists in the die. */
+    Dwarf_Attribute stmt_list_attr = 0;
 
-    /*  Pointer to DW_AT_comp_dir attribute in die. */
-    Dwarf_Attribute comp_dir_attr;
-
+    const char * const_comp_name = 0;
     /*  Pointer to name of compilation directory. */
+    const char * const_comp_dir = 0;
     Dwarf_Small *comp_dir = 0;
 
     /*  Offset into .debug_line specified by a DW_AT_stmt_list
@@ -125,947 +482,1207 @@ dwarf_srcfiles(Dwarf_Die die,
 
     /*  The Dwarf_Debug this die belongs to. */
     Dwarf_Debug dbg = 0;
+    Dwarf_CU_Context context = 0;
+    Dwarf_Line_Context  line_context = 0;
 
     /*  Used to chain the file names. */
     Dwarf_Chain curr_chain = NULL;
-    Dwarf_Chain prev_chain = NULL;
     Dwarf_Chain head_chain = NULL;
+    Dwarf_Chain * plast = &head_chain;
+
     Dwarf_Half attrform = 0;
     int resattr = DW_DLV_ERROR;
     int lres = DW_DLV_ERROR;
-    struct Line_Table_Prefix_s line_prefix;
     unsigned i = 0;
     int res = DW_DLV_ERROR;
+    Dwarf_Small *section_start = 0;
 
     /*  ***** BEGIN CODE ***** */
     /*  Reset error. */
+
     if (error != NULL) {
         *error = NULL;
     }
 
     CHECK_DIE(die, DW_DLV_ERROR);
-    dbg = die->di_cu_context->cc_dbg;
+    context = die->di_cu_context;
+    dbg = context->cc_dbg;
 
-    resattr = dwarf_attr(die, DW_AT_stmt_list, &stmt_list_attr, error);
+    resattr = dwarf_attr(die, DW_AT_stmt_list,
+        &stmt_list_attr, error);
     if (resattr != DW_DLV_OK) {
         return resattr;
     }
 
     if (dbg->de_debug_line.dss_index == 0) {
+        dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
         _dwarf_error(dbg, error, DW_DLE_DEBUG_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
 
     res = _dwarf_load_section(dbg, &dbg->de_debug_line,error);
     if (res != DW_DLV_OK) {
+        dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
         return res;
     }
     if (!dbg->de_debug_line.dss_size) {
-        return (DW_DLV_NO_ENTRY);
+        dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+        return DW_DLV_NO_ENTRY;
     }
-
+    section_start = dbg->de_debug_line.dss_data;
 
     lres = dwarf_whatform(stmt_list_attr,&attrform,error);
     if (lres != DW_DLV_OK) {
+        dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
         return lres;
     }
-    if (attrform != DW_FORM_data4 && attrform != DW_FORM_data8 &&
-        attrform != DW_FORM_sec_offset ) {
-        _dwarf_error(dbg, error, DW_DLE_LINE_OFFSET_BAD);
-        return (DW_DLV_ERROR);
-    }
-    lres = dwarf_global_formref(stmt_list_attr, &line_offset, error);
-    if (lres != DW_DLV_OK) {
-        return lres;
+    if (attrform == DW_FORM_addr) {
+        Dwarf_Addr addr = 0;
+        /*  DW_AT_producer
+            4.2.1 (Based on Apple Inc. build 5658) (LLVM build 2.9)
+            generated DW_FORM_addr for DW_AT_stmt_list! */
+        lres = dwarf_formaddr(stmt_list_attr,&addr,error);
+        if (lres != DW_DLV_OK) {
+            if (lres == DW_DLV_ERROR) {
+                report_bogus_stmt_list_form(dbg,
+                    attrform,error);
+                dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+            }
+            return lres;
+        }
+        line_offset = (Dwarf_Unsigned)addr;
+    } else if (attrform != DW_FORM_data4 &&
+        attrform != DW_FORM_data8 &&
+        attrform != DW_FORM_sec_offset  &&
+        attrform != DW_FORM_GNU_ref_alt) {
+        report_bogus_stmt_list_form(dbg,
+            attrform,error);
+        dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+        return DW_DLV_ERROR;
+    } else {
+        /* standard setup. */
+        lres = dwarf_global_formref(stmt_list_attr,
+            &line_offset, error);
+        if (lres != DW_DLV_OK) {
+            dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+            return lres;
+        }
     }
     if (line_offset >= dbg->de_debug_line.dss_size) {
+        dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
         _dwarf_error(dbg, error, DW_DLE_LINE_OFFSET_BAD);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
     line_ptr = dbg->de_debug_line.dss_data + line_offset;
+    {
+        Dwarf_Unsigned fission_offset = 0;
+        Dwarf_Unsigned fission_size = 0;
+        int resl = _dwarf_get_fission_addition_die(die, DW_SECT_LINE,
+            &fission_offset,&fission_size,error);
+        if (resl != DW_DLV_OK) {
+            dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+            return resl;
+        }
+        line_ptr += fission_offset;
+        if (line_ptr > dbg->de_debug_line.dss_data +
+            dbg->de_debug_line.dss_size) {
+            dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+            _dwarf_error(dbg, error, DW_DLE_FISSION_ADDITION_ERROR);
+            return DW_DLV_ERROR;
+        }
+    }
     dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+    stmt_list_attr = 0;
 
-    /*  If die has DW_AT_comp_dir attribute, get the string that names
-        the compilation directory. */
-    resattr = dwarf_attr(die, DW_AT_comp_dir, &comp_dir_attr, error);
+    resattr = _dwarf_internal_get_die_comp_dir(die, &const_comp_dir,
+        &const_comp_name,error);
     if (resattr == DW_DLV_ERROR) {
         return resattr;
     }
-    if (resattr == DW_DLV_OK) {
-        int cres = DW_DLV_ERROR;
-        char *cdir = 0;
 
-        cres = dwarf_formstring(comp_dir_attr, &cdir, error);
-        if (cres == DW_DLV_ERROR) {
-            return cres;
-        } else if (cres == DW_DLV_OK) {
-            comp_dir = (Dwarf_Small *) cdir;
-        }
+    /* Horrible cast away const to match historical interfaces. */
+    comp_dir = (Dwarf_Small *)const_comp_dir;
+    line_context = (Dwarf_Line_Context)
+        _dwarf_get_alloc(dbg, DW_DLA_LINE_CONTEXT, 1);
+    if (line_context == NULL) {
+        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
+        return DW_DLV_ERROR;
     }
-    if (resattr == DW_DLV_OK) {
-        dwarf_dealloc(dbg, comp_dir_attr, DW_DLA_ATTR);
-    }
-    dwarf_init_line_table_prefix(&line_prefix);
+    line_context->lc_new_style_access = FALSE;
+    /*  We are in dwarf_srcfiles() */
     {
         Dwarf_Small *line_ptr_out = 0;
-        int dres = dwarf_read_line_table_prefix(dbg,
+        int dres = 0;
+
+        dres = _dwarf_read_line_table_header(dbg,
+            context,
+            section_start,
             line_ptr,
             dbg->de_debug_line.dss_size,
             &line_ptr_out,
-            &line_prefix, 
+            line_context,
             NULL, NULL,error,
             0);
 
         if (dres == DW_DLV_ERROR) {
-            dwarf_free_line_table_prefix(&line_prefix);
+            dwarf_dealloc(dbg, line_context, DW_DLA_LINE_CONTEXT);
+            line_context = 0;
             return dres;
         }
         if (dres == DW_DLV_NO_ENTRY) {
-            dwarf_free_line_table_prefix(&line_prefix);
+            dwarf_dealloc(dbg, line_context, DW_DLA_LINE_CONTEXT);
+            line_context = 0;
             return dres;
         }
-
-        line_ptr = line_ptr_out;
     }
+    /*  For DWARF5, use of DW_AT_comp_dir not needed.
+        Line table file names and directories
+        start with comp_dir and name. */
+    line_context->lc_compilation_directory = comp_dir;
+    /* We are in dwarf_srcfiles() */
+    {
+        Dwarf_File_Entry fe = 0;
+        Dwarf_File_Entry fe2 =line_context->lc_file_entries;
+        Dwarf_Signed baseindex = 0;
+        Dwarf_Signed file_count = 0;
+        Dwarf_Signed endindex = 0;
+        Dwarf_Signed ifp = 0;
 
-    for (i = 0; i < line_prefix.pf_files_count; ++i) {
-        struct Line_Table_File_Entry_s *fe =
-            line_prefix.pf_line_table_file_entries + i;
-        char *file_name = (char *) fe->lte_filename;
-        char *dir_name = 0;
-        char *full_name = 0;
-        Dwarf_Unsigned dir_index = fe->lte_directory_index;
-
-        if (dir_index == 0) {
-            dir_name = (char *) comp_dir;
-        } else {
-            dir_name =
-                (char *) line_prefix.pf_include_directories[
-                    fe->lte_directory_index - 1];
+        res =  dwarf_srclines_files_indexes(line_context, &baseindex,
+            &file_count, &endindex, error);
+        if (res != DW_DLV_OK) {
+            return res;
         }
+        for (ifp = baseindex; ifp < endindex;
+            ++ifp,fe2 = fe->fi_next ) {
+            int sres = 0;
+            char *name_out = 0;
 
-        /*  dir_name can be NULL if there is no DW_AT_comp_dir. 
-            file_name == fe->lte_filename aside from char signedness.
-        */
-        if (dir_name == 0 || file_name_is_full_path(fe->lte_filename)) { 
-            /*  This is safe because dwarf_dealloc is careful to not
-                dealloc strings which are part of the raw .debug_* data.  
-            */
-            full_name = file_name;
-        } else {
-            full_name = (char *) _dwarf_get_alloc(dbg, DW_DLA_STRING,
-                strlen(dir_name) + 1 +
-                strlen(file_name) +
-                1);
-            if (full_name == NULL) {
-                dwarf_free_line_table_prefix(&line_prefix);
-                _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                return (DW_DLV_ERROR);
+            fe = fe2;
+            sres = create_fullest_file_path(dbg,fe,line_context,
+                &name_out,error);
+            if (sres != DW_DLV_OK) {
+                dwarf_dealloc(dbg, line_context, DW_DLA_LINE_CONTEXT);
+                /* This can leak some strings */
+                return sres;
             }
-
-            /*  This is not careful to avoid // in the output, Nothing
-                forces a 'canonical' name format here. Unclear if this
-                needs to be fixed. */
-#if defined (HAVE_WINDOWS_PATH)
-            /*  Always '/' instead of '\\', this is a Windows -> Unix
-                issue. */
-            {
-                int index = 0;
-                int len = strlen(dir_name);
-                for (index = 0; index < len; ++index) {
-                    full_name[index] = dir_name[index];
-                    if (full_name[index] == '\\') {
-                        full_name[index] = '/';
-                    }
-                }
-            } 
-#else
-            strcpy(full_name, dir_name);
-#endif /* HAVE_WINDOWS_PATH */
-            strcat(full_name, "/");
-            strcat(full_name, file_name);
-        }
-        curr_chain =
-            (Dwarf_Chain) _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
-        if (curr_chain == NULL) {
-            dwarf_free_line_table_prefix(&line_prefix);
-            _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-            return (DW_DLV_ERROR);
-        }
-        curr_chain->ch_item = full_name;
-        if (head_chain == NULL)
-            head_chain = prev_chain = curr_chain;
-        else {
-            prev_chain->ch_next = curr_chain;
-            prev_chain = curr_chain;
+            curr_chain =
+                (Dwarf_Chain) _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
+            if (curr_chain == NULL) {
+                dwarf_dealloc(dbg,name_out,DW_DLA_STRING);
+                dwarf_dealloc(dbg, line_context, DW_DLA_LINE_CONTEXT);
+                _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
+                return DW_DLV_ERROR;
+            }
+            curr_chain->ch_item = name_out;
+            (*plast) = curr_chain;
+            plast = &(curr_chain->ch_next);
         }
     }
-
-    curr_chain = (Dwarf_Chain) _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
-    if (curr_chain == NULL) {
-        dwarf_free_line_table_prefix(&line_prefix);
-        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-        return (DW_DLV_ERROR);
-    }
-    if (line_prefix.pf_files_count == 0) {
+    if (!head_chain) {
+        dwarf_dealloc(dbg, line_context, DW_DLA_LINE_CONTEXT);
         *srcfiles = NULL;
         *srcfilecount = 0;
-        dwarf_free_line_table_prefix(&line_prefix);
-        return (DW_DLV_NO_ENTRY);
+        return DW_DLV_NO_ENTRY;
+    }
+
+    /* We are in dwarf_srcfiles() */
+    if (line_context->lc_file_entry_count == 0) {
+        dwarf_dealloc(dbg, line_context, DW_DLA_LINE_CONTEXT);
+        *srcfiles = NULL;
+        *srcfilecount = 0;
+        return DW_DLV_NO_ENTRY;
     }
 
     ret_files = (char **)
-        _dwarf_get_alloc(dbg, DW_DLA_LIST, line_prefix.pf_files_count);
+        _dwarf_get_alloc(dbg, DW_DLA_LIST,
+        line_context->lc_file_entry_count);
     if (ret_files == NULL) {
+        dwarf_dealloc(dbg, line_context, DW_DLA_LINE_CONTEXT);
         _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-        dwarf_free_line_table_prefix(&line_prefix);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
 
     curr_chain = head_chain;
-    for (i = 0; i < line_prefix.pf_files_count; i++) {
+    for (i = 0; i < line_context->lc_file_entry_count; i++) {
+        Dwarf_Chain prev = 0;
         *(ret_files + i) = curr_chain->ch_item;
-        prev_chain = curr_chain;
+        curr_chain->ch_item = 0;
+        prev = curr_chain;
         curr_chain = curr_chain->ch_next;
-        dwarf_dealloc(dbg, prev_chain, DW_DLA_CHAIN);
+        dwarf_dealloc(dbg, prev, DW_DLA_CHAIN);
     }
-
-    *srcfiles = ret_files;
-    *srcfilecount = line_prefix.pf_files_count;
-    dwarf_free_line_table_prefix(&line_prefix);
-    return (DW_DLV_OK);
+    /*  Our chain is not recorded in the line_context so
+        the line_context destructor will not destroy our
+        list of strings or our strings.
+        Our caller has to do the deallocations.  */
+    {
+        Dwarf_Signed srccount =
+            (Dwarf_Signed)line_context->lc_file_entry_count;
+        if (srccount < 0) {
+            /*  Impossible corruption! */
+            _dwarf_error_string(dbg,error,DW_DLE_LINE_COUNT_WRONG,
+                "DW_DLE_LINE_COUNT_WRONG "
+                "Call to dwarf_srcfiles finds an impossible "
+                "source files count");
+            return DW_DLV_ERROR;
+        }
+        *srcfiles = ret_files;
+        *srcfilecount = srccount;
+    }
+    dwarf_dealloc(dbg, line_context, DW_DLA_LINE_CONTEXT);
+    return DW_DLV_OK;
 }
 
-/*  A function as this code is used twice. */
-static void
-update_file_entry(Dwarf_File_Entry  cur_file_entry,
-    Dwarf_File_Entry *file_entries,
-    Dwarf_File_Entry *prev_file_entry,
-    Dwarf_Sword      *file_entry_count)
-{
-    if (*file_entries == NULL) {
-        *file_entries = cur_file_entry;
-    } else {
-        (*prev_file_entry)->fi_next = cur_file_entry;
-    }
-    *prev_file_entry = cur_file_entry;
-    (*file_entry_count)++;
-}
+/*  Return DW_DLV_OK if ok. else DW_DLV_NO_ENTRY or DW_DLV_ERROR
+    doaddrs is true iff this is being called for
+    SGI IRIX rqs processing
+    (ie, not a normal libdwarf dwarf_srclines or
+    two-level  user call at all).
+    dolines is true iff this is called by a dwarf_srclines call.
 
-static void 
-update_chain_list( Dwarf_Chain chain_line,
-    Dwarf_Chain *head_chain, Dwarf_Chain *curr_chain)
-{
-    if (*head_chain == NULL) {
-        *head_chain = chain_line;
-    } else {
-        (*curr_chain)->ch_next = chain_line;
-    }
-    *curr_chain = chain_line;
-}
-
-
-/*  Feturn DW_DLV_OK if ok. else DW_DLV_NO_ENTRY or DW_DLV_ERROR */
+    In case of error or NO_ENTRY in this code we use the
+    dwarf_srcline_dealloc(line_context)
+    and dealloc of DW_DLA_LINE_CONTEXT
+    from the new interface for uniformity here.
+*/
 int
 _dwarf_internal_srclines(Dwarf_Die die,
+    Dwarf_Bool is_new_interface,
+    Dwarf_Unsigned * version,
+    Dwarf_Small    * table_count, /* returns 0,1, or 2 */
+    Dwarf_Line_Context *line_context_out,
     Dwarf_Line ** linebuf,
-    Dwarf_Signed * count,
+    Dwarf_Signed * linecount,
+    Dwarf_Line ** linebuf_actuals,
+    Dwarf_Signed * linecount_actuals,
     Dwarf_Bool doaddrs,
-    Dwarf_Bool dolines, Dwarf_Error * error)
+    Dwarf_Bool dolines,
+    Dwarf_Error * error)
 {
     /*  This pointer is used to scan the portion of the .debug_line
         section for the current cu. */
     Dwarf_Small *line_ptr = 0;
 
-    /*  This points to the last byte of the .debug_line portion for the
-        current cu. */
+    /*  This points to the last byte of the
+        .debug_line portion for the current cu. */
     Dwarf_Small *line_ptr_end = 0;
 
-    /*  Pointer to a DW_AT_stmt_list attribute in case it exists in the
-        die. */
+    /*  For two-level line tables, this points to the
+        first byte of the
+        actuals table (and the end of the logicals table)
+        for the current cu. */
+    Dwarf_Small *line_ptr_actuals = 0;
+    Dwarf_Small *section_start = 0;
+    Dwarf_Small *section_end = 0;
+
+    /*  Pointer to a DW_AT_stmt_list attribute in case
+        it exists in the die. */
     Dwarf_Attribute stmt_list_attr = 0;
 
-    /*  Pointer to DW_AT_comp_dir attribute in die. */
-    Dwarf_Attribute comp_dir_attr = 0;
-
+    const char * const_comp_name = 0;
     /*  Pointer to name of compilation directory. */
+    const char * const_comp_dir = NULL;
     Dwarf_Small *comp_dir = NULL;
 
     /*  Offset into .debug_line specified by a DW_AT_stmt_list
         attribute. */
     Dwarf_Unsigned line_offset = 0;
 
-    Dwarf_File_Entry file_entries = 0;
-
-    /*  These are the state machine state variables. */
-    Dwarf_Addr address = 0;
-    Dwarf_Word file = 1;
-    Dwarf_Word line = 1;
-    Dwarf_Word column = 0;
-
-    /*  Phony init. See below for true initialization. */
-    Dwarf_Bool is_stmt = false;
-    /* DWARF4: operation within a VLIW instruction. */
-    Dwarf_Unsigned op_index  = 0;
-
-    Dwarf_Bool basic_block = false;
-    Dwarf_Bool prologue_end = false;
-    Dwarf_Bool epilogue_begin = false;
-    Dwarf_Small isa = 0;
-    Dwarf_Unsigned discriminator = 0;
-    Dwarf_Bool end_sequence = false;
-
-    /*  These pointers are used to build the list of files names by this 
-        cu.  cur_file_entry points to the file name being added, and
-        prev_file_entry to the previous one. */
-    Dwarf_File_Entry cur_file_entry = 0; 
-    Dwarf_File_Entry prev_file_entry = 0;
-
-    Dwarf_Word u = 0;
-    Dwarf_Sword i = 0;
-    Dwarf_Sword file_entry_count = 0;
-
-    /*  This is the current opcode read from the statement program. */
-    Dwarf_Small opcode = 0;
-
     /*  Pointer to a Dwarf_Line_Context_s structure that contains the
         context such as file names and include directories for the set
-        of lines being generated. */
+        of lines being generated.
+        This is always recorded on an
+        DW_LNS_end_sequence operator,
+        on  all special opcodes, and on DW_LNS_copy.
+        */
     Dwarf_Line_Context line_context = 0;
-
-    /*  This is a pointer to the current line being added to the line
-        matrix. */
-    Dwarf_Line curr_line = 0;
-
-    /*  These variables are used to decode leb128 numbers. Leb128_num
-        holds the decoded number, and leb128_length is its length in
-        bytes. */
-    Dwarf_Word leb128_num = 0;
-    Dwarf_Word leb128_length = 0;
-    Dwarf_Sword advance_line = 0;
-
-    /*  This is the operand of the latest fixed_advance_pc extended
-        opcode. */
-    Dwarf_Half fixed_advance_pc = 0;
-
-    /*  Counts the number of lines in the line matrix. */
-    Dwarf_Sword line_count = 0;
-
-    /*  This is the length of an extended opcode instr.  */
-    Dwarf_Word instr_length = 0;
-    Dwarf_Small ext_opcode = 0;
-    struct Line_Table_Prefix_s prefix;
-
-    /*  Used to chain together pointers to line table entries that are
-        later used to create a block of Dwarf_Line entries. */
-    Dwarf_Chain chain_line = NULL;
-    Dwarf_Chain head_chain = NULL;
-    Dwarf_Chain curr_chain = NULL;
-
-    /*  This points to a block of Dwarf_Lines, a pointer to which is
-        returned in linebuf. */
-    Dwarf_Line *block_line = 0;
+    Dwarf_CU_Context   cu_context = 0;
+    Dwarf_Unsigned fission_offset = 0;
 
     /*  The Dwarf_Debug this die belongs to. */
     Dwarf_Debug dbg = 0;
     int resattr = DW_DLV_ERROR;
     int lres = DW_DLV_ERROR;
     Dwarf_Half address_size = 0;
+    Dwarf_Small * orig_line_ptr = 0;
 
     int res = DW_DLV_ERROR;
 
-    /*  Mark a line record as being DW_LNS_set_address */
-    Dwarf_Bool is_addr_set = false;
-
     /*  ***** BEGIN CODE ***** */
-    if (error != NULL)
+    if (error != NULL) {
         *error = NULL;
+    }
 
     CHECK_DIE(die, DW_DLV_ERROR);
-    dbg = die->di_cu_context->cc_dbg;
+    cu_context = die->di_cu_context;
+    dbg = cu_context->cc_dbg;
 
     res = _dwarf_load_section(dbg, &dbg->de_debug_line,error);
     if (res != DW_DLV_OK) {
         return res;
     }
     if (!dbg->de_debug_line.dss_size) {
-        return (DW_DLV_NO_ENTRY);
+        return DW_DLV_NO_ENTRY;
     }
 
-    address_size = _dwarf_get_address_size(dbg, die);
-    resattr = dwarf_attr(die, DW_AT_stmt_list, &stmt_list_attr, error);
+    address_size = (Dwarf_Half)_dwarf_get_address_size(dbg, die);
+    resattr = dwarf_attr(die, DW_AT_stmt_list, &stmt_list_attr,
+        error);
     if (resattr != DW_DLV_OK) {
         return resattr;
     }
-
     lres = dwarf_global_formref(stmt_list_attr, &line_offset, error);
     if (lres != DW_DLV_OK) {
+        dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
         return lres;
     }
 
     if (line_offset >= dbg->de_debug_line.dss_size) {
+        dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
         _dwarf_error(dbg, error, DW_DLE_LINE_OFFSET_BAD);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
+    section_start = dbg->de_debug_line.dss_data;
+    section_end = section_start  +dbg->de_debug_line.dss_size;
     line_ptr = dbg->de_debug_line.dss_data + line_offset;
+    {
+        Dwarf_Unsigned fission_size = 0;
+        int resf = _dwarf_get_fission_addition_die(die, DW_SECT_LINE,
+            &fission_offset,&fission_size,error);
+        if (resf != DW_DLV_OK) {
+            dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+            return resf;
+        }
+
+        /*  fission_offset may be 0, and adding 0 to a null pointer
+            is undefined behavior with some compilers. */
+        if (fission_offset) {
+            line_ptr += fission_offset;
+        }
+        if (line_ptr > section_end) {
+            dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+            _dwarf_error_string(dbg, error,
+                DW_DLE_FISSION_ADDITION_ERROR,
+                "DW_DLE_FISSION_ADDITION_ERROR: "
+                "on  retrieving the fission addition value for "
+                "adding that into the line table offset "
+                "results in running off "
+                "the end of the line table. Corrupt DWARF.");
+            return DW_DLV_ERROR;
+        }
+    }
+    section_start = dbg->de_debug_line.dss_data;
+    section_end = section_start  +dbg->de_debug_line.dss_size;
+    orig_line_ptr = section_start + line_offset + fission_offset;
+    line_ptr = orig_line_ptr;
     dwarf_dealloc(dbg, stmt_list_attr, DW_DLA_ATTR);
+    if ((line_offset + fission_offset) >
+        dbg->de_debug_line.dss_size) {
+        _dwarf_error(dbg, error, DW_DLE_LINE_OFFSET_BAD);
+        return DW_DLV_ERROR;
+    }
+    if (line_ptr > section_end) {
+        _dwarf_error(dbg, error, DW_DLE_LINE_OFFSET_BAD);
+        return DW_DLV_ERROR;
+    }
 
     /*  If die has DW_AT_comp_dir attribute, get the string that names
         the compilation directory. */
-    resattr = dwarf_attr(die, DW_AT_comp_dir, &comp_dir_attr, error);
+    resattr = _dwarf_internal_get_die_comp_dir(die, &const_comp_dir,
+        &const_comp_name,error);
     if (resattr == DW_DLV_ERROR) {
         return resattr;
     }
-    if (resattr == DW_DLV_OK) {
-        int cres = DW_DLV_ERROR;
-        char *cdir = 0;
-
-        cres = dwarf_formstring(comp_dir_attr, &cdir, error);
-        if (cres == DW_DLV_ERROR) {
-            return cres;
-        } else if (cres == DW_DLV_OK) {
-            comp_dir = (Dwarf_Small *) cdir;
-        }
+    /* Horrible cast to match historic interfaces. */
+    comp_dir = (Dwarf_Small *)const_comp_dir;
+    line_context = (Dwarf_Line_Context)
+        _dwarf_get_alloc(dbg, DW_DLA_LINE_CONTEXT, 1);
+    if (line_context == NULL) {
+        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
+        return DW_DLV_ERROR;
     }
-    if (resattr == DW_DLV_OK) {
-        dwarf_dealloc(dbg, comp_dir_attr, DW_DLA_ATTR);
-    }
-    dwarf_init_line_table_prefix(&prefix);
-
+    line_context->lc_new_style_access =
+        (unsigned char)is_new_interface;
+    line_context->lc_compilation_directory = comp_dir;
+    /*  We are in dwarf_internal_srclines() */
     {
         Dwarf_Small *newlinep = 0;
-        int res = dwarf_read_line_table_prefix(dbg,
+        int resp = _dwarf_read_line_table_header(dbg,
+            cu_context,
+            section_start,
             line_ptr,
             dbg->de_debug_line.dss_size,
             &newlinep,
-            &prefix,
+            line_context,
             NULL,NULL,
             error,
             0);
 
-        if (res == DW_DLV_ERROR) {
-            dwarf_free_line_table_prefix(&prefix);
-            return res;
+        if (resp == DW_DLV_ERROR) {
+            if (is_new_interface) {
+                dwarf_srclines_dealloc_b(line_context);
+            } else {
+                dwarf_dealloc(dbg,line_context,DW_DLA_LINE_CONTEXT);
+            }
+            return resp;
         }
-        if (res == DW_DLV_NO_ENTRY) {
-            dwarf_free_line_table_prefix(&prefix);
-            return res;
+        if (resp == DW_DLV_NO_ENTRY) {
+            if (is_new_interface) {
+                dwarf_srclines_dealloc_b(line_context);
+            } else {
+                dwarf_dealloc(dbg,line_context,DW_DLA_LINE_CONTEXT);
+            }
+            return resp;
         }
-        line_ptr_end = prefix.pf_line_ptr_end;
+        line_ptr_end = line_context->lc_line_ptr_end;
         line_ptr = newlinep;
-    }
-
-
-    /* Set up context structure for this set of lines. */
-    line_context = (Dwarf_Line_Context)
-        _dwarf_get_alloc(dbg, DW_DLA_LINE_CONTEXT, 1);
-    if (line_context == NULL) {
-        dwarf_free_line_table_prefix(&prefix);
-        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-        return (DW_DLV_ERROR);
-    }
-
-    /*  Fill out a Dwarf_File_Entry list as we use that to implement the 
-        define_file operation. */
-    file_entries = prev_file_entry = NULL;
-    for (u = 0; u < prefix.pf_files_count; ++u) {
-        struct Line_Table_File_Entry_s *pfxfile =
-            prefix.pf_line_table_file_entries + u;
-
-        cur_file_entry = (Dwarf_File_Entry)
-            _dwarf_get_alloc(dbg, DW_DLA_FILE_ENTRY, 1);
-        if (cur_file_entry == NULL) {
-            dwarf_free_line_table_prefix(&prefix);
-            _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-            return (DW_DLV_ERROR);
-        }
-
-        cur_file_entry->fi_file_name = pfxfile->lte_filename;
-        cur_file_entry->fi_dir_index = pfxfile->lte_directory_index;
-        cur_file_entry->fi_time_last_mod =
-            pfxfile->lte_last_modification_time;
-
-        cur_file_entry->fi_file_length = pfxfile->lte_length_of_file;
-
-        update_file_entry(cur_file_entry,&file_entries,
-            &prev_file_entry,&file_entry_count);
-    }
-
-
-    /*  Initialize the one state machine variable that depends on the
-        prefix.  */
-    is_stmt = prefix.pf_default_is_stmt;
-
-
-    /* Start of statement program.  */
-    while (line_ptr < line_ptr_end) {
-        int type = 0;
-
-        opcode = *(Dwarf_Small *) line_ptr;
-        line_ptr++;
-        /* 'type' is the output */
-        WHAT_IS_OPCODE(type, opcode, prefix.pf_opcode_base,
-            prefix.pf_opcode_length_table, line_ptr,
-            prefix.pf_std_op_count);
-
-        if (type == LOP_DISCARD) {
-            int oc = 0;
-            int opcnt = prefix.pf_opcode_length_table[opcode];
-
-            for (oc = 0; oc < opcnt; oc++) {
-                /*  Read and discard operands we don't 
-                    understand.                        
-                    arbitrary choice of unsigned read. 
-                    signed read would work as well.    */
-                Dwarf_Unsigned utmp2 = 0;
-
-                DECODE_LEB128_UWORD(line_ptr, utmp2);
-            }
-        } else if (type == LOP_SPECIAL) {
-            /*  This op code is a special op in the object, no matter
-                that it might fall into the standard op range in this
-                compile. That is, these are special opcodes between
-                opcode_base and MAX_LINE_OP_CODE.  (including
-                opcode_base and MAX_LINE_OP_CODE) */
-            Dwarf_Unsigned operation_advance = 0;
-
-            opcode = opcode - prefix.pf_opcode_base;
-            operation_advance = (opcode / prefix.pf_line_range);
-
-            if (prefix.pf_maximum_ops_per_instruction < 2) {
-                address = address + (operation_advance *
-                    prefix.pf_minimum_instruction_length);
-            } else { 
-                address = address + (prefix.pf_minimum_instruction_length *
-                    ((op_index + operation_advance)/
-                    prefix.pf_maximum_ops_per_instruction));
-                op_index = (op_index +operation_advance)%
-                    prefix.pf_maximum_ops_per_instruction;
-            }
-
-            line = line + prefix.pf_line_base +
-                opcode % prefix.pf_line_range;
-
-            if (dolines) {
-                curr_line =
-                    (Dwarf_Line) _dwarf_get_alloc(dbg, DW_DLA_LINE, 1);
-                if (curr_line == NULL) {
-                    dwarf_free_line_table_prefix(&prefix);
-                    _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                    return (DW_DLV_ERROR);
-                }
-
-                /* Mark a line record as being DW_LNS_set_address */
-                curr_line->li_addr_line.li_l_data.li_is_addr_set = is_addr_set;
-                is_addr_set = false;
-
-                curr_line->li_address = address;
-                curr_line->li_addr_line.li_l_data.li_file =
-                    (Dwarf_Sword) file;
-                curr_line->li_addr_line.li_l_data.li_line =
-                    (Dwarf_Sword) line;
-                curr_line->li_addr_line.li_l_data.li_column =
-                    (Dwarf_Half) column;
-                curr_line->li_addr_line.li_l_data.li_is_stmt = is_stmt;
-                curr_line->li_addr_line.li_l_data.li_basic_block =
-                    basic_block;
-                curr_line->li_addr_line.li_l_data.li_end_sequence =
-                    curr_line->li_addr_line.li_l_data.
-                    li_epilogue_begin = epilogue_begin;
-                curr_line->li_addr_line.li_l_data.li_prologue_end =
-                    prologue_end;
-                curr_line->li_addr_line.li_l_data.li_isa = isa;
-                curr_line->li_addr_line.li_l_data.li_discriminator = discriminator;
-                curr_line->li_context = line_context;
-                line_count++;
-
-                chain_line = (Dwarf_Chain)
-                    _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
-                if (chain_line == NULL) {
-                    dwarf_free_line_table_prefix(&prefix);
-                    _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                    return (DW_DLV_ERROR);
-                }
-                chain_line->ch_item = curr_line;
-                update_chain_list(chain_line,&head_chain,&curr_chain);
-            }
-
-            basic_block = false;
-            prologue_end = false;
-            epilogue_begin = false;
-            discriminator = 0;
-        } else if (type == LOP_STANDARD) {
-            switch (opcode) {
-
-            case DW_LNS_copy:{
-                if (dolines) {
-                    curr_line = (Dwarf_Line) _dwarf_get_alloc(dbg,
-                        DW_DLA_LINE, 1);
-                    if (curr_line == NULL) {
-                        dwarf_free_line_table_prefix(&prefix);
-                        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                        return (DW_DLV_ERROR);
-                    }
-
-                    /* Mark a line record as being DW_LNS_set_address */
-                    curr_line->li_addr_line.li_l_data.li_is_addr_set = 
-                        is_addr_set;
-                    is_addr_set = false;
-
-                    curr_line->li_address = address;
-                    curr_line->li_addr_line.li_l_data.li_file =
-                        (Dwarf_Sword) file;
-                    curr_line->li_addr_line.li_l_data.li_line =
-                        (Dwarf_Sword) line;
-                    curr_line->li_addr_line.li_l_data.li_column =
-                        (Dwarf_Half) column;
-                    curr_line->li_addr_line.li_l_data.li_is_stmt =
-                        is_stmt;
-                    curr_line->li_addr_line.li_l_data.
-                        li_basic_block = basic_block;
-                    curr_line->li_addr_line.li_l_data.
-                        li_end_sequence = end_sequence;
-                    curr_line->li_context = line_context;
-                    curr_line->li_addr_line.li_l_data.
-                        li_epilogue_begin = epilogue_begin;
-                    curr_line->li_addr_line.li_l_data.
-                        li_prologue_end = prologue_end;
-                    curr_line->li_addr_line.li_l_data.li_isa = isa;
-                    curr_line->li_addr_line.li_l_data.li_discriminator = discriminator;
-                    line_count++;
-
-                    chain_line = (Dwarf_Chain)
-                        _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
-                    if (chain_line == NULL) {
-                        dwarf_free_line_table_prefix(&prefix);
-                        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                        return (DW_DLV_ERROR);
-                    }
-                    chain_line->ch_item = curr_line;
-                    update_chain_list(chain_line,&head_chain,&curr_chain);
-                }
-
-                basic_block = false;
-                prologue_end = false;
-                epilogue_begin = false;
-                discriminator = 0;
-                }
-                break;
-            case DW_LNS_advance_pc:{
-                Dwarf_Unsigned utmp2 = 0;
-
-                DECODE_LEB128_UWORD(line_ptr, utmp2);
-                leb128_num = (Dwarf_Word) utmp2;
-                address = address +
-                    prefix.pf_minimum_instruction_length *
-                    leb128_num;
-                }
-                break;
-            case DW_LNS_advance_line:{
-                Dwarf_Signed stmp = 0;
-
-                DECODE_LEB128_SWORD(line_ptr, stmp);
-                advance_line = (Dwarf_Sword) stmp;
-                line = line + advance_line;
-                }
-                break;
-            case DW_LNS_set_file:{
-                Dwarf_Unsigned utmp2 = 0;
-
-                DECODE_LEB128_UWORD(line_ptr, utmp2);
-                file = (Dwarf_Word) utmp2;
-                }
-                break;
-            case DW_LNS_set_column:{
-                Dwarf_Unsigned utmp2 = 0;
-
-                DECODE_LEB128_UWORD(line_ptr, utmp2);
-                column = (Dwarf_Word) utmp2;
-                }
-                break;
-            case DW_LNS_negate_stmt:{
-                is_stmt = !is_stmt;
-                }
-                break;
-            case DW_LNS_set_basic_block:{
-                basic_block = true;
-                }
-                break;
-
-            case DW_LNS_const_add_pc:{
-                opcode = MAX_LINE_OP_CODE - prefix.pf_opcode_base;
-                if (prefix.pf_maximum_ops_per_instruction < 2) {
-                    Dwarf_Unsigned operation_advance = 
-                        (opcode / prefix.pf_line_range);
-                    address = address +
-                        prefix.pf_minimum_instruction_length * 
-                            operation_advance;
-                } else {
-                    Dwarf_Unsigned operation_advance = 
-                        (opcode / prefix.pf_line_range);
-                    address = address + prefix.pf_minimum_instruction_length *
-                        ((op_index + operation_advance)/
-                        prefix.pf_maximum_ops_per_instruction);
-                    op_index = (op_index +operation_advance)%
-                        prefix.pf_maximum_ops_per_instruction;
-                }
-                }
-                break;
-            case DW_LNS_fixed_advance_pc:{
-                READ_UNALIGNED(dbg, fixed_advance_pc, Dwarf_Half,
-                    line_ptr, sizeof(Dwarf_Half));
-                line_ptr += sizeof(Dwarf_Half);
-                address = address + fixed_advance_pc;
-                op_index = 0;
-                }
-                break;
-
-                /* New in DWARF3 */
-            case DW_LNS_set_prologue_end:{
-                prologue_end = true;
-                }
-                break;
-                /* New in DWARF3 */
-            case DW_LNS_set_epilogue_begin:{
-                epilogue_begin = true;
-                }
-                break;
-
-                /* New in DWARF3 */
-            case DW_LNS_set_isa:{
-                Dwarf_Unsigned utmp2;
-
-                DECODE_LEB128_UWORD(line_ptr, utmp2);
-                isa = utmp2;
-                if (isa != utmp2) {
-                    /*  The value of the isa did not fit in our
-                        local so we record it wrong. declare an
-                        error. */
-                    dwarf_free_line_table_prefix(&prefix);
-                    _dwarf_error(dbg, error,
-                    DW_DLE_LINE_NUM_OPERANDS_BAD);
-                    return (DW_DLV_ERROR);
-                }
-                }
-                break;
-            } /* End switch (opcode) */
-
-        } else if (type == LOP_EXTENDED) {
-            Dwarf_Unsigned utmp3 = 0;
-
-            DECODE_LEB128_UWORD(line_ptr, utmp3);
-            instr_length = (Dwarf_Word) utmp3;
-            /*  Dwarf_Small is a ubyte and the extended opcode is a
-                ubyte, though not stated as clearly in the 2.0.0 spec as 
-                one might hope. */
-            ext_opcode = *(Dwarf_Small *) line_ptr;
-            line_ptr++;
-            switch (ext_opcode) {
-
-            case DW_LNE_end_sequence:{
-                end_sequence = true;
-                if (dolines) {
-                    curr_line = (Dwarf_Line)
-                        _dwarf_get_alloc(dbg, DW_DLA_LINE, 1);
-                    if (curr_line == NULL) {
-                        dwarf_free_line_table_prefix(&prefix);
-                        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                        return (DW_DLV_ERROR);
-                    }
-                    curr_line->li_address = address;
-                    curr_line->li_addr_line.li_l_data.li_file =
-                        (Dwarf_Sword) file;
-                    curr_line->li_addr_line.li_l_data.li_line =
-                        (Dwarf_Sword) line;
-                    curr_line->li_addr_line.li_l_data.li_column =
-                        (Dwarf_Half) column;
-                    curr_line->li_addr_line.li_l_data.li_is_stmt =
-                        is_stmt;
-                    curr_line->li_addr_line.li_l_data.
-                        li_basic_block = basic_block;
-                    curr_line->li_addr_line.li_l_data.
-                        li_end_sequence = end_sequence;
-                    curr_line->li_context = line_context;
-                    curr_line->li_addr_line.li_l_data.
-                        li_epilogue_begin = epilogue_begin;
-                    curr_line->li_addr_line.li_l_data.
-                        li_prologue_end = prologue_end;
-                    curr_line->li_addr_line.li_l_data.li_isa = isa;
-                    curr_line->li_addr_line.li_l_data.li_discriminator = discriminator;
-                    line_count++;
-                    chain_line = (Dwarf_Chain)
-                        _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
-                    if (chain_line == NULL) {
-                        dwarf_free_line_table_prefix(&prefix);
-                        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                        return (DW_DLV_ERROR);
-                    }
-                    chain_line->ch_item = curr_line;
-
-                    update_chain_list(chain_line,&head_chain,&curr_chain);
-                }
-
-                address = 0;
-                file = 1;
-                line = 1;
-                column = 0;
-                is_stmt = prefix.pf_default_is_stmt;
-                basic_block = false;
-                end_sequence = false;
-                prologue_end = false;
-                epilogue_begin = false;
-                isa = 0;
-                discriminator = 0;
-                op_index = 0;
-                }
-                break;
-
-            case DW_LNE_set_address:{
-                READ_UNALIGNED(dbg, address, Dwarf_Addr,
-                    line_ptr, address_size);
-                /* Mark a line record as being DW_LNS_set_address */
-                is_addr_set = true;
-
-                if (doaddrs) {
-                    curr_line = (Dwarf_Line) _dwarf_get_alloc(dbg,
-                        DW_DLA_LINE, 1);
-                    if (curr_line == NULL) {
-                        dwarf_free_line_table_prefix(&prefix);
-                        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                        return (DW_DLV_ERROR);
-                    }
-
-                    /* Mark a line record as being DW_LNS_set_address */
-                    curr_line->li_addr_line.li_l_data.li_is_addr_set = 
-                        is_addr_set;
-                    is_addr_set = false;
-                    curr_line->li_address = address;
-                    curr_line->li_addr_line.li_offset =
-                        line_ptr - dbg->de_debug_line.dss_data;
-                    line_count++;
-                    chain_line = (Dwarf_Chain)
-                        _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
-                    if (chain_line == NULL) {
-                        dwarf_free_line_table_prefix(&prefix);
-                        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                        return (DW_DLV_ERROR);
-                    }
-                    chain_line->ch_item = curr_line;
-
-                    update_chain_list(chain_line,&head_chain,&curr_chain);
-                }
-                op_index = 0;
-                line_ptr += address_size;
-                }
-                break;
-
-            case DW_LNE_define_file:{
-                if (dolines) {
-                    cur_file_entry = (Dwarf_File_Entry)
-                        _dwarf_get_alloc(dbg, DW_DLA_FILE_ENTRY, 1);
-                    if (cur_file_entry == NULL) {
-                        dwarf_free_line_table_prefix(&prefix);
-                        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-                        return (DW_DLV_ERROR);
-                    }
-                    cur_file_entry->fi_file_name = (Dwarf_Small *) line_ptr;
-                    line_ptr = line_ptr + strlen((char *) line_ptr) + 1;
-                    cur_file_entry->fi_dir_index = (Dwarf_Sword)
-                        _dwarf_decode_u_leb128(line_ptr, &leb128_length);
-                    line_ptr = line_ptr + leb128_length;
-                    cur_file_entry->fi_time_last_mod =
-                        _dwarf_decode_u_leb128(line_ptr, &leb128_length);
-                    line_ptr = line_ptr + leb128_length;
-                    cur_file_entry->fi_file_length =
-                        _dwarf_decode_u_leb128(line_ptr, &leb128_length);
-                    line_ptr = line_ptr + leb128_length;
-                    update_file_entry(cur_file_entry,&file_entries,
-                        &prev_file_entry,&file_entry_count);
-                }
-                }
-                break;
-            case DW_LNE_set_discriminator:{
-                /* New in DWARF4 */
-                Dwarf_Unsigned utmp2 = 0;
-
-                DECODE_LEB128_UWORD(line_ptr, utmp2);
-                discriminator = (Dwarf_Word) utmp2;
-                }
-                break;
-            default:{
-                /*  This is an extended op code we do not know about,
-                    other than we know now many bytes it is
-                    and the op code and the bytes of operand. */
-                Dwarf_Unsigned remaining_bytes = instr_length -1;
-                if (instr_length < 1 || remaining_bytes > DW_LNE_LEN_MAX) {
-                    dwarf_free_line_table_prefix(&prefix);
-                    _dwarf_error(dbg, error,
-                        DW_DLE_LINE_EXT_OPCODE_BAD);
-                    return (DW_DLV_ERROR);
-                }
-                line_ptr += remaining_bytes;
-                }
-                break;
-            } /* End switch. */
+        if (line_context->lc_actuals_table_offset > 0) {
+            line_ptr_actuals = line_context->lc_line_prologue_start +
+                line_context->lc_actuals_table_offset;
         }
     }
 
-    block_line = (Dwarf_Line *)
-        _dwarf_get_alloc(dbg, DW_DLA_LIST, line_count);
-    if (block_line == NULL) {
-        dwarf_free_line_table_prefix(&prefix);
-        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-        return (DW_DLV_ERROR);
+    if (line_ptr_actuals == 0) {
+        /* ASSERT: lc_table_count == 1 or lc_table_count == 0 */
+        int err_count_out = 0;
+        /* Normal style (single level) line table. */
+        Dwarf_Bool is_actuals_table = FALSE;
+        Dwarf_Bool local_is_single_table = TRUE;
+        res = read_line_table_program(dbg,
+            line_ptr, line_ptr_end, orig_line_ptr,
+            section_start,
+            line_context,
+            address_size, doaddrs, dolines,
+            local_is_single_table,
+            is_actuals_table,
+            error,
+            &err_count_out);
+        if (res != DW_DLV_OK) {
+            if (is_new_interface) {
+                dwarf_srclines_dealloc_b(line_context);
+            } else {
+                dwarf_dealloc(dbg,line_context,DW_DLA_LINE_CONTEXT);
+            }
+            return res;
+        }
+        if (linebuf) {
+            *linebuf = line_context->lc_linebuf_logicals;
+        }
+        if (linecount) {
+            Dwarf_Signed lcl =
+                (Dwarf_Signed)line_context->lc_linecount_logicals;
+            if (lcl < 0) {
+                _dwarf_error_string(dbg,error,DW_DLE_LINE_COUNT_WRONG,
+                    "DW_DLE_LINE_COUNT_WRONG "
+                    "Call to dwarf_srclines finds an impossible "
+                    "lines count");
+                return DW_DLV_ERROR;
+            }
+            *linecount =  lcl;
+        }
+        if (linebuf_actuals) {
+            *linebuf_actuals = NULL;
+        }
+        if (linecount_actuals) {
+            *linecount_actuals = 0;
+        }
+    } else {
+        Dwarf_Bool is_actuals_table = FALSE;
+        Dwarf_Bool local2_is_single_table = FALSE;
+        int err_count_out = 0;
+
+        line_context->lc_is_single_table  = FALSE;
+        /*  Two-level line table.
+            First read the logicals table. */
+        res = read_line_table_program(dbg,
+            line_ptr, line_ptr_actuals, orig_line_ptr,
+            section_start,
+            line_context,
+            address_size, doaddrs, dolines,
+            local2_is_single_table,
+            is_actuals_table, error,
+            &err_count_out);
+        if (res != DW_DLV_OK) {
+            if (is_new_interface) {
+                dwarf_srclines_dealloc_b(line_context);
+            } else {
+                dwarf_dealloc(dbg,line_context,DW_DLA_LINE_CONTEXT);
+            }
+            return res;
+        }
+
+        if (linecount) {
+            Dwarf_Signed lcl =
+                (Dwarf_Signed)line_context->lc_linecount_logicals;
+            if (lcl < 0) {
+                _dwarf_error_string(dbg,error,DW_DLE_LINE_COUNT_WRONG,
+                    "DW_DLE_LINE_COUNT_WRONG "
+                    "Call to dwarf_srclines finds an Impossible "
+                    "lines count");
+                return DW_DLV_ERROR;
+            }
+            *linecount =  lcl;
+        }
+        if (linebuf) {
+            *linebuf = line_context->lc_linebuf_logicals;
+        }
+        if (is_new_interface) {
+            /* ASSERT: linebuf_actuals == NULL  */
+            is_actuals_table = TRUE;
+            /* The call requested an actuals table
+                and one is present. So now read that one. */
+            res = read_line_table_program(dbg,
+
+                line_ptr_actuals, line_ptr_end, orig_line_ptr,
+                section_start,
+                line_context,
+                address_size, doaddrs, dolines,
+                local2_is_single_table,
+                is_actuals_table, error,
+                &err_count_out);
+            if (res != DW_DLV_OK) {
+                dwarf_srclines_dealloc_b(line_context);
+                return res;
+            }
+            if (linebuf_actuals) {
+                *linebuf_actuals = line_context->lc_linebuf_actuals;
+            }
+            if (linecount_actuals) {
+                Dwarf_Signed lca =
+                    (Dwarf_Signed)line_context->lc_linecount_actuals;
+                if (lca < 0) {
+                    _dwarf_error_string(dbg,error,
+                        DW_DLE_LINE_COUNT_WRONG,
+                        "DW_DLE_LINE_COUNT_WRONG "
+                        "Call to dwarf_srclines finds an Impossible "
+                        "lines count");
+                    return DW_DLV_ERROR;
+                }
+                *linecount_actuals = lca;
+            }
+        }
     }
-
-    curr_chain = head_chain;
-    for (i = 0; i < line_count; i++) {
-        *(block_line + i) = curr_chain->ch_item;
-        head_chain = curr_chain;
-        curr_chain = curr_chain->ch_next;
-        dwarf_dealloc(dbg, head_chain, DW_DLA_CHAIN);
+    if (!is_new_interface && linecount &&
+        (linecount == 0 ||*linecount == 0) &&
+        (linecount_actuals == 0  || *linecount_actuals == 0)) {
+        /*  Here we have no actual lines of any kind. In other words,
+            it looks like a debugfission
+            (now called split dwarf) line table skeleton or
+            a caller not prepared for skeletons or two-level reading..
+            In that case there are no line entries so the context
+            had nowhere to be recorded. Hence we have to delete it
+            else we would leak the context.  */
+        dwarf_dealloc(dbg, line_context, DW_DLA_LINE_CONTEXT);
+        line_context = 0;
+        return DW_DLV_OK;
     }
-
-    line_context->lc_file_entries = file_entries;
-    line_context->lc_file_entry_count = file_entry_count;
-    line_context->lc_include_directories_count =
-        prefix.pf_include_directories_count;
-    if (prefix.pf_include_directories_count > 0) {
-        /*  This gets a pointer to the *first* include dir. The others
-            follow directly with the standard DWARF2/3 NUL byte
-            following the last. */
-        line_context->lc_include_directories =
-            prefix.pf_include_directories[0];
+    *table_count = line_context->lc_table_count;
+    if (version != NULL) {
+        *version = line_context->lc_version_number;
     }
-
-    line_context->lc_line_count = line_count;
-    line_context->lc_compilation_directory = comp_dir;
-    line_context->lc_version_number = prefix.pf_version;
-    line_context->lc_dbg = dbg;
-    *count = line_count;
-
-    *linebuf = block_line;
-    dwarf_free_line_table_prefix(&prefix);
-    return (DW_DLV_OK);
+    *line_context_out = line_context;
+    return DW_DLV_OK;
 }
 
 int
-dwarf_srclines(Dwarf_Die die,
-    Dwarf_Line ** linebuf,
-    Dwarf_Signed * linecount, Dwarf_Error * error)
+dwarf_get_ranges_section_name(Dwarf_Debug dbg,
+    const char **section_name_out,
+    Dwarf_Error * error)
 {
-    Dwarf_Signed count = 0;
-    int res  = _dwarf_internal_srclines(die, linebuf, &count,
-        /* addrlist= */ false,
-        /* linelist= */ true, error);
-    if (res != DW_DLV_OK) {
-        return res;
+    struct Dwarf_Section_s *sec = 0;
+    if (error != NULL) {
+        *error = NULL;
     }
-    *linecount = count;
+    CHECK_DBG(dbg,error,"dwarf_get_ranges_section_name()");
+    sec = &dbg->de_debug_ranges;
+    if (sec->dss_size == 0) {
+        /* We don't have such a  section at all. */
+        return DW_DLV_NO_ENTRY;
+    }
+    *section_name_out = sec->dss_name;
+    return DW_DLV_OK;
+}
+
+int
+dwarf_get_aranges_section_name(Dwarf_Debug dbg,
+    const char **section_name_out,
+    Dwarf_Error * error)
+{
+    struct Dwarf_Section_s *sec = 0;
+
+    CHECK_DBG(dbg,error,"dwarf_get_aranges_section_name()");
+    if (error != NULL) {
+        *error = NULL;
+    }
+    sec = &dbg->de_debug_aranges;
+    if (sec->dss_size == 0) {
+        /* We don't have such a  section at all. */
+        return DW_DLV_NO_ENTRY;
+    }
+    *section_name_out = sec->dss_name;
+    return DW_DLV_OK;
+}
+int
+dwarf_get_line_section_name(Dwarf_Debug dbg,
+    const char **section_name_out,
+    Dwarf_Error * error)
+{
+    struct Dwarf_Section_s *sec = 0;
+
+    CHECK_DBG(dbg,error,"dwarf_get_line_section_name)");
+    if (error != NULL) {
+        *error = NULL;
+    }
+    sec = &dbg->de_debug_line;
+    if (sec->dss_size == 0) {
+        /* We don't have such a  section at all. */
+        return DW_DLV_NO_ENTRY;
+    }
+    *section_name_out = sec->dss_name;
+    return DW_DLV_OK;
+}
+
+int
+dwarf_get_line_section_name_from_die(Dwarf_Die die,
+    const char **section_name_out,
+    Dwarf_Error * error)
+{
+    /*  The Dwarf_Debug this die belongs to. */
+    Dwarf_Debug dbg = 0;
+    struct Dwarf_Section_s *sec = 0;
+
+    /*  ***** BEGIN CODE ***** */
+    if (error) {
+        *error = NULL;
+    }
+
+    CHECK_DIE(die, DW_DLV_ERROR);
+    dbg = die->di_cu_context->cc_dbg;
+    sec = &dbg->de_debug_line;
+    if (sec->dss_size == 0) {
+        /* We don't have such a  section at all. */
+        return DW_DLV_NO_ENTRY;
+    }
+    *section_name_out = sec->dss_name;
+    return DW_DLV_OK;
+}
+
+int
+dwarf_get_string_section_name(Dwarf_Debug dbg,
+    const char **section_name_out,
+    Dwarf_Error * error)
+{
+    struct Dwarf_Section_s *sec = 0;
+
+    CHECK_DBG(dbg,error,"dwarf_get_string_section_name()");
+    /*  ***** BEGIN CODE ***** */
+    if (error != NULL) {
+        *error = NULL;
+    }
+    sec = &dbg->de_debug_str;
+    if (sec->dss_size == 0) {
+        /* We don't have such a  section at all. */
+        return DW_DLV_NO_ENTRY;
+    }
+    *section_name_out = sec->dss_name;
+    return DW_DLV_OK;
+}
+
+/* New October 2015. */
+int
+dwarf_srclines_b(Dwarf_Die die,
+    Dwarf_Unsigned  * version_out,
+    Dwarf_Small     * table_count,
+    Dwarf_Line_Context * line_context,
+    Dwarf_Error * error)
+{
+    Dwarf_Signed linecount_actuals = 0;
+    Dwarf_Line *linebuf = 0;
+    Dwarf_Line *linebuf_actuals = 0;
+    Dwarf_Signed linecount = 0;
+    Dwarf_Bool is_new_interface = TRUE;
+    int res = 0;
+    Dwarf_Unsigned tcount = 0;
+
+    res  = _dwarf_internal_srclines(die,
+        is_new_interface,
+        version_out,
+        table_count,
+        line_context,
+        &linebuf,
+        &linecount,
+        &linebuf_actuals,
+        &linecount_actuals,
+        /* addrlist= */ FALSE,
+        /* linelist= */ TRUE,
+        error);
+    if (res == DW_DLV_OK) {
+        (*line_context)->lc_new_style_access = TRUE;
+    }
+    if (linecount_actuals) {
+        tcount++;
+    }
+    if (linecount) {
+        tcount++;
+    }
+    *table_count = (Dwarf_Small)tcount;
     return res;
 }
 
+/* New October 2015. */
+int
+dwarf_srclines_from_linecontext(Dwarf_Line_Context line_context,
+    Dwarf_Line**     linebuf,
+    Dwarf_Signed *   linecount,
+    Dwarf_Error  *    error)
+{
+    if (!line_context || line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    if (!line_context->lc_new_style_access) {
+        _dwarf_error(line_context->lc_dbg, error,
+            DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    {
+        Dwarf_Signed lc =
+            (Dwarf_Signed)line_context->lc_linecount_logicals;
+        if (lc < 0) {
+            _dwarf_error_string(line_context->lc_dbg,error,
+                DW_DLE_LINE_COUNT_WRONG,
+                "DW_DLE_LINE_COUNT_WRONG "
+                "Call to dwarf_srclines_from_linecontext "
+                "finds an Impossible "
+                "lines count");
+            return DW_DLV_ERROR;
+        }
+        *linebuf =   line_context->lc_linebuf_logicals;
+        *linecount = lc;
+    }
+    return DW_DLV_OK;
+}
 
+/* New October 2015. */
+int
+dwarf_srclines_two_level_from_linecontext(
+    Dwarf_Line_Context line_context,
+    Dwarf_Line**     linebuf,
+    Dwarf_Signed *   linecount,
+    Dwarf_Line**     linebuf_actuals,
+    Dwarf_Signed *   linecount_actuals,
+    Dwarf_Error  *    error)
+{
+    if (!line_context || line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    if (!line_context->lc_new_style_access) {
+        _dwarf_error(line_context->lc_dbg, error,
+            DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    {
+        Dwarf_Signed lcl =
+            (Dwarf_Signed)line_context->lc_linecount_logicals;
+        Dwarf_Signed lca =
+            (Dwarf_Signed)line_context->lc_linecount_actuals;
+        if (lcl < 0) {
+            _dwarf_error_string(line_context->lc_dbg,error,
+                DW_DLE_LINE_COUNT_WRONG,
+                "DW_DLE_LINE_COUNT_WRONG "
+                "Call to dwarf_srclines_two_level_from_linecontext "
+                "finds an Impossible "
+                "lines count");
+            return DW_DLV_ERROR;
+        }
+        if (lca < 0) {
+            _dwarf_error_string(line_context->lc_dbg,error,
+                DW_DLE_LINE_COUNT_WRONG,
+                "DW_DLE_LINE_COUNT_WRONG "
+                "Call to dwarf_srclines_two_level_from_linecontext "
+                "finds an Impossible "
+                "lines count");
+            return DW_DLV_ERROR;
+        }
+
+        *linebuf =           line_context->lc_linebuf_logicals;
+        *linecount =         line_context->lc_linecount_logicals;
+        *linebuf_actuals =    line_context->lc_linebuf_actuals;
+        *linecount_actuals = line_context->lc_linecount_actuals;
+    }
+    return DW_DLV_OK;
+}
+
+/* New October 2015. */
+int
+dwarf_srclines_table_offset(Dwarf_Line_Context line_context,
+    Dwarf_Unsigned * offset,
+    Dwarf_Error  *    error)
+{
+    if (!line_context ){
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    if ( line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error,
+            DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    *offset = line_context->lc_section_offset;
+    return DW_DLV_OK;
+}
+
+/* New October 2015. */
+/*  If the CU DIE  has no DW_AT_comp_dir then
+    the pointer pushed back to *compilation_directory
+    will be NULL.
+    For DWARF5 the line table header has the compilation
+    directory.  */
+int
+dwarf_srclines_comp_dir(Dwarf_Line_Context line_context,
+    const char **  compilation_directory,
+    Dwarf_Error  *  error)
+{
+    if (!line_context ){
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    if (line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error,
+            DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    *compilation_directory =
+        (const char *)line_context->lc_compilation_directory;
+    return DW_DLV_OK;
+}
+
+/* New October 2015. */
+int
+dwarf_srclines_subprog_count(Dwarf_Line_Context line_context,
+    Dwarf_Signed * count_out,
+    Dwarf_Error * error)
+{
+    if (!line_context ){
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    if (line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    if (count_out) {
+        Dwarf_Signed co =
+            (Dwarf_Signed) line_context->lc_subprogs_count;
+        if (co < 0) {
+            _dwarf_error_string(line_context->lc_dbg,error,
+                DW_DLE_LINE_COUNT_WRONG,
+                "DW_DLE_LINE_COUNT_WRONG "
+                "Call to dwarf_srclines_subprog_count "
+                "finds an Impossible "
+                "subprogs count");
+            return DW_DLV_ERROR;
+        }
+        *count_out = co;
+    }
+    return DW_DLV_OK;
+}
+/* New October 2015. */
+/*  Index says which to return.  Valid indexes are
+    1-lc_subprogs_count
+    */
+int
+dwarf_srclines_subprog_data(Dwarf_Line_Context line_context,
+    Dwarf_Signed index_in,
+    const char ** name,
+    Dwarf_Unsigned *decl_file,
+    Dwarf_Unsigned *decl_line,
+    Dwarf_Error *error)
+{
+    Dwarf_Unsigned index = 0;
+    Dwarf_Subprog_Entry sub = 0;
+    /*  Negative values not sensible. Leaving traditional
+        signed interfaces. */
+    if (index_in < 0) {
+        _dwarf_error_string(line_context->lc_dbg,error,
+            DW_DLE_LINE_INDEX_WRONG,
+            "DW_DLE_LINE_INDEX_WRONG "
+            "Call to dwarf_srclines_subprog_data "
+            "finds an Impossible "
+            "index argument value");
+        return DW_DLV_ERROR;
+    }
+    index = (Dwarf_Unsigned)index_in;
+    if (!line_context || line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    if (index < 1 || index > line_context->lc_subprogs_count) {
+        _dwarf_error(line_context->lc_dbg, error,
+            DW_DLE_LINE_CONTEXT_INDEX_WRONG);
+        return DW_DLV_ERROR;
+    }
+    sub = line_context->lc_subprogs + (index-1);
+    *name = (const char *)sub->ds_subprog_name;
+    *decl_file = sub->ds_decl_file;
+    *decl_line = sub->ds_decl_line;
+    return DW_DLV_OK;
+}
+
+/* New March 2018 making iteration through file names. */
+int
+dwarf_srclines_files_indexes(Dwarf_Line_Context line_context,
+    Dwarf_Signed   *baseindex,
+    Dwarf_Signed   *file_count,
+    Dwarf_Signed   *endindex,
+    Dwarf_Error    * error)
+{
+    if (line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    {
+        Dwarf_Signed bi =
+            (Dwarf_Signed)line_context->lc_file_entry_baseindex;
+        Dwarf_Signed fc =
+            (Dwarf_Signed)line_context->lc_file_entry_count;
+        Dwarf_Signed ei =
+            (Dwarf_Signed)line_context->lc_file_entry_endindex;
+        if (bi < 0) {
+            _dwarf_error_string(line_context->lc_dbg,error,
+                DW_DLE_LINE_INDEX_WRONG,
+                "DW_DLE_LINE_INDEX_WRONG "
+                "Call to dwarf_srclines_subprog_data "
+                "finds an Impossible "
+                "file entry index value");
+            return DW_DLV_ERROR;
+        }
+        if (fc < 0) {
+            _dwarf_error_string(line_context->lc_dbg,error,
+                DW_DLE_LINE_COUNT_WRONG,
+                "DW_DLE_LINE_COUNT_WRONG "
+                "Call to dwarf_srclines_subprog_data "
+                "finds an Impossible "
+                "file count index value");
+            return DW_DLV_ERROR;
+        }
+        if (ei < 0) {
+            _dwarf_error_string(line_context->lc_dbg,error,
+                DW_DLE_LINE_INDEX_WRONG,
+                "DW_DLE_LINE_INDEX_WRONG "
+                "Call to dwarf_srclines_subprog_data "
+                "finds an Impossible "
+                "endindex value");
+            return DW_DLV_ERROR;
+        }
+        *baseindex  = bi;
+        *file_count = fc;
+        *endindex   = ei;
+    }
+    return DW_DLV_OK;
+}
+
+int
+dwarf_srclines_files_data_b(Dwarf_Line_Context line_context,
+    Dwarf_Signed     index_in,
+    const char **    name,
+    Dwarf_Unsigned * directory_index,
+    Dwarf_Unsigned * last_mod_time,
+    Dwarf_Unsigned * file_length,
+    Dwarf_Form_Data16 ** data16ptr,
+    Dwarf_Error    * error)
+{
+    Dwarf_File_Entry fi = 0;
+    Dwarf_Signed i  =0;
+    Dwarf_Signed baseindex = 0;
+    Dwarf_Signed file_count = 0;
+    Dwarf_Signed endindex = 0;
+    /*  Negative values not sensible. Leaving traditional
+        signed interfaces. */
+    Dwarf_Signed index = index_in;
+    int res = 0;
+
+    if (index_in < 0) {
+        _dwarf_error_string(line_context->lc_dbg,error,
+            DW_DLE_LINE_INDEX_WRONG,
+            "DW_DLE_LINE_INDEX_WRONG "
+            "Call to dwarf_srclines_files_data_b "
+            "passes an Impossible "
+            "index argument value");
+        return DW_DLV_ERROR;
+    }
+    if (!line_context || line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+
+    /*  Special accommodation of the special gnu experimental
+        version number (a high number) so we cannot just
+        say '5 or greater'. This is awkward, but at least
+        if there is a version 6 or later it still allows
+        the experimental table.  */
+    res =  dwarf_srclines_files_indexes(line_context, &baseindex,
+        &file_count, &endindex, error);
+    if (res != DW_DLV_OK) {
+        return res;
+    }
+    fi = line_context->lc_file_entries;
+    if (baseindex < 0) {
+        _dwarf_error_string(line_context->lc_dbg,error,
+            DW_DLE_LINE_INDEX_WRONG,
+            "DW_DLE_LINE_INDEX_WRONG "
+            "Call to dwarf_srclines_file_data_b "
+            "finds an Impossible "
+            "file entry index value");
+        return DW_DLV_ERROR;
+    }
+    if (file_count < 0) {
+        _dwarf_error_string(line_context->lc_dbg,error,
+            DW_DLE_LINE_COUNT_WRONG,
+            "DW_DLE_LINE_COUNT_WRONG "
+            "Call to dwarf_srclines_file_data_b "
+            "finds an Impossible "
+            "file count value");
+        return DW_DLV_ERROR;
+    }
+    if (endindex < 0) {
+        _dwarf_error_string(line_context->lc_dbg,error,
+            DW_DLE_LINE_INDEX_WRONG,
+            "DW_DLE_LINE_INDEX_WRONG "
+            "Call to dwarf_srclines_file_data_b "
+            "finds an Impossible "
+            "endindex value");
+        return DW_DLV_ERROR;
+    }
+
+    if (index < baseindex || index >= endindex) {
+        _dwarf_error(line_context->lc_dbg, error,
+            DW_DLE_LINE_CONTEXT_INDEX_WRONG);
+            return DW_DLV_ERROR;
+    }
+    for ( i = baseindex;i < index; i++) {
+        fi = fi->fi_next;
+        if (!fi) {
+            _dwarf_error(line_context->lc_dbg, error,
+                DW_DLE_LINE_HEADER_CORRUPT);
+            return DW_DLV_ERROR;
+        }
+    }
+
+    if (name) {
+        *name = (const char *)fi->fi_file_name;
+    }
+    if (directory_index) {
+        *directory_index = fi->fi_dir_index;
+    }
+    if (last_mod_time) {
+        *last_mod_time = fi->fi_time_last_mod;
+    }
+    if (file_length) {
+        *file_length = fi->fi_file_length;
+    }
+    if (data16ptr) {
+        if (fi->fi_md5_present) {
+            *data16ptr = &fi->fi_md5_value;
+        } else {
+            *data16ptr = 0;
+        }
+    }
+    return DW_DLV_OK;
+}
+
+/* New October 2015. */
+int
+dwarf_srclines_include_dir_count(Dwarf_Line_Context line_context,
+    Dwarf_Signed * count,
+    Dwarf_Error  * error)
+{
+    Dwarf_Signed scount = 0;
+    if (!line_context || line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    scount = (Dwarf_Signed)line_context->lc_include_directories_count;
+    if (scount < 0) {
+        _dwarf_error_string(line_context->lc_dbg,error,
+            DW_DLE_LINE_COUNT_WRONG,
+            "DW_DLE_LINE_COUNT_WRONG "
+            "Call to dwarf_srclines_include_dir_count "
+            "finds an Impossible "
+            "include directories count");
+        return DW_DLV_ERROR;
+    }
+    *count = scount;
+    return DW_DLV_OK;
+}
+
+/* New October 2015. */
+int
+dwarf_srclines_include_dir_data(Dwarf_Line_Context line_context,
+    Dwarf_Signed   index_in,
+    const char  ** name,
+    Dwarf_Error *  error)
+{
+    /*  It never made sense that the srclines used a signed count.
+        But that cannot be fixed in interfaces for compatibility.
+        So we adjust here. */
+    Dwarf_Unsigned index = (Dwarf_Unsigned)index_in;
+    unsigned int version = 0;
+
+    if (index_in < 0) {
+        _dwarf_error_string(line_context->lc_dbg,error,
+            DW_DLE_LINE_INDEX_WRONG,
+            "DW_DLE_LINE_INDEX_WRONG "
+            "Call to dwarf_srclines_include_dir_data "
+            "finds an Impossible "
+            "include directories count");
+        return DW_DLV_ERROR;
+    }
+    if (!line_context || line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    version = line_context->lc_version_number;
+    /*  Remember that 0xf006 is the version of
+        the experimental line table */
+    if (version == DW_LINE_VERSION5) {
+        if (index >= line_context->lc_include_directories_count) {
+            _dwarf_error(line_context->lc_dbg, error,
+                DW_DLE_LINE_CONTEXT_INDEX_WRONG);
+            return DW_DLV_ERROR;
+        }
+        *name = (const char *)
+            (line_context->lc_include_directories[index]);
+    } else {
+        if (index < 1 ||
+            index > line_context->lc_include_directories_count) {
+            _dwarf_error(line_context->lc_dbg, error,
+                DW_DLE_LINE_CONTEXT_INDEX_WRONG);
+            return DW_DLV_ERROR;
+        }
+        *name = (const char *)
+            (line_context->lc_include_directories[index-1]);
+    }
+    return DW_DLV_OK;
+}
+
+/* New October 2015. */
+int
+dwarf_srclines_version(Dwarf_Line_Context line_context,
+    Dwarf_Unsigned *version_out,
+    Dwarf_Small    *table_count_out,
+    Dwarf_Error *error)
+{
+    if (!line_context || line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_BOTCH);
+        return DW_DLV_ERROR;
+    }
+    *version_out = line_context->lc_version_number;
+    *table_count_out = line_context->lc_table_count;
+    return DW_DLV_OK;
+}
 
 /*  Every line table entry (except DW_DLE_end_sequence,
     which is returned using dwarf_lineendsequence())
@@ -1079,10 +1696,10 @@ dwarf_linebeginstatement(Dwarf_Line line,
 {
     if (line == NULL || return_bool == 0) {
         _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
 
-    *return_bool = (line->li_addr_line.li_l_data.li_is_stmt);
+    *return_bool = (line->li_l_data.li_is_stmt);
     return DW_DLV_OK;
 }
 
@@ -1095,22 +1712,22 @@ dwarf_linebeginstatement(Dwarf_Line line,
     line tables, each ending with a DW_LNE_end_sequence.
     Each table describes a contiguous region.
     Because compilers may split function code up in arbitrary ways
-    compilers may need to emit multiple contigous regions (ie
+    compilers may need to emit multiple contiguous regions (ie
     line tables) for a single function.
     See the DWARF3 spec section 6.2.  */
 int
 dwarf_lineendsequence(Dwarf_Line line,
-    Dwarf_Bool * return_bool, Dwarf_Error * error)
+    Dwarf_Bool * return_bool,
+    Dwarf_Error * error)
 {
     if (line == NULL) {
         _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
 
-    *return_bool = (line->li_addr_line.li_l_data.li_end_sequence);
+    *return_bool = (line->li_l_data.li_end_sequence);
     return DW_DLV_OK;
 }
-
 
 /*  Each 'line' entry has a line-number.
     If the entry is a DW_LNE_end_sequence the line-number is
@@ -1121,20 +1738,24 @@ dwarf_lineno(Dwarf_Line line,
 {
     if (line == NULL || ret_lineno == 0) {
         _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
 
-    *ret_lineno = (line->li_addr_line.li_l_data.li_line);
+    *ret_lineno = (line->li_l_data.li_line);
     return DW_DLV_OK;
 }
 
-/*  Each 'line' entry has a file-number, and index into the file table.
+/*  Each 'line' entry has a file-number, an index
+    into the file table.
     If the entry is a DW_LNE_end_sequence the index is
     meaningless (see dwarf_lineendsequence(), just above).
     The file number returned is an index into the file table
     produced by dwarf_srcfiles(), but care is required: the
-    li_file begins with 1 for real files, so that the li_file returned here
-    is 1 greater than its index into the dwarf_srcfiles() output array.
+    li_file begins with 1 for DWARF2,3,4
+    files, so that the li_file returned here
+    is 1 greater than its index into the dwarf_srcfiles()
+    output array.
+
     And entries from DW_LNE_define_file don't appear in
     the dwarf_srcfiles() output so file indexes from here may exceed
     the size of the dwarf_srcfiles() output array size.
@@ -1145,13 +1766,13 @@ dwarf_line_srcfileno(Dwarf_Line line,
 {
     if (line == NULL || ret_fileno == 0) {
         _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
-    /*  li_file must be <= line->li_context->lc_file_entry_count else it 
-        is trash. li_file 0 means not attributable to any source file
-        per dwarf2/3 spec. */
-
-    *ret_fileno = (line->li_addr_line.li_l_data.li_file);
+    /*  li_file must be <= line->li_context->lc_file_entry_count else
+        it is trash. li_file 0 means not attributable to
+        any source file per dwarf2/3 spec.
+        For DWARF5, li_file < lc_file_entry_count */
+    *ret_fileno = (line->li_l_data.li_file);
     return DW_DLV_OK;
 }
 
@@ -1164,17 +1785,17 @@ dwarf_line_is_addr_set(Dwarf_Line line,
 {
     if (line == NULL) {
         _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
 
-    *is_addr_set = (line->li_addr_line.li_l_data.li_is_addr_set);
+    *is_addr_set = (line->li_l_data.li_is_addr_set);
     return DW_DLV_OK;
 }
 
 /*  Each 'line' entry has a line-address.
-    If the entry is a DW_LNE_end_sequence the adddress
-    is one-beyond the last address this contigous region
-    covers, so the address is not inside the region, 
+    If the entry is a DW_LNE_end_sequence the address
+    is one-beyond the last address this contiguous region
+    covers, so the address is not inside the region,
     but is just outside it.  */
 int
 dwarf_lineaddr(Dwarf_Line line,
@@ -1182,35 +1803,13 @@ dwarf_lineaddr(Dwarf_Line line,
 {
     if (line == NULL || ret_lineaddr == 0) {
         _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
 
     *ret_lineaddr = (line->li_address);
     return DW_DLV_OK;
 }
 
-
-/*  Obsolete: do not use this function.
-    December 2011: For reasons lost in the mists of history,
-    this returned -1, not zero (through the pointer
-    ret_lineoff), if the column was zero.
-    That was always bogus, even in DWARF2. 
-    It is also bogus that the column value is signed, but
-    it is painful to change the argument type in 2011, so leave it.
-    */
-int
-dwarf_lineoff(Dwarf_Line line,
-    Dwarf_Signed * ret_lineoff, Dwarf_Error * error)
-{
-    if (line == NULL || ret_lineoff == 0) {
-        _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
-    }
-    *ret_lineoff = (
-        (line->li_addr_line.li_l_data.li_column == 0) ?
-            -1 : line->li_addr_line.li_l_data.li_column);
-    return DW_DLV_OK;
-}
 /*  Each 'line' entry has a column-within-line (offset
     within the line) where the
     source text begins.
@@ -1218,7 +1817,7 @@ dwarf_lineoff(Dwarf_Line line,
     meaningless (see dwarf_lineendsequence(), just above).
     Lines of text begin at column 1.  The value 0
     means the line begins at the left edge of the line.
-    (See the DWARF3 spec, section 6.2.2).  
+    (See the DWARF3 spec, section 6.2.2).
     So 0 and 1 mean essentially the same thing.
     dwarf_lineoff_b() is new in December 2011.
     */
@@ -1228,164 +1827,174 @@ dwarf_lineoff_b(Dwarf_Line line,
 {
     if (line == NULL || ret_lineoff == 0) {
         _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
 
-    *ret_lineoff = line->li_addr_line.li_l_data.li_column;
+    *ret_lineoff = line->li_l_data.li_column;
     return DW_DLV_OK;
 }
 
-
-int
-dwarf_linesrc(Dwarf_Line line, char **ret_linesrc, Dwarf_Error * error)
+static int
+_dwarf_filename(Dwarf_Line_Context context,
+    Dwarf_Unsigned fileno_in,
+    char **ret_filename,
+    const char *callername,
+    Dwarf_Error *error)
 {
     Dwarf_Signed i = 0;
-    Dwarf_File_Entry file_entry;
-    Dwarf_Small *name_buffer = 0;
-    Dwarf_Small *include_directories = 0;
-    Dwarf_Small include_direc_full_path = 0;
-    Dwarf_Small file_name_full_path = 0;
-    Dwarf_Debug dbg = 0;
-    unsigned int comp_dir_len = 0;
+    Dwarf_File_Entry file_entry = 0;
+    Dwarf_Debug dbg = context->lc_dbg;
+    int res = 0;
+    Dwarf_Signed baseindex = 0;
+    Dwarf_Signed file_count = 0;
+    Dwarf_Signed endindex = 0;
+    /*  Negative values not sensible. Leaving traditional
+        signed interfaces in place. */
+    Dwarf_Signed fileno = (Dwarf_Signed)fileno_in;
+    unsigned linetab_version = context->lc_version_number;
 
-    if (line == NULL) {
-        _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+    if (fileno < 0) {
+        dwarfstring m;
+        dwarfstring_constructor(&m);
+        dwarfstring_append_printf_s(&m,
+            "DW_DLE_LINE_COUNT_WRONG "
+            "Call to %s "
+            "finds an Impossible "
+            "file number ",
+            (char *)callername);
+        _dwarf_error_string(dbg,error,
+            DW_DLE_LINE_COUNT_WRONG,
+            dwarfstring_string(&m));
+        dwarfstring_destructor(&m);
+        return DW_DLV_ERROR;
+    }
+#if 0 /* erroneous correctness check. Ignore. */
+    if (fileno_in >= context->lc_file_entry_count) {
+        _dwarf_error_string(dbg,error, DW_DLE_NO_FILE_NAME,
+            "DW_DLE_NO_FILE_NAME "
+            "A file number is too large. Corrupt dwarf");
+        return DW_DLV_ERROR;
+    }
+#endif
+    res =  dwarf_srclines_files_indexes(context, &baseindex,
+        &file_count, &endindex, error);
+    if (res != DW_DLV_OK) {
+        return res;
+    }
+    {
+        Dwarf_Signed bi =
+            (Dwarf_Signed)context->lc_file_entry_baseindex;
+        Dwarf_Signed fc =
+            (Dwarf_Signed)context->lc_file_entry_count;
+        Dwarf_Signed ei =
+            (Dwarf_Signed)context->lc_file_entry_endindex;
+        if (bi < 0) {
+            dwarfstring m;
+            dwarfstring_constructor(&m);
+            dwarfstring_append_printf_s(&m,
+                "DW_DLE_LINE_INDEX_WRONG "
+                "Call to %s "
+                "finds an Impossible "
+                "base index ",
+                (char *)callername);
+            _dwarf_error_string(dbg,error,
+                DW_DLE_LINE_COUNT_WRONG,
+                dwarfstring_string(&m));
+            dwarfstring_destructor(&m);
+            return DW_DLV_ERROR;
+        }
+        if (fc < 0) {
+            dwarfstring m;
+            dwarfstring_constructor(&m);
+            dwarfstring_append_printf_s(&m,
+                "DW_DLE_LINE_COUNT_WRONG "
+                "Call to %s "
+                "finds an Impossible "
+                "file entry count ",
+                (char *)callername);
+            _dwarf_error_string(dbg,error,
+                DW_DLE_LINE_COUNT_WRONG,
+                dwarfstring_string(&m));
+            dwarfstring_destructor(&m);
+            return DW_DLV_ERROR;
+        }
+        if (ei < 0) {
+            dwarfstring m;
+            dwarfstring_constructor(&m);
+            dwarfstring_append_printf_s(&m,
+                "DW_DLE_LINE_INDEX_WRONG "
+                "Call to %s "
+                "finds an Impossible "
+                "end index ",
+                (char *)callername);
+            _dwarf_error_string(dbg,error,
+                DW_DLE_LINE_COUNT_WRONG,
+                dwarfstring_string(&m));
+            dwarfstring_destructor(&m);
+            return DW_DLV_ERROR;
+        }
     }
 
-    if (line->li_context == NULL) {
-        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_NULL);
-        return (DW_DLV_ERROR);
-    }
-    dbg = line->li_context->lc_dbg;
+    /*  FIXME: what about comparing to file_count? */
+    if (fileno >= endindex) {
+        dwarfstring m; /* ok constructor_fixed */
 
-    if (line->li_addr_line.li_l_data.li_file >
-        line->li_context->lc_file_entry_count) {
-        _dwarf_error(dbg, error, DW_DLE_LINE_FILE_NUM_BAD);
-        return (DW_DLV_ERROR);
+        dwarfstring_constructor_fixed(&m, 200);
+        dwarfstring_append_printf_i(&m,
+            "DW_DLE_NO_FILE_NAME: the file number is %d ",
+            fileno);
+        dwarfstring_append_printf_u(&m,
+            "( this is a DWARF 0x%x linetable)",
+            linetab_version);
+        dwarfstring_append_printf_i(&m,
+            " yet the highest allowed file name index is %d.",
+            endindex-1);
+        _dwarf_error_string(dbg, error, DW_DLE_NO_FILE_NAME,
+            dwarfstring_string(&m));
+        dwarfstring_destructor(&m);
+        return DW_DLV_ERROR;
+    } else {
+        if (linetab_version <= DW_LINE_VERSION4 ||
+            linetab_version == EXPERIMENTAL_LINE_TABLES_VERSION) {
+            if (!fileno) {
+                return DW_DLV_NO_ENTRY;
+            } else {
+                /* else ok */
+            }
+        }  else {
+            /*  Remember that 0xf006 is the version of
+                the experimental line table */
+            /* DW_LINE_VERSION5 so file index 0 is fine */
+        }
     }
 
-    if (line->li_addr_line.li_l_data.li_file == 0) {
-        /*  No file name known: see dwarf2/3 spec. */
-        _dwarf_error(dbg, error, DW_DLE_NO_FILE_NAME);
-        return (DW_DLV_ERROR);
-    }
-    file_entry = line->li_context->lc_file_entries;
-    /*  ASSERT: li_file > 0, dwarf correctness issue, see line table
-        definition of dwarf2/3 spec. */
-    /*  Example: if li_file is 2 and lc_file_entry_count is 3,
-        file_entry is file 3 (1 based), aka 2( 0 based) file_entry->next 
-        is file 2 (1 based), aka 1( 0 based) file_entry->next->next is
-        file 1 (1 based), aka 0( 0 based) file_entry->next->next->next
-        is NULL.
-
-        and this loop finds the file_entry we need (2 (1 based) in this
-        case). Because lc_file_entries are in reverse order and
-        effectively zero based as a count whereas li_file is 1 based. */
-    for (i = line->li_addr_line.li_l_data.li_file - 1; i > 0; i--) {
+    file_entry = context->lc_file_entries;
+    /*  zero fileno allowed for DWARF5 table. For DWARF4,
+        zero fileno handled above. */
+    for (i =  baseindex; i < fileno ; i++) {
         file_entry = file_entry->fi_next;
     }
 
-    if (file_entry->fi_file_name == NULL) {
-        _dwarf_error(dbg, error, DW_DLE_NO_FILE_NAME);
-        return (DW_DLV_ERROR);
+    res = create_fullest_file_path(dbg,
+        file_entry,context, ret_filename,error);
+    return res;
+}
+
+int
+dwarf_linesrc(Dwarf_Line line, char **ret_linesrc,
+    Dwarf_Error * error)
+{
+    if (line == NULL) {
+        _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
+        return DW_DLV_ERROR;
     }
-
-    file_name_full_path = file_name_is_full_path(file_entry->fi_file_name);
-    if (file_name_full_path) {
-        *ret_linesrc = ((char *) file_entry->fi_file_name);
-        return DW_DLV_OK;
+    if (line->li_context == NULL) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_NULL);
+        return DW_DLV_ERROR;
     }
-
-    if (file_entry->fi_dir_index == 0) {
-
-        /*  dir_index of 0 means that the compilation was in the
-            'current directory of compilation' */
-        if (line->li_context->lc_compilation_directory == NULL) {
-            /*  We don't actually *have* a current directory of
-                compilation: DW_AT_comp_dir was not present Rather than
-                emitting DW_DLE_NO_COMP_DIR lets just make an empty name 
-                here. In other words, do the best we can with what we do 
-                have instead of reporting an error. _dwarf_error(dbg,
-                error, DW_DLE_NO_COMP_DIR); return(DW_DLV_ERROR); */
-            comp_dir_len = 0;
-        } else {
-            comp_dir_len = strlen((char *)
-                (line->li_context->lc_compilation_directory));
-        }
-
-        name_buffer =
-            _dwarf_get_alloc(line->li_context->lc_dbg, DW_DLA_STRING,
-                comp_dir_len + 1 +
-                strlen((char *) file_entry->fi_file_name) + 1);
-        if (name_buffer == NULL) {
-            _dwarf_error(line->li_context->lc_dbg, error,
-                DW_DLE_ALLOC_FAIL);
-            return (DW_DLV_ERROR);
-        }
-
-        if (comp_dir_len > 0) {
-            /*  If comp_dir_len is 0 we do not want to put a / in front
-                of the fi_file_name as we just don't know anything. */
-            strcpy((char *) name_buffer,
-                (char *) (line->li_context->lc_compilation_directory));
-            strcat((char *) name_buffer, "/");
-        }
-        strcat((char *) name_buffer, (char *) file_entry->fi_file_name);
-        *ret_linesrc = ((char *) name_buffer);
-        return DW_DLV_OK;
-    }
-
-    if (file_entry->fi_dir_index >
-        line->li_context->lc_include_directories_count) {
-        _dwarf_error(dbg, error, DW_DLE_INCL_DIR_NUM_BAD);
-        return (DW_DLV_ERROR);
-    }
-
-    include_directories = line->li_context->lc_include_directories;
-    for (i = file_entry->fi_dir_index - 1; i > 0; i--)
-        include_directories += strlen((char *) include_directories) + 1;
-
-    if (line->li_context->lc_compilation_directory) {
-        comp_dir_len = strlen((char *)
-            (line->li_context->lc_compilation_directory));
-    } else {
-        /*  No DW_AT_comp_dir present. Do the best we can without it. */
-        comp_dir_len = 0;
-    }
-
-    include_direc_full_path = file_name_is_full_path(include_directories);
-    name_buffer = _dwarf_get_alloc(dbg, DW_DLA_STRING,
-        (include_direc_full_path ?  0 : comp_dir_len + 1) +
-            strlen((char *)include_directories) + 1 + 
-            strlen((char *)file_entry->fi_file_name) + 1);
-    if (name_buffer == NULL) {
-        _dwarf_error(dbg, error, DW_DLE_ALLOC_FAIL);
-        return (DW_DLV_ERROR);
-    }
-
-    if (!include_direc_full_path) {
-        if (comp_dir_len > 0) {
-            strcpy((char *)name_buffer,
-                (char *)line->li_context->lc_compilation_directory);
-            /*  Who provides the / needed after the compilation
-                directory? */
-            if (!is_path_separator(name_buffer[comp_dir_len - 1])) {
-                /*  Here we provide the / separator. It
-                    should work ok for Windows */
-                /*  Overwrite previous nul terminator with needed / */
-                name_buffer[comp_dir_len] = '/';   
-                name_buffer[comp_dir_len + 1] = 0;
-            }
-        }
-    } else {
-        strcpy((char *) name_buffer, "");
-    }
-    strcat((char *) name_buffer, (char *) include_directories);
-    strcat((char *) name_buffer, "/");
-    strcat((char *) name_buffer, (char *) file_entry->fi_file_name);
-    *ret_linesrc = ((char *) name_buffer);
-    return DW_DLV_OK;
+    return _dwarf_filename(line->li_context,
+        line->li_l_data.li_file, ret_linesrc,
+        "dwarf_linesrc",error);
 }
 
 /*  Every line table entry potentially has the basic-block-start
@@ -1398,15 +2007,16 @@ dwarf_lineblock(Dwarf_Line line,
 {
     if (line == NULL) {
         _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
-    *return_bool = (line->li_addr_line.li_l_data.li_basic_block);
+    *return_bool = (line->li_l_data.li_basic_block);
     return DW_DLV_OK;
 }
 
-/* We gather these into one call as it's likely one
-   will want all or none of them.  */
-int dwarf_prologue_end_etc(Dwarf_Line  line,
+/*  We gather these into one call as it's likely one
+    will want all or none of them.  */
+int
+dwarf_prologue_end_etc(Dwarf_Line  line,
     Dwarf_Bool  *    prologue_end,
     Dwarf_Bool  *    epilogue_begin,
     Dwarf_Unsigned * isa,
@@ -1415,646 +2025,679 @@ int dwarf_prologue_end_etc(Dwarf_Line  line,
 {
     if (line == NULL) {
         _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
-        return (DW_DLV_ERROR);
+        return DW_DLV_ERROR;
     }
-    *prologue_end = (line->li_addr_line.li_l_data.li_prologue_end);
-    *epilogue_begin = (line->li_addr_line.li_l_data.li_epilogue_begin);
-    *isa = (line->li_addr_line.li_l_data.li_isa);
-    *discriminator = (line->li_addr_line.li_l_data.li_discriminator);
+    *prologue_end = line->li_l_data.li_prologue_end;
+    *epilogue_begin =
+        line->li_l_data.li_epilogue_begin;
+    *isa = line->li_l_data.li_isa;
+    *discriminator = line->li_l_data.li_discriminator;
     return DW_DLV_OK;
 }
 
-
-
-#if 0  /* Ignore this.  This needs major re-work. */
-/*  This routine works by looking for exact matches between 
-    the current line address and pc, and crossovers from
-    from less than pc value to greater than.  At each line
-    that satisfies the above, it records a pointer to the
-    line, and the difference between the address and pc.
-    It then scans these pointers and picks out those with
-    the smallest difference between pc and address.         
-*/
 int
-dwarf_pclines(Dwarf_Debug dbg,
-    Dwarf_Addr pc,
-    Dwarf_Line ** linebuf,
-    Dwarf_Signed slide,
-    Dwarf_Signed * linecount, Dwarf_Error * error)
+dwarf_linelogical(Dwarf_Line line,
+    Dwarf_Unsigned * logical,
+    Dwarf_Error*     error)
 {
-    /*  Scans the line matrix for the current cu to which a pointer
-        exists in dbg. */
-    Dwarf_Line line;
-    Dwarf_Line prev_line;
-
-    /*  These flags are for efficiency reasons. Check_line is true
-        initially, but set false when the address of the current line is 
-        greater than pc.  It is set true only when the address of the
-        current line falls below pc.  This assumes that addresses within 
-        the same segment increase, and we are only interested in the
-        switch from a less than pc address to a greater than. First_line 
-        is set true initially, but set false after the first line is
-        scanned.  This is to prevent looking at the address of previous
-        line when slide is DW_DLS_BACKWARD, and the first line is being
-        scanned. */
-    Dwarf_Bool check_line, first_line;
-
-    /*  Diff tracks the smallest difference a line address and the input 
-        pc value. */
-    Dwarf_Signed diff, i;
-
-    /*  For the slide = DW_DLS_BACKWARD case, pc_less is the value of
-        the address of the line immediately preceding the first line
-        that has value greater than pc. For the slide = DW_DLS_FORWARD
-        case, pc_more is the values of address for the first line that
-        is greater than pc. Diff is the difference between either of the 
-        these values and pc. */
-    Dwarf_Addr pc_less, pc_more;
-
-    /*  Pc_line_buf points to a chain of pointers to lines of which
-        those with a diff equal to the smallest difference will be
-        returned. */
-    Dwarf_Line *pc_line_buf, *pc_line;
-
-    /*  Chain_count counts the number of lines in the above chain for
-        which the diff is equal to the smallest difference This is the
-        number returned by this routine. */
-    Dwarf_Signed chain_count;
-
-    chain_head = NULL;
-
-    check_line = true;
-    first_line = true;
-    diff = MAX_LINE_DIFF;
-
-    for (i = 0; i < dbg->de_cu_line_count; i++) {
-
-        line = *(dbg->de_cu_line_ptr + i);
-        prev_line = first_line ? NULL : *(dbg->de_cu_line_ptr + i - 1);
-
-        if (line->li_address == pc) {
-            chain_ptr = (struct chain *)
-                _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
-            if (chain_ptr == NULL) {
-                _dwarf_error(NULL, error, DW_DLE_ALLOC_FAIL);
-                return (DW_DLV_ERROR);
-            }
-
-            chain_ptr->line = line;
-            chain_ptr->diff = diff = 0;
-            chain_ptr->next = chain_head;
-            chain_head = chain_ptr;
-        } else {
-            /*  Look for crossover from less than pc address to greater
-                than. */
-            if (check_line && line->li_address > pc &&
-                (first_line ? 0 : prev_line->li_address) < pc) {
-                if (slide == DW_DLS_BACKWARD && !first_line) {
-                    pc_less = prev_line->li_address;
-                    if (pc - pc_less <= diff) {
-                        chain_ptr = (struct chain *)
-                            _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
-                        if (chain_ptr == NULL) {
-                            _dwarf_error(NULL, error, DW_DLE_ALLOC_FAIL);
-                            return (DW_DLV_ERROR);
-                        }
-                        chain_ptr->line = prev_line;
-                        chain_ptr->diff = diff = pc - pc_less;
-                        chain_ptr->next = chain_head;
-                        chain_head = chain_ptr;
-                    }
-                    check_line = false;
-                } else if (slide == DW_DLS_FORWARD) {
-                    pc_more = line->li_address;
-                    if (pc_more - pc <= diff) {
-                        chain_ptr = (struct chain *)
-                            _dwarf_get_alloc(dbg, DW_DLA_CHAIN, 1);
-                        if (chain_ptr == NULL) {
-                            _dwarf_error(NULL, error, DW_DLE_ALLOC_FAIL);
-                            return (DW_DLV_ERROR);
-                        }
-                        chain_ptr->line = line;
-                        chain_ptr->diff = diff = pc_more - pc;
-                        chain_ptr->next = chain_head;
-                        chain_head = chain_ptr;
-                    }
-                    check_line = false;
-                } else {
-                    /* Check addresses only when they go */
-                    /* below pc.  */
-                    if (line->li_address < pc) {
-                        check_line = true;
-                    }
-                }
-            }
-        }
-        first_line = false;
+    if (line == NULL) {
+        _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
+        return DW_DLV_ERROR;
     }
-    chain_count = 0;
-    for (chain_ptr = chain_head; chain_ptr != NULL;
-        chain_ptr = chain_ptr->next) {
-        if (chain_ptr->diff == diff) {
-            chain_count++;
-        }
-    }
-    pc_line_buf = pc_line = (Dwarf_Line)
-        _dwarf_get_alloc(dbg, DW_DLA_LIST, chain_count);
-    for (chain_ptr = chain_head; chain_ptr != NULL;
-        chain_ptr = chain_ptr->next) {
-        if (chain_ptr->diff == diff) {
-            *pc_line = chain_ptr->line;
-            pc_line++;
-        }
-    }
-    for (chain_ptr = chain_head; chain_ptr != NULL;) {
-        chain_head = chain_ptr;
-        chain_ptr = chain_ptr->next;
-        dwarf_dealloc(dbg, chain_head, DW_DLA_CHAIN);
-    }
-    *linebuf = pc_line_buf;
-    return (chain_count);
-}
-#endif
-
-
-
-/*
-   It's impossible for callers of dwarf_srclines() to get to and
-   free all the resources (in particular, the li_context and its
-   lc_file_entries). 
-   So this function, new July 2005, does it.  
-*/
-
-void
-dwarf_srclines_dealloc(Dwarf_Debug dbg, Dwarf_Line * linebuf,
-    Dwarf_Signed count)
-{
-
-    Dwarf_Signed i = 0;
-    struct Dwarf_Line_Context_s *context = 0;
-
-    if (count > 0) {
-        /* All these entries share a single context */
-        context = linebuf[0]->li_context;
-    }
-    for (i = 0; i < count; ++i) {
-        dwarf_dealloc(dbg, linebuf[i], DW_DLA_LINE);
-    }
-    dwarf_dealloc(dbg, linebuf, DW_DLA_LIST);
-
-    if (context) {
-        Dwarf_File_Entry fe = context->lc_file_entries;
-
-        while (fe) {
-            Dwarf_File_Entry fenext = fe->fi_next;
-
-            dwarf_dealloc(dbg, fe, DW_DLA_FILE_ENTRY);
-            fe = fenext;
-        }
-        dwarf_dealloc(dbg, context, DW_DLA_LINE_CONTEXT);
-    }
-
-    return;
+    *logical = line->li_l_data.li_line;
+    return DW_DLV_OK;
 }
 
-/* Operand counts per standard operand.
-   The initial zero is for DW_LNS_copy. 
-   This is an economical way to verify we understand the table
-   of standard-opcode-lengths in the line table prologue.  */
-#define STANDARD_OPERAND_COUNT_DWARF2 9
-#define STANDARD_OPERAND_COUNT_DWARF3 12
-static unsigned char
-dwarf_standard_opcode_operand_count[STANDARD_OPERAND_COUNT_DWARF3] = {
-    /* DWARF2 */
-    0,
-    1, 1, 1, 1,
-    0, 0, 0,
-    1,
-    /* Following are new for DWARF3. */
-    0, 0, 1
-};
+int
+dwarf_linecontext(Dwarf_Line line,
+    Dwarf_Unsigned * context,
+    Dwarf_Error*     error)
+{
+    if (line == NULL) {
+        _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
+        return DW_DLV_ERROR;
+    }
+    *context = (line->li_l_data.li_call_context);
+    return DW_DLV_OK;
+}
 
-/* We have a normal standard opcode base, but
-   an arm compiler emitted a non-standard table! 
-   This could lead to problems...
-   ARM C/C++ Compiler, RVCT4.0 [Build 4
-   00] seems to get the table wrong .  */
-static unsigned char
-dwarf_arm_standard_opcode_operand_count[STANDARD_OPERAND_COUNT_DWARF3] = {
-    /* DWARF2 */
-    0,
-    1, 1, 1, 1,
-    0, 0, 0,
-    0,  /* <<< --- this is wrong */
-    /* Following are new for DWARF3. */
-    0, 0, 1
-};
+int
+dwarf_line_subprogno(Dwarf_Line line,
+    Dwarf_Unsigned * subprog,
+    Dwarf_Error *    error)
+{
+    if (line == NULL) {
+        _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
+        return DW_DLV_ERROR;
+    }
+    *subprog = (line->li_l_data.li_subprogram);
+    return DW_DLV_OK;
+}
 
-/* There is an error, so count it. If we are printing
-   errors by command line option, print the details.  */
+int
+dwarf_line_subprog(Dwarf_Line line,
+    char   **        subprog_name,
+    char   **        decl_filename,
+    Dwarf_Unsigned * decl_line,
+    Dwarf_Error *    error)
+{
+    Dwarf_Unsigned subprog_no;
+    Dwarf_Subprog_Entry subprog;
+    Dwarf_Debug dbg;
+    int res;
+
+    if (line == NULL) {
+        _dwarf_error(NULL, error, DW_DLE_DWARF_LINE_NULL);
+        return DW_DLV_ERROR;
+    }
+    if (line->li_context == NULL) {
+        _dwarf_error(NULL, error, DW_DLE_LINE_CONTEXT_NULL);
+        return DW_DLV_ERROR;
+    }
+    dbg = line->li_context->lc_dbg;
+    subprog_no = line->li_l_data.li_subprogram;
+    if (subprog_no == 0) {
+        *subprog_name = NULL;
+        *decl_filename = NULL;
+        *decl_line = 0;
+        return DW_DLV_OK;
+    }
+    if (subprog_no > line->li_context->lc_subprogs_count) {
+        _dwarf_error(dbg, error, DW_DLE_NO_FILE_NAME);
+        return DW_DLV_ERROR;
+    }
+    /*  Adjusting for 1 origin subprog no */
+    subprog = &line->li_context->lc_subprogs[subprog_no - 1];
+    *subprog_name = (char *)subprog->ds_subprog_name;
+    *decl_line = subprog->ds_decl_line;
+    res = _dwarf_filename(line->li_context,
+        subprog->ds_decl_file,
+        decl_filename,
+        "dwarf_line_subprog",error);
+    if (res != DW_DLV_OK) {
+        *decl_filename = NULL;
+        return res;
+    }
+    return DW_DLV_OK;
+}
+
+/*  This is another line_context_destructor. */
 static void
-print_header_issue(Dwarf_Debug dbg,
+delete_line_context_itself(Dwarf_Line_Context context)
+{
+
+    Dwarf_Debug dbg = 0;
+    Dwarf_File_Entry fe = 0;
+
+    if (context->lc_magic != DW_CONTEXT_MAGIC) {
+        /* Something is wrong. */
+        return;
+    }
+    dbg = context->lc_dbg;
+    fe = context->lc_file_entries;
+    while (fe) {
+        Dwarf_File_Entry fenext = fe->fi_next;
+        fe->fi_next = 0;
+        free(fe);
+        fe = fenext;
+    }
+    context->lc_file_entries = 0;
+    context->lc_file_entry_count = 0;
+    context->lc_file_entry_baseindex = 0;
+    context->lc_file_entry_endindex = 0;
+    if (context->lc_subprogs) {
+        free(context->lc_subprogs);
+        context->lc_subprogs = 0;
+    }
+    free(context->lc_directory_format_values);
+    context->lc_directory_format_values = 0;
+    free(context->lc_file_format_values);
+    context->lc_file_format_values = 0;
+    if (context->lc_include_directories) {
+        free(context->lc_include_directories);
+        context->lc_include_directories = 0;
+    }
+    context->lc_magic = 0xdead;
+    dwarf_dealloc(dbg, context, DW_DLA_LINE_CONTEXT);
+}
+
+/*  It's impossible for callers of dwarf_srclines() to get to and
+    free all the resources (in particular, the li_context and its
+    lc_file_entries).
+    So this function, new July 2005, does it.
+
+    Those using standard DWARF should use
+    dwarf_srclines_b() and dwarf_srclines_dealloc_b()
+    instead of dwarf_srclines and dwarf_srclines_dealloc()
+    as that gives access to various bits of useful information.
+
+    New October 2015.
+    This should be used to deallocate all
+    lines data that is
+    set up by dwarf_srclines_b().
+    This and dwarf_srclines_b() are now (October 2015)
+    the preferred routine to use.  */
+void
+dwarf_srclines_dealloc_b(Dwarf_Line_Context line_context)
+{
+    Dwarf_Line *linestable = 0;
+    Dwarf_Signed linescount = 0;
+    Dwarf_Signed i = 0;
+    Dwarf_Debug dbg = 0;
+
+    if (!line_context) {
+        return;
+    }
+    if (!line_context || line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        /*  Something is badly wrong here.*/
+        return;
+    }
+    dbg = line_context->lc_dbg;
+    linestable = line_context->lc_linebuf_logicals;
+    if (linestable) {
+        linescount = line_context->lc_linecount_logicals;
+        if (linescount >= 0) {
+            for (i = 0; i < linescount ; ++i) {
+                dwarf_dealloc(dbg, linestable[i], DW_DLA_LINE);
+            }
+        } /* else bogus negative count. do not dealloc things. */
+        dwarf_dealloc(dbg, linestable, DW_DLA_LIST);
+    }
+    line_context->lc_linebuf_logicals = 0;
+    line_context->lc_linecount_logicals = 0;
+
+    linestable = line_context->lc_linebuf_actuals;
+    if (linestable) {
+        linescount = line_context->lc_linecount_actuals;
+        if (linescount >= 0) {
+            for (i = 0; i <linescount ; ++i) {
+                dwarf_dealloc(dbg, linestable[i], DW_DLA_LINE);
+            }
+        } /* else bogus negative count. do not dealloc things. */
+        dwarf_dealloc(dbg, linestable, DW_DLA_LIST);
+    }
+    line_context->lc_linebuf_actuals = 0;
+    line_context->lc_linecount_actuals = 0;
+    delete_line_context_itself(line_context);
+}
+
+/*  There is an error, so count it. If we are printing
+    errors by command line option, print the details.  */
+void
+_dwarf_print_header_issue(Dwarf_Debug dbg,
     const char *specific_msg,
     Dwarf_Small *data_start,
+    Dwarf_Signed value,
+    unsigned index,
+    unsigned tabv,
+    unsigned linetabv,
     int *err_count_out)
 {
     if (!err_count_out) {
         return;
     }
     /* Are we in verbose mode */
-    if (dwarf_cmdline_options.check_verbose_mode) {
-        /*  When redirecting stderr into stdout or vice versa, 
-            ensure lines come out at the 'right time' with fflush. */
-        fflush(stderr);
-        fflush(stdout);
-        printf("\n*** DWARF CHECK: "
-            ".debug_line: %s", specific_msg);
-        if (data_start >= dbg->de_debug_line.dss_data && 
-            (data_start < (dbg->de_debug_line.dss_data + 
-            dbg->de_debug_line.dss_size))) {
-            Dwarf_Unsigned off = data_start - dbg->de_debug_line.dss_data;
-            printf(" at offset 0x%" DW_PR_XZEROS DW_PR_DUx 
-                "  ( %" DW_PR_DUu " ) ",
-                off,off);
-        } else {
-            printf(" (unknown section location) ");
+    if (dwarf_cmdline_options.check_verbose_mode){
+        dwarfstring m1;
+
+        dwarfstring_constructor(&m1);
+        dwarfstring_append(&m1,
+            "\n*** DWARF CHECK: "
+            ".debug_line: ");
+        dwarfstring_append(&m1,(char *)specific_msg);
+        dwarfstring_append_printf_i(&m1,
+            " %" DW_PR_DSd,value);
+        if (index || tabv || linetabv) {
+            dwarfstring_append_printf_u(&m1,
+                "; Mismatch index %u",index);
+            dwarfstring_append_printf_u(&m1,
+                " stdval %u",tabv);
+            dwarfstring_append_printf_u(&m1,
+                " linetabval %u",linetabv);
         }
-        printf("***\n");
-        fflush(stdout);
+        if (data_start >= dbg->de_debug_line.dss_data &&
+            (data_start < (dbg->de_debug_line.dss_data +
+            dbg->de_debug_line.dss_size))) {
+            Dwarf_Unsigned off =
+                data_start - dbg->de_debug_line.dss_data;
+
+            dwarfstring_append_printf_u(&m1,
+                " at offset 0x%" DW_PR_XZEROS DW_PR_DUx,off);
+            dwarfstring_append_printf_u(&m1,
+                "  ( %" DW_PR_DUu " ) ",off);
+        } else {
+            dwarfstring_append(&m1,
+                " (unknown section location) ");
+        }
+        dwarfstring_append(&m1,"***\n");
+        _dwarf_printf(dbg,dwarfstring_string(&m1));
+        dwarfstring_destructor(&m1);
     }
     *err_count_out += 1;
 }
 
-
-
-/* Common line table prefix reading code. 
-   Returns DW_DLV_OK, DW_DLV_ERROR.
-   DW_DLV_NO_ENTRY cannot be returned, but callers should
-   assume it is possible.
-
-   The prefix_out area must be initialized properly before calling this.
-
-   Has the side effect of allocating arrays which
-   must be freed (see the Line_Table_Prefix_s struct which
-   holds the pointers to space we allocate here).
-
-   bogus_bytes_ptr and bogus_bytes are output values which
-   let a print-program notify the user of some surprising bytes
-   after a line table header and before the line table instructions.
-   These can be ignored unless one is printing.
-   And are ignored if NULL passed as the pointer.
-*/
-
-/* err_count_out may be NULL, in which case we
-   make no attempt to count checking-type errors.
-   Checking-type errors do not stop us, we just report them.
-*/
-int
-dwarf_read_line_table_prefix(Dwarf_Debug dbg,
-    Dwarf_Small * data_start,
-    Dwarf_Unsigned data_length,
-    Dwarf_Small ** updated_data_start_out,
-    struct Line_Table_Prefix_s *prefix_out,
-    Dwarf_Small ** bogus_bytes_ptr,
-    Dwarf_Unsigned *bogus_bytes,
-    Dwarf_Error * err,
-    int *err_count_out)
+void
+_dwarf_report_bad_lnct( Dwarf_Debug dbg,
+    Dwarf_Unsigned ltype,
+    int dlecode,
+    const char  *dlename,
+    Dwarf_Error *error)
 {
-    Dwarf_Small *line_ptr = data_start;
-    Dwarf_Unsigned total_length = 0;
-    int local_length_size = 0;
-    int local_extension_size = 0;
-    Dwarf_Unsigned prologue_length = 0;
-    Dwarf_Half version = 0;
-    Dwarf_Unsigned directories_count = 0;
-    Dwarf_Unsigned directories_malloc = 0;
-    Dwarf_Unsigned files_count = 0;
-    Dwarf_Unsigned files_malloc = 0;
-    Dwarf_Small *line_ptr_end = 0;
-    Dwarf_Small *lp_begin = 0;
-    if (bogus_bytes_ptr) *bogus_bytes_ptr = 0;
-    if (bogus_bytes) *bogus_bytes= 0;
+    dwarfstring m;  /* constructor_static ok */
+    dwarfstring f2; /* constructor_static ok */
+    const char *typename = 0;
+    char tnbuf[48];
+    char mnbuf[100];
 
-    prefix_out->pf_line_ptr_start = line_ptr;
-    /* READ_AREA_LENGTH updates line_ptr for consumed bytes */
-    READ_AREA_LENGTH(dbg, total_length, Dwarf_Unsigned,
-        line_ptr, local_length_size, local_extension_size);
-
-
-    line_ptr_end = line_ptr + total_length;
-    prefix_out->pf_line_ptr_end = line_ptr_end;
-    prefix_out->pf_length_field_length = local_length_size +
-        local_extension_size;
-    /*  ASSERT: prefix_out->pf_length_field_length == line_ptr
-        -prefix_out->pf_line_ptr_start; */
-    if (line_ptr_end > dbg->de_debug_line.dss_data + 
-        dbg->de_debug_line.dss_size) {
-        _dwarf_error(dbg, err, DW_DLE_DEBUG_LINE_LENGTH_BAD);
-        return (DW_DLV_ERROR);
+    dwarfstring_constructor_static(&f2,tnbuf,sizeof(tnbuf));
+    dwarf_get_LNCT_name((unsigned int)ltype,&typename);
+    if (!typename) {
+        dwarfstring_append_printf_u(&f2,
+            "Invalid attribute "
+            " 0x" DW_PR_DUx,ltype);
+    } else {
+        dwarfstring_append(&f2,(char *)typename);
     }
-    if (line_ptr_end > data_start + data_length) {
-        _dwarf_error(dbg, err, DW_DLE_DEBUG_LINE_LENGTH_BAD);
-        return (DW_DLV_ERROR);
+    dwarfstring_constructor_static(&m,mnbuf,sizeof(mnbuf));
+    dwarfstring_append_printf_s(&m,
+        "%s: Unexpected DW_LNCT type",(char *)dlename);
+    dwarfstring_append_printf_s(&m,
+        " %s ",
+        dwarfstring_string(&f2));
+    _dwarf_error_string(dbg, error, dlecode,
+        dwarfstring_string(&m));
+    dwarfstring_destructor(&m);
+    dwarfstring_destructor(&f2);
+}
+
+static void
+report_ltype_form_issue(Dwarf_Debug dbg,
+    Dwarf_Half ltype,
+    Dwarf_Half form,
+    const char *splmsg,
+    Dwarf_Error *error)
+{
+    dwarfstring m;  /* constructor_fixed ok */
+    dwarfstring f2; /* construcot_static ok */
+    dwarfstring f;  /* construcot_static ok */
+    const char *formname = 0;
+    const char *typename = 0;
+    char fnbuf[32];
+    char f2buf[32];
+    char mbuf[120];
+
+    dwarfstring_constructor_static(&f,fnbuf,sizeof(fnbuf));
+    dwarfstring_constructor_static(&f2,f2buf,sizeof(f2buf));
+    dwarf_get_LNCT_name(ltype,&typename);
+    if (!typename) {
+        dwarfstring_append_printf_u(&f2,
+            "Invalid DW_LNCT "
+            " 0x" DW_PR_DUx,ltype);
+    } else {
+        dwarfstring_append(&f2,(char *)typename);
     }
-    prefix_out->pf_total_length = total_length;
-
-    READ_UNALIGNED(dbg, version, Dwarf_Half,
-        line_ptr, sizeof(Dwarf_Half));
-    prefix_out->pf_version = version;
-    line_ptr += sizeof(Dwarf_Half);
-    if (version != CURRENT_VERSION_STAMP &&
-        version != CURRENT_VERSION_STAMP3 &&
-        version != CURRENT_VERSION_STAMP4) {
-        _dwarf_error(dbg, err, DW_DLE_VERSION_STAMP_ERROR);
-        return (DW_DLV_ERROR);
+    dwarf_get_FORM_name(form,&formname);
+    if (!formname) {
+        dwarfstring_append_printf_u(&f,
+            "Invalid Form Code "
+            " 0x" DW_PR_DUx,form);
+    } else {
+        dwarfstring_append(&f,(char *)formname);
     }
-
-    READ_UNALIGNED(dbg, prologue_length, Dwarf_Unsigned,
-        line_ptr, local_length_size);
-    prefix_out->pf_prologue_length = prologue_length;
-    line_ptr += local_length_size;
-    prefix_out->pf_line_prologue_start = line_ptr;
-
-    prefix_out->pf_minimum_instruction_length =
-        *(unsigned char *) line_ptr;
-    line_ptr = line_ptr + sizeof(Dwarf_Small);
-
-    prefix_out->pf_default_is_stmt = *(unsigned char *) line_ptr;
-    line_ptr = line_ptr + sizeof(Dwarf_Small);
-
-    if (version == CURRENT_VERSION_STAMP4) { 
-        prefix_out->pf_maximum_ops_per_instruction = 
-            *(unsigned char *) line_ptr;
-        line_ptr = line_ptr + sizeof(Dwarf_Small);
+    dwarfstring_constructor_static(&m,mbuf,sizeof(mbuf));
+    dwarfstring_append_printf_s(&m,
+        "DW_DLE_LNCT_FORM_CODE_NOT_HANDLED: form %s "
+        "instead of a specifically "
+        "allowed offset form",
+        dwarfstring_string(&f));
+    dwarfstring_append_printf_s(&m,
+        " on line type %s",
+        dwarfstring_string(&f2));
+    if (splmsg) {
+        dwarfstring_append(&m," ");
+        dwarfstring_append(&m,(char *)splmsg);
     }
+    _dwarf_error_string(dbg, error,
+        DW_DLE_LNCT_FORM_CODE_NOT_HANDLED,
+        dwarfstring_string(&m));
+    dwarfstring_destructor(&m);
+    dwarfstring_destructor(&f);
+    dwarfstring_destructor(&f2);
+}
 
-    prefix_out->pf_line_base = *(signed char *) line_ptr;
-    line_ptr = line_ptr + sizeof(Dwarf_Sbyte);
+int
+_dwarf_decode_line_string_form(Dwarf_Debug dbg,
+    Dwarf_Unsigned ltype,
+    Dwarf_Unsigned form,
+    Dwarf_Unsigned offset_size,
+    Dwarf_Small **line_ptr,
+    Dwarf_Small *line_ptr_end,
+    char **return_str,
+    Dwarf_Error * error)
+{
+    int res = 0;
+    Dwarf_Small *debug_line_str_data =0;
+    Dwarf_Unsigned debug_line_str_size =0;
+    Dwarf_Small *debug_line_str_end =0;
 
-    prefix_out->pf_line_range = *(unsigned char *) line_ptr;
-    line_ptr = line_ptr + sizeof(Dwarf_Small);
+    res = _dwarf_load_section(dbg,
+        &dbg->de_debug_line_str,error);
+    if (res == DW_DLV_ERROR) {
+        return res;
+    }
+    debug_line_str_data = dbg->de_debug_line_str.dss_data;
+    debug_line_str_size = dbg->de_debug_line_str.dss_size;
+    debug_line_str_end = debug_line_str_data + debug_line_str_size;
 
-    prefix_out->pf_opcode_base = *(unsigned char *) line_ptr;
-    line_ptr = line_ptr + sizeof(Dwarf_Small);
+    switch (form) {
+    case DW_FORM_line_strp: {
+        Dwarf_Small *strptr = 0;
+        Dwarf_Unsigned offset = 0;
+        Dwarf_Small *offsetptr = *line_ptr;
 
-    /*  Set up the array of standard opcode lengths. */
-    /*  We think this works ok even for cross-endian processing of
-        objects.  It might be wrong, we might need to specially process
-        the array of ubyte into host order.  */
-    prefix_out->pf_opcode_length_table = line_ptr;
-
-    /*  pf_opcode_base is one greater than the size of the array. */
-    line_ptr += prefix_out->pf_opcode_base - 1;
-
-    {
-        /*  Determine (as best we can) whether the
-            pf_opcode_length_table holds 9 or 12 standard-conforming
-            entries.  gcc4 upped to DWARF3's 12 without updating the
-            version number.   */
-        int operand_ck_fail = true;
-
-        if (prefix_out->pf_opcode_base >= STANDARD_OPERAND_COUNT_DWARF3) {
-            int mismatch = memcmp(dwarf_standard_opcode_operand_count,
-                prefix_out->pf_opcode_length_table,
-                STANDARD_OPERAND_COUNT_DWARF3);
-            if (mismatch) {
-                if (err_count_out) {
-                    print_header_issue(dbg,
-                        "standard-operands did not match", 
-                        data_start,err_count_out);
-                }
-                mismatch = memcmp(dwarf_arm_standard_opcode_operand_count,
-                    prefix_out->pf_opcode_length_table,
-                    STANDARD_OPERAND_COUNT_DWARF3);
-                if (!mismatch && err_count_out) {
-                    print_header_issue(dbg,
-                        "arm (incorrect) operands in use", 
-                        data_start,err_count_out);
-                }
-            }
-            if (!mismatch) {
-                if (version == 2) {
-                    if (err_count_out) {
-                        print_header_issue(dbg,
-                            "standard DWARF3 operands matched, but is DWARF2 linetable", 
-                            data_start,err_count_out);
-                    }
-                }
-                operand_ck_fail = false;
-                prefix_out->pf_std_op_count =
-                    STANDARD_OPERAND_COUNT_DWARF3;
-            } 
+        READ_UNALIGNED_CK(dbg, offset, Dwarf_Unsigned,
+            offsetptr, offset_size,
+            error,line_ptr_end);
+        *line_ptr += offset_size;
+        strptr = debug_line_str_data + offset;
+        res = _dwarf_check_string_valid(dbg,
+            debug_line_str_data,strptr,debug_line_str_end,
+            DW_DLE_LINE_STRP_OFFSET_BAD,error);
+        if (res != DW_DLV_OK) {
+            return res;
         }
-        if (operand_ck_fail) {
-            if (prefix_out->pf_opcode_base >=
-                STANDARD_OPERAND_COUNT_DWARF2) {
-                int mismatch = memcmp(dwarf_standard_opcode_operand_count,
-                    prefix_out->pf_opcode_length_table,
-                    STANDARD_OPERAND_COUNT_DWARF2);
-
-                if (mismatch) {
-                    if (err_count_out) {
-                        print_header_issue(dbg,
-                            "standard-operands-lengths did not match", 
-                            data_start,err_count_out);
-                    }
-                    mismatch = memcmp(dwarf_arm_standard_opcode_operand_count,
-                        prefix_out->pf_opcode_length_table,
-                        STANDARD_OPERAND_COUNT_DWARF2);
-                    if (!mismatch && err_count_out) {
-                        print_header_issue(dbg,
-                            "arm (incorrect) operand in use", 
-                            data_start,err_count_out);
-                    }
-                }
-
-                if (!mismatch) {
-                    operand_ck_fail = false;
-                    prefix_out->pf_std_op_count =
-                        STANDARD_OPERAND_COUNT_DWARF2;
-                }
-            }
-        } 
-        if (operand_ck_fail) {
-            /* Here we are not sure what the pf_std_op_count is. */
-            _dwarf_error(dbg, err, DW_DLE_LINE_NUM_OPERANDS_BAD);
-            return (DW_DLV_ERROR);
+        *return_str = (char *) strptr;
+        return DW_DLV_OK;
         }
-    }
-    /*  At this point we no longer need to check operand counts. */
+    case DW_FORM_string: {
+        Dwarf_Small *secend = line_ptr_end;
+        Dwarf_Small *strptr = *line_ptr;
 
-
-    directories_count = 0;
-    directories_malloc = 5;
-    prefix_out->pf_include_directories = malloc(sizeof(Dwarf_Small *) *
-        directories_malloc);
-    if (prefix_out->pf_include_directories == NULL) {
-        _dwarf_error(dbg, err, DW_DLE_ALLOC_FAIL);
-        return (DW_DLV_ERROR);
-    }
-    memset(prefix_out->pf_include_directories, 0,
-        sizeof(Dwarf_Small *) * directories_malloc);
-
-    if (line_ptr >= line_ptr_end) {
-        _dwarf_error(dbg, err, DW_DLE_LINE_NUMBER_HEADER_ERROR);
-        return (DW_DLV_ERROR);
-    }
-    while ((*(char *) line_ptr) != '\0') {
-        if (directories_count >= directories_malloc) {
-            Dwarf_Unsigned expand = 2 * directories_malloc;
-            Dwarf_Unsigned bytesalloc = sizeof(Dwarf_Small *) * expand;
-            Dwarf_Small **newdirs =
-                realloc(prefix_out->pf_include_directories,
-                    bytesalloc);
-
-            if (!newdirs) {
-                _dwarf_error(dbg, err, DW_DLE_ALLOC_FAIL);
-                return (DW_DLV_ERROR);
-            }
-            /* Doubled size, zero out second half. */
-            memset(newdirs + directories_malloc, 0,
-                sizeof(Dwarf_Small *) * directories_malloc);
-            directories_malloc = expand;
-            prefix_out->pf_include_directories = newdirs;
+        res = _dwarf_check_string_valid(dbg,
+            strptr ,strptr,secend,
+            DW_DLE_LINE_STRING_BAD,error);
+        if (res != DW_DLV_OK) {
+            return res;
         }
-        prefix_out->pf_include_directories[directories_count] =
-            line_ptr;
-        line_ptr = line_ptr + strlen((char *) line_ptr) + 1;
-        directories_count++;
-        if (line_ptr >= line_ptr_end) {
-            _dwarf_error(dbg, err, DW_DLE_LINE_NUMBER_HEADER_ERROR);
-            return (DW_DLV_ERROR);
+        *return_str = (char *)strptr;
+        *line_ptr += strlen((const char *)strptr) + 1;
+        return DW_DLV_OK;
         }
-    }
-    prefix_out->pf_include_directories_count = directories_count;
-    line_ptr++;
-
-    files_count = 0;
-    files_malloc = 5;
-    prefix_out->pf_line_table_file_entries =
-        malloc(sizeof(struct Line_Table_File_Entry_s) * files_malloc);
-    if (prefix_out->pf_line_table_file_entries == NULL) {
-        _dwarf_error(dbg, err, DW_DLE_ALLOC_FAIL);
-        return (DW_DLV_ERROR);
-    }
-    memset(prefix_out->pf_line_table_file_entries, 0,
-        sizeof(struct Line_Table_File_Entry_s) * files_malloc);
-
-    if (line_ptr >= line_ptr_end) {
-        _dwarf_error(dbg, err, DW_DLE_LINE_NUMBER_HEADER_ERROR);
-        return (DW_DLV_ERROR);
-    }
-    while (*(char *) line_ptr != '\0') {
-        Dwarf_Unsigned utmp;
-        Dwarf_Unsigned dir_index = 0;
-        Dwarf_Unsigned lastmod = 0;
-        Dwarf_Unsigned file_length = 0;
-        struct Line_Table_File_Entry_s *curline;
-        Dwarf_Word leb128_length = 0;
-
-
-        if (files_count >= files_malloc) {
-            Dwarf_Unsigned expand = 2 * files_malloc;
-            struct Line_Table_File_Entry_s *newfiles =
-                realloc(prefix_out->pf_line_table_file_entries,
-                    sizeof(struct Line_Table_File_Entry_s) *
-                    expand);
-            if (!newfiles) {
-                _dwarf_error(dbg, err, DW_DLE_ALLOC_FAIL);
-                return (DW_DLV_ERROR);
-            }
-            memset(newfiles + files_malloc, 0,
-                sizeof(struct Line_Table_File_Entry_s) *
-                files_malloc);
-            files_malloc = expand;
-            prefix_out->pf_line_table_file_entries = newfiles;
+    case DW_FORM_strx1:
+    case DW_FORM_strx2:
+    case DW_FORM_strx3:
+    case DW_FORM_strx4:
+    case DW_FORM_strx:  {
+        Dwarf_Unsigned offset = 0;
+        Dwarf_Unsigned index_length = 0;
+        char *stritself = 0;
+        res = _dwarf_read_str_index_val_itself(dbg,
+            (unsigned int)form,
+            *line_ptr,
+            line_ptr_end,
+            &offset,
+            &index_length,
+            error);
+        if (res != DW_DLV_OK) {
+            return res;
         }
-        curline = prefix_out->pf_line_table_file_entries + files_count;
-
-        curline->lte_filename = line_ptr;
-        line_ptr = line_ptr + strlen((char *) line_ptr) + 1;
-
-        DECODE_LEB128_UWORD(line_ptr, utmp);
-        dir_index = (Dwarf_Sword) utmp;
-        if (dir_index > directories_count) {
-            _dwarf_error(dbg, err, DW_DLE_DIR_INDEX_BAD);
-            return (DW_DLV_ERROR);
+        res = _dwarf_extract_local_debug_str_string_given_offset(dbg,
+            (unsigned int)form,
+            offset,
+            &stritself,
+            error);
+        if (res != DW_DLV_OK) {
+            return res;
         }
-        curline->lte_directory_index = dir_index;
-
-        lastmod = _dwarf_decode_u_leb128(line_ptr, &leb128_length);
-        line_ptr = line_ptr + leb128_length;
-        curline->lte_last_modification_time = lastmod;
-
-        /* Skip over file length. */
-        file_length = _dwarf_decode_u_leb128(line_ptr, &leb128_length);
-        line_ptr = line_ptr + leb128_length;
-        curline->lte_length_of_file = file_length;
-
-        ++files_count;
-        if (line_ptr >= line_ptr_end) {
-            _dwarf_error(dbg, err, DW_DLE_LINE_NUMBER_HEADER_ERROR);
-            return (DW_DLV_ERROR);
+        res = _dwarf_check_string_valid(dbg,
+            debug_line_str_data ,stritself,debug_line_str_end,
+            DW_DLE_LINE_STRING_BAD,error);
+        if (res != DW_DLV_OK) {
+            return res;
         }
-
-    }
-    prefix_out->pf_files_count = files_count;
-    /* Skip trailing nul byte */
-    ++line_ptr;
-
-   
-    lp_begin = prefix_out->pf_line_prologue_start +
-        prefix_out->pf_prologue_length;
-    if (line_ptr != lp_begin) {
-        if (line_ptr > lp_begin) { 
-            _dwarf_error(dbg, err, DW_DLE_LINE_PROLOG_LENGTH_BAD);
-            return (DW_DLV_ERROR);
-        } else {
-            /*  Bug in compiler. These
-                bytes are really part of the instruction
-                stream.  The prefix_out->pf_prologue_length is
-                wrong (12 too high).  */
-            if (bogus_bytes_ptr) {
-                *bogus_bytes_ptr = line_ptr;
-            }
-            if (bogus_bytes) {
-                /*  How far off things are. We expect the
-                    value 12 ! */
-                *bogus_bytes = (lp_begin - line_ptr);
-            }
-        }
-        /*  Ignore the lp_begin calc. Assume line_ptr right.
-            Making up for compiler bug. */
-        lp_begin = line_ptr; 
-        
+        *line_ptr = *line_ptr + index_length;
+        *return_str = stritself;
+        return DW_DLV_OK;
     }
 
-    *updated_data_start_out = lp_begin;
+    default:
+        report_ltype_form_issue(dbg, (Dwarf_Half)ltype,
+            (Dwarf_Half)form,0,error);
+        return DW_DLV_ERROR;
+    }
+}
+
+int
+_dwarf_decode_line_udata_form(Dwarf_Debug dbg,
+    Dwarf_Unsigned ltype,
+    Dwarf_Unsigned form,
+    Dwarf_Small **line_ptr,
+    Dwarf_Unsigned *return_val,
+    Dwarf_Small *line_end_ptr,
+    Dwarf_Error * error)
+{
+    Dwarf_Unsigned val = 0;
+    Dwarf_Small * lp = *line_ptr;
+    const char *splmsg = 0;
+
+    /* We will not get here for DW_LNCT_MD5,
+        no need to consider DW_FORM_data16. */
+    switch (form) {
+    case DW_FORM_udata:
+        if (ltype != DW_LNCT_directory_index &&
+            ltype != DW_LNCT_timestamp &&
+            ltype != DW_LNCT_GNU_decl_file &&
+            ltype != DW_LNCT_GNU_decl_line &&
+            ltype != DW_LNCT_size) {
+            break;
+        }
+        DECODE_LEB128_UWORD_CK(lp, val,dbg,error,line_end_ptr);
+        *return_val = val;
+        *line_ptr = lp;
+        return DW_DLV_OK;
+    case DW_FORM_data1:
+        if (ltype != DW_LNCT_directory_index &&
+            ltype != DW_LNCT_GNU_decl_file &&
+            ltype != DW_LNCT_GNU_decl_line &&
+            ltype != DW_LNCT_size) {
+            break;
+        }
+        *return_val = *lp;
+        *line_ptr = lp+1;
+        return DW_DLV_OK;
+    case DW_FORM_data2:
+        if (ltype != DW_LNCT_directory_index &&
+            ltype != DW_LNCT_GNU_decl_file &&
+            ltype != DW_LNCT_GNU_decl_line &&
+            ltype != DW_LNCT_size) {
+            break;
+        }
+        READ_UNALIGNED_CK(dbg, val, Dwarf_Unsigned,
+            lp,DWARF_HALF_SIZE,
+            error,line_end_ptr);
+        *return_val = val;
+        *line_ptr = lp + DWARF_HALF_SIZE;
+        return DW_DLV_OK;
+    case DW_FORM_data4:
+        if (ltype != DW_LNCT_timestamp &&
+            ltype != DW_LNCT_GNU_decl_file &&
+            ltype != DW_LNCT_GNU_decl_line &&
+            ltype != DW_LNCT_size) {
+            break;
+        }
+        READ_UNALIGNED_CK(dbg, val, Dwarf_Unsigned,
+            lp,DWARF_32BIT_SIZE,
+            error,line_end_ptr);
+        *return_val = val;
+        *line_ptr = lp + DWARF_32BIT_SIZE;
+        return DW_DLV_OK;
+    case DW_FORM_block: {
+        Dwarf_Unsigned leblen = 0;
+        Dwarf_Unsigned length = 0;
+        Dwarf_Small *dataptr = 0;
+
+        if (ltype != DW_LNCT_timestamp) {
+            break;
+        }
+        DECODE_LEB128_UWORD_LEN_CK(lp, length, leblen,
+            dbg,error,line_end_ptr);
+        dataptr = lp +leblen;
+        if (length > sizeof(Dwarf_Unsigned)) {
+            splmsg = "FORM_block length bigger than Dwarf_Unsigned";
+            break;
+        }
+        if (dataptr >= line_end_ptr ) {
+            splmsg = "FORM_block data starts past end of data";
+            break;
+        }
+        if ((dataptr + length) > line_end_ptr) {
+            splmsg = "FORM_block data runs past end of data";
+            break;
+        }
+        READ_UNALIGNED_CK(dbg, val, Dwarf_Unsigned,
+            dataptr,length,
+            error,line_end_ptr);
+        *return_val = val;
+        *line_ptr = dataptr+length;
+        return DW_DLV_OK;
+        }
+
+    case DW_FORM_data8:
+        if (ltype != DW_LNCT_size &&
+            ltype != DW_LNCT_timestamp) {
+            break;
+        }
+        READ_UNALIGNED_CK(dbg, val, Dwarf_Unsigned,
+            lp,DWARF_64BIT_SIZE,
+            error,line_end_ptr);
+        *return_val = val;
+        *line_ptr = lp + DWARF_64BIT_SIZE;
+        return DW_DLV_OK;
+    default: break;
+    }
+    report_ltype_form_issue(dbg, (Dwarf_Half)ltype,
+        (Dwarf_Half)form,splmsg,error);
+    return DW_DLV_ERROR;
+}
+
+void
+_dwarf_update_chain_list( Dwarf_Chain chain_line,
+    Dwarf_Chain *head_chain, Dwarf_Chain *curr_chain)
+{
+    if (*head_chain == NULL) {
+        *head_chain = chain_line;
+    } else {
+        (*curr_chain)->ch_next = chain_line;
+    }
+    *curr_chain = chain_line;
+}
+
+void
+_dwarf_free_chain_entries(Dwarf_Debug dbg,Dwarf_Chain head,
+    Dwarf_Unsigned count)
+{
+    Dwarf_Unsigned i = 0;
+    Dwarf_Chain curr_chain = head;
+    for (i = 0; i < count; i++) {
+        Dwarf_Chain t = curr_chain;
+        void *item = t->ch_item;
+        int itype = t->ch_itemtype;
+
+        if (item && itype) { /* valid DW_DLA types are never 0 */
+            dwarf_dealloc(dbg,item,itype);
+            t->ch_item = 0;
+        }
+        curr_chain = curr_chain->ch_next;
+        dwarf_dealloc(dbg, t, DW_DLA_CHAIN);
+    }
+}
+
+int
+_dwarf_add_to_files_list(Dwarf_Line_Context context,
+    Dwarf_File_Entry fe)
+{
+    unsigned int version = context->lc_version_number;
+    if (!context->lc_file_entries) {
+        context->lc_file_entries = fe;
+    } else {
+        context->lc_last_entry->fi_next = fe;
+    }
+    context->lc_last_entry = fe;
+    context->lc_file_entry_count++;
+    /*  Here we attempt to write code to make it easy to interate
+        though source file names without having to code specially
+        for DWARF2,3,4 vs DWARF5 */
+    /*  Remember that 0xf006 is the version of
+        the experimental line table */
+    if (version == DW_LINE_VERSION5) {
+        context->lc_file_entry_baseindex = 0;
+        context->lc_file_entry_endindex =
+            context->lc_file_entry_count;
+    } else {
+        context->lc_file_entry_baseindex = 1;
+        context->lc_file_entry_endindex =
+            context->lc_file_entry_count +1;
+    }
     return DW_DLV_OK;
 }
 
-
-/* Initialize the Line_Table_Prefix_s struct. 
-   memset is not guaranteed a portable initializer, but works
-   fine for current architectures.   AFAIK.
-*/
-void
-dwarf_init_line_table_prefix(struct Line_Table_Prefix_s *pf)
+int
+_dwarf_line_context_constructor(Dwarf_Debug dbg, void *m)
 {
-    memset(pf, 0, sizeof(*pf));
+    Dwarf_Line_Context line_context = (Dwarf_Line_Context)m;
+    /*  dwarf_get_alloc ensures the bytes are all zero
+        when m is passed to us. */
+    line_context->lc_magic = DW_CONTEXT_MAGIC;
+    line_context->lc_dbg =  dbg;
+    return DW_DLV_OK;
 }
 
-/* Free any malloc'd area.  of the Line_Table_Prefix_s struct. */
+/*  This cleans up a context record.
+    The lines tables (actuals and logicals)
+    are themselves items that will
+    be dealloc'd either manually
+    or, at closing the libdwarf dbg,
+    automatically.  So we DO NOT
+    touch the lines tables here
+    See also: delete_line_context_itself()
+*/
 void
-dwarf_free_line_table_prefix(struct Line_Table_Prefix_s *pf)
+_dwarf_line_context_destructor(void *m)
 {
-    if (pf->pf_include_directories) {
-        free(pf->pf_include_directories);
-        pf->pf_include_directories = 0;
+    Dwarf_Line_Context line_context = (Dwarf_Line_Context)m;
+    if (line_context->lc_magic != DW_CONTEXT_MAGIC) {
+        /* Nothing is safe, do nothing. */
+        return;
     }
-    if (pf->pf_line_table_file_entries) {
-        free(pf->pf_line_table_file_entries);
-        pf->pf_line_table_file_entries = 0;
+    if (line_context->lc_include_directories) {
+        free(line_context->lc_include_directories);
+        line_context->lc_include_directories = 0;
+        line_context->lc_include_directories_count = 0;
     }
+    if (line_context->lc_file_entries) {
+        Dwarf_File_Entry fe = line_context->lc_file_entries;
+        while(fe) {
+            Dwarf_File_Entry t = fe;
+            fe = t->fi_next;
+            t->fi_next = 0;
+            free(t);
+        }
+        line_context->lc_file_entries     = 0;
+        line_context->lc_last_entry       = 0;
+        line_context->lc_file_entry_count = 0;
+        line_context->lc_file_entry_baseindex   = 0;
+        line_context->lc_file_entry_endindex    = 0;
+    }
+    free(line_context->lc_directory_format_values);
+    line_context->lc_directory_format_values = 0;
+    free(line_context->lc_file_format_values);
+    line_context->lc_file_format_values = 0;
+
+    if (line_context->lc_subprogs) {
+        free(line_context->lc_subprogs);
+        line_context->lc_subprogs = 0;
+        line_context->lc_subprogs_count = 0;
+    }
+    line_context->lc_magic = 0;
     return;
 }

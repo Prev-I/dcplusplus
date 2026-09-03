@@ -8,6 +8,7 @@
 #endif
 
 #define HAVE_INTTYPES_H 1
+#define HAVE_FCNTL_H 1
 #define HAVE_MEMORY_H 1
 #define HAVE_STDINT_H 1
 #define HAVE_STDLIB_H 1
@@ -26,4 +27,8 @@
 
 #define HAVE_ELF_H 1
 
+#endif
+
+#ifndef PACKAGE_VERSION
+#define PACKAGE_VERSION "2.3.2"
 #endif

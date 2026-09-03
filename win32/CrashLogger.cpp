@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2001-2026 Jacek Sieka, arnetheduck on gmail point com
+ * Copyright (C) 2001-2025 Jacek Sieka, arnetheduck on gmail point com
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -26,7 +26,6 @@
 #include "WinUtil.h"
 
 namespace {
-	
 
 FILE* f;
 
@@ -38,149 +37,14 @@ parse it. */
 #include <imagehlp.h>
 
 #include <dwarf.h>
+#define LIBDWARF_STATIC
 #include <libdwarf.h>
 
-/* The following functions are called by libdwarf to get information about the sections in our
-file. libdwarf was originally designed for ELF, but it fortunately provides abstract methods one
-can use to load sections in a different format, such as PE/COFF in our case.
-Section indexes are offset to 1 because the first section (index 0) is reserved in libdwarf.
-The "obj" parameter passed to our callbacks is a PLOADED_IMAGE. */
+namespace DwarfResolver {
 
-int get_section_info(void* obj, Dwarf_Half section_index, Dwarf_Obj_Access_Section* return_section, int* error) {
-	if(section_index == 0) {
-		// simulate the ELF empty section at index 0, as recommended in various comments in dwarf_init_finish.c.
-		return_section->addr = 0;
-		return_section->size = 0;
-		static char emptyStr = '\0';
-		return_section->name = &emptyStr;
-		return_section->link = 0;
-		return DW_DLV_OK;
-	}
-
-	auto image = reinterpret_cast<PLOADED_IMAGE>(obj);
-	auto section = image->Sections + section_index - 1;
-	if(!section) {
-		return DW_DLV_ERROR;
-	};
-
-	return_section->addr = 0; // 0 is ok for non-ELF as per the comments in dwarf_opaque.h.
-	return_section->size = section->Misc.VirtualSize;
-	return_section->name = reinterpret_cast<const char*>(section->Name);
-	if(return_section->name[0] == '/') {
-		/* This is a long string (> 8 characters) in the format "/x", where "x" is an offset of the
-		actual string in the COFF string table. As documented in the PE/COFF doc, the COFF string
-		table is immediately following the COFF symbol table.
-		The "18" multiplier is the size of a COFF symbol. */
-		auto& header = image->FileHeader->FileHeader;
-		return_section->name = reinterpret_cast<const char*>(image->MappedAddress +
-			header.PointerToSymbolTable + header.NumberOfSymbols * 18 + atoi(return_section->name + 1));
-	}
-	return_section->link = 0;
-	return DW_DLV_OK;
-}
-
-Dwarf_Endianness get_byte_order(void*) {
-	return DW_OBJECT_LSB; // always little-endian on Windows
-}
-
-Dwarf_Small get_length_size(void*) {
-	return 4;
-}
-
-Dwarf_Small get_pointer_size(void*) {
-	return 4;
-}
-
-Dwarf_Unsigned get_section_count(void* obj) {
-	return reinterpret_cast<PLOADED_IMAGE>(obj)->NumberOfSections + 1;
-}
-
-int load_section(void* obj, Dwarf_Half section_index, Dwarf_Small** return_data, int* error) {
-	if(section_index == 0) {
-		return DW_DLV_NO_ENTRY;
-	}
-
-	auto image = reinterpret_cast<PLOADED_IMAGE>(obj);
-	auto section = image->Sections + section_index - 1;
-	if(!section) {
-		return DW_DLV_ERROR;
-	};
-
-	*return_data = image->MappedAddress + section->PointerToRawData;
-	return DW_DLV_OK;
-}
-
-/* this recursive function browses through the children and siblings of a DIE, looking for the one
-DIE that specifically describes the enclosing function of the given address. */
-Dwarf_Die browseDIE(Dwarf_Debug dbg, Dwarf_Addr addr, Dwarf_Die die, Dwarf_Error& error) {
-
-	/* only care about DIEs that represent functions (section 3.3 of the DWARF 4 spec). */
-	Dwarf_Half tag;
-	if(dwarf_tag(die, &tag, &error) == DW_DLV_OK && (tag == DW_TAG_subprogram || tag == DW_TAG_inlined_subroutine)) {
-
-		/* get the low_pc & high_pc attributes of this DIE to see if it contains the address we are
-		looking for. can't use dwarf_highpc here because that function only accepts absolute
-		high_pc values; however, section 2.17.2 of the DWARF 4 spec mandates that the high_pc value
-		may also be a constant relative to low_pc. */
-		Dwarf_Addr lowpc, highpc;
-		Dwarf_Attribute high_attr;
-		if(dwarf_lowpc(die, &lowpc, &error) == DW_DLV_OK && addr >= lowpc &&
-			dwarf_attr(die, DW_AT_high_pc, &high_attr, &error) == DW_DLV_OK)
-		{
-
-			Dwarf_Half form;
-			if(dwarf_whatform(high_attr, &form, &error) == DW_DLV_OK) {
-				bool got_high = false;
-				if(form == DW_FORM_addr) { // absolute ref, we can use dwarf_highpc.
-					got_high = dwarf_highpc(die, &highpc, &error) == DW_DLV_OK;
-				} else { // relative ref.
-					Dwarf_Unsigned offset;
-					if(dwarf_formudata(high_attr, &offset, &error) == DW_DLV_OK) {
-						highpc = lowpc + offset;
-						got_high = true;
-					}
-				}
-
-				if(got_high && addr < highpc) {
-					dwarf_dealloc(dbg, high_attr, DW_DLA_ATTR);
-					return die;
-				}
-			}
-
-			dwarf_dealloc(dbg, high_attr, DW_DLA_ATTR);
-		}
-	}
-
-	// flow to the next DIE. start with children then move to siblings.
-	Dwarf_Die next;
-
-	if(dwarf_child(die, &next, &error) == DW_DLV_OK) {
-		Dwarf_Die ret = browseDIE(dbg, addr, next, error);
-		if(ret) {
-			if(next != ret) {
-				dwarf_dealloc(dbg, next, DW_DLA_DIE);
-			}
-			return ret;
-		}
-	}
-
-	if(dwarf_siblingof(dbg, die, &next, &error) == DW_DLV_OK) {
-		Dwarf_Die ret = browseDIE(dbg, addr, next, error);
-		if(ret) {
-			if(next != ret) {
-				dwarf_dealloc(dbg, next, DW_DLA_DIE);
-			}
-			return ret;
-		}
-	}
-
-	return 0;
-}
-
-// utility function that retrieves the name of a DIE.
-bool getName(Dwarf_Debug dbg, Dwarf_Die die, string& ret, Dwarf_Error& error) {
-	char* name;
-	if(dwarf_diename(die, &name, &error) == DW_DLV_OK) {
+inline bool getName(Dwarf_Debug dbg, Dwarf_Die die, std::string& ret, Dwarf_Error& error) {
+	char* name = nullptr;
+	if(die && dwarf_diename(die, &name, &error) == DW_DLV_OK) {
 		ret = name;
 		dwarf_dealloc(dbg, name, DW_DLA_STRING);
 		return true;
@@ -188,103 +52,361 @@ bool getName(Dwarf_Debug dbg, Dwarf_Die die, string& ret, Dwarf_Error& error) {
 	return false;
 }
 
-// utility function that follows a reference-type attribute (one that points to another DIE).
-Dwarf_Die followRef(Dwarf_Debug dbg, Dwarf_Die die, Dwarf_Half attribute, Dwarf_Error& error) {
-	Dwarf_Die ret = 0;
-	Dwarf_Attribute attr;
-	if(dwarf_attr(die, attribute, &attr, &error) == DW_DLV_OK) {
-
-		Dwarf_Half form;
-		if(dwarf_whatform(attr, &form, &error) == DW_DLV_OK && form == DW_FORM_ref_sig8) {
-			// DWARF 4 pointer to a type DIE in the .debug_types section.
-			Dwarf_Sig8 sig;
-			if(dwarf_formsig8(attr, &sig, &error) == DW_DLV_OK) {
-
-				/* browse through available type DIEs, looking for the one type DIE whose 8-byte
-				signature matches "sig". */
-				Dwarf_Sig8 cu_sig;
-				Dwarf_Unsigned cu_offset = 0, type_offset, next = 0;
-				while(dwarf_next_cu_header_c(dbg, 0, 0, 0, 0, 0, 0, 0, &cu_sig, &type_offset, &next, &error) == DW_DLV_OK) {
-					if(!memcmp(&cu_sig, &sig, sizeof(Dwarf_Sig8))) {
-						dwarf_offdie_b(dbg, cu_offset + type_offset, 0, &ret, &error);
-						break;
-					}
-					cu_offset = next;
-				}
-			}
-
-		} else {
-			Dwarf_Off offset;
-			if(dwarf_global_formref(attr, &offset, &error) == DW_DLV_OK) {
-				dwarf_offdie_b(dbg, offset, 1, &ret, &error);
-			}
+inline Dwarf_Die followRef(Dwarf_Debug dbg, Dwarf_Die die, Dwarf_Half attribute, Dwarf_Error& error) {
+	Dwarf_Die ret = nullptr;
+	Dwarf_Attribute attr = nullptr;
+	if(die && dwarf_attr(die, attribute, &attr, &error) == DW_DLV_OK) {
+		Dwarf_Off offset = 0;
+		Dwarf_Bool isInfo = true;
+		if(dwarf_global_formref_b(attr, &offset, &isInfo, &error) == DW_DLV_OK) {
+			dwarf_offdie_b(dbg, offset, isInfo, &ret, &error);
 		}
-
 		dwarf_dealloc(dbg, attr, DW_DLA_ATTR);
 	}
 	return ret;
 }
 
-/* retrieve the name of the DIE pointed to by the "type" attribute of a DIE. for a function DIE,
-this is the return value of the function (section 3.3.2 of the DWARF 2 spec). for an object DIE,
-this is the type of that object (section 4.1.4 of the DWARF 2 spec). */
-string getType(Dwarf_Debug dbg, Dwarf_Die die, Dwarf_Error& error, bool recursing = false) {
-	string ret;
+inline bool containsAddress(Dwarf_Debug dbg, Dwarf_Die die, Dwarf_Addr addr, Dwarf_Error& error) {
+	Dwarf_Addr lowpc = 0;
+	Dwarf_Addr highpc = 0;
+	Dwarf_Attribute highAttr = nullptr;
+	if(dwarf_lowpc(die, &lowpc, &error) == DW_DLV_OK &&
+		dwarf_attr(die, DW_AT_high_pc, &highAttr, &error) == DW_DLV_OK)
+	{
+		Dwarf_Half form = 0;
+		if(dwarf_whatform(highAttr, &form, &error) == DW_DLV_OK) {
+			bool gotHigh = false;
+			if(form == DW_FORM_addr) {
+				Dwarf_Half highForm = 0;
+				enum Dwarf_Form_Class highClass = DW_FORM_CLASS_UNKNOWN;
+				gotHigh = dwarf_highpc_b(die, &highpc, &highForm, &highClass, &error) == DW_DLV_OK;
+			} else {
+				Dwarf_Unsigned offset = 0;
+				if(dwarf_formudata(highAttr, &offset, &error) == DW_DLV_OK) {
+					highpc = lowpc + offset;
+					gotHigh = true;
+				}
+			}
+			dwarf_dealloc(dbg, highAttr, DW_DLA_ATTR);
+			if(gotHigh && addr >= lowpc && addr < highpc) {
+				return true;
+			}
+		} else {
+			dwarf_dealloc(dbg, highAttr, DW_DLA_ATTR);
+		}
+	}
 
-	// follow section 5 of the DWARF 2 spec. multiple type DIEs may be chained together.
-	if(recursing && getName(dbg, die, ret, error)) {
+	Dwarf_Attribute rangesAttr = nullptr;
+	if(dwarf_attr(die, DW_AT_ranges, &rangesAttr, &error) != DW_DLV_OK) {
+		return false;
+	}
+
+	Dwarf_Half version = 0;
+	Dwarf_Half offsetSize = 0;
+	Dwarf_Half form = 0;
+	Dwarf_Off rangesOffset = 0;
+	bool found = false;
+	if(dwarf_get_version_of_die(die, &version, &offsetSize) == DW_DLV_OK &&
+		dwarf_whatform(rangesAttr, &form, &error) == DW_DLV_OK &&
+		dwarf_global_formref(rangesAttr, &rangesOffset, &error) == DW_DLV_OK)
+	{
+		if(version >= 5) {
+			Dwarf_Rnglists_Head head = nullptr;
+			Dwarf_Unsigned count = 0;
+			if(dwarf_rnglists_get_rle_head(rangesAttr, form, rangesOffset, &head, &count, nullptr, &error) == DW_DLV_OK) {
+				for(Dwarf_Unsigned i = 0; i < count && !found; ++i) {
+					unsigned int entryLength = 0;
+					unsigned int entryType = 0;
+					Dwarf_Bool addressUnavailable = false;
+					Dwarf_Unsigned rangeStart = 0;
+					Dwarf_Unsigned rangeEnd = 0;
+					if(dwarf_get_rnglists_entry_fields_a(head, i, &entryLength, &entryType, nullptr, nullptr,
+						&addressUnavailable, &rangeStart, &rangeEnd, &error) == DW_DLV_OK &&
+						!addressUnavailable && entryType != DW_RLE_end_of_list &&
+						entryType != DW_RLE_base_address && entryType != DW_RLE_base_addressx)
+					{
+						found = addr >= rangeStart && addr < rangeEnd;
+					}
+				}
+				dwarf_dealloc_rnglists_head(head);
+			}
+		} else {
+			Dwarf_Ranges* ranges = nullptr;
+			Dwarf_Signed count = 0;
+			Dwarf_Unsigned byteCount = 0;
+			Dwarf_Off realOffset = 0;
+			if(dwarf_get_ranges_b(dbg, rangesOffset, die, &realOffset, &ranges, &count, &byteCount, &error) == DW_DLV_OK) {
+				Dwarf_Bool knownBase = false;
+				Dwarf_Bool hasRangesOffset = false;
+				Dwarf_Unsigned baseAddress = 0;
+				Dwarf_Unsigned actualRangesOffset = 0;
+				dwarf_get_ranges_baseaddress(dbg, die, &knownBase, &baseAddress,
+					&hasRangesOffset, &actualRangesOffset, &error);
+				for(Dwarf_Signed i = 0; i < count && !found; ++i) {
+					if(ranges[i].dwr_type == DW_RANGES_ADDRESS_SELECTION) {
+						baseAddress = ranges[i].dwr_addr2;
+					} else if(ranges[i].dwr_type == DW_RANGES_ENTRY) {
+						found = addr >= baseAddress + ranges[i].dwr_addr1 &&
+							addr < baseAddress + ranges[i].dwr_addr2;
+					}
+				}
+				dwarf_dealloc_ranges(dbg, ranges, count);
+			}
+		}
+	}
+	dwarf_dealloc(dbg, rangesAttr, DW_DLA_ATTR);
+	return found;
+}
+
+struct FunctionLocation {
+	Dwarf_Off offset = 0;
+	Dwarf_Bool isInfo = true;
+	unsigned depth = 0;
+	bool found = false;
+};
+
+inline void findFunctionInChildren(Dwarf_Debug dbg, Dwarf_Die parent, Dwarf_Addr addr,
+	unsigned depth, size_t& visited, FunctionLocation& best, Dwarf_Error& error)
+{
+	static const size_t maxEntries = 200000;
+	static const unsigned maxDepth = 128;
+	if(depth > maxDepth || visited >= maxEntries) {
+		return;
+	}
+
+	Dwarf_Die die = nullptr;
+	if(dwarf_child(parent, &die, &error) != DW_DLV_OK) {
+		return;
+	}
+
+	while(die && visited++ < maxEntries) {
+		Dwarf_Half tag = 0;
+		if(dwarf_tag(die, &tag, &error) == DW_DLV_OK &&
+			(tag == DW_TAG_subprogram || tag == DW_TAG_inlined_subroutine) &&
+			containsAddress(dbg, die, addr, error) && (!best.found || depth >= best.depth))
+		{
+			Dwarf_Off globalOffset = 0;
+			Dwarf_Off localOffset = 0;
+			if(dwarf_die_offsets(die, &globalOffset, &localOffset, &error) == DW_DLV_OK) {
+				best.offset = globalOffset;
+				best.isInfo = dwarf_get_die_infotypes_flag(die);
+				best.depth = depth;
+				best.found = true;
+			}
+		}
+
+		findFunctionInChildren(dbg, die, addr, depth + 1, visited, best, error);
+
+		Dwarf_Die next = nullptr;
+		const auto siblingResult = dwarf_siblingof_c(die, &next, &error);
+		dwarf_dealloc(dbg, die, DW_DLA_DIE);
+		die = siblingResult == DW_DLV_OK ? next : nullptr;
+	}
+
+	if(die) {
+		dwarf_dealloc(dbg, die, DW_DLA_DIE);
+	}
+}
+
+inline Dwarf_Die findFunction(Dwarf_Debug dbg, Dwarf_Die cuDie, Dwarf_Addr addr, Dwarf_Error& error) {
+	FunctionLocation best;
+	size_t visited = 0;
+	findFunctionInChildren(dbg, cuDie, addr, 1, visited, best, error);
+
+	Dwarf_Die ret = nullptr;
+	if(best.found) {
+		dwarf_offdie_b(dbg, best.offset, best.isInfo, &ret, &error);
+	}
+	return ret;
+}
+
+inline std::string getType(Dwarf_Debug dbg, Dwarf_Die die, Dwarf_Error& error, unsigned depth = 0) {
+	if(!die || depth > 64) {
+		return "void/unknown";
+	}
+
+	std::string ret;
+	if(depth && getName(dbg, die, ret, error)) {
 		return ret;
 	}
-	Dwarf_Die type_die = followRef(dbg, die, DW_AT_type, error);
-	if(type_die) {
-		ret = getType(dbg, type_die, error, true);
-		Dwarf_Half tag;
+
+	Dwarf_Die typeDie = followRef(dbg, die, DW_AT_type, error);
+	if(typeDie) {
+		ret = getType(dbg, typeDie, error, depth + 1);
+		Dwarf_Half tag = 0;
 		if(dwarf_tag(die, &tag, &error) == DW_DLV_OK) {
 			switch(tag) {
 			case DW_TAG_const_type: ret += " const"; break;
 			case DW_TAG_pointer_type: ret += '*'; break;
 			case DW_TAG_reference_type: ret += '&'; break;
+			case DW_TAG_rvalue_reference_type: ret += "&&"; break;
 			case DW_TAG_volatile_type: ret += " volatile"; break;
 			}
 		}
-		dwarf_dealloc(dbg, type_die, DW_DLA_DIE);
+		dwarf_dealloc(dbg, typeDie, DW_DLA_DIE);
 	}
 
-	if(ret.empty())
-		ret = "void/unknown";
+	return ret.empty() ? "void/unknown" : ret;
+}
 
+inline Dwarf_Die getDescription(Dwarf_Debug dbg, Dwarf_Die die,
+	std::vector<Dwarf_Die>& ownedRefs, Dwarf_Error& error)
+{
+	Dwarf_Die current = die;
+	for(unsigned depth = 0; depth < 16; ++depth) {
+		Dwarf_Die next = followRef(dbg, current, DW_AT_specification, error);
+		if(!next) {
+			next = followRef(dbg, current, DW_AT_abstract_origin, error);
+		}
+		if(!next) {
+			break;
+		}
+
+		Dwarf_Off nextOffset = 0;
+		Dwarf_Off localOffset = 0;
+		if(dwarf_die_offsets(next, &nextOffset, &localOffset, &error) != DW_DLV_OK) {
+			dwarf_dealloc(dbg, next, DW_DLA_DIE);
+			break;
+		}
+		const auto duplicate = std::find_if(ownedRefs.begin(), ownedRefs.end(), [&](Dwarf_Die previous) {
+			Dwarf_Off previousOffset = 0;
+			Dwarf_Off previousLocalOffset = 0;
+			return dwarf_die_offsets(previous, &previousOffset, &previousLocalOffset, &error) == DW_DLV_OK &&
+				previousOffset == nextOffset;
+		});
+		if(duplicate != ownedRefs.end()) {
+			dwarf_dealloc(dbg, next, DW_DLA_DIE);
+			break;
+		}
+
+		ownedRefs.push_back(next);
+		current = next;
+	}
+	return current;
+}
+
+inline void deallocRefs(Dwarf_Debug dbg, std::vector<Dwarf_Die>& refs) {
+	for(auto die: refs) {
+		dwarf_dealloc(dbg, die, DW_DLA_DIE);
+	}
+	refs.clear();
+}
+
+inline bool appendParameters(Dwarf_Debug dbg, Dwarf_Die die, std::string& function,
+	Dwarf_Error& error)
+{
+	Dwarf_Die child = nullptr;
+	if(dwarf_child(die, &child, &error) != DW_DLV_OK) {
+		return false;
+	}
+
+	bool appended = false;
+	while(child) {
+		Dwarf_Half tag = 0;
+		if(dwarf_tag(child, &tag, &error) == DW_DLV_OK) {
+			if(tag == DW_TAG_formal_parameter) {
+				std::vector<Dwarf_Die> refs;
+				auto description = getDescription(dbg, child, refs, error);
+				std::string name;
+				if(!getName(dbg, child, name, error)) {
+					getName(dbg, description, name, error);
+				}
+				auto type = getType(dbg, child, error);
+				if(type == "void/unknown" && description != child) {
+					type = getType(dbg, description, error);
+				}
+
+				if(appended) {
+					function += ", ";
+				}
+				function += type;
+				if(!name.empty()) {
+					function += ' ' + name;
+				}
+				appended = true;
+				deallocRefs(dbg, refs);
+			} else if(tag == DW_TAG_unspecified_parameters) {
+				if(appended) {
+					function += ", ";
+				}
+				function += "...";
+				appended = true;
+			}
+		}
+
+		Dwarf_Die next = nullptr;
+		const auto siblingResult = dwarf_siblingof_c(child, &next, &error);
+		dwarf_dealloc(dbg, child, DW_DLA_DIE);
+		child = siblingResult == DW_DLV_OK ? next : nullptr;
+	}
+	return appended;
+}
+
+inline std::string getFunctionPrototype(Dwarf_Debug dbg, Dwarf_Die die, Dwarf_Error& error) {
+	std::vector<Dwarf_Die> refs;
+	auto description = getDescription(dbg, die, refs, error);
+
+	std::string name;
+	if(!getName(dbg, description, name, error) && description != die) {
+		getName(dbg, die, name, error);
+	}
+	if(name.empty()) {
+		deallocRefs(dbg, refs);
+		return std::string();
+	}
+
+	auto returnType = getType(dbg, description, error);
+	if(returnType == "void/unknown" && description != die) {
+		returnType = getType(dbg, die, error);
+	}
+	std::string ret = returnType + ' ' + name + '(';
+	if(!appendParameters(dbg, die, ret, error) && description != die) {
+		appendParameters(dbg, description, ret, error);
+	}
+	ret += ')';
+
+	deallocRefs(dbg, refs);
 	return ret;
+}
+
+} // namespace DwarfResolver
+
+bool isPortableExecutable(const string& path) {
+	std::ifstream file(path, std::ios::binary);
+	WORD signature = 0;
+	return file.read(reinterpret_cast<char*>(&signature), sizeof(signature)) &&
+		signature == IMAGE_DOS_SIGNATURE;
 }
 
 void getDebugInfo(string path, DWORD_PTR addr, string& file, int& line, int& column, string& function) {
 	if(path.empty())
 		return;
-	// replace the extension by "pdb".
+
+	// Replace the extension with "pdb". Local release builds keep symbols for
+	// DCPlusPlus-stripped.exe in DCPlusPlus.pdb, so also try the unstripped stem.
 	auto dot = path.rfind('.');
 	if(dot != string::npos)
 		path.replace(dot, path.size() - dot, ".pdb");
 
-	auto image = ImageLoad(&path[0], 0);
-	if(!image) {
-		fprintf(f, "[Failed to load the debugging data into memory (error: %lu)] ", GetLastError());
-		return;
+	// GNU debug companions are PE/COFF images. Native Microsoft PDB files are handled by DbgHelp.
+	if(!isPortableExecutable(path)) {
+		const string strippedSuffix = "-stripped.pdb";
+		if(path.size() <= strippedSuffix.size() ||
+			path.compare(path.size() - strippedSuffix.size(), strippedSuffix.size(), strippedSuffix) != 0)
+		{
+			return;
+		}
+
+		path.erase(path.size() - strippedSuffix.size(), strippedSuffix.size());
+		path += ".pdb";
+		if(!isPortableExecutable(path)) {
+			return;
+		}
 	}
 
-	Dwarf_Debug dbg;
+	Dwarf_Debug dbg = nullptr;
 	Dwarf_Error error = 0;
-
-	/* initialize libdwarf using the "custom" interface that allows one to read the DWARF
-	information contained in non-ELF files (PE/COFF in our case). */
-	Dwarf_Obj_Access_Methods methods = {
-		get_section_info,
-		get_byte_order,
-		get_length_size,
-		get_pointer_size,
-		get_section_count,
-		load_section
-	};
-	Dwarf_Obj_Access_Interface access = { image, &methods };
-	if(dwarf_object_init(&access, 0, 0, &dbg, &error) == DW_DLV_OK) {
+	if(dwarf_init_path(path.c_str(), nullptr, 0, DW_GROUPNUMBER_ANY, nullptr, nullptr, &dbg, &error) == DW_DLV_OK) {
 
 		/* use the ".debug_aranges" DWARF section to pinpoint the CU (Compilation Unit) that
 		corresponds to the address we want to find information about. */
@@ -305,21 +427,27 @@ void getDebugInfo(string path, DWORD_PTR addr, string& file, int& line, int& col
 
 						/* inside this CU, find the exact statement (DWARF calls it a "line") that
 						corresponds to the address we want to find information about. */
-						Dwarf_Line* lines;
-						Dwarf_Signed line_count;
-						if(dwarf_srclines(cu_die, &lines, &line_count, &error) == DW_DLV_OK) {
+						Dwarf_Line* lines = nullptr;
+						Dwarf_Signed line_count = 0;
+						Dwarf_Unsigned line_version = 0;
+						Dwarf_Small table_count = 0;
+						Dwarf_Line_Context line_context = nullptr;
+						if(dwarf_srclines_b(cu_die, &line_version, &table_count, &line_context, &error) == DW_DLV_OK &&
+							dwarf_srclines_from_linecontext(line_context, &lines, &line_count, &error) == DW_DLV_OK) {
 
 							/* skim through all available statements to find the one that fits best
 							(with an address <= "addr", as close as possible to "addr"). */
 							Dwarf_Line best = 0;
-
-							int delta = 65;
+							Dwarf_Unsigned delta = static_cast<Dwarf_Unsigned>(-1);
 							for(Dwarf_Signed i = 0; i < line_count; ++i) {
 								auto& l = lines[i];
 								Dwarf_Addr lineaddr;
-								if(dwarf_lineaddr(l, &lineaddr, &error) == DW_DLV_OK) {
-									int d = addr - lineaddr;
-									if(d >= 0 && d < delta) {
+								Dwarf_Bool endSequence = false;
+								if(dwarf_lineendsequence(l, &endSequence, &error) == DW_DLV_OK && !endSequence &&
+									dwarf_lineaddr(l, &lineaddr, &error) == DW_DLV_OK && addr >= lineaddr)
+								{
+									Dwarf_Unsigned d = addr - lineaddr;
+									if(d < delta) {
 										best = l;
 										if(d == 0) // found a perfect match.
 											break;
@@ -341,73 +469,31 @@ void getDebugInfo(string path, DWORD_PTR addr, string& file, int& line, int& col
 										line = lineno;
 
 										// get the column number as well if available.
-										Dwarf_Signed lineoff;
-										if(dwarf_lineoff(best, &lineoff, &error) == DW_DLV_OK) {
-											column = lineoff;
+										Dwarf_Unsigned lineoff;
+										if(dwarf_lineoff_b(best, &lineoff, &error) == DW_DLV_OK) {
+											column = static_cast<int>(lineoff);
 										}
 									}
 								}
 							}
 
-							dwarf_srclines_dealloc(dbg, lines, line_count);
+							dwarf_srclines_dealloc_b(line_context);
 						}
 
 						if(file.empty()) {
 							/* could not get a precise statement within this CU; resort to showing
 							the global name of this CU's DIE which, according to section 3.1 of the
 							DWARF 2 spec, is almost what we want. */
-							getName(dbg, cu_die, file, error);
+							DwarfResolver::getName(dbg, cu_die, file, error);
 						}
 
-						/* to find the enclosing function, skim through the children and siblings
-						of this CU's DIE to find the one DIE that contains the frame address. */
-						Dwarf_Die die = browseDIE(dbg, addr, cu_die, error);
-						if(die) {
-
-							/* check if the DIE has a "specification" attribute which, according to
-							section 5.5.5 of the DWARF 2 spec, is a pointer to the DIE that
-							actually describes the function. */
-							Dwarf_Die spec_die = followRef(dbg, die, DW_AT_specification, error);
-
-							/* as specified in section 3.3.1 of the DWARF 2 spec, the name of this
-							function-representing DIE should be what we are looking for. */
-							getName(dbg, spec_die ? spec_die : die, function, error);
-
-							if(!function.empty()) {
-								/* according to section 3.3.2 of the DWARF 2 spec, the type of this
-								function-representing DIE is the return value of the function. */
-								function = getType(dbg, spec_die ? spec_die : die, error) + ' ' + function + '(';
-
-								/* now get the parameters of the function. each parameter is
-								represented by a DIE that is a child of the function-representing
-								DIE (section 3.3.4 of the DWARF 2 spec). */
-								Dwarf_Die child;
-								if(dwarf_child(die, &child, &error) == DW_DLV_OK) {
-									Dwarf_Die next = 0;
-									string name;
-									while(true) {
-										if(getName(dbg, child, name, error)) {
-											if(next) // not the first iteration
-												function += ", ";
-											function += getType(dbg, child, error) + ' ' + name;
-										}
-										bool ok = dwarf_siblingof(dbg, child, &next, &error) == DW_DLV_OK;
-										dwarf_dealloc(dbg, child, DW_DLA_DIE);
-										if(ok) {
-											child = next;
-										} else {
-											break;
-										}
-									}
-								}
-
-								function += ')';
-							}
-
-							if(spec_die) {
-								dwarf_dealloc(dbg, spec_die, DW_DLA_DIE);
-							}
-							dwarf_dealloc(dbg, die, DW_DLA_DIE);
+						/* Match DC++'s DWARF 4 behavior by resolving the enclosing function and
+						building its full prototype. The resolver uses iterative sibling traversal
+						and bounded child recursion so large DWARF 5 CUs cannot exhaust the stack. */
+						Dwarf_Die functionDie = DwarfResolver::findFunction(dbg, cu_die, addr, error);
+						if(functionDie) {
+							function = DwarfResolver::getFunctionPrototype(dbg, functionDie, error);
+							dwarf_dealloc(dbg, functionDie, DW_DLA_DIE);
 						}
 
 						dwarf_dealloc(dbg, cu_die, DW_DLA_DIE);
@@ -423,13 +509,17 @@ void getDebugInfo(string path, DWORD_PTR addr, string& file, int& line, int& col
 			dwarf_dealloc(dbg, aranges, DW_DLA_LIST);
 		}
 
-		dwarf_object_finish(dbg, &error);
+		if(error) {
+			fprintf(f, "[libdwarf error: %s] ", dwarf_errmsg(error));
+			dwarf_dealloc_error(dbg, error);
+			error = nullptr;
+		}
+		dwarf_finish(dbg);
 	}
-
-	ImageUnload(image);
 
 	if(error) {
 		fprintf(f, "[libdwarf error: %s] ", dwarf_errmsg(error));
+		dwarf_dealloc_error(nullptr, error);
 	}
 }
 
@@ -513,89 +603,56 @@ inline void writePlatformInfo() {
 
 #ifndef NO_BACKTRACE
 
-inline DWORD_PTR getDefaultBaseAddress(void) {
+inline DWORD64 getPreferredImageBase(const char* path) {
+	std::ifstream file(path, std::ios::binary);
+	if(!file) {
+		return 0;
+	}
 
-	// Open our own EXE image for reading
-	char filePath[MAX_PATH];
-	::GetModuleFileNameA(nullptr, filePath, MAX_PATH);
+	IMAGE_DOS_HEADER dosHeader = {};
+	if(!file.read(reinterpret_cast<char*>(&dosHeader), sizeof(dosHeader)) ||
+		dosHeader.e_magic != IMAGE_DOS_SIGNATURE || dosHeader.e_lfanew < 0)
+	{
+		return 0;
+	}
 
-	std::ifstream file(filePath, std::ios::binary);
-	if (!file) return 0;
-    
-	// Read the DOS header
-	IMAGE_DOS_HEADER dosHeader;
-	file.read((char*)&dosHeader, sizeof(dosHeader));
+	file.seekg(dosHeader.e_lfanew, std::ios::beg);
+	DWORD signature = 0;
+	IMAGE_FILE_HEADER fileHeader = {};
+	if(!file.read(reinterpret_cast<char*>(&signature), sizeof(signature)) ||
+		signature != IMAGE_NT_SIGNATURE ||
+		!file.read(reinterpret_cast<char*>(&fileHeader), sizeof(fileHeader)))
+	{
+		return 0;
+	}
 
-	// Move to the offset of the COFF header
-	file.seekg(dosHeader.e_lfanew + sizeof(DWORD), std::ios::beg);
+	const auto optionalHeaderOffset = file.tellg();
+	WORD magic = 0;
+	if(!file.read(reinterpret_cast<char*>(&magic), sizeof(magic))) {
+		return 0;
+	}
+	file.seekg(optionalHeaderOffset, std::ios::beg);
 
-	// Read the COFF header
-	IMAGE_FILE_HEADER fileHeader;
-	file.read((char*)&fileHeader, sizeof(fileHeader));
-
-	// Read the optional header
-	#ifdef _WIN64
-		IMAGE_OPTIONAL_HEADER64
-	#else   
-		IMAGE_OPTIONAL_HEADER32
-	#endif
-	optionalHeader;
-	file.read((char*)&optionalHeader, sizeof(optionalHeader));
-
-	file.close();
-
-	return optionalHeader.ImageBase;
-
-	/*
-    @todo try to replace the above solution to the following when we already target Win8+. 
-    If works then this one gets the address right from the process rather than from the image
-    using the API and without the need of loading huge .dlls and whatnot...
-
-    // Get the process image information
-    PROCESS_BASIC_INFORMATION pbi;
-    DWORD bytesReturned;
-    if (GetProcessInformation(process, ProcessBasicInformation, &pbi, sizeof(pbi), &bytesReturned)) {
-        // Read the DOS header from the process memory
-        IMAGE_DOS_HEADER dosHeader;
-        SIZE_T bytesRead = 0;
-        if (ReadProcessMemory(process, pbi.PebBaseAddress->Reserved3[1], &dosHeader, sizeof(dosHeader), &bytesRead) && bytesRead == sizeof(dosHeader)) {
-            // Read the COFF header from the process memory
-            IMAGE_FILE_HEADER fileHeader;
-            if (ReadProcessMemory(process, (LPBYTE)pbi.PebBaseAddress->Reserved3[1] + dosHeader.e_lfanew + sizeof(DWORD), &fileHeader, sizeof(fileHeader), &bytesRead) && bytesRead == sizeof(fileHeader)) {
-                // Read the optional header from the process memory
-                IMAGE_OPTIONAL_HEADER optionalHeader;
-                if (ReadProcessMemory(process, (LPBYTE)pbi.PebBaseAddress->Reserved3[1] + dosHeader.e_lfanew + sizeof(DWORD) + sizeof(IMAGE_FILE_HEADER), &optionalHeader, sizeof(optionalHeader), &bytesRead) && bytesRead == sizeof(optionalHeader)) {
-                    // Retrieve the default set image base address from the optional header
-                    return (DWORD_PTR)pbi.PebBaseAddress->Reserved3[1] + optionalHeader.ImageBase;
-                }
-            }
-        }
-    }
-
-    return 0;
-	*/
-    
+	if(magic == IMAGE_NT_OPTIONAL_HDR32_MAGIC && fileHeader.SizeOfOptionalHeader >= sizeof(IMAGE_OPTIONAL_HEADER32)) {
+		IMAGE_OPTIONAL_HEADER32 optionalHeader = {};
+		if(file.read(reinterpret_cast<char*>(&optionalHeader), sizeof(optionalHeader))) {
+			return static_cast<DWORD64>(optionalHeader.ImageBase);
+		}
+	} else if(magic == IMAGE_NT_OPTIONAL_HDR64_MAGIC && fileHeader.SizeOfOptionalHeader >= sizeof(IMAGE_OPTIONAL_HEADER64)) {
+		IMAGE_OPTIONAL_HEADER64 optionalHeader = {};
+		if(file.read(reinterpret_cast<char*>(&optionalHeader), sizeof(optionalHeader))) {
+			return optionalHeader.ImageBase;
+		}
+	}
+	return 0;
 }
 
 inline void writeBacktrace(LPCONTEXT context) {
 	HANDLE const process = GetCurrentProcess();
 	HANDLE const thread = GetCurrentThread();
+	CONTEXT walkContext = *context;
 
-#if defined(__MINGW32__)
-	/* Get the default image base address, the addresses in the debug symbols file are all relative to this.
-	   The linker has a default value set for both archs but it can vary between compiler versions and
-	   toolchain setups so let's just make sure we're using the real value for computing. */
-	DWORD_PTR defaultImageBase = getDefaultBaseAddress();
-
-	if(!defaultImageBase) {
-		fprintf(f, "Failed to get the default image base address\n");
-		return;
-	}
-
-	SymSetOptions(SYMOPT_DEFERRED_LOADS);
-#else
 	SymSetOptions(SYMOPT_DEFERRED_LOADS | SYMOPT_LOAD_LINES | SYMOPT_UNDNAME);
-#endif
 
 	if(!SymInitialize(process, 0, TRUE)) {
 		fprintf(f, "Failed to initialize the symbol handler (error: %lu)\n", GetLastError());
@@ -610,31 +667,32 @@ inline void writeBacktrace(LPCONTEXT context) {
 	frame.AddrStack.Mode = AddrModeFlat;
 
 #ifdef _WIN64
-	frame.AddrPC.Offset = context->Rip;
-	frame.AddrFrame.Offset = context->Rbp;
-	frame.AddrStack.Offset = context->Rsp;
+	frame.AddrPC.Offset = walkContext.Rip;
+	frame.AddrFrame.Offset = walkContext.Rbp;
+	frame.AddrStack.Offset = walkContext.Rsp;
 
 #define WALK_ARCH IMAGE_FILE_MACHINE_AMD64
 
 #else
-	frame.AddrPC.Offset = context->Eip;
-	frame.AddrFrame.Offset = context->Ebp;
-	frame.AddrStack.Offset = context->Esp;
+	frame.AddrPC.Offset = walkContext.Eip;
+	frame.AddrFrame.Offset = walkContext.Ebp;
+	frame.AddrStack.Offset = walkContext.Esp;
 
 #define WALK_ARCH IMAGE_FILE_MACHINE_I386
 
 #endif
 
-	char symbolBuf[sizeof(IMAGEHLP_SYMBOL64) + 255];
+	alignas(IMAGEHLP_SYMBOL64) char symbolBuf[sizeof(IMAGEHLP_SYMBOL64) + 255];
 
 	for(uint8_t step = 0; step < 128; ++step) { // 128 steps max to avoid too long traces
+		const DWORD64 currentAddr = frame.AddrPC.Offset;
+		if(!currentAddr) {
+			break;
+		}
 
 		/* in case something unexpected happens when reading the next address, we want to at least
 		record the information that has been gathered so far. */
 		fflush(f);
-
-		if(!StackWalk64(WALK_ARCH, process, thread, &frame, context,
-			0, SymFunctionTableAccess64, SymGetModuleBase64, 0)) { break; }
 
 		string file;
 		int line = -1;
@@ -642,43 +700,54 @@ inline void writeBacktrace(LPCONTEXT context) {
 		string function;
 
 		IMAGEHLP_MODULE64 module = { sizeof(IMAGEHLP_MODULE64) };
-		if(!SymGetModuleInfo64(process, frame.AddrPC.Offset, &module))
-			continue;
-		fprintf(f, "%s: ", module.ModuleName);
+		const bool hasModule = SymGetModuleInfo64(process, currentAddr, &module) == TRUE;
+		fprintf(f, "%s: ", hasModule ? module.ModuleName : "[unknown module]");
 
 #if defined(__MINGW32__)
 		// @todo add check for pdb file format, skip DWARF read if we have a MS format symbols file (made by e.g. cv2pdb)
 		// to avoid printing errors to the crashlog
 
 		// read DWARF debugging info if available.
-		if(module.LoadedImageName[0] ||
+		if(hasModule && (module.LoadedImageName[0] ||
 			// LoadedImageName is not always correctly filled in XP... @todo test whether we can safely remove this
-			::GetModuleFileNameA(reinterpret_cast<HMODULE>(module.BaseOfImage), module.LoadedImageName, sizeof(module.LoadedImageName)))
+			::GetModuleFileNameA(reinterpret_cast<HMODULE>(module.BaseOfImage), module.LoadedImageName, sizeof(module.LoadedImageName))))
 		{
-			DWORD_PTR dynamicOffset = 0;
-			if (defaultImageBase) {
-				//Correct the address with the offset to the possible dynamic base address if ASLR happened...
-				dynamicOffset = defaultImageBase - reinterpret_cast<DWORD_PTR>(module.BaseOfImage);
+			const DWORD64 preferredImageBase = getPreferredImageBase(module.LoadedImageName);
+			const bool hasModuleOffset = currentAddr >= module.BaseOfImage;
+			const DWORD64 moduleOffset = hasModuleOffset ? (currentAddr - module.BaseOfImage) : 0;
+
+			auto tryDwarf = [&](DWORD64 candidateAddress) {
+				if(file.empty() && line < 0 && function.empty()) {
+					getDebugInfo(module.LoadedImageName, static_cast<DWORD_PTR>(candidateAddress), file, line, column, function);
+				}
+			};
+
+			if(preferredImageBase && hasModuleOffset) {
+				tryDwarf(preferredImageBase + moduleOffset);
 			}
-			
-			getDebugInfo(module.LoadedImageName, frame.AddrPC.Offset + dynamicOffset, file, line, column, function);
+			tryDwarf(currentAddr);
+			if(hasModuleOffset) {
+				tryDwarf(moduleOffset);
+			}
 		}
 #endif
 
-		/* this is the usual Windows PDB reading method. we try it on MinGW too if reading DWARF
-		data has failed, just in case Windows can extract some information. */
-		if(file.empty()) {
+		/* This is the usual Windows PDB reading method. Try each missing field independently:
+		DWARF may resolve a source line while leaving the function name unavailable. */
+		if(function.empty()) {
 			IMAGEHLP_SYMBOL64* symbol = reinterpret_cast<IMAGEHLP_SYMBOL64*>(symbolBuf);
+			memset(symbol, 0, sizeof(symbolBuf));
 			symbol->SizeOfStruct = sizeof(IMAGEHLP_SYMBOL64);
 			symbol->MaxNameLength = 254;
-			if(SymGetSymFromAddr64(process, frame.AddrPC.Offset, 0, symbol)) {
-				file = symbol->Name;
+			if(SymGetSymFromAddr64(process, currentAddr, 0, symbol)) {
+				function = symbol->Name;
 			}
+		}
 
+		if(file.empty()) {
 			IMAGEHLP_LINE64 info = { sizeof(IMAGEHLP_LINE64) };
 			DWORD col;
-			if(SymGetLineFromAddr64(process, frame.AddrPC.Offset, &col, &info)) {
-				function = file;
+			if(SymGetLineFromAddr64(process, currentAddr, &col, &info)) {
 				file = info.FileName;
 				line = info.LineNumber;
 				column = col;
@@ -686,7 +755,11 @@ inline void writeBacktrace(LPCONTEXT context) {
 		}
 
 		// write the data collected about this frame to the file.
-		fprintf(f, "%s", file.empty() ? "?" : file.c_str());
+		if(file.empty()) {
+			fprintf(f, "0x%llx", static_cast<unsigned long long>(currentAddr));
+		} else {
+			fputs(file.c_str(), f);
+		}
 		if(line >= 0) {
 			fprintf(f, " (%d", line);
 			if(column >= 0) {
@@ -698,6 +771,15 @@ inline void writeBacktrace(LPCONTEXT context) {
 			fprintf(f, ", function: %s", function.c_str());
 		}
 		fputs("\n", f);
+
+		if(!StackWalk64(WALK_ARCH, process, thread, &frame, &walkContext,
+			0, SymFunctionTableAccess64, SymGetModuleBase64, 0)) { break; }
+
+		// Some DbgHelp versions return the initialized faulting frame on the
+		// first walk. It was already written above, so advance once more.
+		if(step == 0 && frame.AddrPC.Offset == currentAddr &&
+			!StackWalk64(WALK_ARCH, process, thread, &frame, &walkContext,
+				0, SymFunctionTableAccess64, SymGetModuleBase64, 0)) { break; }
 	}
 
 	SymCleanup(process);
@@ -707,8 +789,8 @@ inline void writeBacktrace(LPCONTEXT context) {
 
 LONG WINAPI exceptionFilter(LPEXCEPTION_POINTERS info) {
 	if(f) {
-		// only log the first exception.
-		return EXCEPTION_CONTINUE_EXECUTION;
+		// Avoid re-entering the logger if symbolization faults; let normal crash handling continue.
+		return EXCEPTION_CONTINUE_SEARCH;
 	}
 
 	f = _wfopen(CrashLogger::getPath().c_str(), L"w");
