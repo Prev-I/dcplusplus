@@ -1,3 +1,4 @@
+* Fix file name dupe check in file lists (iceman50)
 * [L#2164858] Always run the app as normal user after installation (emtee)
 * [L#2166196] Modernize and improve crash logging (iceman50)
 * Update libdwarf to version 2.3.2

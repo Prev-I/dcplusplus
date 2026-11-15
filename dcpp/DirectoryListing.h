@@ -73,7 +73,15 @@ public:
 		typedef unordered_set<TTHValue> TTHSet;
 
 		template<typename T> struct Less {
-			bool operator()(typename T::Ptr a, typename T::Ptr b) const { return compare(a->getName(), b->getName()) < 0; }
+			bool operator()(typename T::Ptr a, typename T::Ptr b) const {
+				const auto& left = a->getName();
+				const auto& right = b->getName();
+				// Locale-aware comparison
+				const auto order = compare(left, right);
+				// Locale-equivalent string values are not necessarily identical
+				// In case of a match let's do another bytewise comparison so we won't break file name dupe check
+				return order != 0 ? order < 0 : left.compare(right) < 0;
+			}
 		};
 
 		set<Ptr, Less<Directory>> directories;
